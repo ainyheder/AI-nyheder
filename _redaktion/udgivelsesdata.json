@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-11-28T08:21:55.176259+00:00",
+  "opdateret": "2026-11-28T17:09:02.066624+00:00",
   "kladder": [
     {
       "titel": "AI data centers are becoming harder to build, and neoclouds are feeling it",
@@ -295,16 +295,6 @@
       "redaktion_instruks": "2aa979b64d83cf66",
       "historie_dato": "2026-11-23T00:00:00+00:00",
       "prio": 4,
-      "andre": [
-        {
-          "kilde": "Hugging Face",
-          "link": "https://huggingface.co/blog/agentic-evals",
-          "rubrik": "Hugging Face beskriver evaluering af AI-agenter",
-          "resume_da": "Guiden handler om at opbygge og vedligeholde evalueringen.",
-          "dato": "2026-11-23 00:00:00+00:00",
-          "foerst_set": "2026-11-23T20:30:41.511519+00:00"
-        }
-      ],
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
@@ -508,6 +498,39 @@
       ]
     },
     {
+      "titel": "How to build and maintain an agentic evaluation",
+      "link": "https://huggingface.co/blog/agentic-evals",
+      "resume": "",
+      "dato": "2026-11-23T00:00:00+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Forskning",
+      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
+      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 1,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "guide",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Titlen beskriver en guide til at opbygge og vedligeholde evalueringer af AI-agenter.",
+        "forbehold": "Ingen artikeltekst er medsendt, så guidens indhold og anvendelighed kan ikke vurderes.",
+        "emne": "evaluering af ai-agenter"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 2,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "Deploying Daybreak Red",
       "link": "https://openai.com/business/learn/deploying-daybreak-red",
       "resume": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
@@ -659,8 +682,8 @@
         "type": "forskning",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Titlen omtaler DaisyRose-27B og effektivitet i eftertræning.",
-        "forbehold": "Materialet indeholder ingen beskrivelse af modellen, resultater eller en eventuel udgivelse.",
+        "begrundelse": "Titlen omtaler DaisyRose-27B og effektivitet i modellens eftertræning.",
+        "forbehold": "Ingen artikeltekst er medsendt; det er uklart, om modellen er ny, og hvilke resultater der foreligger.",
         "emne": "daisyrose-27b"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
@@ -86228,6 +86251,35 @@
       "eget_foerst_set": "2026-11-27T21:36:02.999120+00:00",
       "rubrik": "Hugging Face laver video og lyd på Trainium3",
       "resume_da": "I et forsøg på en stor Amazon-maskine skabte modellen LTX-2.5 et ti sekunder langt klip med lyd på 22–23 sekunder efter indlæsning.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et forsøg på Amazons maskine",
+          "tekst": "Hugging Face har afprøvet LTX-2.5, en model fra Lightricks, der laver video og lyd samtidig. Forsøget kørte på en stor maskine med Amazons Trainium3-chips, som er udviklet til AI.\n\nEfter at modellerne var indlæst, tog et klip på ti sekunder med lyd 22–23 sekunder at lave. Opløsningen var 2048 × 1024 billedpunkter, og forsøget brugte halvdelen af maskinen."
+        },
+        {
+          "overskrift": "Scener deler billeder for sammenhæng",
+          "tekst": "Forsøget handlede også om at samle korte film af flere scener. Hver scene fik en tekstbeskrivelse af blandt andet motiv, bevægelse, kamera, lys og lyd.\n\nFor at bevare motivet fra scene til scene lod Hugging Face en ny scene begynde eller slutte med billeder fra en anden. I en film om en sæl blev den centrale scene lavet først, og scenerne før og efter blev kædet til den."
+        },
+        {
+          "overskrift": "Opsætningen krævede flere ændringer",
+          "tekst": "LTX-2.5 kunne ikke uden videre køre på maskinens chips. Hugging Face måtte blandt andet fordele modellen og arbejdet mellem flere dele af chip-systemet og få resten af maskinen til at følge med.\n\nLightricks oplyser, at firmaets online API, en tjeneste til at lave video, bruger 23,7 sekunder på et klip på ti sekunder i 1080p. Sammenligningen bygger på firmaets eget tal og forskellige opløsninger og betingelser."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "5 minutter og 20 sekunder",
+          "label": "Tid for et ti sekunders klip i det første forsøg; målopløsningen kunne endnu ikke nås. Selve beregningerne tog cirka 45 sekunder."
+        }
+      ],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Forsøget viser, at Hugging Faces opsætning kan lave korte klip med lyd på Trainium3, men resultatet krævede tilpasninger og er ikke en direkte hastighedstest mod Lightricks’ tjeneste.",
+      "pointer": [],
+      "billedmotiv": "A thick AI chip bearing Hugging Face’s recognisable yellow smiling face with two open hands generates a solid filmstrip and a row of chunky audio-wave bars together. Adjacent film frames share the same seal silhouette, showing continuity between scenes. Place the front-facing emblem prominently on the chip, with crisp, opaque shapes and clearly separated contours.",
+      "billedmotiv_instruks": "1bd94270161a2a76a21c",
+      "billede": "data/img/e027a13268fe6a25.webp",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -86244,33 +86296,6 @@
         "emne": "ltx-2.5 og trainium3"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 2,
-      "sektioner": [
-        {
-          "overskrift": "Et forsøg på Amazons maskine",
-          "tekst": "Hugging Face har afprøvet LTX-2.5, en model fra Lightricks, der laver video og lyd samtidig. Forsøget kørte på en stor maskine med Amazons Trainium3-chips, som er udviklet til AI.\n\nEfter at modellerne var indlæst, tog et klip på ti sekunder med lyd 22–23 sekunder at lave. Opløsningen var 2048 × 1024 billedpunkter, og forsøget brugte halvdelen af maskinen."
-        },
-        {
-          "overskrift": "Scener deler billeder for sammenhæng",
-          "tekst": "Forsøget handlede også om at samle korte film af flere scener. Hver scene fik en tekstbeskrivelse af blandt andet motiv, bevægelse, kamera, lys og lyd.\n\nFor at bevare motivet fra scene til scene lod Hugging Face en ny scene begynde eller slutte med billeder fra en anden. I en film om en sæl blev den centrale scene lavet først, og scenerne før og efter blev kædet til den."
-        },
-        {
-          "overskrift": "Opsætningen krævede flere ændringer",
-          "tekst": "LTX-2.5 kunne ikke uden videre køre på maskinens chips. Hugging Face måtte blandt andet fordele modellen og arbejdet mellem flere dele af chip-systemet og få resten af maskinen til at følge med.\n\nLightricks oplyser, at firmaets online API, en tjeneste til at lave video, bruger 23,7 sekunder på et klip på ti sekunder i 1080p. Sammenligningen bygger på firmaets eget tal og forskellige opløsninger og betingelser."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "5 minutter og 20 sekunder",
-          "label": "Tid for et ti sekunders klip i det første forsøg; målopløsningen kunne endnu ikke nås. Selve beregningerne tog cirka 45 sekunder."
-        }
-      ],
-      "detaljer": [],
-      "betydning": "Forsøget viser, at Hugging Faces opsætning kan lave korte klip med lyd på Trainium3, men resultatet krævede tilpasninger og er ikke en direkte hastighedstest mod Lightricks’ tjeneste.",
-      "pointer": [],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
@@ -86278,10 +86303,67 @@
       },
       "redaktoer_opgave_id": "2bd474da48097f26",
       "redaktoer_kilder": [],
-      "billedmotiv": "A thick AI chip bearing Hugging Face’s recognisable yellow smiling face with two open hands generates a solid filmstrip and a row of chunky audio-wave bars together. Adjacent film frames share the same seal silhouette, showing continuity between scenes. Place the front-facing emblem prominently on the chip, with crisp, opaque shapes and clearly separated contours.",
-      "billedmotiv_instruks": "1bd94270161a2a76a21c",
-      "billede": "data/img/e027a13268fe6a25.webp",
+      "prio": 2,
       "side": "artikel/0f9e4500bae518dd.html"
+    },
+    {
+      "titel": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "resume": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "dato": "2026-11-28T14:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-11-28T17:09:02.066624+00:00",
+      "eget_foerst_set": "2026-11-28T17:09:02.066624+00:00",
+      "rubrik": "Sakana AI vil bruge Sawara i industrien",
+      "resume_da": "Direktør David Ha forklarer, at den japanske AI-model både skal understøtte industri og sikkerhed. En mindre udgave er planlagt til begyndelsen af 2027.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Sakana AI vil bruge hjemmeudviklede modeller til at styrke japansk industris konkurrenceevne.",
+        "forbehold": "Materialet beskriver ikke konkrete nye modeller eller resultater.",
+        "emne": "sakana ai"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Sawara skal trænes fra bunden",
+          "tekst": "Sakana AI begynder i november at arbejde på Sawara, virksomhedens egen AI-grundmodel. En grundmodel er en bredt trænet AI-model, som kan danne grundlag for forskellige opgaver.\n\nPlanen blev meldt ud i oktober. Nu fortæller direktør og medstifter David Ha til TechCrunch, at målet på længere sigt er at styrke Japans industri og produktion med AI. På kortere sigt ser han også et behov inden for sikkerhed.\n\nEn mindre Sawara-model skal efter planen trænes og udgives i begyndelsen af 2027. En større version skal følge senere."
+        },
+        {
+          "overskrift": "Egen træning giver nye muligheder",
+          "tekst": "Sakana AI har allerede lavet Namazu, en sprogmodel, der bygger på eksisterende modeller fra Meta og DeepSeek. Sakana har tilpasset dem til japansk sprog, kultur og erhvervsliv. Med Sawara vil virksomheden selv stå for den første, grundlæggende træning.\n\nHa mener, at modeller fra udlandet kan være præget af deres skaberes udgangspunkt og derfor ikke altid passer til japanske virksomheder. Han understreger dog, at en japansk grundmodel ikke i sig selv fjerner afhængigheden af udenlandsk AI-teknologi."
+        },
+        {
+          "overskrift": "Myndigheder kræver kontrol over data",
+          "tekst": "Arbejdet med japanske myndigheder har ifølge Ha påvirket planerne for Sawara. Myndigheder kan stille krav om at kontrollere træningsdata, tilpasse modellen og køre den på egne anlæg frem for hos en ekstern udbyder.\n\nSakana indgik i juli en forskningskontrakt med Japans forsvarsministerium om at undersøge, hvordan AI kan samle og analysere oplysninger fra flere kilder. Virksomheden har også arbejdet med at opdage desinformation for et andet japansk ministerium."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [],
+      "betydning": "Den mindre Sawara-model skal ifølge Ha især være nyttig til løsninger, der kører på kundens egne anlæg.",
+      "pointer": [],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-28T17:11:07.929794+00:00"
+      },
+      "billedmotiv": "A compact Sawara model block bearing the official Sakana AI logo is being assembled from solid data blocks inside an industrial customer's own server cabinet. The front-facing brand mark occupies roughly one quarter of the composition's width. Show the model and cabinet as thick, opaque forms with crisp, clearly separated edges, in a conceptual illustration.",
+      "billedmotiv_instruks": "260228fa00db8d36c94b",
+      "billede": "data/img/36906ca7b5053b4d.webp",
+      "side": "artikel/d3778604bcc77de9.html"
     }
   ]
 }

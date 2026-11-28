@@ -1,31 +1,20 @@
 {
-  "opdateret": "2026-11-28T08:21:55.176259+00:00",
-  "status": "godkendt",
+  "opdateret": "2026-11-28T17:09:02.066624+00:00",
+  "status": "reserve",
   "model": "gpt-6.1-terra",
   "reasoning_effort": "medium",
   "regelbaseret_udvalg": [
     "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
   ],
-  "input_fingerprint": "114d12ef3f38353d",
-  "redaktionsnote": "Ingen dokumenteret ny modellancering blandt de undersøgte seneste kandidater. Android-testen var hovedhistorie på den seneste forside og genvælges ikke uden nyt.",
-  "beslutninger": [
-    {
-      "id": "c2bd7953104652e4",
-      "begrundelse": "Hugging Faces forsøg viser en konkret ny anvendelse af videomodellen LTX-2.5 på Amazons Trainium3-chips. Eksemplet viser både, hvordan klip med lyd kan sættes sammen, og hvad der kræves for at få modellen til at køre.",
-      "nyt_siden_sidst": "Hugging Face beskriver nu en opsætning, der genererer et ti sekunder langt klip med lyd på 22–23 sekunder, når modellerne er indlæst. LTX-2.5 er en eksisterende model, ikke en ny lancering.",
-      "skriveopgave": "Rubrik: »Hugging Face laver video og lyd på Amazons AI-chips«. Forklar let, hvordan scener kædes sammen, og hvad forsøget krævede; brug korte afsnit med meningsfulde mellemoverskrifter. Angiv opløsning, tid efter indlæsning og hardware, og forklar tekniske ord. Gør klart, at resultatet er Hugging Faces eget forsøg på en stor maskine, og at sammenligningen med LTX’ API bygger på LTX’ egne tal med forskellige betingelser.",
-      "kilder": [
-        "c2bd7953104652e4"
-      ],
-      "samme_historie": [],
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "rubrik": "Hugging Face laver video og lyd på Trainium3"
-    }
+  "input_fingerprint": "b36a37faefb693a1",
+  "forklaring": "Den færdige udgave blev ikke godkendt mod kilderne",
+  "kontrolproblemer": [
+    "Android-anbefalingens påstand om udrulning til udvalgte Samsung- og Google-telefoner og senere flere enheder støttes ikke af den læste Verge-artikel. Den dokumenterer kun, at betaudrulningen til Pixel er begyndt. Det fremgår heller ikke, at Google selv fremhæver valgbare vejroplysninger. Google-linket er kun en henvisning, ikke en læst kilde."
   ],
   "modelkald": 6,
-  "kildehentninger": 2,
+  "kildehentninger": 3,
   "vaerktoejer": [
     {
       "vaerktoej": "find_kilder",
@@ -36,7 +25,7 @@
       "fejl": null
     },
     {
-      "vaerktoej": "find_kilder",
+      "vaerktoej": "laes_kilde",
       "fejl": null
     },
     {
@@ -50,6 +39,10 @@
   ],
   "kildegrundlag": [
     {
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "grundlag": "kildetekst"
+    },
+    {
       "link": "https://huggingface.co/blog/video-trainium3",
       "grundlag": "kildetekst"
     },
@@ -61,5 +54,5 @@
   "udgivet_udvalg": [
     "https://huggingface.co/blog/video-trainium3"
   ],
-  "afventer_artikler": 59
+  "afventer_artikler": 60
 }

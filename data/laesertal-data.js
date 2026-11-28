@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-11-28T08:25:14.781821+00:00",
+ "opdateret": "2026-11-28T17:12:25.430992+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -103,7 +103,7 @@ window.LAESERTAL = {
      2,
      1,
      0,
-     0
+     1
     ]
    },
    {

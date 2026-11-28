@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-11-28T08:21:55.176259+00:00",
- "artikler_i_alt": 84,
+ "opdateret": "2026-11-28T17:09:02.066624+00:00",
+ "artikler_i_alt": 85,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -324,7 +324,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 23,
+   "i_listen": 24,
    "som_ekstra": 2,
    "seneste": [
     {
@@ -353,6 +353,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+    },
+    {
+     "rubrik": "Sakana AI vil bruge Sawara i industrien",
+     "dato": "2026-11-28T14:00:00",
+     "foerst_set": "2026-11-28T17:09:02",
+     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "side": "artikel/d3778604bcc77de9.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Nvidia beder partnere pause serverleverancer til fire lande",
@@ -450,15 +459,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-11-24T19:41:33",
      "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
      "side": "artikel/b6d56875ce7b4448.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "NCSC: AI finder gamle svagheder på minutter",
-     "dato": "2026-11-24T18:02:59",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-     "side": "artikel/281e7b0eb8a2f22f.html",
      "hvor": "forside",
      "under": ""
     }
