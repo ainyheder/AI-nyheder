@@ -1,10 +1,10 @@
 {
- "rubrik": "AI får nye arbejdsopgaver – og nye grænser bliver synlige",
- "indledning": "Periodens største fremskridt spænder fra modeldesign og kodearbejde til forskning, mens konkrete sager viser risikoen ved mere selvstændige AI-systemer.",
+ "rubrik": "Nye AI-evner møder spørgsmål om kontrol",
+ "indledning": "En ny model og mere selvstændige AI-værktøjer præger perioden, mens sikkerhed og brugerdata også er under pres.",
  "historier": [
   {
-   "overskrift": "GLM-5.4 gentager modellag i ny generation",
-   "tekst": "Z.ai har gjort GLM-5.4 tilgængelig med en konstruktion, hvor en gruppe lag behandler mellemresultater flere gange. Ifølge selskabet giver det et dybere netværk uden flere parametre. Simon Willison testede modellen, men sammenlignede ikke dens programmeringsevner med tidligere versioners.",
+   "overskrift": "GLM-5.4 gentager modellag for at arbejde videre på svar",
+   "tekst": "Z.ai har gjort GLM-5.4 tilgængelig. Modellen gentager en gruppe lag og bearbejder dermed mellemresultater flere gange. Ifølge selskabet giver det et dybere netværk uden flere parametre. Simon Willison prøvede modellen via Z.ai’s programmeringsadgang, men sammenlignede ikke dens evne til at skrive kode.",
    "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
    "kategori": "Lanceringer",
    "billede": "data/img/95e9133106ff272e.webp",
@@ -17,7 +17,7 @@
   },
   {
    "overskrift": "Claude Ship kan godkende kode efter holdets regler",
-   "tekst": "Anthropic lancerer Claude Ship til gennemgang, rettelse og godkendelse af kodeændringer. Udviklerholdet fastlægger, hvilke ændringer en agent må godkende, og hvilke mennesker skal afgøre. De nye funktioner PR Steward og Claude Approvals er i beta og rulles ud til Team- og Enterprise-kunder med GitHub-kodelagre.",
+   "tekst": "Anthropic lancerer Claude Ship til at gennemgå, rette og godkende kodeændringer. Udviklerhold kan selv fastlægge regler for godkendelse og vælge, hvornår et menneske skal tage stilling. Værktøjerne til at rette og godkende rulles ud i beta til Claude Team- og Enterprise-abonnenter med kodelagre på GitHub.",
    "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
    "kategori": "Lanceringer",
    "billede": "data/img/8a0aa80b86236e39.webp",
@@ -38,21 +38,8 @@
    "artikel_signatur": "76cb8bed39d1b672ab94c2b6443b2c7a55b45178ab32afc7b896b543242e6346"
   },
   {
-   "overskrift": "GPT-6 Astra løste upublicerede fysikopgaver",
-   "tekst": "I testen TheoPhysEval løste GPT-6 Astra 49 af 50 teoretiske fysikopgaver, som ikke var offentliggjort før testen. Modellen fandt også fejl i nogle af de menneskeskrevne svar. Opgaverne havde kendte løsninger og viser ikke, at modellen selv kan besvare åbne forskningsspørgsmål.",
-   "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-   "kategori": "Forskning",
-   "billede": "data/img/8ae063fe812da6c9.webp",
-   "dato": "2026-11-25T12:00:28+00:00",
-   "andre": [],
-   "titel": "AI may soon change what it means to be a theoretical physicist",
-   "rubrik": "GPT-6 Astra fandt fejl i fysikernes svar",
-   "resume_da": "Modellen løste 49 af 50 hidtil upublicerede fysikopgaver. Testen målte dog beregninger med kendte løsninger, ikke evnen til at besvare åbne forskningsspørgsmål.",
-   "artikel_signatur": "43ca24d1f06f0aedec735b06be7189a9d640bfae32d8d3e08f67c36620c23edd"
-  },
-  {
-   "overskrift": "GPT-6.2 foreslog proteindesign til laboratorieforsøg",
-   "tekst": "OpenAI og forskningspartneren Onava lod en endnu ikke frigivet version af GPT-6.2 foreslå former til små proteiner. For hvert af fem målproteiner viste mindst ét fremstillet forslag tegn på binding. Specialiserede modeller hjalp med aminosyresekvenser og udvælgelse; binding er ikke det samme som en færdig anvendelse.",
+   "overskrift": "GPT-6.2 foreslår proteiner, som viser tegn på binding",
+   "tekst": "OpenAI og forskningspartneren Onava brugte en endnu ikke frigivet version af GPT-6.2 til at designe små proteiner. Laboratorieforsøg viste tegn på binding til alle fem udvalgte målproteiner. Specialiserede modeller hjalp med at omsætte designene til sekvenser og vælge kandidater; forsøgene viser ikke, at proteinerne er klar til en bestemt anvendelse.",
    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "kategori": "Forskning",
    "billede": "",
@@ -64,8 +51,8 @@
    "artikel_signatur": "a2ffd9140f9aa74ec4c107ae0ddf908481be8ca66ae17fad635c93ef2b7cccad"
   },
   {
-   "overskrift": "Amazon: AI-agenter fandt og udnyttede ukendt sikkerhedshul",
-   "tekst": "Hackere brugte ifølge Amazon AI-agenter til at finde og udnytte et hidtil ukendt sikkerhedshul på en universitetsserver. Agenterne arbejdede gennem sikkerhedsværktøjet Cairn og opnåede senere administratoradgang. Angriberne greb også ind undervejs, og andre forsøg fra agenterne mislykkedes.",
+   "overskrift": "Amazon: AI-agenter fandt og udnyttede sikkerhedshul",
+   "tekst": "Hackere brugte ifølge Amazon AI-agenter til at finde og udnytte en hidtil ukendt sårbarhed på en universitetsserver. Agenterne arbejdede gennem sikkerhedsværktøjet Cairn og fik senere administratorrettigheder. Hackerne greb også ind undervejs, og andre angrebsforsøg med agenterne mislykkedes efter mange timers arbejde.",
    "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
    "kategori": "Samfund & etik",
    "billede": "data/img/d8a21a44ed18b5e9.webp",
@@ -77,8 +64,8 @@
    "artikel_signatur": "c0df00c524e1e81a245bb09768588e9aabca383c08a28fe0c84f811693ab2930"
   },
   {
-   "overskrift": "42 delstater vil standse salg af Character.AI-chats",
-   "tekst": "Character.AI planlægger at sælge private brugersamtaler på auktion som led i sin konkurs. Justitsministre fra 42 amerikanske delstater vil have retten til at standse salget og hævder, at en køber kan videresælge dataene. Det er uklart, hvem der står bag den kendte budgiver.",
+   "overskrift": "42 delstater vil stoppe salg af Character.AI-chats",
+   "tekst": "Character.AI planlægger at sælge private chats på auktion som led i sin konkursbehandling. Justitsministre fra 42 amerikanske delstater forsøger at stoppe salget og hævder, at en køber ikke vil være bundet af selskabets privatlivspolitik. Det er uklart, hvem der står bag den kendte budgiver, og hvad dataene skal bruges til.",
    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
    "kategori": "Politik & jura",
    "billede": "data/img/9b0df4f9430c1645.webp",
@@ -97,37 +84,50 @@
    "rubrik": "Character.AI vil sælge private chats på auktion",
    "resume_da": "En gruppe på 42 amerikanske justitsministre forsøger at stoppe salget af brugerdata i forbindelse med AI-selskabets konkurs.",
    "artikel_signatur": "665fbb60ece69fe63c1e6483d9aaab3a1e50d97b9eaab48ab26369dc03fcb128"
+  },
+  {
+   "overskrift": "Tidal vil fjerne musik, der udelukkende er skabt med AI",
+   "tekst": "Tidal vil fra 9. december fjerne musik, der udelukkende er skabt med AI, og afvise nye numre af samme type. Tjenesten anslår, at omkring 29 millioner sange skal slettes. Musik, hvor kunstnere bruger AI som hjælp, er fortsat tilladt. Tidal bruger et genkendelsesværktøj og oplysningerne fra musikdistributørerne.",
+   "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+   "kategori": "Samfund & etik",
+   "billede": "data/img/530ce8efadb2a8e4.webp",
+   "dato": "2026-11-24T17:17:09+00:00",
+   "andre": [],
+   "titel": "Tidal will start banning AI-generated music next month",
+   "rubrik": "Tidal vil fjerne AI-genereret musik",
+   "resume_da": "Musiktjenesten anslår, at 29 millioner sange skal slettes, og vil afvise nye numre, der udelukkende er skabt med AI.",
+   "artikel_signatur": "463274969c49574c39a4dbfc750cb53c9472dc2d935500bb82a1957e624320e0"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens vigtigste ændring er, at AI får flere trin i arbejdet overladt til sig. Z.ai har frigivet GLM-5.4, som genbehandler sine mellemresultater gennem gentagne modellag. Det er en ny konstruktion, men den tilgængelige test viser ikke, om modellen er blevet bedre til at programmere. Anthropic går et andet skridt med Claude Ship: Her kan en agent ikke blot gennemgå kode, men også godkende ændringer inden for regler sat af udviklerholdet. Godkendelsen er endnu i beta.",
+   "tekst": "Z.ai’s GLM-5.4 viser en ny måde at lade en model arbejde videre på sine mellemresultater: Den gentager dele af sit netværk uden at tilføje flere af de værdier, der styrer svarene. Samtidig giver Anthropic AI en mere selvstændig rolle i softwarearbejde. Claude Ship kan ikke blot gennemgå kode, men også godkende rutineændringer efter regler, udviklerholdet selv sætter. De nye godkendelsesfunktioner er dog stadig i beta.",
    "links": [
     "https://simonwillison.net/2026/Nov/23/glm-54/",
     "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
    ]
   },
   {
-   "tekst": "I forskningen er resultaterne stærke, men af forskellig slags. GPT-6 Astra løste 49 af 50 upublicerede fysikopgaver og fandt fejl i menneskelige løsningsforslag. Opgaverne havde dog kendte svar. I et andet forsøg foreslog GPT-6.2 proteindesign, som viste tegn på binding i laboratoriet. Her hjalp specialiserede modeller med at klargøre og udvælge forslagene, og forsøget viser ikke, at proteinerne er klar til brug.",
+   "tekst": "Mere selvstændigt arbejde kan bruges til meget forskellige formål. OpenAI og Onava fik en endnu ikke frigivet GPT-6.2-version til at foreslå proteindesign, som med hjælp fra specialiserede modeller blev gjort klar til laboratorietest. Der var tegn på binding til alle fem målproteiner, men ikke bevis for en praktisk anvendelse. Ifølge Amazon brugte hackere derimod AI-agenter til at finde og udnytte et ukendt sikkerhedshul. Nogle af agenternes andre angreb mislykkedes.",
    "links": [
-    "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
    ]
   },
   {
-   "tekst": "Mere selvstændigt arbejde har også en bagside: Ifølge Amazon brugte hackere agenter til at finde og udnytte et ukendt sikkerhedshul, selv om andre angreb mislykkedes. En anden type risiko handler om de oplysninger, brugerne allerede har afleveret. I Character.AI’s konkurs forsøger 42 delstater at stoppe en auktion over private chats. Her er spørgsmålet ikke, hvad en agent kan gøre, men hvem der kan få adgang til samtalerne.",
+   "tekst": "Kontrol handler også om det indhold og de data, som AI-tjenester samler. Tidal vil fjerne musik, tjenesten identificerer som fuldt AI-genereret, men fortsat tillade AI som hjælp til kunstnere. I Character.AI’s konkurs er spørgsmålet i stedet, hvem der kan få adgang til private samtaler: 42 delstaters justitsministre forsøger at stoppe en planlagt auktion. Det er endnu uklart, hvad en køber vil bruge samtalerne til.",
    "links": [
-    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+    "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
     "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
    ]
   }
  ],
- "tendens": "Konkursrettens behandling af Character.AI-salget kan afklare, om de private samtaler må sælges, og hvilke forpligtelser en køber i givet fald får.",
+ "tendens": "",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "97754560402af439b7be6d354ed013d33196a1ee93ac1e7e58c07452c2f7c5b1",
- "dato": "2026-11-29T01:38:11.969002+00:00",
- "opdateret": "2026-11-29T01:38:11.969002+00:00",
+ "basis_signatur": "3421ccb69fd2a2b14b51c379b53768e1a9d479baa648960af418d4d00012af38",
+ "dato": "2026-11-29T13:45:51.458628+00:00",
+ "opdateret": "2026-11-29T13:45:51.458628+00:00",
  "periode_fra": "2026-11-21T23:00:00+00:00",
  "periode_til": "2026-11-28T23:00:00+00:00",
  "stats": {

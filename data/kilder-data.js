@@ -1,5 +1,5 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-11-29T01:33:20.240747+00:00",
+ "opdateret": "2026-11-29T13:43:42.705838+00:00",
  "artikler_i_alt": 87,
  "kilder": [
   {
@@ -316,7 +316,7 @@ window.KILDER_STATUS = {
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
     },
     {
-     "rubrik": "Gemini 4 Neon laver plakat med redigerbar kode",
+     "rubrik": "Gemini laver en plakat, du selv kan redigere",
      "dato": "2026-11-28T17:45:40",
      "foerst_set": "2026-11-29T01:33:20",
      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -408,20 +408,20 @@ window.KILDER_STATUS = {
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
     },
     {
-     "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig",
-     "dato": "2026-11-28T20:45:00",
-     "foerst_set": "2026-11-29T01:33:20",
-     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-     "side": "artikel/68423e5cf564057f.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
      "dato": "2026-11-28T17:46:47",
      "foerst_set": "2026-11-29T01:33:20",
      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
      "side": "artikel/e4d613bdad9090d7.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig",
+     "dato": "2026-11-28T20:45:00",
+     "foerst_set": "2026-11-29T01:33:20",
+     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "side": "artikel/68423e5cf564057f.html",
      "hvor": "forside",
      "under": ""
     },
