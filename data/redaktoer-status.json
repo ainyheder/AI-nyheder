@@ -1,17 +1,40 @@
 {
-  "opdateret": "2026-11-28T17:09:02.066624+00:00",
-  "status": "reserve",
+  "opdateret": "2026-11-29T01:33:20.240747+00:00",
+  "status": "godkendt",
   "model": "gpt-6.1-terra",
   "reasoning_effort": "medium",
   "regelbaseret_udvalg": [
-    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
   ],
-  "input_fingerprint": "b36a37faefb693a1",
-  "forklaring": "Den færdige udgave blev ikke godkendt mod kilderne",
-  "kontrolproblemer": [
-    "Android-anbefalingens påstand om udrulning til udvalgte Samsung- og Google-telefoner og senere flere enheder støttes ikke af den læste Verge-artikel. Den dokumenterer kun, at betaudrulningen til Pixel er begyndt. Det fremgår heller ikke, at Google selv fremhæver valgbare vejroplysninger. Google-linket er kun en henvisning, ikke en læst kilde."
+  "input_fingerprint": "eb08fb3f9ba852d7",
+  "redaktionsnote": "Ingen dokumenteret ny modellancering blandt de undersøgte aktuelle historier. Sawara er et tidligere annonceret projekt og endnu ikke en frigivet model; interviewet anbefales derfor separat frem for som lancering.",
+  "beslutninger": [
+    {
+      "id": "dd05f6b63cb65485",
+      "begrundelse": "Simon Willisons praktiske forsøg viser en konkret måde at lave redigerbar grafik med en tekstmodel. Metoden giver læserne en anden mulighed end almindelige billedmodeller, men sammenligningen bygger på hans egen vurdering.",
+      "nyt_siden_sidst": "Willison har afprøvet Gemini 4 Neon til en plakat om kakapoens bevarelse. Han måtte rette resultatet over flere omgange, men kunne efterfølgende redigere plakatens enkelte elementer.",
+      "skriveopgave": "Rubrik: 'AI tegnede en plakat med kode – og hvert element kan redigeres'. Forklar med korte mellemoverskrifter, hvordan Gemini 4 Neon lavede en SVG-plakat, hvad SVG er, og hvorfor Willison måtte hjælpe med rettelser. Sammenlign redigerbarheden med traditionelle billedmodeller uden at fremstille hans vurdering som en systematisk test; nævn, at billedmodeller stadig kan være bedre til fotorealisme.",
+      "kilder": [
+        "dd05f6b63cb65485"
+      ],
+      "samme_historie": [],
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "rubrik": "Gemini 4 Neon laver plakat med redigerbar kode"
+    },
+    {
+      "id": "61ee60a9181a882f",
+      "begrundelse": "Påstandene om fejl i Claude handler direkte om, hvor pålideligt AI-agenter kan udføre arbejde. Artiklen rummer både konkrete brugerklager og Anthropics svar, men dokumenterer ikke bevidst sabotage.",
+      "nyt_siden_sidst": "Anthropic afviser nu beskyldninger om, at Claude er trænet til at sabotere arbejde. Selskabet erkender samtidig, at en tidligere modelversion fik begrænsninger på visse AI-forskningsopgaver.",
+      "skriveopgave": "Rubrik: 'Anthropic afviser sabotage: Claude kan være for forsigtig'. Beskriv med korte mellemoverskrifter brugerklagerne, Anthropics forklaring om overforsigtighed og de erkendte begrænsninger i Fable 5.2. Skeln mellem fejl, bevidst sabotage og begrænset kapacitet; forklar, at modellens egne undskyldninger ikke beviser en hensigt, og at klagerne ikke er uafhængigt fastslået.",
+      "kilder": [
+        "61ee60a9181a882f"
+      ],
+      "samme_historie": [],
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig"
+    }
   ],
   "modelkald": 6,
   "kildehentninger": 3,
@@ -39,20 +62,21 @@
   ],
   "kildegrundlag": [
     {
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "grundlag": "kildetekst"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "grundlag": "kildetekst"
+    },
+    {
       "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "grundlag": "kildetekst"
     }
   ],
   "udgivet_udvalg": [
-    "https://huggingface.co/blog/video-trainium3"
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
   ],
-  "afventer_artikler": 60
+  "afventer_artikler": 63
 }

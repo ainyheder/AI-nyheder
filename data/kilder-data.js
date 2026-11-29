@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-11-28T17:09:02.066624+00:00",
- "artikler_i_alt": 85,
+ "opdateret": "2026-11-29T01:33:20.240747+00:00",
+ "artikler_i_alt": 87,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -76,7 +76,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 5,
-   "som_ekstra": 1,
+   "som_ekstra": 4,
    "seneste": [
     {
      "rubrik": "Google lader Search bruge personlige oplysninger",
@@ -86,6 +86,33 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Google Search får adgang til Wallet og Drive"
+    },
+    {
+     "rubrik": "Googles Genie 4 ændrer verdener undervejs",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+     "side": "",
+     "hvor": "under",
+     "under": "Genie 4 ændrer digitale verdener undervejs"
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    },
+    {
+     "rubrik": "Google åbner Gemini 4 Carbon for betalende",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
     },
     {
      "rubrik": "Google Gemini skal møde Warriors-fans på storskærmen",
@@ -134,6 +161,10 @@ window.KILDER_STATUS = {
     }
    ],
    "overlap": [
+    [
+     "Google DeepMind",
+     3
+    ],
     [
      "TechCrunch AI",
      1
@@ -246,8 +277,17 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 4,
-   "som_ekstra": 2,
+   "som_ekstra": 4,
    "seneste": [
+    {
+     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+     "dato": "",
+     "foerst_set": "2026-11-19T13:47:54",
+     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    },
     {
      "rubrik": "OpenAI: GPT-6.2 Astra bliver billigere, Sol holder prisen",
      "dato": "",
@@ -258,6 +298,15 @@ window.KILDER_STATUS = {
      "under": "OpenAI lancerer GPT-6.2 Astra og Sol"
     },
     {
+     "rubrik": "Gemini 4 Carbon åbner for alle",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+    },
+    {
      "rubrik": "Fable 5.2 fejlede på højeste ræsonnementsniveau",
      "dato": "",
      "foerst_set": "2026-11-10T02:53:29",
@@ -265,6 +314,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+    },
+    {
+     "rubrik": "Gemini 4 Neon laver plakat med redigerbar kode",
+     "dato": "2026-11-28T17:45:40",
+     "foerst_set": "2026-11-29T01:33:20",
+     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "side": "artikel/a1b87781d5b1e213.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Simon Willison: Claude Opus 5.5 forbedrede kedeligt spil",
@@ -292,18 +350,13 @@ window.KILDER_STATUS = {
      "side": "artikel/9407fd61b5504010.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "llm-gemini får adgang til højere ræsonnementsniveau",
-     "dato": "2026-11-20T03:01:57",
-     "foerst_set": "2026-11-21T21:50:31",
-     "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-     "side": "artikel/94beefe89615ac23.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
+    [
+     "Google DeepMind",
+     2
+    ],
     [
      "OpenAI Blog",
      1
@@ -324,7 +377,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 24,
+   "i_listen": 23,
    "som_ekstra": 2,
    "seneste": [
     {
@@ -353,6 +406,24 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+    },
+    {
+     "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig",
+     "dato": "2026-11-28T20:45:00",
+     "foerst_set": "2026-11-29T01:33:20",
+     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "side": "artikel/68423e5cf564057f.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
+     "dato": "2026-11-28T17:46:47",
+     "foerst_set": "2026-11-29T01:33:20",
+     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "side": "artikel/e4d613bdad9090d7.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Sakana AI vil bruge Sawara i industrien",
@@ -443,24 +514,6 @@ window.KILDER_STATUS = {
      "side": "artikel/6e7150d9caf7ae53.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Tidal vil fjerne millioner af AI-sange",
-     "dato": "2026-11-24T16:46:00",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-     "side": "artikel/70e4e668b4449011.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Pinterest lader forældre begrænse AI-indhold",
-     "dato": "2026-11-24T16:02:37",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-     "side": "artikel/b6d56875ce7b4448.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -493,7 +546,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 14,
-   "som_ekstra": 6,
+   "som_ekstra": 7,
    "seneste": [
     {
      "rubrik": "42 statsadvokater vil standse Character.AI-datasalg",
@@ -541,6 +594,15 @@ window.KILDER_STATUS = {
      "under": "Google fjerner søgeknap og fremhæver AI"
     },
     {
+     "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+    },
+    {
      "rubrik": "Anthropic opgraderer Claude til svære tekniske opgaver",
      "dato": "",
      "foerst_set": "2026-11-09T19:04:48",
@@ -548,6 +610,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+    },
+    {
+     "rubrik": "Samsung undersøger nye vinkler på gamle fotos",
+     "dato": "2026-11-28T13:54:58",
+     "foerst_set": "2026-11-29T01:33:20",
+     "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+     "side": "artikel/fe0929ed6a70eeaa.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Androids AI bygger widgets – men busplanen driller",
@@ -587,7 +658,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Tidal vil fjerne AI-genereret musik",
-     "dato": "2026-11-24T12:17:09",
+     "dato": "2026-11-24T17:17:09",
      "foerst_set": "2026-11-24T19:41:33",
      "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
      "side": "artikel/31bde7b6ca68e4a6.html",
@@ -647,15 +718,6 @@ window.KILDER_STATUS = {
      "side": "artikel/ced394d4b6aee052.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Nicalis fjerner AI-musik fra Repentance Plus",
-     "dato": "2026-11-22T17:25:20",
-     "foerst_set": "2026-11-22T22:00:04",
-     "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-     "side": "artikel/cf3322b3a4602d72.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -666,6 +728,10 @@ window.KILDER_STATUS = {
     [
      "Ars Technica AI",
      2
+    ],
+    [
+     "Google DeepMind",
+     1
     ],
     [
      "Anthropic News",
@@ -967,13 +1033,54 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+     "dato": "2026-11-18T18:13:42",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+     "side": "artikel/5d2eb708222dfe77.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+     "dato": "2026-11-18T21:35:43",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+     "side": "artikel/88e5a492fec09122.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
+     "dato": "2026-11-10T16:03:47",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+     "side": "artikel/e38c92a7cefc59fe.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "Google Gemini",
+     3
+    ],
+    [
+     "Simon Willison AI",
+     2
+    ],
+    [
+     "The Verge AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",

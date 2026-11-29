@@ -1,6 +1,6 @@
 window.KOMMANDO_DATA = {
  "version": 1,
- "genereret": "2026-11-28T17:12:29.017150+00:00",
+ "genereret": "2026-11-29T01:38:42.619850+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -199,44 +199,95 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-11-28T17:09:02.066624+00:00",
-  "antal": 85,
-  "med_billede": 68,
-  "paa_dansk": 85,
+  "opdateret": "2026-11-29T01:33:20.240747+00:00",
+  "antal": 87,
+  "med_billede": 67,
+  "paa_dansk": 87,
   "kategorier": {
    "Hverdags-AI": 22,
+   "Samfund \u0026 etik": 18,
    "Politik \u0026 jura": 5,
-   "Lanceringer": 7,
    "Penge \u0026 marked": 16,
-   "Samfund \u0026 etik": 19,
+   "Lanceringer": 10,
    "Forskning": 16
   },
   "kilder": {
-   "Hugging Face": 6,
-   "TechCrunch AI": 24,
    "Simon Willison AI": 4,
+   "TechCrunch AI": 23,
+   "Hugging Face": 6,
    "The Verge AI": 14,
    "Ars Technica AI": 7,
    "OpenAI Blog": 17,
    "Google Gemini": 5,
    "MIT Tech Review AI": 5,
+   "Google DeepMind": 3,
    "Anthropic News": 1,
    "Mistral AI": 1,
    "xAI News": 1
   },
   "udvalgte": [
    {
-    "titel": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "rubrik": "Hugging Face laver video og lyd på Trainium3",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "side": "artikel/0f9e4500bae518dd.html",
+    "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "rubrik": "Gemini 4 Neon laver plakat med redigerbar kode",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "side": "artikel/a1b87781d5b1e213.html",
     "kategori": "Hverdags-AI",
-    "kilde": "Hugging Face",
-    "dato": "2026-11-27T00:00:00+00:00",
-    "billede": "data/img/e027a13268fe6a25.webp"
+    "kilde": "Simon Willison AI",
+    "dato": "2026-11-28T17:45:40+00:00",
+    "billede": "data/img/6ff827dfbacd7113.webp"
+   },
+   {
+    "titel": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "side": "artikel/68423e5cf564057f.html",
+    "kategori": "Samfund \u0026 etik",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-11-28T20:45:00+00:00",
+    "billede": "data/img/4fcda72e52d45401.webp"
    }
   ],
   "seneste": [
+   {
+    "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "rubrik": "Gemini 4 Neon laver plakat med redigerbar kode",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "side": "artikel/a1b87781d5b1e213.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "Simon Willison AI",
+    "dato": "2026-11-28T17:45:40+00:00",
+    "billede": "data/img/6ff827dfbacd7113.webp"
+   },
+   {
+    "titel": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "side": "artikel/68423e5cf564057f.html",
+    "kategori": "Samfund \u0026 etik",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-11-28T20:45:00+00:00",
+    "billede": "data/img/4fcda72e52d45401.webp"
+   },
+   {
+    "titel": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "side": "artikel/e4d613bdad9090d7.html",
+    "kategori": "Politik \u0026 jura",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-11-28T17:46:47+00:00",
+    "billede": ""
+   },
+   {
+    "titel": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "rubrik": "Samsung undersøger nye vinkler på gamle fotos",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "side": "artikel/fe0929ed6a70eeaa.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "The Verge AI",
+    "dato": "2026-11-28T13:54:58-05:00",
+    "billede": ""
+   },
    {
     "titel": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "rubrik": "Sakana AI vil bruge Sawara i industrien",
@@ -248,16 +299,6 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/36906ca7b5053b4d.webp"
    },
    {
-    "titel": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "rubrik": "Hugging Face laver video og lyd på Trainium3",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "side": "artikel/0f9e4500bae518dd.html",
-    "kategori": "Hverdags-AI",
-    "kilde": "Hugging Face",
-    "dato": "2026-11-27T00:00:00+00:00",
-    "billede": "data/img/e027a13268fe6a25.webp"
-   },
-   {
     "titel": "Android’s DIY widgets are a bit of vibe-coding fun",
     "rubrik": "Androids AI bygger widgets – men busplanen driller",
     "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
@@ -266,6 +307,16 @@ window.KOMMANDO_DATA = {
     "kilde": "The Verge AI",
     "dato": "2026-11-27T09:00:00-05:00",
     "billede": ""
+   },
+   {
+    "titel": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "rubrik": "Hugging Face laver video og lyd på Trainium3",
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "side": "artikel/0f9e4500bae518dd.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "Hugging Face",
+    "dato": "2026-11-27T00:00:00+00:00",
+    "billede": "data/img/e027a13268fe6a25.webp"
    },
    {
     "titel": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -316,63 +367,23 @@ window.KOMMANDO_DATA = {
     "kilde": "TechCrunch AI",
     "dato": "2026-11-25T20:03:27+00:00",
     "billede": "data/img/439868e8f933d210.webp"
-   },
-   {
-    "titel": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "rubrik": "New York forbyder AI-legetøj i fem år",
-    "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "side": "artikel/fd530c75c77acc00.html",
-    "kategori": "Politik \u0026 jura",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-11-25T18:11:46+00:00",
-    "billede": "data/img/ea63d0a686d20dd2.webp"
-   },
-   {
-    "titel": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-    "rubrik": "SpaceX får lov til AI-satellitter",
-    "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-    "side": "artikel/4d16d40e18b4b18e.html",
-    "kategori": "Penge \u0026 marked",
-    "kilde": "The Verge AI",
-    "dato": "2026-11-25T12:44:51-05:00",
-    "billede": "data/img/9650cc1985f0ac66.webp"
-   },
-   {
-    "titel": "Nothing offers a full look at its AI earbuds and charging case",
-    "rubrik": "Nothing viser øretelefoner, der optager samtaler",
-    "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-    "side": "artikel/0cb6d0baeb4947fe.html",
-    "kategori": "Hverdags-AI",
-    "kilde": "The Verge AI",
-    "dato": "2026-11-25T11:00:59-05:00",
-    "billede": "data/img/63f84bd35e5c9794.webp"
-   },
-   {
-    "titel": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "rubrik": "Amodei afviser at overgive styringen til AI",
-    "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "side": "artikel/bac2d3e3f4a61316.html",
-    "kategori": "Samfund \u0026 etik",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-11-25T19:44:24+00:00",
-    "billede": "data/img/0bca681076757fc7.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-11-28T17:09:02.066624+00:00",
-  "status": "reserve",
+  "opdateret": "2026-11-29T01:33:20.240747+00:00",
+  "status": "godkendt",
   "model": "gpt-6.1-terra",
-  "forklaring": "Den færdige udgave blev ikke godkendt mod kilderne",
   "modelkald": 6,
   "kildehentninger": 3,
   "regelbaseret_udvalg": [
-   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
   ],
   "udgivet_udvalg": [
-   "https://huggingface.co/blog/video-trainium3"
+   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
   ],
   "vaerktoejer": [
    {
@@ -398,21 +409,21 @@ window.KOMMANDO_DATA = {
   ],
   "kildegrundlag": [
    {
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "grundlag": "kildetekst"
+   },
+   {
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "grundlag": "kildetekst"
+   },
+   {
     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "grundlag": "kildetekst"
-   },
-   {
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "grundlag": "kildetekst"
-   },
-   {
-    "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
     "grundlag": "kildetekst"
    }
   ]
  },
  "hjerner_status": {
-  "opdateret": "2026-11-28T17:09:01.828230+00:00",
+  "opdateret": "2026-11-29T01:33:19.960943+00:00",
   "daglig_model": "deepseek-flash",
   "udbyder": "deepseek",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -877,8 +888,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-11-28T17:09:02.066624+00:00",
-  "artikler_i_alt": 85,
+  "opdateret": "2026-11-29T01:33:20.240747+00:00",
+  "artikler_i_alt": 87,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -939,7 +950,7 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 12,
     "i_listen": 5,
-    "som_ekstra": 1,
+    "som_ekstra": 4,
     "seneste": [
      {
       "rubrik": "Google lader Search bruge personlige oplysninger",
@@ -949,6 +960,33 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Google Search får adgang til Wallet og Drive"
+     },
+     {
+      "rubrik": "Googles Genie 4 ændrer verdener undervejs",
+      "dato": "",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+      "side": "",
+      "hvor": "under",
+      "under": "Genie 4 ændrer digitale verdener undervejs"
+     },
+     {
+      "rubrik": "Google lancerer Gemini 4 Neon",
+      "dato": "",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+     },
+     {
+      "rubrik": "Google åbner Gemini 4 Carbon for betalende",
+      "dato": "",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google åbner Gemini 4 Carbon for betalende brugere"
      },
      {
       "rubrik": "Google Gemini skal møde Warriors-fans på storskærmen",
@@ -1101,8 +1139,17 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 4,
-    "som_ekstra": 2,
+    "som_ekstra": 4,
     "seneste": [
+     {
+      "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+      "dato": "",
+      "foerst_set": "2026-11-19T13:47:54",
+      "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+     },
      {
       "rubrik": "OpenAI: GPT-6.2 Astra bliver billigere, Sol holder prisen",
       "dato": "",
@@ -1113,6 +1160,15 @@ window.KOMMANDO_DATA = {
       "under": "OpenAI lancerer GPT-6.2 Astra og Sol"
      },
      {
+      "rubrik": "Gemini 4 Carbon åbner for alle",
+      "dato": "",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+     },
+     {
       "rubrik": "Fable 5.2 fejlede på højeste ræsonnementsniveau",
       "dato": "",
       "foerst_set": "2026-11-10T02:53:29",
@@ -1120,6 +1176,15 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+     },
+     {
+      "rubrik": "Gemini 4 Neon laver plakat med redigerbar kode",
+      "dato": "2026-11-28T17:45:40",
+      "foerst_set": "2026-11-29T01:33:20",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "side": "artikel/a1b87781d5b1e213.html",
+      "hvor": "forside",
+      "under": ""
      },
      {
       "rubrik": "Simon Willison: Claude Opus 5.5 forbedrede kedeligt spil",
@@ -1147,15 +1212,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/9407fd61b5504010.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "llm-gemini får adgang til højere ræsonnementsniveau",
-      "dato": "2026-11-20T03:01:57",
-      "foerst_set": "2026-11-21T21:50:31",
-      "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "side": "artikel/94beefe89615ac23.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1169,7 +1225,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 24,
+    "i_listen": 23,
     "som_ekstra": 2,
     "seneste": [
      {
@@ -1198,6 +1254,24 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+     },
+     {
+      "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig",
+      "dato": "2026-11-28T20:45:00",
+      "foerst_set": "2026-11-29T01:33:20",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "side": "artikel/68423e5cf564057f.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
+      "dato": "2026-11-28T17:46:47",
+      "foerst_set": "2026-11-29T01:33:20",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "side": "artikel/e4d613bdad9090d7.html",
+      "hvor": "forside",
+      "under": ""
      },
      {
       "rubrik": "Sakana AI vil bruge Sawara i industrien",
@@ -1261,24 +1335,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/0cb60670470dc60d.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "GPT-6 Astra fejler i hverdagstest",
-      "dato": "2026-11-24T21:33:29",
-      "foerst_set": "2026-11-25T03:43:33",
-      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "side": "artikel/84cfd1b9e3c30cf6.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Maple får millioner til privat AI-agent",
-      "dato": "2026-11-24T21:19:52",
-      "foerst_set": "2026-11-25T03:43:33",
-      "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "side": "artikel/f2826368332a3f31.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1293,7 +1349,7 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 14,
-    "som_ekstra": 6,
+    "som_ekstra": 7,
     "seneste": [
      {
       "rubrik": "42 statsadvokater vil standse Character.AI-datasalg",
@@ -1341,6 +1397,15 @@ window.KOMMANDO_DATA = {
       "under": "Google fjerner søgeknap og fremhæver AI"
      },
      {
+      "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
+      "dato": "",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+      "side": "",
+      "hvor": "under",
+      "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+     },
+     {
       "rubrik": "Anthropic opgraderer Claude til svære tekniske opgaver",
       "dato": "",
       "foerst_set": "2026-11-09T19:04:48",
@@ -1348,6 +1413,15 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+     },
+     {
+      "rubrik": "Samsung undersøger nye vinkler på gamle fotos",
+      "dato": "2026-11-28T13:54:58",
+      "foerst_set": "2026-11-29T01:33:20",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "side": "artikel/fe0929ed6a70eeaa.html",
+      "hvor": "forside",
+      "under": ""
      },
      {
       "rubrik": "Androids AI bygger widgets – men busplanen driller",
@@ -1382,24 +1456,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-11-25T14:52:19",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
       "side": "artikel/62d538fd46658027.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Tidal vil fjerne AI-genereret musik",
-      "dato": "2026-11-24T12:17:09",
-      "foerst_set": "2026-11-24T19:41:33",
-      "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "side": "artikel/31bde7b6ca68e4a6.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "New York Times forbyder ny Photoshop-version",
-      "dato": "2026-11-24T16:09:23",
-      "foerst_set": "2026-11-24T19:41:33",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "side": "artikel/75eb28b2757365e3.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1673,12 +1729,40 @@ window.KOMMANDO_DATA = {
     "kun_aktuel": false,
     "max": 15,
     "aktiv": true,
-    "status": "fejl",
-    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-    "hentet": 0,
-    "i_listen": 0,
+    "status": "ok",
+    "fejl": "",
+    "hentet": 15,
+    "i_listen": 3,
     "som_ekstra": 0,
-    "seneste": []
+    "seneste": [
+     {
+      "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+      "dato": "2026-11-18T18:13:42",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "side": "artikel/5d2eb708222dfe77.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+      "dato": "2026-11-18T21:35:43",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "side": "artikel/88e5a492fec09122.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
+      "dato": "2026-11-10T16:03:47",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "side": "artikel/e38c92a7cefc59fe.html",
+      "hvor": "forside",
+      "under": ""
+     }
+    ]
    },
    {
     "navn": "arXiv cs.AI",
@@ -1711,19 +1795,14 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-11-28T17:12:25.430992+00:00",
+  "opdateret": "2026-11-29T01:38:39.515977+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 29,
-  "sidevisninger_i_alt": 33,
+  "besoeg_i_alt": 28,
+  "sidevisninger_i_alt": 32,
   "ai_chat_besoeg": 0,
   "serie": [
-   {
-    "dato": "2026-10-30",
-    "besoeg": 0,
-    "visninger": 0
-   },
    {
     "dato": "2026-10-31",
     "besoeg": 10,
@@ -1868,13 +1947,18 @@ window.KOMMANDO_DATA = {
     "dato": "2026-11-28",
     "besoeg": 0,
     "visninger": 0
+   },
+   {
+    "dato": "2026-11-29",
+    "besoeg": 0,
+    "visninger": 0
    }
   ],
   "sider": [
    {
     "sti": "/",
-    "besoeg": 28,
-    "visninger": 31
+    "besoeg": 27,
+    "visninger": 30
    },
    {
     "sti": "/om.html",
@@ -1891,7 +1975,7 @@ window.KOMMANDO_DATA = {
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 28
+    "besoeg": 27
    },
    {
     "fra": "www.bing.com",

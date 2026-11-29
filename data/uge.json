@@ -1,10 +1,10 @@
 {
- "rubrik": "Nye AI-evner møder spørgsmål om kontrol og infrastruktur",
- "indledning": "Perioden bød på en ny model, mere selvstændige kodeagenter og konkrete spørgsmål om sikkerhed, private data og regnekraft.",
+ "rubrik": "AI får nye arbejdsopgaver – og nye grænser bliver synlige",
+ "indledning": "Periodens største fremskridt spænder fra modeldesign og kodearbejde til forskning, mens konkrete sager viser risikoen ved mere selvstændige AI-systemer.",
  "historier": [
   {
-   "overskrift": "Z.ai frigiver GLM-5.4 med gentagne modellag",
-   "tekst": "GLM-5.4 lader en gruppe af modellens lag bearbejde mellemresultater flere gange. Ifølge Z.ai giver det et dybere netværk uden flere parametre. Simon Willison afprøvede modellen via et særligt abonnement og sammenlignede dens billeder med tidligere generationers, men testede ikke dens evner til programmering.",
+   "overskrift": "GLM-5.4 gentager modellag i ny generation",
+   "tekst": "Z.ai har gjort GLM-5.4 tilgængelig med en konstruktion, hvor en gruppe lag behandler mellemresultater flere gange. Ifølge selskabet giver det et dybere netværk uden flere parametre. Simon Willison testede modellen, men sammenlignede ikke dens programmeringsevner med tidligere versioners.",
    "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
    "kategori": "Lanceringer",
    "billede": "data/img/95e9133106ff272e.webp",
@@ -16,21 +16,8 @@
    "artikel_signatur": "cdf30242e716e3d6c3f8728856e0a5a2b609506ac035f341fe63aa9b5ba3f78c"
   },
   {
-   "overskrift": "GPT-6.2 foreslår proteindesign til laboratorieforsøg",
-   "tekst": "OpenAI og forskningspartneren Onava brugte en endnu ikke frigivet version af GPT-6.2 til at foreslå proteinformer. For hvert af fem målproteiner viste mindst ét fremstillet protein tegn på binding. Specialiserede modeller hjalp med aminosyresekvenser og udvælgelse; bindingen viser ikke, at proteinerne er klar til brug.",
-   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "kategori": "Forskning",
-   "billede": "",
-   "dato": "2026-11-24T13:00:00+00:00",
-   "andre": [],
-   "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "rubrik": "GPT-6.2 designer proteiner, der binder sig",
-   "resume_da": "Laboratorieforsøg viste tegn på binding til fem udvalgte proteiner. Specialiserede modeller hjalp dog med at gøre forslagene klar til test.",
-   "artikel_signatur": "a2ffd9140f9aa74ec4c107ae0ddf908481be8ca66ae17fad635c93ef2b7cccad"
-  },
-  {
-   "overskrift": "Claude Ship kan godkende rutineændringer i kode",
-   "tekst": "Anthropics Claude Ship kan gennemgå og rette kode og, efter regler fastlagt af udviklerholdet, godkende ændringer. Værktøjerne rulles ud til Team- og Enterprise-kunder med GitHub-kodelagre. Kodegennemgangen er generelt tilgængelig, mens de nye agenter til rettelser og godkendelse er i en tidlig testversion.",
+   "overskrift": "Claude Ship kan godkende kode efter holdets regler",
+   "tekst": "Anthropic lancerer Claude Ship til gennemgang, rettelse og godkendelse af kodeændringer. Udviklerholdet fastlægger, hvilke ændringer en agent må godkende, og hvilke mennesker skal afgøre. De nye funktioner PR Steward og Claude Approvals er i beta og rulles ud til Team- og Enterprise-kunder med GitHub-kodelagre.",
    "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
    "kategori": "Lanceringer",
    "billede": "data/img/8a0aa80b86236e39.webp",
@@ -51,8 +38,34 @@
    "artikel_signatur": "76cb8bed39d1b672ab94c2b6443b2c7a55b45178ab32afc7b896b543242e6346"
   },
   {
-   "overskrift": "Amazon: AI-agenter udnyttede ukendt sikkerhedshul",
-   "tekst": "Ifølge Amazon fandt og udnyttede hackernes AI-agenter en hidtil ukendt sårbarhed på en universitetsserver. Agenterne arbejdede gennem sikkerhedsværktøjet Cairn og opnåede senere administratorrettigheder. Mennesker gav dem mål og blandede sig undervejs, og andre angrebsforsøg med agenterne mislykkedes.",
+   "overskrift": "GPT-6 Astra løste upublicerede fysikopgaver",
+   "tekst": "I testen TheoPhysEval løste GPT-6 Astra 49 af 50 teoretiske fysikopgaver, som ikke var offentliggjort før testen. Modellen fandt også fejl i nogle af de menneskeskrevne svar. Opgaverne havde kendte løsninger og viser ikke, at modellen selv kan besvare åbne forskningsspørgsmål.",
+   "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+   "kategori": "Forskning",
+   "billede": "data/img/8ae063fe812da6c9.webp",
+   "dato": "2026-11-25T12:00:28+00:00",
+   "andre": [],
+   "titel": "AI may soon change what it means to be a theoretical physicist",
+   "rubrik": "GPT-6 Astra fandt fejl i fysikernes svar",
+   "resume_da": "Modellen løste 49 af 50 hidtil upublicerede fysikopgaver. Testen målte dog beregninger med kendte løsninger, ikke evnen til at besvare åbne forskningsspørgsmål.",
+   "artikel_signatur": "43ca24d1f06f0aedec735b06be7189a9d640bfae32d8d3e08f67c36620c23edd"
+  },
+  {
+   "overskrift": "GPT-6.2 foreslog proteindesign til laboratorieforsøg",
+   "tekst": "OpenAI og forskningspartneren Onava lod en endnu ikke frigivet version af GPT-6.2 foreslå former til små proteiner. For hvert af fem målproteiner viste mindst ét fremstillet forslag tegn på binding. Specialiserede modeller hjalp med aminosyresekvenser og udvælgelse; binding er ikke det samme som en færdig anvendelse.",
+   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "kategori": "Forskning",
+   "billede": "",
+   "dato": "2026-11-24T13:00:00+00:00",
+   "andre": [],
+   "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "rubrik": "GPT-6.2 designer proteiner, der binder sig",
+   "resume_da": "Laboratorieforsøg viste tegn på binding til fem udvalgte proteiner. Specialiserede modeller hjalp dog med at gøre forslagene klar til test.",
+   "artikel_signatur": "a2ffd9140f9aa74ec4c107ae0ddf908481be8ca66ae17fad635c93ef2b7cccad"
+  },
+  {
+   "overskrift": "Amazon: AI-agenter fandt og udnyttede ukendt sikkerhedshul",
+   "tekst": "Hackere brugte ifølge Amazon AI-agenter til at finde og udnytte et hidtil ukendt sikkerhedshul på en universitetsserver. Agenterne arbejdede gennem sikkerhedsværktøjet Cairn og opnåede senere administratoradgang. Angriberne greb også ind undervejs, og andre forsøg fra agenterne mislykkedes.",
    "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
    "kategori": "Samfund & etik",
    "billede": "data/img/d8a21a44ed18b5e9.webp",
@@ -65,7 +78,7 @@
   },
   {
    "overskrift": "42 delstater vil standse salg af Character.AI-chats",
-   "tekst": "En gruppe amerikanske delstatsjustitsministre forsøger at standse en planlagt auktion over private samtaler fra Character.AI under selskabets konkursbehandling. De hævder, at en køber ikke vil være bundet af selskabets privatlivspolitik. Det er uklart, hvem der står bag den kendte budgiver, og hvad samtalerne skal bruges til.",
+   "tekst": "Character.AI planlægger at sælge private brugersamtaler på auktion som led i sin konkurs. Justitsministre fra 42 amerikanske delstater vil have retten til at standse salget og hævder, at en køber kan videresælge dataene. Det er uklart, hvem der står bag den kendte budgiver.",
    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
    "kategori": "Politik & jura",
    "billede": "data/img/9b0df4f9430c1645.webp",
@@ -84,52 +97,39 @@
    "rubrik": "Character.AI vil sælge private chats på auktion",
    "resume_da": "En gruppe på 42 amerikanske justitsministre forsøger at stoppe salget af brugerdata i forbindelse med AI-selskabets konkurs.",
    "artikel_signatur": "665fbb60ece69fe63c1e6483d9aaab3a1e50d97b9eaab48ab26369dc03fcb128"
-  },
-  {
-   "overskrift": "SpaceX får FCC-godkendelse til AI-satellitter",
-   "tekst": "Den amerikanske kommunikationsmyndighed FCC har godkendt SpaceX’ plan om op til en million satellitter med AI-chips. Projektet Starmind skal ifølge selskabet understøtte AI på Jorden. Godkendelsen betyder ikke, at satellitterne er bygget eller opsendt, og planen for bortskaffelse af nogle af dem er endnu ikke afgjort.",
-   "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-   "kategori": "Penge & marked",
-   "billede": "data/img/9650cc1985f0ac66.webp",
-   "dato": "2026-11-25T12:44:51-05:00",
-   "andre": [],
-   "titel": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "rubrik": "SpaceX får lov til AI-satellitter",
-   "resume_da": "USA's kommunikationsmyndighed har godkendt op til en million satellitter, som SpaceX vil bruge til at understøtte AI på Jorden.",
-   "artikel_signatur": "57a723466d1c348d43d0b6abdcea7fb1856bd5f820ea7ca1d4d06f3626720ec0"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens tydeligste tekniske nyhed er GLM-5.4, hvor Z.ai genbruger dele af modellen i flere gennemløb frem for at tilføje flere parametre. Det er en ny model, men den tilgængelige afprøvning dokumenterer ikke, hvor godt den skriver kode. I forskning fra OpenAI og Onava viste en endnu ikke frigivet GPT-6.2-version en anden evne: Den foreslog proteinformer, hvor fremstillede kandidater viste tegn på binding. Her hjalp specialiserede modeller også til, og resultatet er ikke et færdigt produkt.",
+   "tekst": "Periodens vigtigste ændring er, at AI får flere trin i arbejdet overladt til sig. Z.ai har frigivet GLM-5.4, som genbehandler sine mellemresultater gennem gentagne modellag. Det er en ny konstruktion, men den tilgængelige test viser ikke, om modellen er blevet bedre til at programmere. Anthropic går et andet skridt med Claude Ship: Her kan en agent ikke blot gennemgå kode, men også godkende ændringer inden for regler sat af udviklerholdet. Godkendelsen er endnu i beta.",
    "links": [
     "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+   ]
+  },
+  {
+   "tekst": "I forskningen er resultaterne stærke, men af forskellig slags. GPT-6 Astra løste 49 af 50 upublicerede fysikopgaver og fandt fejl i menneskelige løsningsforslag. Opgaverne havde dog kendte svar. I et andet forsøg foreslog GPT-6.2 proteindesign, som viste tegn på binding i laboratoriet. Her hjalp specialiserede modeller med at klargøre og udvælge forslagene, og forsøget viser ikke, at proteinerne er klar til brug.",
+   "links": [
+    "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
    ]
   },
   {
-   "tekst": "AI får samtidig større råderum i softwarearbejde. Anthropic lader med Claude Ship udviklerhold opstille regler for, hvornår en agent må godkende kode. En anden hændelse viser, at agenter også kan bruges til indbrud: Ifølge Amazon fandt hackernes agenter et ukendt sikkerhedshul på en universitetsserver. Det var ikke en fuldt selvstændig operation, og andre forsøg slog fejl, men eksemplet viser, hvorfor kontrollen med agenters handlinger er vigtig.",
+   "tekst": "Mere selvstændigt arbejde har også en bagside: Ifølge Amazon brugte hackere agenter til at finde og udnytte et ukendt sikkerhedshul, selv om andre angreb mislykkedes. En anden type risiko handler om de oplysninger, brugerne allerede har afleveret. I Character.AI’s konkurs forsøger 42 delstater at stoppe en auktion over private chats. Her er spørgsmålet ikke, hvad en agent kan gøre, men hvem der kan få adgang til samtalerne.",
    "links": [
-    "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-   ]
-  },
-  {
-   "tekst": "Kontrol handler også om de oplysninger og den infrastruktur, AI-tjenester bygger på. I Character.AI’s konkurs forsøger 42 delstatsjustitsministre at forhindre en auktion over private chats; hvem der eventuelt får adgang, er endnu uafklaret. Samtidig har SpaceX fået amerikansk tilladelse til et helt andet infrastrukturprojekt: op til en million satellitter med AI-chips. Godkendelsen er en ramme for planen, ikke bevis for, at satellitterne bliver bygget.",
-   "links": [
-    "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+    "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
    ]
   }
  ],
- "tendens": "FCC mangler at afgøre, om SpaceX må placere udtjente satellitter over 600 kilometers højde i særlige affaldskredsløb. Myndigheden mener endnu ikke, at selskabets oplysninger om bortskaffelse er tilstrækkelige.",
+ "tendens": "Konkursrettens behandling af Character.AI-salget kan afklare, om de private samtaler må sælges, og hvilke forpligtelser en køber i givet fald får.",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "f3c3058115e1a342a7d5a60db67ab23e3c6d0730c1bb150cefc52c5a926d8b58",
- "dato": "2026-11-28T08:24:53.127576+00:00",
- "opdateret": "2026-11-28T17:12:25.210395+00:00",
- "periode_fra": "2026-11-20T23:00:00+00:00",
- "periode_til": "2026-11-27T23:00:00+00:00",
+ "basis_signatur": "97754560402af439b7be6d354ed013d33196a1ee93ac1e7e58c07452c2f7c5b1",
+ "dato": "2026-11-29T01:38:11.969002+00:00",
+ "opdateret": "2026-11-29T01:38:11.969002+00:00",
+ "periode_fra": "2026-11-21T23:00:00+00:00",
+ "periode_til": "2026-11-28T23:00:00+00:00",
  "stats": {
   "historier": 54,
   "kilder": 8
