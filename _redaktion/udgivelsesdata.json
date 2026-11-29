@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-11-29T13:43:42.705838+00:00",
+  "opdateret": "2026-11-29T22:50:53.977317+00:00",
   "kladder": [
     {
       "titel": "AI data centers are becoming harder to build, and neoclouds are feeling it",
@@ -295,6 +295,16 @@
       "redaktion_instruks": "2aa979b64d83cf66",
       "historie_dato": "2026-11-23T00:00:00+00:00",
       "prio": 4,
+      "andre": [
+        {
+          "kilde": "Hugging Face",
+          "link": "https://huggingface.co/blog/agentic-evals",
+          "rubrik": "Hugging Face guider til evaluering af AI-agenter",
+          "resume_da": "Guiden handler om at bygge og vedligeholde en evaluering.",
+          "dato": "2026-11-23 00:00:00+00:00",
+          "foerst_set": "2026-11-23T20:30:41.511519+00:00"
+        }
+      ],
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
@@ -531,39 +541,6 @@
       ]
     },
     {
-      "titel": "How to build and maintain an agentic evaluation",
-      "link": "https://huggingface.co/blog/agentic-evals",
-      "resume": "",
-      "dato": "2026-11-23T00:00:00+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 1,
-        "dokumentation": 1,
-        "dansk": 0,
-        "type": "guide",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "En Hugging Face-artikel handler ifølge titlen om at opbygge og vedligeholde evalueringer af AI-agenter.",
-        "forbehold": "Kun titlen er medsendt; indhold og konkrete metoder fremgår ikke.",
-        "emne": "agent-evaluering"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 2,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
       "titel": "Explore the Codex Security Plugin",
       "link": "https://openai.com/business/learn/codex-security-plugin-demo",
       "resume": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
@@ -674,16 +651,16 @@
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 1,
+        "nyhed": 2,
         "betydning": 1,
         "brugbarhed": 0,
-        "dokumentation": 1,
+        "dokumentation": 2,
         "dansk": 0,
         "type": "forskning",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "En artikel om DaisyRose-27B og effektivitet i eftertræning er angivet med titel.",
-        "forbehold": "Uden artikeltekst kan en modeludgivelse eller konkrete resultater ikke bekræftes.",
+        "begrundelse": "En artikel omtaler DaisyRose-27B og effektivitet i eftertræning.",
+        "forbehold": "Kun titlen er medsendt; den bekræfter ikke en udgivelse eller konkrete resultater.",
         "emne": "daisyrose-27b"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
@@ -856,6 +833,105 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 4,
+      "afventer": [
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "resume": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "dato": "2026-11-29T21:54:57+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "rubrik": "To startups undersøger elektronik på øjne og hud",
+      "resume_da": "Teknologien omfatter kontaktlinser og forbindinger med elektronik.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 1,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": false,
+        "model_lancering": false,
+        "begrundelse": "To startups arbejder med elektronik i kontaktlinser og forbindinger.",
+        "forbehold": "Materialet omtaler ikke brug af AI.",
+        "emne": "bærbar teknologi"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 1,
+      "afventer": [
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "resume": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "dato": "2026-11-29T16:43:48-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "rubrik": "Nvidias Jensen Huang skal vidne i Kongressen",
+      "resume_da": "Han er ifølge planen indkaldt til begge kamre i denne uge. Nvidias chefjurist Tim Teter skal også svare på spørgsmål bag lukkede døre.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 1,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": false,
+        "model_lancering": false,
+        "begrundelse": "Nvidias direktør og chefjurist skal efter planen afhøres af amerikanske politikere.",
+        "forbehold": "Materialet angiver ikke afhøringernes emne eller en konkret forbindelse til AI.",
+        "emne": "nvidia"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 1,
+      "afventer": [
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "resume": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "dato": "2026-11-29T15:36:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "rubrik": "Indiske Rocket lukker ned",
+      "resume_da": "Ifølge virksomheden annullerede investorer en planlagt finansieringsrunde, så Rocket kun havde penge til få måneders drift.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": false,
+        "model_lancering": false,
+        "begrundelse": "Indiske Rocket lukker efter virksomhedens oplysning om en annulleret finansieringsrunde.",
+        "forbehold": "Materialet beskriver ikke Rockets produkt eller en konkret forbindelse til AI.",
+        "emne": "rocket"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 1,
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
@@ -84833,7 +84909,7 @@
       "titel": "David Fincher is being dragged for suspected use of AI in his latest film",
       "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
       "resume": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it […]",
-      "dato": "2026-11-24T13:15:00-05:00",
+      "dato": "2026-11-24T18:15:00+00:00",
       "kilde": "The Verge AI",
       "kategori": "Samfund & etik",
       "foerst_set": "2026-11-24T19:41:33.958103+00:00",
@@ -86474,24 +86550,20 @@
       "foerst_set": "2026-11-29T01:33:20.240747+00:00",
       "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
       "rubrik": "Gemini laver en plakat, du selv kan redigere",
-      "resume_da": "Simon Willison fik Gemini 4 Neon til at lave en plakat om kakapoens overlevelse. Koden gør det muligt at ændre tekst og grafiske elementer bagefter.",
+      "resume_da": "Simon Willison bad Gemini 4 Neon om en plakat for kakapoens bevarelse. Resultatet kan ændres direkte, fordi modellen skrev grafikken som kode.",
       "brief": "",
       "sektioner": [
         {
           "overskrift": "En plakat skrevet som kode",
-          "tekst": "Simon Willison bad Gemini 4 Neon om at lave en plakat for et projekt, der skal redde kakapoen, en truet papegøje. Plakaten skulle have et grafisk udtryk fra 1970’erne.\n\nGemini 4 Neon er en AI-model, der kan skrive kode. Willison bad den bruge SVG, et grafikformat, hvor billedets tekst og former beskrives i kode frem for at blive låst fast som ét billede."
+          "tekst": "Gemini 4 Neon lavede en plakat i 1970’er-stil for et projekt, der skal bevare den truede kakapo. Modellen skrev den som SVG: et billedformat, hvor tekst og grafiske elementer er beskrevet i redigerbar kode.\n\nDet betyder, at man kan rette teksten direkte i filen eller åbne plakaten i et grafikprogram som Inkscape eller Adobe Illustrator og ændre elementerne visuelt."
         },
         {
           "overskrift": "Willison måtte hjælpe med rettelser",
-          "tekst": "Plakaten blev ikke færdig i første forsøg. Willison bad blandt andet modellen gøre kakapoens ansigt mere realistisk ved at søge efter referencebilleder. Han gjorde den også opmærksom på tekst, der ikke passede ind i sin ramme.\n\nHan brugte AI Studio, en tjeneste til at arbejde med AI-modeller. Ifølge Willison viser AI Studio ikke SVG-filer som billeder, så modellen kunne ikke selv opdage visuelle fejl uden hjælp."
+          "tekst": "Simon Willison bad modellen undersøge emnet, før den lavede plakaten. Ifølge ham søgte Google-værktøjet AI Studio på nettet efter oplysningerne, og han har kontrolleret, at tallene på plakaten er korrekte.\n\nResultatet krævede flere forsøg. Willison bad blandt andet om et mere realistisk kakapo-ansigt og henviste til billedsøgning. Han påpegede også, at en tekst ikke passede i sit felt.\n\nAI Studio kunne ikke selv vise SVG-billedet, så modellen kunne ifølge Willison ikke opdage visuelle fejl uden hjælp."
         },
         {
-          "overskrift": "Tekst og former kan ændres",
-          "tekst": "Fordi plakaten er skrevet som kode, kan man ændre teksten direkte i SVG-filen eller redigere de enkelte elementer visuelt i programmer som Inkscape og Adobe Illustrator.\n\nWillison vurderer, at kodebaserede billeder ofte er mere nyttige end billeder fra særlige billedmodeller, når resultatet skal kunne redigeres. Det er hans vurdering, ikke resultatet af en uafhængig sammenlignende test."
-        },
-        {
-          "overskrift": "Billedmodeller har stadig en plads",
-          "tekst": "Billedmodeller laver typisk et samlet billede, hvor man ikke på samme måde kan tage fat i hvert enkelt element. Willison peger også på, at tekst og små detaljer kan få fejl.\n\nHan fremhæver samtidig en undtagelse: Ideogram 4.0 hævder at tilbyde kontrol over placeringen af elementer. Og til fotorealistiske billeder mener han fortsat, at særlige billedmodeller har en plads."
+          "overskrift": "Redigerbarhed frem for flade billeder",
+          "tekst": "Almindelige billedmodeller leverer typisk et samlet billede af farvede billedpunkter. Man kan bede modellen ændre billedet, men kan normalt ikke selv flytte eller rette hvert enkelt element på samme måde som i en SVG-fil.\n\nWillison vurderer derfor, at kodebaserede billeder ofte er bedre til blandt andet diagrammer og plakater. Det er hans egen vurdering, ikke resultatet af en sammenlignende test. Han fremhæver stadig særlige billedmodeller til fotorealistiske billeder.\n\nHan tilføjer, at Ideogram 4.0 oplyser, at brugere kan styre placeringen af elementer gennem særlige instruktioner."
         }
       ],
       "noegletal": [],
@@ -86522,9 +86594,9 @@
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-11-29T13:45:21.542719+00:00"
+        "kontrolleret": "2026-11-29T22:52:46.009438+00:00"
       },
-      "redaktoer_opgave_id": "ff85826559052e0b",
+      "redaktoer_opgave_id": "72cb8858ff107c67",
       "redaktoer_kilder": [],
       "prio": 4,
       "side": "artikel/a1b87781d5b1e213.html"
@@ -86705,6 +86777,65 @@
       },
       "prio": 4,
       "side": "artikel/fe0929ed6a70eeaa.html"
+    },
+    {
+      "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "resume": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "dato": "2026-11-29T21:29:31+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "rubrik": "Kyle brugte Claude til at analysere dates",
+      "resume_da": "En ny profil fortæller, hvordan en hedgefondforvalter i New York optog sine dates uden deres viden og bad en chatbot om feedback.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "En hedgefondforvalter optog ifølge artiklen sine dates i hemmelighed.",
+        "forbehold": "Materialet forklarer ikke, hvordan AI blev brugt.",
+        "emne": "ai og privatliv"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Telefonen optog samtalerne i skjul",
+          "tekst": "Før de dates, han glædede sig mest til, lagde Kyle sin telefon med skærmen nedad på bordet. Dermed skjulte han, at appen Granola optog samtalen og skrev den ud som tekst.\n\nBagefter lagde han teksten ind i Anthropic-chatbotten Claude og bad om en efterretningsrapport om daten. Det fremgår af en profil i The New York Times, som TechCrunch omtaler. Avisen bruger kun hans mellemnavn, Kyle.\n\nKyle havde tidligere brugt AI til at forbedre sine billeder på datingappen Hinge. Han mente, at billederne gav ham mange match, men oplevede, at kontakten ofte stoppede efter en eller to dates."
+        },
+        {
+          "overskrift": "Kvinderne kendte ikke til optagelserne",
+          "tekst": "Da journalisten fortalte nogle af kvinderne om optagelserne, reagerede en af dem chokeret. En anden kaldte dem bizarre og sagde, at hun især var generet af Kyles store tillid til AI.\n\nOptagelserne fandt sted i New York, hvor det ifølge TechCrunch er nok, at én deltager i en samtale samtykker til at optage den. Andre amerikanske delstater har andre regler. Kyle sagde senere, at han fortrød optagelserne."
+        },
+        {
+          "overskrift": "Hinge lukkede senere Kyles konto",
+          "tekst": "I oktober blev Kyle udelukket fra Hinge. Udelukkelsen gjaldt også andre datingapps ejet af Match, herunder Tinder og The League.\n\nHinge har ikke oplyst årsagen. Kilden dokumenterer derfor ikke, om optagelserne eller hans brug af AI havde betydning for udelukkelsen."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-29T22:52:47.278229+00:00"
+      },
+      "billedmotiv": "A face-down phone feeds a solid paper transcript into a folded analysis report bearing Claude’s distinctive warm terracotta-orange, many-rayed asterisk. The transcript carries raised sound-wave lines, while the report shows simple chart shapes, depicting a secretly recorded date conversation turned into AI feedback. Make the Claude mark large and front-facing, with thick, opaque forms and clearly separated contours.",
+      "billedmotiv_instruks": "7b905df72cff15a83a37",
+      "billede": "data/img/2e1f5331a906d53c.webp",
+      "side": "artikel/865ce55018452739.html"
     }
   ]
 }

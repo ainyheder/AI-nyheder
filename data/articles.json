@@ -1,6 +1,6 @@
 {
-  "opdateret": "2026-11-29T13:43:42.705838+00:00",
-  "antal": 87,
+  "opdateret": "2026-11-29T22:50:53.977317+00:00",
+  "antal": 88,
   "artikler": [
     {
       "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -12,24 +12,20 @@
       "foerst_set": "2026-11-29T01:33:20.240747+00:00",
       "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
       "rubrik": "Gemini laver en plakat, du selv kan redigere",
-      "resume_da": "Simon Willison fik Gemini 4 Neon til at lave en plakat om kakapoens overlevelse. Koden gør det muligt at ændre tekst og grafiske elementer bagefter.",
+      "resume_da": "Simon Willison bad Gemini 4 Neon om en plakat for kakapoens bevarelse. Resultatet kan ændres direkte, fordi modellen skrev grafikken som kode.",
       "brief": "",
       "sektioner": [
         {
           "overskrift": "En plakat skrevet som kode",
-          "tekst": "Simon Willison bad Gemini 4 Neon om at lave en plakat for et projekt, der skal redde kakapoen, en truet papegøje. Plakaten skulle have et grafisk udtryk fra 1970’erne.\n\nGemini 4 Neon er en AI-model, der kan skrive kode. Willison bad den bruge SVG, et grafikformat, hvor billedets tekst og former beskrives i kode frem for at blive låst fast som ét billede."
+          "tekst": "Gemini 4 Neon lavede en plakat i 1970’er-stil for et projekt, der skal bevare den truede kakapo. Modellen skrev den som SVG: et billedformat, hvor tekst og grafiske elementer er beskrevet i redigerbar kode.\n\nDet betyder, at man kan rette teksten direkte i filen eller åbne plakaten i et grafikprogram som Inkscape eller Adobe Illustrator og ændre elementerne visuelt."
         },
         {
           "overskrift": "Willison måtte hjælpe med rettelser",
-          "tekst": "Plakaten blev ikke færdig i første forsøg. Willison bad blandt andet modellen gøre kakapoens ansigt mere realistisk ved at søge efter referencebilleder. Han gjorde den også opmærksom på tekst, der ikke passede ind i sin ramme.\n\nHan brugte AI Studio, en tjeneste til at arbejde med AI-modeller. Ifølge Willison viser AI Studio ikke SVG-filer som billeder, så modellen kunne ikke selv opdage visuelle fejl uden hjælp."
+          "tekst": "Simon Willison bad modellen undersøge emnet, før den lavede plakaten. Ifølge ham søgte Google-værktøjet AI Studio på nettet efter oplysningerne, og han har kontrolleret, at tallene på plakaten er korrekte.\n\nResultatet krævede flere forsøg. Willison bad blandt andet om et mere realistisk kakapo-ansigt og henviste til billedsøgning. Han påpegede også, at en tekst ikke passede i sit felt.\n\nAI Studio kunne ikke selv vise SVG-billedet, så modellen kunne ifølge Willison ikke opdage visuelle fejl uden hjælp."
         },
         {
-          "overskrift": "Tekst og former kan ændres",
-          "tekst": "Fordi plakaten er skrevet som kode, kan man ændre teksten direkte i SVG-filen eller redigere de enkelte elementer visuelt i programmer som Inkscape og Adobe Illustrator.\n\nWillison vurderer, at kodebaserede billeder ofte er mere nyttige end billeder fra særlige billedmodeller, når resultatet skal kunne redigeres. Det er hans vurdering, ikke resultatet af en uafhængig sammenlignende test."
-        },
-        {
-          "overskrift": "Billedmodeller har stadig en plads",
-          "tekst": "Billedmodeller laver typisk et samlet billede, hvor man ikke på samme måde kan tage fat i hvert enkelt element. Willison peger også på, at tekst og små detaljer kan få fejl.\n\nHan fremhæver samtidig en undtagelse: Ideogram 4.0 hævder at tilbyde kontrol over placeringen af elementer. Og til fotorealistiske billeder mener han fortsat, at særlige billedmodeller har en plads."
+          "overskrift": "Redigerbarhed frem for flade billeder",
+          "tekst": "Almindelige billedmodeller leverer typisk et samlet billede af farvede billedpunkter. Man kan bede modellen ændre billedet, men kan normalt ikke selv flytte eller rette hvert enkelt element på samme måde som i en SVG-fil.\n\nWillison vurderer derfor, at kodebaserede billeder ofte er bedre til blandt andet diagrammer og plakater. Det er hans egen vurdering, ikke resultatet af en sammenlignende test. Han fremhæver stadig særlige billedmodeller til fotorealistiske billeder.\n\nHan tilføjer, at Ideogram 4.0 oplyser, at brugere kan styre placeringen af elementer gennem særlige instruktioner."
         }
       ],
       "noegletal": [],
@@ -60,12 +56,70 @@
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-11-29T13:45:21.542719+00:00"
+        "kontrolleret": "2026-11-29T22:52:46.009438+00:00"
       },
-      "redaktoer_opgave_id": "ff85826559052e0b",
+      "redaktoer_opgave_id": "72cb8858ff107c67",
       "redaktoer_kilder": [],
       "prio": 4,
       "side": "artikel/a1b87781d5b1e213.html"
+    },
+    {
+      "titel": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "resume": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "dato": "2026-11-28T17:46:47+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
+      "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
+      "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
+      "resume_da": "Modkravet kommer efter Apples søgsmål mod OpenAI. De tidligere samarbejdspartnere beskylder nu begge hinanden for tyveri af forretningshemmeligheder.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "OpenAI anklager Apple for modarbejdelse",
+          "tekst": "OpenAI har anlagt en modsag mod Apple og beskylder virksomheden for ulovligt at presse leverandører til ikke at arbejde med OpenAI. Det skriver TechCrunch med henvisning til Bloomberg.\n\nIfølge søgsmålet reagerede Apple, da OpenAI forberedte sig på at gå ind på markedet for hardware, altså fysiske enheder. OpenAI hævder også, at Apple brugte omfattende begrænsninger i ansættelsesforhold til at begrænse OpenAIs adgang til dygtige ingeniører.\n\nOpenAI beskylder desuden Apple for at stjæle virksomhedens forretningshemmeligheder, det vil sige fortrolige oplysninger med værdi for virksomheden."
+        },
+        {
+          "overskrift": "Apple afviser og peger på søgsmål",
+          "tekst": "Apple kalder over for Financial Times modsagen et forsøg på at aflede opmærksomheden fra Apples eget søgsmål. Ifølge Apple har OpenAI allerede fået påbud om at stoppe med at bruge Apples fortrolige oplysninger.\n\nApple har tidligere hævdet, at ledere hos OpenAI, herunder hardwarechef Tang Tan, bad jobkandidater tage Apple-komponenter med til samtaler og vejledte dem i at omgå sikkerhedsprocedurer. OpenAI har svaret, at selskabet ikke er interesseret i andre virksomheders forretningshemmeligheder.\n\nDe gensidige anklager står i kontrast til samarbejdet i 2024, hvor OpenAIs chatbot ChatGPT blev koblet sammen med Apples stemmeassistent Siri. Anklagerne er parternes påstande i retssagerne."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "billedmotiv": "A legal document bearing the intact black six-loop OpenAI Blossom faces a solid clamp bearing Apple's recognisable black bitten-apple mark. The clamp presses on a hardware component positioned between it and the document, representing OpenAI's allegation of pressure on suppliers. Both marks are prominent and front-facing; all three forms are opaque, thick and sharply outlined.",
+      "billedmotiv_instruks": "847220f384cad7d77b36",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "4561a0bcc62fe282"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI har anlagt et modsøgsmål og anklager Apple for ulovligt at presse leverandører.",
+        "forbehold": "Materialet uddyber ikke anklagen eller dokumenterer, at den er korrekt.",
+        "emne": "openai og apple"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-29T01:35:37.138569+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/e4d613bdad9090d7.html"
     },
     {
       "titel": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
@@ -152,64 +206,6 @@
       "historie_dato": "2026-11-25T17:35:58+00:00",
       "prio": 6,
       "side": "artikel/a07adeabc9e7c59f.html"
-    },
-    {
-      "titel": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "resume": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "dato": "2026-11-28T17:46:47+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
-      "resume_da": "Modkravet kommer efter Apples søgsmål mod OpenAI. De tidligere samarbejdspartnere beskylder nu begge hinanden for tyveri af forretningshemmeligheder.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "OpenAI anklager Apple for modarbejdelse",
-          "tekst": "OpenAI har anlagt en modsag mod Apple og beskylder virksomheden for ulovligt at presse leverandører til ikke at arbejde med OpenAI. Det skriver TechCrunch med henvisning til Bloomberg.\n\nIfølge søgsmålet reagerede Apple, da OpenAI forberedte sig på at gå ind på markedet for hardware, altså fysiske enheder. OpenAI hævder også, at Apple brugte omfattende begrænsninger i ansættelsesforhold til at begrænse OpenAIs adgang til dygtige ingeniører.\n\nOpenAI beskylder desuden Apple for at stjæle virksomhedens forretningshemmeligheder, det vil sige fortrolige oplysninger med værdi for virksomheden."
-        },
-        {
-          "overskrift": "Apple afviser og peger på søgsmål",
-          "tekst": "Apple kalder over for Financial Times modsagen et forsøg på at aflede opmærksomheden fra Apples eget søgsmål. Ifølge Apple har OpenAI allerede fået påbud om at stoppe med at bruge Apples fortrolige oplysninger.\n\nApple har tidligere hævdet, at ledere hos OpenAI, herunder hardwarechef Tang Tan, bad jobkandidater tage Apple-komponenter med til samtaler og vejledte dem i at omgå sikkerhedsprocedurer. OpenAI har svaret, at selskabet ikke er interesseret i andre virksomheders forretningshemmeligheder.\n\nDe gensidige anklager står i kontrast til samarbejdet i 2024, hvor OpenAIs chatbot ChatGPT blev koblet sammen med Apples stemmeassistent Siri. Anklagerne er parternes påstande i retssagerne."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A legal document bearing the intact black six-loop OpenAI Blossom faces a solid clamp bearing Apple's recognisable black bitten-apple mark. The clamp presses on a hardware component positioned between it and the document, representing OpenAI's allegation of pressure on suppliers. Both marks are prominent and front-facing; all three forms are opaque, thick and sharply outlined.",
-      "billedmotiv_instruks": "847220f384cad7d77b36",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "4561a0bcc62fe282"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI har anlagt et modsøgsmål og anklager Apple for ulovligt at presse leverandører.",
-        "forbehold": "Materialet uddyber ikke anklagen eller dokumenterer, at den er korrekt.",
-        "emne": "openai og apple"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-29T01:35:37.138569+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/e4d613bdad9090d7.html"
     },
     {
       "titel": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -407,6 +403,134 @@
       "side": "artikel/fd530c75c77acc00.html"
     },
     {
+      "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "resume": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "dato": "2026-11-29T21:29:31+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "rubrik": "Kyle brugte Claude til at analysere dates",
+      "resume_da": "En ny profil fortæller, hvordan en hedgefondforvalter i New York optog sine dates uden deres viden og bad en chatbot om feedback.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "En hedgefondforvalter optog ifølge artiklen sine dates i hemmelighed.",
+        "forbehold": "Materialet forklarer ikke, hvordan AI blev brugt.",
+        "emne": "ai og privatliv"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Telefonen optog samtalerne i skjul",
+          "tekst": "Før de dates, han glædede sig mest til, lagde Kyle sin telefon med skærmen nedad på bordet. Dermed skjulte han, at appen Granola optog samtalen og skrev den ud som tekst.\n\nBagefter lagde han teksten ind i Anthropic-chatbotten Claude og bad om en efterretningsrapport om daten. Det fremgår af en profil i The New York Times, som TechCrunch omtaler. Avisen bruger kun hans mellemnavn, Kyle.\n\nKyle havde tidligere brugt AI til at forbedre sine billeder på datingappen Hinge. Han mente, at billederne gav ham mange match, men oplevede, at kontakten ofte stoppede efter en eller to dates."
+        },
+        {
+          "overskrift": "Kvinderne kendte ikke til optagelserne",
+          "tekst": "Da journalisten fortalte nogle af kvinderne om optagelserne, reagerede en af dem chokeret. En anden kaldte dem bizarre og sagde, at hun især var generet af Kyles store tillid til AI.\n\nOptagelserne fandt sted i New York, hvor det ifølge TechCrunch er nok, at én deltager i en samtale samtykker til at optage den. Andre amerikanske delstater har andre regler. Kyle sagde senere, at han fortrød optagelserne."
+        },
+        {
+          "overskrift": "Hinge lukkede senere Kyles konto",
+          "tekst": "I oktober blev Kyle udelukket fra Hinge. Udelukkelsen gjaldt også andre datingapps ejet af Match, herunder Tinder og The League.\n\nHinge har ikke oplyst årsagen. Kilden dokumenterer derfor ikke, om optagelserne eller hans brug af AI havde betydning for udelukkelsen."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-29T22:52:47.278229+00:00"
+      },
+      "billedmotiv": "A face-down phone feeds a solid paper transcript into a folded analysis report bearing Claude’s distinctive warm terracotta-orange, many-rayed asterisk. The transcript carries raised sound-wave lines, while the report shows simple chart shapes, depicting a secretly recorded date conversation turned into AI feedback. Make the Claude mark large and front-facing, with thick, opaque forms and clearly separated contours.",
+      "billedmotiv_instruks": "7b905df72cff15a83a37",
+      "billede": "data/img/2e1f5331a906d53c.webp",
+      "side": "artikel/865ce55018452739.html"
+    },
+    {
+      "titel": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "resume": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "dato": "2026-11-27T09:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-27T21:36:02.999120+00:00",
+      "eget_foerst_set": "2026-11-27T21:36:02.999120+00:00",
+      "rubrik": "Androids AI bygger widgets – men busplanen driller",
+      "resume_da": "The Verges test viser, at personlige felter på hjemmeskærmen kan laves ud fra en beskrivelse. Men de giver ikke altid de ønskede oplysninger.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et vejrfelt lavet med ord",
+          "tekst": "Med Create My Widget kan man beskrive et felt, man vil have på sin Android-hjemmeskærm, og lade AI bygge det. En widget er et lille felt på hjemmeskærmen, som kan vise oplysninger eller give hurtig adgang til en funktion.\n\nThe Verges journalist Allison Johnson testede værktøjet på en Pixel 11 Pro. Hun lavede blandt andet et felt, der viser en bestemt tekst, når det regner, og en anden, når det ikke gør.\n\nGoogle lover, at man kan skabe personlige widgets ved at beskrive dem med almindelige ord. Virksomheden fremhæver blandt andet muligheden for at vælge netop de vejroplysninger, man vil se."
+        },
+        {
+          "overskrift": "Bustiderne krævede stadig en søgning",
+          "tekst": "Johnson ville også have et felt med busankomster i realtid fra sit stoppested. I stedet fik hun et felt, der ved tryk bad Googles AI-assistent Gemini søge efter ankomsttiderne.\n\nSvaret beskrev, hvor ofte bussen kører, og hvornår den kunne forventes ifølge køreplanen. Det var ikke den hurtige oversigt over faktiske ankomster, hun havde håbet på.\n\nIfølge Johnson fungerer mange af felterne som genveje til en forespørgsel til Gemini. Andre holder sig til bestemte skabeloner, eksempelvis en nedtælling til en begivenhed eller oplysninger om et sportshold."
+        },
+        {
+          "overskrift": "Betaen er begyndt på Pixel",
+          "tekst": "Google præsenterede Create My Widget på sin I/O-konference i foråret som del af Androids Gemini Intelligence. Funktionen er i beta, altså en afprøvningsversion, og udrulningen til Pixel-telefoner er begyndt.\n\nGoogles bredere plan omfatter udvalgte Samsung- og Google-telefoner og senere flere typer enheder. Det fremgår ikke af kildematerialet, om Create My Widget er tilgængelig i Danmark."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Testen viser, at en personlig widget kan være nem at lave, men at et felt ikke nødvendigvis skaffer de præcise oplysninger, brugeren beder om.",
+      "pointer": [],
+      "billedmotiv": "A solid smartphone bearing Google's recognisable four-colour G displays a raised bus widget that leads to a magnifying glass, illustrating a search for arrivals rather than a live timetable. Place the front-facing G prominently on the opaque phone, about one quarter of the motif's width. Use thick, sharply edged forms with clearly separated contours.",
+      "billedmotiv_instruks": "cfcad1e70cfaca55fd21",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "fb71ca9418bd6c57"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Artiklen omtaler selvbyggede Android-widgets og et ønske om at se busankomster i realtid.",
+        "forbehold": "Uddraget dokumenterer ikke, om widgetten virker, eller hvordan funktionen er tilgængelig.",
+        "emne": "android-widgets"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-27T21:38:31.333085+00:00"
+      },
+      "redaktoer_opgave_id": "296124480006540f",
+      "redaktoer_kilder": [
+        {
+          "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence/",
+          "kilde": "blog.google"
+        }
+      ],
+      "prio": 4,
+      "side": "artikel/87888e32631326be.html"
+    },
+    {
       "titel": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "resume": "",
@@ -535,75 +659,6 @@
       "side": "artikel/9407fd61b5504010.html"
     },
     {
-      "titel": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "resume": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-      "dato": "2026-11-27T09:00:00-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "eget_foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "rubrik": "Androids AI bygger widgets – men busplanen driller",
-      "resume_da": "The Verges test viser, at personlige felter på hjemmeskærmen kan laves ud fra en beskrivelse. Men de giver ikke altid de ønskede oplysninger.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Et vejrfelt lavet med ord",
-          "tekst": "Med Create My Widget kan man beskrive et felt, man vil have på sin Android-hjemmeskærm, og lade AI bygge det. En widget er et lille felt på hjemmeskærmen, som kan vise oplysninger eller give hurtig adgang til en funktion.\n\nThe Verges journalist Allison Johnson testede værktøjet på en Pixel 11 Pro. Hun lavede blandt andet et felt, der viser en bestemt tekst, når det regner, og en anden, når det ikke gør.\n\nGoogle lover, at man kan skabe personlige widgets ved at beskrive dem med almindelige ord. Virksomheden fremhæver blandt andet muligheden for at vælge netop de vejroplysninger, man vil se."
-        },
-        {
-          "overskrift": "Bustiderne krævede stadig en søgning",
-          "tekst": "Johnson ville også have et felt med busankomster i realtid fra sit stoppested. I stedet fik hun et felt, der ved tryk bad Googles AI-assistent Gemini søge efter ankomsttiderne.\n\nSvaret beskrev, hvor ofte bussen kører, og hvornår den kunne forventes ifølge køreplanen. Det var ikke den hurtige oversigt over faktiske ankomster, hun havde håbet på.\n\nIfølge Johnson fungerer mange af felterne som genveje til en forespørgsel til Gemini. Andre holder sig til bestemte skabeloner, eksempelvis en nedtælling til en begivenhed eller oplysninger om et sportshold."
-        },
-        {
-          "overskrift": "Betaen er begyndt på Pixel",
-          "tekst": "Google præsenterede Create My Widget på sin I/O-konference i foråret som del af Androids Gemini Intelligence. Funktionen er i beta, altså en afprøvningsversion, og udrulningen til Pixel-telefoner er begyndt.\n\nGoogles bredere plan omfatter udvalgte Samsung- og Google-telefoner og senere flere typer enheder. Det fremgår ikke af kildematerialet, om Create My Widget er tilgængelig i Danmark."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Testen viser, at en personlig widget kan være nem at lave, men at et felt ikke nødvendigvis skaffer de præcise oplysninger, brugeren beder om.",
-      "pointer": [],
-      "billedmotiv": "A solid smartphone bearing Google's recognisable four-colour G displays a raised bus widget that leads to a magnifying glass, illustrating a search for arrivals rather than a live timetable. Place the front-facing G prominently on the opaque phone, about one quarter of the motif's width. Use thick, sharply edged forms with clearly separated contours.",
-      "billedmotiv_instruks": "cfcad1e70cfaca55fd21",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "fb71ca9418bd6c57"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Artiklen omtaler selvbyggede Android-widgets og et ønske om at se busankomster i realtid.",
-        "forbehold": "Uddraget dokumenterer ikke, om widgetten virker, eller hvordan funktionen er tilgængelig.",
-        "emne": "android-widgets"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-27T21:38:31.333085+00:00"
-      },
-      "redaktoer_opgave_id": "296124480006540f",
-      "redaktoer_kilder": [
-        {
-          "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence/",
-          "kilde": "blog.google"
-        }
-      ],
-      "prio": 4,
-      "side": "artikel/87888e32631326be.html"
-    },
-    {
       "titel": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "resume": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
@@ -665,65 +720,6 @@
       "side": "artikel/68423e5cf564057f.html"
     },
     {
-      "titel": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "resume": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency […]",
-      "dato": "2026-11-25T12:44:51-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "rubrik": "SpaceX får lov til AI-satellitter",
-      "resume_da": "USA's kommunikationsmyndighed har godkendt op til en million satellitter, som SpaceX vil bruge til at understøtte AI på Jorden.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Solenergi skal drive AI fra rummet",
-          "tekst": "SpaceX har fået grønt lys fra den amerikanske kommunikationsmyndighed FCC til at sende op til en million satellitter med AI-chips i kredsløb. Projektet hedder Starmind og skal ifølge selskabet understøtte AI på Jorden.\n\nSpaceX vil opsamle solenergi i rummet til at drive systemet. Planen er at sende data til Jorden via hurtige laserforbindelser, der kobles til Starlink, selskabets satellitbaserede internettjeneste.\n\nChippene til satellitterne skal efter planen fremstilles på en kommende fabrik, Terafab. Godkendelsen betyder ikke i sig selv, at satellitterne er bygget eller sendt op."
-        },
-        {
-          "overskrift": "Myndighed stiller krav til tidsplan",
-          "tekst": "FCC kræver, at SpaceX sender mindst én satellit op senest i 2033 og når milepælen på en million satellitter i 2040. Det er første gang, myndigheden godkender en hel gruppe af AI-satellitter i kredsløb.\n\nEt spørgsmål om satellitternes sidste rejse er dog stadig uafklaret. SpaceX har bedt om lov til at placere udtjente satellitter over 600 kilometers højde i særlige affaldskredsløb i stedet for at lade dem brænde op i atmosfæren.\n\nFCC har udskudt afgørelsen om den del. Ifølge myndigheden har SpaceX ikke givet tilstrækkelige oplysninger om sine planer for bortskaffelsen."
-        },
-        {
-          "overskrift": "Google har allerede sendt en satellit",
-          "tekst": "SpaceX er ikke alene om at undersøge AI-datacentre i rummet. Google har allerede sendt en satellit med en AI-server op som led i projektet Project Suncatcher.\n\nBlue Origin, der ejes af Jeff Bezos, skal efter planen gennemføre den første dedikerede opsendelse af en tung last til Project Suncatcher i 2029."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Godkendelsen giver SpaceX en ramme for Starmind, men planen for bortskaffelse af satellitter i højere kredsløb mangler fortsat en afgørelse.",
-      "pointer": [],
-      "billedmotiv": "A conceptual AI satellite with solid solar panels bears the recognisable SpaceX wordmark, including its extended sweeping X, prominently on its front. An embedded chip identifies its computing role, while a large green approval check sits beside it to represent the FCC decision. Make the satellite and check thick, opaque and clearly separated, with crisp edges.",
-      "billedmotiv_instruks": "64afaad4df7752a38e98",
-      "billede": "data/img/9650cc1985f0ac66.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "FCC har godkendt SpaceX' planer om op til en million satellitter med AI-chips under Starmind.",
-        "forbehold": "Godkendelsen dokumenterer ikke, at satellitterne er bygget eller opsendt.",
-        "emne": "spacex starmind"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-26T00:42:14.328192+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/4d16d40e18b4b18e.html"
-    },
-    {
       "titel": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "resume": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
@@ -780,61 +776,6 @@
       },
       "prio": 4,
       "side": "artikel/fe0929ed6a70eeaa.html"
-    },
-    {
-      "titel": "Nothing offers a full look at its AI earbuds and charging case",
-      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "resume": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\" button that you […]",
-      "dato": "2026-11-25T11:00:59-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "rubrik": "Nothing viser øretelefoner, der optager samtaler",
-      "resume_da": "Ear Note kan optage opkald, mens opladningsetuiet kan optage møder og lave udskrifter og AI-resuméer. Lanceringen er planlagt til 8. december.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Etuiet får en optageknap",
-          "tekst": "Nothing har vist flere detaljer om Ear Note, et kommende sæt øretelefoner med et opladningsetui, der også fungerer som en AI-forbundet noteskriver.\n\nØretelefonerne kan optage opkald, mens etuiet har en mikrofon og kan optage samtaler og skrive dem ud. En ny knap mærket “Record” starter optagelsen.\n\nIfølge Nothings direktør Carl Pei kan knappen bruges til at optage opkald gennem øretelefonerne og møder gennem etuiet. Han kalder det et første skridt mod hardware, der kan give AI mere kontekst."
-        },
-        {
-          "overskrift": "En app samler optagelserne",
-          "tekst": "Øretelefonerne bliver ifølge Bloomberg forbundet til en app, hvor brugeren kan håndtere optagelser, udskrifter og resuméer lavet med AI.\n\nBloomberg skriver også, at Ear Note vil understøtte samtaler frem og tilbage med forskellige AI-agenter – programmer, som kan reagere på brugerens henvendelser. Det omfatter et enklere stemmestyringssystem udviklet af Nothing.\n\nEtuiet har desuden en “Talk”-knap til at optage brugerens egen stemme, ligesom etuiet til Nothings Ear 3. Selve øretelefonerne ligner Ear 3 og Ear 3A, men Nothing lover sin hidtil bedste lyd i øretelefoner af denne type."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A conceptual earbud charging case bearing Nothing’s recognisable dot-matrix NOTHING wordmark has a prominent recording button and microphone. A pair of earbuds sits beside it, while a solid speech bubble transforms into a sheet of short lines, showing conversation recording and transcription. Make the case and its front-facing mark prominent; use opaque forms with crisp, distinct contours.",
-      "billedmotiv_instruks": "99e0eb7047258ff3d321",
-      "billede": "data/img/63f84bd35e5c9794.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Nothing viser Ear Note-ørepropper og et etui, der kan optage, transskribere og opsummere samtaler.",
-        "forbehold": "Udgivelsen er angivet til 8. december; uddraget dokumenterer ikke uafhængig afprøvning.",
-        "emne": "nothing ear note"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-26T00:42:14.734930+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/0cb6d0baeb4947fe.html"
     },
     {
       "titel": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -894,6 +835,120 @@
       },
       "prio": 4,
       "side": "artikel/d3778604bcc77de9.html"
+    },
+    {
+      "titel": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "resume": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency […]",
+      "dato": "2026-11-25T12:44:51-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "rubrik": "SpaceX får lov til AI-satellitter",
+      "resume_da": "USA's kommunikationsmyndighed har godkendt op til en million satellitter, som SpaceX vil bruge til at understøtte AI på Jorden.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Solenergi skal drive AI fra rummet",
+          "tekst": "SpaceX har fået grønt lys fra den amerikanske kommunikationsmyndighed FCC til at sende op til en million satellitter med AI-chips i kredsløb. Projektet hedder Starmind og skal ifølge selskabet understøtte AI på Jorden.\n\nSpaceX vil opsamle solenergi i rummet til at drive systemet. Planen er at sende data til Jorden via hurtige laserforbindelser, der kobles til Starlink, selskabets satellitbaserede internettjeneste.\n\nChippene til satellitterne skal efter planen fremstilles på en kommende fabrik, Terafab. Godkendelsen betyder ikke i sig selv, at satellitterne er bygget eller sendt op."
+        },
+        {
+          "overskrift": "Myndighed stiller krav til tidsplan",
+          "tekst": "FCC kræver, at SpaceX sender mindst én satellit op senest i 2033 og når milepælen på en million satellitter i 2040. Det er første gang, myndigheden godkender en hel gruppe af AI-satellitter i kredsløb.\n\nEt spørgsmål om satellitternes sidste rejse er dog stadig uafklaret. SpaceX har bedt om lov til at placere udtjente satellitter over 600 kilometers højde i særlige affaldskredsløb i stedet for at lade dem brænde op i atmosfæren.\n\nFCC har udskudt afgørelsen om den del. Ifølge myndigheden har SpaceX ikke givet tilstrækkelige oplysninger om sine planer for bortskaffelsen."
+        },
+        {
+          "overskrift": "Google har allerede sendt en satellit",
+          "tekst": "SpaceX er ikke alene om at undersøge AI-datacentre i rummet. Google har allerede sendt en satellit med en AI-server op som led i projektet Project Suncatcher.\n\nBlue Origin, der ejes af Jeff Bezos, skal efter planen gennemføre den første dedikerede opsendelse af en tung last til Project Suncatcher i 2029."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Godkendelsen giver SpaceX en ramme for Starmind, men planen for bortskaffelse af satellitter i højere kredsløb mangler fortsat en afgørelse.",
+      "pointer": [],
+      "billedmotiv": "A conceptual AI satellite with solid solar panels bears the recognisable SpaceX wordmark, including its extended sweeping X, prominently on its front. An embedded chip identifies its computing role, while a large green approval check sits beside it to represent the FCC decision. Make the satellite and check thick, opaque and clearly separated, with crisp edges.",
+      "billedmotiv_instruks": "64afaad4df7752a38e98",
+      "billede": "data/img/9650cc1985f0ac66.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "FCC har godkendt SpaceX' planer om op til en million satellitter med AI-chips under Starmind.",
+        "forbehold": "Godkendelsen dokumenterer ikke, at satellitterne er bygget eller opsendt.",
+        "emne": "spacex starmind"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-26T00:42:14.328192+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/4d16d40e18b4b18e.html"
+    },
+    {
+      "titel": "Nothing offers a full look at its AI earbuds and charging case",
+      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+      "resume": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\" button that you […]",
+      "dato": "2026-11-25T11:00:59-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "rubrik": "Nothing viser øretelefoner, der optager samtaler",
+      "resume_da": "Ear Note kan optage opkald, mens opladningsetuiet kan optage møder og lave udskrifter og AI-resuméer. Lanceringen er planlagt til 8. december.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Etuiet får en optageknap",
+          "tekst": "Nothing har vist flere detaljer om Ear Note, et kommende sæt øretelefoner med et opladningsetui, der også fungerer som en AI-forbundet noteskriver.\n\nØretelefonerne kan optage opkald, mens etuiet har en mikrofon og kan optage samtaler og skrive dem ud. En ny knap mærket “Record” starter optagelsen.\n\nIfølge Nothings direktør Carl Pei kan knappen bruges til at optage opkald gennem øretelefonerne og møder gennem etuiet. Han kalder det et første skridt mod hardware, der kan give AI mere kontekst."
+        },
+        {
+          "overskrift": "En app samler optagelserne",
+          "tekst": "Øretelefonerne bliver ifølge Bloomberg forbundet til en app, hvor brugeren kan håndtere optagelser, udskrifter og resuméer lavet med AI.\n\nBloomberg skriver også, at Ear Note vil understøtte samtaler frem og tilbage med forskellige AI-agenter – programmer, som kan reagere på brugerens henvendelser. Det omfatter et enklere stemmestyringssystem udviklet af Nothing.\n\nEtuiet har desuden en “Talk”-knap til at optage brugerens egen stemme, ligesom etuiet til Nothings Ear 3. Selve øretelefonerne ligner Ear 3 og Ear 3A, men Nothing lover sin hidtil bedste lyd i øretelefoner af denne type."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "billedmotiv": "A conceptual earbud charging case bearing Nothing’s recognisable dot-matrix NOTHING wordmark has a prominent recording button and microphone. A pair of earbuds sits beside it, while a solid speech bubble transforms into a sheet of short lines, showing conversation recording and transcription. Make the case and its front-facing mark prominent; use opaque forms with crisp, distinct contours.",
+      "billedmotiv_instruks": "99e0eb7047258ff3d321",
+      "billede": "data/img/63f84bd35e5c9794.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Nothing viser Ear Note-ørepropper og et etui, der kan optage, transskribere og opsummere samtaler.",
+        "forbehold": "Udgivelsen er angivet til 8. december; uddraget dokumenterer ikke uafhængig afprøvning.",
+        "emne": "nothing ear note"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-26T00:42:14.734930+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/0cb6d0baeb4947fe.html"
     },
     {
       "titel": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
@@ -1334,67 +1389,6 @@
       "side": "artikel/281e7b0eb8a2f22f.html"
     },
     {
-      "titel": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "resume": "",
-      "dato": "2026-11-26T05:05:36+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-26T08:52:24.410533+00:00",
-      "eget_foerst_set": "2026-11-26T08:52:24.410533+00:00",
-      "rubrik": "Nvidia åbner data og giver dokumentmodel et hastighedsløft",
-      "resume_da": "Nemotron 3.5 Parse kan udlede værdier fra diagrammer uden tal på søjlerne. Nye træningsdata skal gøre modellen lettere at tilpasse.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Modellen læser diagrammer og tabeller",
-          "tekst": "NVIDIA Nemotron 3.5 Parse omdanner billeder af dokumentsider til strukturerede data. Den finder blandt andet overskrifter, afsnit, tabeller og diagrammer og angiver, hvor de står på siden.\n\nModellen kan også udlede tal fra et søjlediagram, selv når værdierne ikke er skrevet ved søjlerne. Her bruger den akserne og søjlernes højde. I tabeller forsøger den at bevare forholdet mellem rækker, kolonner og celler."
-        },
-        {
-          "overskrift": "Fremstillede eksempler lærer modellen strukturen",
-          "tekst": "Nvidia åbner tre datasæt med fremstillede diagrammer, tabeller og dokumentsider på flere sprog. Hvert eksempel kobler et billede med et kendt svar. De kan bruges til at videreuddanne en dokumentmodel til en bestemt dokumenttype eller et bestemt sprog.\n\nNvidia trænede først modellen på eksempler med kendte svar og fortsatte derefter med en metode, der belønner gode udtræk. I selskabets sammenligning markerede en gentagelsestest 126 svar før og 29 efter den ekstra træning. Sammenligningen gjaldt udviklingsversioner, ikke den færdige model.\n\nAntallet af svar, der nåede en grænse på 9.000 tekstdele, faldt samtidig fra 185 til 35."
-        },
-        {
-          "overskrift": "Hastigheden afhænger af belastningen",
-          "tekst": "Nvidias DFlash2 bruger en lille hjælpemodel til at foreslå tekst, som Parse derefter kontrollerer. Det kan mindske antallet af trin, der skal til for at behandle en side.\n\nI Nvidias egne målinger på én H200-processor var gennemløbet 7,62 gange højere med DFlash2 ved én samtidig opgave og 1,52 gange højere ved 512 samtidige opgaver, sammenlignet med Parse 3.5 uden teknikken.\n\nVed 512 samtidige opgaver behandlede Parse 3.5 henholdsvis 13,48 og 20,44 sider i sekundet uden og med DFlash2. Parse 2.0 nåede 2,98 sider i sekundet. Testen brugte de samme 2.078 sider; tallene for Parse 3.5 er midterværdier fra tre forsøg, mens Parse 2.0 blev målt én gang."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "De åbne eksempler giver udviklere mulighed for at tilpasse dokumentmodeller med kendte svar frem for selv at fremstille alle træningseksempler.",
-      "pointer": [],
-      "billedmotiv": "A document page bearing Nvidia’s recognisable green eye emblem shows a solid bar chart with an axis but no values on its bars. An attached structured table contains aligned cells representing the extracted values. The emblem faces forward and spans roughly a quarter of the composition. Use thick, opaque forms, sharp edges and clearly separated contours.",
-      "billedmotiv_instruks": "7e45280426879625e1e9",
-      "billede": "data/img/95d9cdb60261716a.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Omtale af åbne data, finjustering og hurtigere inferens for Nemotron 3.5 Parse.",
-        "forbehold": "Materialet beskriver ikke de konkrete data, ændringer eller resultater.",
-        "emne": "nemotron 3.5 parse"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-26T21:54:47.907633+00:00"
-      },
-      "redaktoer_opgave_id": "44256ddd8af32f20",
-      "redaktoer_kilder": [],
-      "prio": 4,
-      "side": "artikel/1fcdbabd38e1fabd.html"
-    },
-    {
       "titel": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
       "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
       "resume": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
@@ -1465,6 +1459,67 @@
       },
       "prio": 6,
       "side": "artikel/dad9742e3b9b29ab.html"
+    },
+    {
+      "titel": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "resume": "",
+      "dato": "2026-11-26T05:05:36+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Forskning",
+      "foerst_set": "2026-11-26T08:52:24.410533+00:00",
+      "eget_foerst_set": "2026-11-26T08:52:24.410533+00:00",
+      "rubrik": "Nvidia åbner data og giver dokumentmodel et hastighedsløft",
+      "resume_da": "Nemotron 3.5 Parse kan udlede værdier fra diagrammer uden tal på søjlerne. Nye træningsdata skal gøre modellen lettere at tilpasse.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Modellen læser diagrammer og tabeller",
+          "tekst": "NVIDIA Nemotron 3.5 Parse omdanner billeder af dokumentsider til strukturerede data. Den finder blandt andet overskrifter, afsnit, tabeller og diagrammer og angiver, hvor de står på siden.\n\nModellen kan også udlede tal fra et søjlediagram, selv når værdierne ikke er skrevet ved søjlerne. Her bruger den akserne og søjlernes højde. I tabeller forsøger den at bevare forholdet mellem rækker, kolonner og celler."
+        },
+        {
+          "overskrift": "Fremstillede eksempler lærer modellen strukturen",
+          "tekst": "Nvidia åbner tre datasæt med fremstillede diagrammer, tabeller og dokumentsider på flere sprog. Hvert eksempel kobler et billede med et kendt svar. De kan bruges til at videreuddanne en dokumentmodel til en bestemt dokumenttype eller et bestemt sprog.\n\nNvidia trænede først modellen på eksempler med kendte svar og fortsatte derefter med en metode, der belønner gode udtræk. I selskabets sammenligning markerede en gentagelsestest 126 svar før og 29 efter den ekstra træning. Sammenligningen gjaldt udviklingsversioner, ikke den færdige model.\n\nAntallet af svar, der nåede en grænse på 9.000 tekstdele, faldt samtidig fra 185 til 35."
+        },
+        {
+          "overskrift": "Hastigheden afhænger af belastningen",
+          "tekst": "Nvidias DFlash2 bruger en lille hjælpemodel til at foreslå tekst, som Parse derefter kontrollerer. Det kan mindske antallet af trin, der skal til for at behandle en side.\n\nI Nvidias egne målinger på én H200-processor var gennemløbet 7,62 gange højere med DFlash2 ved én samtidig opgave og 1,52 gange højere ved 512 samtidige opgaver, sammenlignet med Parse 3.5 uden teknikken.\n\nVed 512 samtidige opgaver behandlede Parse 3.5 henholdsvis 13,48 og 20,44 sider i sekundet uden og med DFlash2. Parse 2.0 nåede 2,98 sider i sekundet. Testen brugte de samme 2.078 sider; tallene for Parse 3.5 er midterværdier fra tre forsøg, mens Parse 2.0 blev målt én gang."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "De åbne eksempler giver udviklere mulighed for at tilpasse dokumentmodeller med kendte svar frem for selv at fremstille alle træningseksempler.",
+      "pointer": [],
+      "billedmotiv": "A document page bearing Nvidia’s recognisable green eye emblem shows a solid bar chart with an axis but no values on its bars. An attached structured table contains aligned cells representing the extracted values. The emblem faces forward and spans roughly a quarter of the composition. Use thick, opaque forms, sharp edges and clearly separated contours.",
+      "billedmotiv_instruks": "7e45280426879625e1e9",
+      "billede": "data/img/95d9cdb60261716a.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Omtale af åbne data, finjustering og hurtigere inferens for Nemotron 3.5 Parse.",
+        "forbehold": "Materialet beskriver ikke de konkrete data, ændringer eller resultater.",
+        "emne": "nemotron 3.5 parse"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-26T21:54:47.907633+00:00"
+      },
+      "redaktoer_opgave_id": "44256ddd8af32f20",
+      "redaktoer_kilder": [],
+      "prio": 4,
+      "side": "artikel/1fcdbabd38e1fabd.html"
     },
     {
       "titel": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
@@ -1889,72 +1944,77 @@
       "side": "artikel/fc410e023e94d19d.html"
     },
     {
-      "titel": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "resume": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "dato": "2026-11-25T19:44:24+00:00",
+      "titel": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
+      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+      "resume": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
+      "dato": "2026-11-23T19:14:46+00:00",
       "kilde": "TechCrunch AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "rubrik": "Amodei afviser at overgive styringen til AI",
-      "resume_da": "Anthropics direktør vil bevare menneskers beslutningsmagt, men selskabet bruger samtidig AI til at udvikle nye modeller.",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
+      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
+      "rubrik": "Google Search får adgang til Wallet og Drive",
+      "resume_da": "Googles AI-søgning kan bruge oplysninger fra brugerens apps til at give mere personlige svar. Wallet kommer først, mens Drive og Gemini følger.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Mennesker skal træffe de sidste beslutninger",
-          "tekst": "Anthropics direktør Dario Amodei afviser, at han ønsker at overgive menneskers frie vilje til AI. I et opslag på X kalder han beskyldningen absurd og siger, at det er en dårlig idé at lade AI styre samfundet.\n\nAmodei skelner mellem at overlade beslutningsmagten til AI og at lade teknologien udføre bestemte opgaver mere selvstændigt. Som eksempler nævner han at køre en bil, udvikle et kræftlægemiddel og skrive software fra start til slut.\n\nUdmeldingen kommer, mens ledere fra konkurrenterne OpenAI og Meta også har fremhævet behovet for at bevare menneskelig indflydelse på fremtiden."
+          "overskrift": "Udgifter og dokumenter bliver søgestof",
+          "tekst": "Google begynder at udrulle en forbindelse mellem Google Wallet og AI Mode, den del af Google Search, hvor brugeren kan stille spørgsmål og få AI-genererede svar. Det oplyser Google ifølge TechCrunch.\n\nMed brugerens tilladelse kan søgningen bruge oplysninger om forbrug fra Wallet, som blandt andet bruges til betalinger. Ifølge Google kan det hjælpe brugeren med at følge økonomiske mål og få mere ud af kreditkortfordele. AI Mode kan læse kontooplysninger, men kan ikke flytte eller administrere pengene.\n\nGoogle Drive, der bruges til at gemme filer, følger i de kommende uger. Her kan AI Mode efter planen hente oplysninger fra dokumenter og regneark og for eksempel bruge dem til at lave en personlig plan for skattesæsonen."
         },
         {
-          "overskrift": "Grænsen går ved selvforbedring",
-          "tekst": "Amodei peger på AI, der kan forbedre sig selv uden menneskelig hjælp, som et område, hvor der kan blive brug for grænser. Flere sikkerhedseksperter frygter ifølge TechCrunch, at en sådan proces vil føre til tab af menneskelig kontrol.\n\nHan siger samtidig, at Anthropic ikke forventer, at det vil være sikkert at lade selskabets AI, Claude, bygge nye modeller helt selvstændigt uden væsentligt menneskeligt tilsyn eller forståelse."
+          "overskrift": "Samtaler kan fortsætte i søgningen",
+          "tekst": "Google vil også forbinde Gemini-appen med AI Mode i løbet af de kommende uger. Gemini er Googles AI-app, og forbindelsen skal gøre det muligt at tage oplysninger fra en samtale i den ene tjeneste med over i den anden.\n\nDermed behøver brugeren ifølge Google ikke begynde forfra, hvis en idé først er undersøgt i Gemini og siden tages op i søgningen. Det gælder også den modsatte vej."
         },
         {
-          "overskrift": "Anthropic bruger AI i sin forskning",
-          "tekst": "Anthropic bruger allerede AI i en voksende del af sin forskning og udvikling. Selskabet beskriver, hvordan hver ny generation af Claude er med til at sætte fart på udviklingen af den næste.\n\nDet gør tilsynet vanskeligt: Ifølge TechCrunch udvikler AI sig hurtigere, end ingeniører og sikkerhedseksperter fuldt ud kan gennemgå og efterprøve systemerne. De bliver derfor i stigende grad afhængige af andre AI-systemer til at vurdere dem."
+          "overskrift": "Brugeren vælger forbindelserne til",
+          "tekst": "Forbindelserne er frivillige og kan slås til og fra i søgningens indstillinger. Funktionen Personal Intelligence kan allerede forbindes med Gmail, Google Calendar og Google Photos, så søgningen kan bruge oplysninger derfra.\n\nSnart vil et nyt ikon med navnet Personalization under svarene ifølge Google vise, hvilke oplysninger AI Mode har brugt. Google vil også tilpasse svar i AI Mode og AI Overviews, søgningens AI-genererede oversigter, til brugerens seneste søgninger."
         }
       ],
-      "noegletal": [
-        {
-          "tal": "Over 80 %",
-          "label": "Andel af koden indlemmet i Anthropics kodebase, som Claude skrev, ifølge selskabet i juni."
-        },
-        {
-          "tal": "Cirka dobbelt så hurtigt",
-          "label": "Forbedringstakten for Anthropics modeller i forhold til deres historiske takt, ifølge en vurdering fra forskningsorganisationen METR."
-        }
-      ],
+      "noegletal": [],
       "figurer": [],
+      "andre": [
+        {
+          "kilde": "Google Gemini",
+          "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+          "rubrik": "Google lader Search bruge personlige oplysninger",
+          "resume_da": "Brugere kan vælge at forbinde Wallet, Drive og Gemini-appen til Personal Intelligence i AI Mode for at få mere relevante svar.",
+          "dato": "2026-11-23 17:00:00+00:00",
+          "foerst_set": "2026-11-23T20:30:41.511519+00:00"
+        }
+      ],
       "detaljer": [],
-      "betydning": "Anthropic vil bevare menneskeligt tilsyn, samtidig med at selskabet lader AI bidrage til udviklingen af stadig mere avancerede modeller.",
+      "betydning": "Søgningen kan trække på oplysninger, der allerede ligger i brugerens Google-tjenester, men kun når brugeren vælger at forbinde dem.",
       "pointer": [],
-      "billedmotiv": "A control lever bearing Anthropic’s distinctive warm terracotta-orange, many-rayed Claude asterisk stands in front of a loop of model-building blocks. The lever interrupts the loop, conveying Anthropic’s position that AI-assisted model development must remain under human oversight rather than become fully autonomous. Use solid, opaque shapes with clear thickness and distinct contours; make the emblem large and front-facing.",
-      "billedmotiv_instruks": "9e39a60652684b4cdf85",
-      "billede": "data/img/0bca681076757fc7.webp",
+      "billedmotiv": "A Google Search magnifying glass bearing Google’s recognisable four-colour G draws a wallet and a document together beneath its lens, suggesting a personalised answer built from spending and files. The wallet sits foremost, with the document partly behind it. Use thick, opaque forms and sharply separated contours, with no surrounding setting.",
+      "billedmotiv_instruks": "8d31555aed34b80cd2db",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "68a7d346e8ec20d0"
+      },
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
         "dokumentation": 3,
         "dansk": 0,
-        "type": "andet",
+        "type": "lancering",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Anthropics Dario Amodei afviser anklager om, at han vil overdrage menneskers handlefrihed til AI.",
-        "forbehold": "Uddraget gengiver ikke rivalernes konkrete anklager.",
-        "emne": "dario amodei"
+        "begrundelse": "Google udvider Personal Intelligence i AI Mode med forbindelse til Drive, Wallet og Gemini-appen.",
+        "forbehold": "Materialet angiver ikke, hvilke brugere der har adgang.",
+        "emne": "google ai mode"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-11-26T00:43:03.816998+00:00"
+        "kontrolleret": "2026-11-23T20:34:11.418796+00:00"
       },
-      "prio": 4,
-      "side": "artikel/bac2d3e3f4a61316.html"
+      "historie_dato": "2026-11-23T17:00:00+00:00",
+      "prio": 6,
+      "side": "artikel/389c89635cfdfbd7.html"
     },
     {
       "titel": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
@@ -2030,77 +2090,72 @@
       "side": "artikel/0cb60670470dc60d.html"
     },
     {
-      "titel": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "resume": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-      "dato": "2026-11-23T19:14:46+00:00",
+      "titel": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "resume": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+      "dato": "2026-11-25T19:44:24+00:00",
       "kilde": "TechCrunch AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "rubrik": "Google Search får adgang til Wallet og Drive",
-      "resume_da": "Googles AI-søgning kan bruge oplysninger fra brugerens apps til at give mere personlige svar. Wallet kommer først, mens Drive og Gemini følger.",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "rubrik": "Amodei afviser at overgive styringen til AI",
+      "resume_da": "Anthropics direktør vil bevare menneskers beslutningsmagt, men selskabet bruger samtidig AI til at udvikle nye modeller.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Udgifter og dokumenter bliver søgestof",
-          "tekst": "Google begynder at udrulle en forbindelse mellem Google Wallet og AI Mode, den del af Google Search, hvor brugeren kan stille spørgsmål og få AI-genererede svar. Det oplyser Google ifølge TechCrunch.\n\nMed brugerens tilladelse kan søgningen bruge oplysninger om forbrug fra Wallet, som blandt andet bruges til betalinger. Ifølge Google kan det hjælpe brugeren med at følge økonomiske mål og få mere ud af kreditkortfordele. AI Mode kan læse kontooplysninger, men kan ikke flytte eller administrere pengene.\n\nGoogle Drive, der bruges til at gemme filer, følger i de kommende uger. Her kan AI Mode efter planen hente oplysninger fra dokumenter og regneark og for eksempel bruge dem til at lave en personlig plan for skattesæsonen."
+          "overskrift": "Mennesker skal træffe de sidste beslutninger",
+          "tekst": "Anthropics direktør Dario Amodei afviser, at han ønsker at overgive menneskers frie vilje til AI. I et opslag på X kalder han beskyldningen absurd og siger, at det er en dårlig idé at lade AI styre samfundet.\n\nAmodei skelner mellem at overlade beslutningsmagten til AI og at lade teknologien udføre bestemte opgaver mere selvstændigt. Som eksempler nævner han at køre en bil, udvikle et kræftlægemiddel og skrive software fra start til slut.\n\nUdmeldingen kommer, mens ledere fra konkurrenterne OpenAI og Meta også har fremhævet behovet for at bevare menneskelig indflydelse på fremtiden."
         },
         {
-          "overskrift": "Samtaler kan fortsætte i søgningen",
-          "tekst": "Google vil også forbinde Gemini-appen med AI Mode i løbet af de kommende uger. Gemini er Googles AI-app, og forbindelsen skal gøre det muligt at tage oplysninger fra en samtale i den ene tjeneste med over i den anden.\n\nDermed behøver brugeren ifølge Google ikke begynde forfra, hvis en idé først er undersøgt i Gemini og siden tages op i søgningen. Det gælder også den modsatte vej."
+          "overskrift": "Grænsen går ved selvforbedring",
+          "tekst": "Amodei peger på AI, der kan forbedre sig selv uden menneskelig hjælp, som et område, hvor der kan blive brug for grænser. Flere sikkerhedseksperter frygter ifølge TechCrunch, at en sådan proces vil føre til tab af menneskelig kontrol.\n\nHan siger samtidig, at Anthropic ikke forventer, at det vil være sikkert at lade selskabets AI, Claude, bygge nye modeller helt selvstændigt uden væsentligt menneskeligt tilsyn eller forståelse."
         },
         {
-          "overskrift": "Brugeren vælger forbindelserne til",
-          "tekst": "Forbindelserne er frivillige og kan slås til og fra i søgningens indstillinger. Funktionen Personal Intelligence kan allerede forbindes med Gmail, Google Calendar og Google Photos, så søgningen kan bruge oplysninger derfra.\n\nSnart vil et nyt ikon med navnet Personalization under svarene ifølge Google vise, hvilke oplysninger AI Mode har brugt. Google vil også tilpasse svar i AI Mode og AI Overviews, søgningens AI-genererede oversigter, til brugerens seneste søgninger."
+          "overskrift": "Anthropic bruger AI i sin forskning",
+          "tekst": "Anthropic bruger allerede AI i en voksende del af sin forskning og udvikling. Selskabet beskriver, hvordan hver ny generation af Claude er med til at sætte fart på udviklingen af den næste.\n\nDet gør tilsynet vanskeligt: Ifølge TechCrunch udvikler AI sig hurtigere, end ingeniører og sikkerhedseksperter fuldt ud kan gennemgå og efterprøve systemerne. De bliver derfor i stigende grad afhængige af andre AI-systemer til at vurdere dem."
         }
       ],
-      "noegletal": [],
+      "noegletal": [
+        {
+          "tal": "Over 80 %",
+          "label": "Andel af koden indlemmet i Anthropics kodebase, som Claude skrev, ifølge selskabet i juni."
+        },
+        {
+          "tal": "Cirka dobbelt så hurtigt",
+          "label": "Forbedringstakten for Anthropics modeller i forhold til deres historiske takt, ifølge en vurdering fra forskningsorganisationen METR."
+        }
+      ],
       "figurer": [],
-      "andre": [
-        {
-          "kilde": "Google Gemini",
-          "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-          "rubrik": "Google lader Search bruge personlige oplysninger",
-          "resume_da": "Brugere kan vælge at forbinde Wallet, Drive og Gemini-appen til Personal Intelligence i AI Mode for at få mere relevante svar.",
-          "dato": "2026-11-23 17:00:00+00:00",
-          "foerst_set": "2026-11-23T20:30:41.511519+00:00"
-        }
-      ],
       "detaljer": [],
-      "betydning": "Søgningen kan trække på oplysninger, der allerede ligger i brugerens Google-tjenester, men kun når brugeren vælger at forbinde dem.",
+      "betydning": "Anthropic vil bevare menneskeligt tilsyn, samtidig med at selskabet lader AI bidrage til udviklingen af stadig mere avancerede modeller.",
       "pointer": [],
-      "billedmotiv": "A Google Search magnifying glass bearing Google’s recognisable four-colour G draws a wallet and a document together beneath its lens, suggesting a personalised answer built from spending and files. The wallet sits foremost, with the document partly behind it. Use thick, opaque forms and sharply separated contours, with no surrounding setting.",
-      "billedmotiv_instruks": "8d31555aed34b80cd2db",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "68a7d346e8ec20d0"
-      },
+      "billedmotiv": "A control lever bearing Anthropic’s distinctive warm terracotta-orange, many-rayed Claude asterisk stands in front of a loop of model-building blocks. The lever interrupts the loop, conveying Anthropic’s position that AI-assisted model development must remain under human oversight rather than become fully autonomous. Use solid, opaque shapes with clear thickness and distinct contours; make the emblem large and front-facing.",
+      "billedmotiv_instruks": "9e39a60652684b4cdf85",
+      "billede": "data/img/0bca681076757fc7.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 3,
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
         "dokumentation": 3,
         "dansk": 0,
-        "type": "lancering",
+        "type": "andet",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Google udvider Personal Intelligence i AI Mode med forbindelse til Drive, Wallet og Gemini-appen.",
-        "forbehold": "Materialet angiver ikke, hvilke brugere der har adgang.",
-        "emne": "google ai mode"
+        "begrundelse": "Anthropics Dario Amodei afviser anklager om, at han vil overdrage menneskers handlefrihed til AI.",
+        "forbehold": "Uddraget gengiver ikke rivalernes konkrete anklager.",
+        "emne": "dario amodei"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-11-23T20:34:11.418796+00:00"
+        "kontrolleret": "2026-11-26T00:43:03.816998+00:00"
       },
-      "historie_dato": "2026-11-23T17:00:00+00:00",
-      "prio": 6,
-      "side": "artikel/389c89635cfdfbd7.html"
+      "prio": 4,
+      "side": "artikel/bac2d3e3f4a61316.html"
     },
     {
       "titel": "AI may soon change what it means to be a theoretical physicist",
@@ -2418,6 +2473,65 @@
       "side": "artikel/7caad847a5890e35.html"
     },
     {
+      "titel": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
+      "link": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
+      "resume": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and devices like Amazon's Bee wearable. Nothing CEO Carl Pei demonstrated the new device […]",
+      "dato": "2026-11-23T19:04:52+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
+      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
+      "rubrik": "Nothing vil lade Ear Note skrive samtaler",
+      "resume_da": "Øretelefonerne og deres opladeretui skal kunne optage lyd, som en app omsætter til tekst og AI-genererede resuméer.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Optagelser styres fra en app",
+          "tekst": "Nothing planlægger at lancere Ear Note den 8. december. Selskabets direktør, Carl Pei, har vist øretelefonerne frem for Bloomberg, men prisen er endnu ikke fastlagt, skriver The Verge.\n\nEar Note skal kunne optage samtaler via øretelefonerne eller mikrofoner i opladeretuiet. En tilhørende app skal samle optagelserne, udskrifterne og de resuméer, som AI laver på baggrund af lyden.\n\nEtuiet har også en Talk-knap, som brugeren kan trykke på for at optage sig selv. Nothing har tidligere brugt en tilsvarende knap på Ear 3, der også kan optage lyd."
+        },
+        {
+          "overskrift": "Øretelefonerne skal også forstå stemmekommandoer",
+          "tekst": "Ifølge Bloomberg skal Ear Note understøtte samtaler med forskellige AI-agenter – programmer, som brugeren kan kommunikere med. Blandt mulighederne er et mere enkelt system til stemmestyring, som Nothing selv har udviklet.\n\nCarl Pei beskriver på X produktet som det første i en række, hvor udstyr skal give AI adgang til mere kontekst. Ideen er ifølge ham at bygge videre på noget, folk allerede bruger."
+        },
+        {
+          "overskrift": "Nothing er ikke alene om optagelser",
+          "tekst": "Andre produkter kan allerede kombinere lydoptagelse med tekst og AI-resuméer. The Verge nævner blandt andet Ankers Soundcore Liberty 5 Pro Max, som kan optage direkte til øretelefonernes etui og vise udskrifter og resuméer i en app.\n\nIfølge omtalen er Nothings omtalte planer om et AI-smartwatch og AI-briller blevet forsinket. Selskabet vil til gengæld efter planen udgive smartphones mere aggressivt næste år end i 2026."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Ear Note samler optagelse, udskrift og resumé i et produkt, som også fungerer som øretelefoner.",
+      "pointer": [],
+      "billedmotiv": "Nothing Ear Note earbuds and their charging case, bearing the distinctive black dot-matrix NOTHING wordmark, connect to a solid sheet that changes from a sound waveform into short lines of transcript and a compact summary. Emphasise the case’s recording button. Use opaque, thick-edged forms with clearly separated contours and no surrounding setting.",
+      "billedmotiv_instruks": "12571ce3884ab411c975",
+      "billede": "data/img/d1241349efd9e86f.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Nothing har demonstreret Ear Note, øretelefoner med optagelse, transskription og AI-resuméer.",
+        "forbehold": "Produktet er kommende; pris, tilgængelighed og uafhængige test fremgår ikke.",
+        "emne": "nothing ear note"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-23T20:34:37.230130+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/ced394d4b6aee052.html"
+    },
+    {
       "titel": "Has vibe coding made open source the new normal for synths?",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
       "resume": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no […]",
@@ -2478,65 +2592,6 @@
       },
       "prio": 4,
       "side": "artikel/62d538fd46658027.html"
-    },
-    {
-      "titel": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-      "link": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-      "resume": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and devices like Amazon's Bee wearable. Nothing CEO Carl Pei demonstrated the new device […]",
-      "dato": "2026-11-23T19:04:52+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "rubrik": "Nothing vil lade Ear Note skrive samtaler",
-      "resume_da": "Øretelefonerne og deres opladeretui skal kunne optage lyd, som en app omsætter til tekst og AI-genererede resuméer.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Optagelser styres fra en app",
-          "tekst": "Nothing planlægger at lancere Ear Note den 8. december. Selskabets direktør, Carl Pei, har vist øretelefonerne frem for Bloomberg, men prisen er endnu ikke fastlagt, skriver The Verge.\n\nEar Note skal kunne optage samtaler via øretelefonerne eller mikrofoner i opladeretuiet. En tilhørende app skal samle optagelserne, udskrifterne og de resuméer, som AI laver på baggrund af lyden.\n\nEtuiet har også en Talk-knap, som brugeren kan trykke på for at optage sig selv. Nothing har tidligere brugt en tilsvarende knap på Ear 3, der også kan optage lyd."
-        },
-        {
-          "overskrift": "Øretelefonerne skal også forstå stemmekommandoer",
-          "tekst": "Ifølge Bloomberg skal Ear Note understøtte samtaler med forskellige AI-agenter – programmer, som brugeren kan kommunikere med. Blandt mulighederne er et mere enkelt system til stemmestyring, som Nothing selv har udviklet.\n\nCarl Pei beskriver på X produktet som det første i en række, hvor udstyr skal give AI adgang til mere kontekst. Ideen er ifølge ham at bygge videre på noget, folk allerede bruger."
-        },
-        {
-          "overskrift": "Nothing er ikke alene om optagelser",
-          "tekst": "Andre produkter kan allerede kombinere lydoptagelse med tekst og AI-resuméer. The Verge nævner blandt andet Ankers Soundcore Liberty 5 Pro Max, som kan optage direkte til øretelefonernes etui og vise udskrifter og resuméer i en app.\n\nIfølge omtalen er Nothings omtalte planer om et AI-smartwatch og AI-briller blevet forsinket. Selskabet vil til gengæld efter planen udgive smartphones mere aggressivt næste år end i 2026."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Ear Note samler optagelse, udskrift og resumé i et produkt, som også fungerer som øretelefoner.",
-      "pointer": [],
-      "billedmotiv": "Nothing Ear Note earbuds and their charging case, bearing the distinctive black dot-matrix NOTHING wordmark, connect to a solid sheet that changes from a sound waveform into short lines of transcript and a compact summary. Emphasise the case’s recording button. Use opaque, thick-edged forms with clearly separated contours and no surrounding setting.",
-      "billedmotiv_instruks": "12571ce3884ab411c975",
-      "billede": "data/img/d1241349efd9e86f.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Nothing har demonstreret Ear Note, øretelefoner med optagelse, transskription og AI-resuméer.",
-        "forbehold": "Produktet er kommende; pris, tilgængelighed og uafhængige test fremgår ikke.",
-        "emne": "nothing ear note"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-23T20:34:37.230130+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/ced394d4b6aee052.html"
     },
     {
       "titel": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
@@ -2672,6 +2727,72 @@
       },
       "prio": 4,
       "side": "artikel/f2826368332a3f31.html"
+    },
+    {
+      "titel": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "link": "https://huggingface.co/blog/video-trainium3",
+      "resume": "",
+      "dato": "2026-11-27T00:00:00+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-27T21:36:02.999120+00:00",
+      "eget_foerst_set": "2026-11-27T21:36:02.999120+00:00",
+      "rubrik": "Hugging Face laver video og lyd på Trainium3",
+      "resume_da": "I et forsøg på en stor Amazon-maskine skabte modellen LTX-2.5 et ti sekunder langt klip med lyd på 22–23 sekunder efter indlæsning.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et forsøg på Amazons maskine",
+          "tekst": "Hugging Face har afprøvet LTX-2.5, en model fra Lightricks, der laver video og lyd samtidig. Forsøget kørte på en stor maskine med Amazons Trainium3-chips, som er udviklet til AI.\n\nEfter at modellerne var indlæst, tog et klip på ti sekunder med lyd 22–23 sekunder at lave. Opløsningen var 2048 × 1024 billedpunkter, og forsøget brugte halvdelen af maskinen."
+        },
+        {
+          "overskrift": "Scener deler billeder for sammenhæng",
+          "tekst": "Forsøget handlede også om at samle korte film af flere scener. Hver scene fik en tekstbeskrivelse af blandt andet motiv, bevægelse, kamera, lys og lyd.\n\nFor at bevare motivet fra scene til scene lod Hugging Face en ny scene begynde eller slutte med billeder fra en anden. I en film om en sæl blev den centrale scene lavet først, og scenerne før og efter blev kædet til den."
+        },
+        {
+          "overskrift": "Opsætningen krævede flere ændringer",
+          "tekst": "LTX-2.5 kunne ikke uden videre køre på maskinens chips. Hugging Face måtte blandt andet fordele modellen og arbejdet mellem flere dele af chip-systemet og få resten af maskinen til at følge med.\n\nLightricks oplyser, at firmaets online API, en tjeneste til at lave video, bruger 23,7 sekunder på et klip på ti sekunder i 1080p. Sammenligningen bygger på firmaets eget tal og forskellige opløsninger og betingelser."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "5 minutter og 20 sekunder",
+          "label": "Tid for et ti sekunders klip i det første forsøg; målopløsningen kunne endnu ikke nås. Selve beregningerne tog cirka 45 sekunder."
+        }
+      ],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Forsøget viser, at Hugging Faces opsætning kan lave korte klip med lyd på Trainium3, men resultatet krævede tilpasninger og er ikke en direkte hastighedstest mod Lightricks’ tjeneste.",
+      "pointer": [],
+      "billedmotiv": "A thick AI chip bearing Hugging Face’s recognisable yellow smiling face with two open hands generates a solid filmstrip and a row of chunky audio-wave bars together. Adjacent film frames share the same seal silhouette, showing continuity between scenes. Place the front-facing emblem prominently on the chip, with crisp, opaque shapes and clearly separated contours.",
+      "billedmotiv_instruks": "1bd94270161a2a76a21c",
+      "billede": "data/img/e027a13268fe6a25.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 1,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "guide",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Artiklen handler om videogenerering med LTX-2.5 på Trainium3.",
+        "forbehold": "Materialet beskriver ikke fremgangsmåde, resultater eller adgang.",
+        "emne": "ltx-2.5 og trainium3"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-28T08:23:32.325343+00:00"
+      },
+      "redaktoer_opgave_id": "2bd474da48097f26",
+      "redaktoer_kilder": [],
+      "prio": 2,
+      "side": "artikel/0f9e4500bae518dd.html"
     },
     {
       "titel": "How Gemini is changing the game for Golden State's organization and fans.",
@@ -2867,72 +2988,6 @@
       "side": "artikel/5c4ab6468a5819f6.html"
     },
     {
-      "titel": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "resume": "",
-      "dato": "2026-11-27T00:00:00+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "eget_foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "rubrik": "Hugging Face laver video og lyd på Trainium3",
-      "resume_da": "I et forsøg på en stor Amazon-maskine skabte modellen LTX-2.5 et ti sekunder langt klip med lyd på 22–23 sekunder efter indlæsning.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Et forsøg på Amazons maskine",
-          "tekst": "Hugging Face har afprøvet LTX-2.5, en model fra Lightricks, der laver video og lyd samtidig. Forsøget kørte på en stor maskine med Amazons Trainium3-chips, som er udviklet til AI.\n\nEfter at modellerne var indlæst, tog et klip på ti sekunder med lyd 22–23 sekunder at lave. Opløsningen var 2048 × 1024 billedpunkter, og forsøget brugte halvdelen af maskinen."
-        },
-        {
-          "overskrift": "Scener deler billeder for sammenhæng",
-          "tekst": "Forsøget handlede også om at samle korte film af flere scener. Hver scene fik en tekstbeskrivelse af blandt andet motiv, bevægelse, kamera, lys og lyd.\n\nFor at bevare motivet fra scene til scene lod Hugging Face en ny scene begynde eller slutte med billeder fra en anden. I en film om en sæl blev den centrale scene lavet først, og scenerne før og efter blev kædet til den."
-        },
-        {
-          "overskrift": "Opsætningen krævede flere ændringer",
-          "tekst": "LTX-2.5 kunne ikke uden videre køre på maskinens chips. Hugging Face måtte blandt andet fordele modellen og arbejdet mellem flere dele af chip-systemet og få resten af maskinen til at følge med.\n\nLightricks oplyser, at firmaets online API, en tjeneste til at lave video, bruger 23,7 sekunder på et klip på ti sekunder i 1080p. Sammenligningen bygger på firmaets eget tal og forskellige opløsninger og betingelser."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "5 minutter og 20 sekunder",
-          "label": "Tid for et ti sekunders klip i det første forsøg; målopløsningen kunne endnu ikke nås. Selve beregningerne tog cirka 45 sekunder."
-        }
-      ],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Forsøget viser, at Hugging Faces opsætning kan lave korte klip med lyd på Trainium3, men resultatet krævede tilpasninger og er ikke en direkte hastighedstest mod Lightricks’ tjeneste.",
-      "pointer": [],
-      "billedmotiv": "A thick AI chip bearing Hugging Face’s recognisable yellow smiling face with two open hands generates a solid filmstrip and a row of chunky audio-wave bars together. Adjacent film frames share the same seal silhouette, showing continuity between scenes. Place the front-facing emblem prominently on the chip, with crisp, opaque shapes and clearly separated contours.",
-      "billedmotiv_instruks": "1bd94270161a2a76a21c",
-      "billede": "data/img/e027a13268fe6a25.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "guide",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Artiklen handler om videogenerering med LTX-2.5 på Trainium3.",
-        "forbehold": "Materialet beskriver ikke fremgangsmåde, resultater eller adgang.",
-        "emne": "ltx-2.5 og trainium3"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-28T08:23:32.325343+00:00"
-      },
-      "redaktoer_opgave_id": "2bd474da48097f26",
-      "redaktoer_kilder": [],
-      "prio": 2,
-      "side": "artikel/0f9e4500bae518dd.html"
-    },
-    {
       "titel": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
       "link": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
       "resume": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
@@ -3066,74 +3121,6 @@
       "side": "artikel/a57e0ea43e9e87d4.html"
     },
     {
-      "titel": "AI is straining America’s open records systems",
-      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "resume": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…",
-      "dato": "2026-11-25T10:00:00+00:00",
-      "kilde": "MIT Tech Review AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-11-25T14:52:19.913653+00:00",
-      "eget_foerst_set": "2026-11-25T14:52:19.913653+00:00",
-      "rubrik": "ChatGPT og firmaer presser amerikansk aktindsigt",
-      "resume_da": "Flere og bredere anmodninger om offentlige dokumenter lægger beslag på medarbejdernes tid. Nogle delstater gør det lettere at sige nej.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Flere virksomheder beder om indkøbsdata",
-          "tekst": "I den lille by Panton i Vermont kom der tidligere cirka én årlig anmodning om byens indkøb fra virksomheden SmartProcure. Sidste år begyndte virksomheden at spørge hvert kvartal, mens andre firmaer sendte mere målrettede anmodninger månedligt eller oftere.\n\nByens tidligere administrative medarbejder Kyle Rowe skulle besvare dem ved siden af sine øvrige opgaver. Han siger til MIT Technology Review, at arbejdet for virksomhederne føltes som ubetalt konkurrentundersøgelse på skatteydernes tid."
-        },
-        {
-          "overskrift": "AI finder salgsspor i dokumenterne",
-          "tekst": "Virksomhederne samler offentlige oplysninger for at hjælpe deres kunder med at sælge til myndigheder. AI bruges til at gøre regneark, PDF-filer og dokumenter sendt med posten ensartede og analysere dem for mulige kunder eller prisniveauer.\n\nSelve anmodningerne skriver firmaerne typisk med skabeloner, ikke AI. Det er ikke nyt, at virksomheder bruger aktindsigt kommercielt, men AI har øget investorernes interesse for markedet."
-        },
-        {
-          "overskrift": "Flere anmodninger kan mindske åbenheden",
-          "tekst": "Også privatpersoner bruger AI til at formulere anmodninger om aktindsigt. Ifølge MIT Technology Review er de ofte længere og bredere, mens de kontorer, der skal besvare dem, ikke altid har fået flere ansatte eller større budgetter.\n\nI Chautauqua County i New York blev en juridisk medarbejder ansat, efter at antallet af anmodninger var fordoblet. Andre steder vedtager delstater love, der gør det lettere at afvise anmodninger, hvilket kan gøre myndighederne mindre åbne."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "581 → 937 anmodninger",
-          "label": "Ann Arbor i Michigan: antal anmodninger om aktindsigt i 2021 sammenlignet med sidste år."
-        },
-        {
-          "tal": "79–96 %",
-          "label": "Andel kommercielle anmodninger ved udvalgte føderale myndigheder i juraprofessor Margaret Kwokas analyse fra 2016."
-        }
-      ],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Lettere adgang til at formulere anmodninger kan give flere mulighed for at undersøge myndighederne, men presset på kontorerne kan samtidig føre til flere afslag.",
-      "pointer": [],
-      "billedmotiv": "A crowded public-records inbox is jammed with a rising stack of requests, some unusually long and some repeated. A simple circuit pattern embossed on one document suggests AI-assisted requests, while the other papers remain plain, showing that the pressure has multiple sources. Use thick, opaque forms with crisp edges and distinct contours, as a standalone editorial illustration.",
-      "billedmotiv_instruks": "fb5eac6d8b41ab205c23",
-      "billede": "data/img/7655eaecce8b0f2b.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 0,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Artiklen handler ifølge overskriften om AI's pres på amerikanske aktindsigtssystemer.",
-        "forbehold": "Uddraget forklarer ikke, hvordan AI skaber presset, eller hvor omfattende det er.",
-        "emne": "ai og aktindsigt"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-27T09:03:16.058998+00:00"
-      },
-      "prio": 3,
-      "side": "artikel/20ed3c7d1f7fda5e.html"
-    },
-    {
       "titel": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
       "link": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
       "resume": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
@@ -3263,6 +3250,74 @@
       },
       "prio": 4,
       "side": "artikel/ac87e6fa41861830.html"
+    },
+    {
+      "titel": "AI is straining America’s open records systems",
+      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "resume": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…",
+      "dato": "2026-11-25T10:00:00+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-25T14:52:19.913653+00:00",
+      "eget_foerst_set": "2026-11-25T14:52:19.913653+00:00",
+      "rubrik": "ChatGPT og firmaer presser amerikansk aktindsigt",
+      "resume_da": "Flere og bredere anmodninger om offentlige dokumenter lægger beslag på medarbejdernes tid. Nogle delstater gør det lettere at sige nej.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Flere virksomheder beder om indkøbsdata",
+          "tekst": "I den lille by Panton i Vermont kom der tidligere cirka én årlig anmodning om byens indkøb fra virksomheden SmartProcure. Sidste år begyndte virksomheden at spørge hvert kvartal, mens andre firmaer sendte mere målrettede anmodninger månedligt eller oftere.\n\nByens tidligere administrative medarbejder Kyle Rowe skulle besvare dem ved siden af sine øvrige opgaver. Han siger til MIT Technology Review, at arbejdet for virksomhederne føltes som ubetalt konkurrentundersøgelse på skatteydernes tid."
+        },
+        {
+          "overskrift": "AI finder salgsspor i dokumenterne",
+          "tekst": "Virksomhederne samler offentlige oplysninger for at hjælpe deres kunder med at sælge til myndigheder. AI bruges til at gøre regneark, PDF-filer og dokumenter sendt med posten ensartede og analysere dem for mulige kunder eller prisniveauer.\n\nSelve anmodningerne skriver firmaerne typisk med skabeloner, ikke AI. Det er ikke nyt, at virksomheder bruger aktindsigt kommercielt, men AI har øget investorernes interesse for markedet."
+        },
+        {
+          "overskrift": "Flere anmodninger kan mindske åbenheden",
+          "tekst": "Også privatpersoner bruger AI til at formulere anmodninger om aktindsigt. Ifølge MIT Technology Review er de ofte længere og bredere, mens de kontorer, der skal besvare dem, ikke altid har fået flere ansatte eller større budgetter.\n\nI Chautauqua County i New York blev en juridisk medarbejder ansat, efter at antallet af anmodninger var fordoblet. Andre steder vedtager delstater love, der gør det lettere at afvise anmodninger, hvilket kan gøre myndighederne mindre åbne."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "581 → 937 anmodninger",
+          "label": "Ann Arbor i Michigan: antal anmodninger om aktindsigt i 2021 sammenlignet med sidste år."
+        },
+        {
+          "tal": "79–96 %",
+          "label": "Andel kommercielle anmodninger ved udvalgte føderale myndigheder i juraprofessor Margaret Kwokas analyse fra 2016."
+        }
+      ],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Lettere adgang til at formulere anmodninger kan give flere mulighed for at undersøge myndighederne, men presset på kontorerne kan samtidig føre til flere afslag.",
+      "pointer": [],
+      "billedmotiv": "A crowded public-records inbox is jammed with a rising stack of requests, some unusually long and some repeated. A simple circuit pattern embossed on one document suggests AI-assisted requests, while the other papers remain plain, showing that the pressure has multiple sources. Use thick, opaque forms with crisp edges and distinct contours, as a standalone editorial illustration.",
+      "billedmotiv_instruks": "fb5eac6d8b41ab205c23",
+      "billede": "data/img/7655eaecce8b0f2b.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 0,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Artiklen handler ifølge overskriften om AI's pres på amerikanske aktindsigtssystemer.",
+        "forbehold": "Uddraget forklarer ikke, hvordan AI skaber presset, eller hvor omfattende det er.",
+        "emne": "ai og aktindsigt"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-27T09:03:16.058998+00:00"
+      },
+      "prio": 3,
+      "side": "artikel/20ed3c7d1f7fda5e.html"
     },
     {
       "titel": "Raising the stakes for enterprise networks with AI modernization",
@@ -3769,7 +3824,7 @@
       "titel": "David Fincher is being dragged for suspected use of AI in his latest film",
       "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
       "resume": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it […]",
-      "dato": "2026-11-24T13:15:00-05:00",
+      "dato": "2026-11-24T18:15:00+00:00",
       "kilde": "The Verge AI",
       "kategori": "Samfund & etik",
       "foerst_set": "2026-11-24T19:41:33.958103+00:00",
@@ -5847,12 +5902,13 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-11-29T13:43:42.705838+00:00",
+    "beregnet": "2026-11-29T22:50:53.977317+00:00",
     "udvalgte": [
       "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     ],
     "raekkefoelge": [
       "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -5940,16 +5996,17 @@
       "https://mistral.ai/news/build-with-studio/",
       "https://docs.x.ai/developers/release-notes#grok-imagine-image-quality-retired"
     ],
-    "ai_vurderet": 150,
+    "ai_vurderet": 153,
     "metode": "agent",
     "agent_version": 2,
     "kontrolleret": true,
-    "data_opdateret": "2026-11-29T13:43:42.705838+00:00",
+    "data_opdateret": "2026-11-29T22:50:53.977317+00:00",
     "samlede": {
       "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": []
     },
     "anbefalede": [
-      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     ]
   }
 }

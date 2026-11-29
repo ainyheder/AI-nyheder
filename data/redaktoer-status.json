@@ -1,21 +1,21 @@
 {
-  "opdateret": "2026-11-29T13:43:42.705838+00:00",
+  "opdateret": "2026-11-29T22:50:53.977317+00:00",
   "status": "godkendt",
   "model": "gpt-6.1-terra",
   "reasoning_effort": "medium",
   "regelbaseret_udvalg": [
     "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+    "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
   ],
-  "input_fingerprint": "eb08fb3f9ba852d7",
-  "redaktionsnote": "Der er ikke fundet en dokumenteret ny modellancering blandt de undersøgte aktuelle kandidater. Sakana AIs Sawara er en planlagt model, ikke en lancering; en mindre udgave sigtes mod begyndelsen af 2027.",
+  "input_fingerprint": "46b7093a12146642",
+  "redaktionsnote": "Ingen undersøgte kandidater fra de seneste 48 timer dokumenterer en ny modellancering. Den nyeste læste historie handler om privatliv og AI-optagelser; den anbefales uden at gøre det ældre optageforløb til en ny hændelse.",
   "beslutninger": [
     {
       "id": "dd05f6b63cb65485",
-      "begrundelse": "Willisons forsøg viser en konkret anvendelse af en eksisterende tekstmodel: En plakat kan laves som kode og redigeres element for element. Det er mere brugbart for læserne end en ny direktørkommentar til en endnu ikke lanceret model.",
-      "nyt_siden_sidst": "Historien var på seneste forside, og der er ikke dokumenteret en ny udvikling siden da. Den genvælges, fordi den praktiske test stadig er den mest interessante belagte AI-anvendelse blandt de undersøgte nye kandidater.",
-      "skriveopgave": "Rubrik: »Gemini laver en plakat, du selv kan redigere«. Forklar med korte mellemoverskrifter, hvordan Willison bad Gemini 4 Neon lave en plakat i SVG, et kodebaseret grafikformat, og hvordan han måtte hjælpe med rettelser. Beskriv muligheden for at redigere tekst og enkelte elementer; gør klart, at sammenligningen med billedmodeller er hans vurdering, ikke en uafhængig test.",
+      "begrundelse": "Willisons praktiske forsøg viser, hvordan en eksisterende tekstmodel kan lave grafik, som læseren selv kan redigere. Det er en konkret AI-anvendelse med både resultat og begrænsninger beskrevet.",
+      "nyt_siden_sidst": "Historien var på seneste forside, og der er ikke dokumenteret en ny udvikling. Den genvælges, fordi forsøget stadig er den mest interessante belagte AI-anvendelse blandt de undersøgte nyere kandidater.",
+      "skriveopgave": "Rubrik: »Gemini laver en plakat, du selv kan redigere«. Forklar med korte afsnit og konkrete mellemoverskrifter, hvordan Gemini 4 Neon skrev plakatens SVG-kode, et format med redigerbare grafiske elementer. Beskriv Willisons rettelser og forklar, at fordelen over almindelige billedmodeller bygger på hans egen vurdering, ikke en sammenlignende test.",
       "kilder": [
         "dd05f6b63cb65485"
       ],
@@ -25,7 +25,7 @@
     }
   ],
   "modelkald": 6,
-  "kildehentninger": 2,
+  "kildehentninger": 3,
   "vaerktoejer": [
     {
       "vaerktoej": "find_kilder",
@@ -40,7 +40,7 @@
       "fejl": null
     },
     {
-      "vaerktoej": "find_kilder",
+      "vaerktoej": "laes_kilde",
       "fejl": null
     },
     {
@@ -50,16 +50,20 @@
   ],
   "kildegrundlag": [
     {
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "grundlag": "kildetekst"
     },
     {
       "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "grundlag": "kildetekst"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "grundlag": "kildetekst"
     }
   ],
   "udgivet_udvalg": [
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
   ],
-  "afventer_artikler": 63
+  "afventer_artikler": 65
 }
