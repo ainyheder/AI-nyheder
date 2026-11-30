@@ -1,6 +1,6 @@
 window.KOMMANDO_DATA = {
  "version": 1,
- "genereret": "2026-11-29T22:54:27.056719+00:00",
+ "genereret": "2026-11-30T09:07:53.520956+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -199,25 +199,25 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-11-29T22:50:53.977317+00:00",
-  "antal": 88,
-  "med_billede": 68,
-  "paa_dansk": 88,
+  "opdateret": "2026-11-30T08:55:48.737792+00:00",
+  "antal": 87,
+  "med_billede": 67,
+  "paa_dansk": 87,
   "kategorier": {
-   "Hverdags-AI": 22,
-   "Politik \u0026 jura": 5,
+   "Samfund \u0026 etik": 18,
+   "Politik \u0026 jura": 4,
    "Penge \u0026 marked": 16,
-   "Samfund \u0026 etik": 19,
+   "Hverdags-AI": 23,
    "Lanceringer": 10,
    "Forskning": 16
   },
   "kilder": {
-   "Simon Willison AI": 4,
-   "TechCrunch AI": 24,
-   "The Verge AI": 14,
+   "TechCrunch AI": 23,
+   "Simon Willison AI": 5,
+   "The Verge AI": 12,
    "Hugging Face": 6,
    "Ars Technica AI": 7,
-   "OpenAI Blog": 17,
+   "OpenAI Blog": 18,
    "Google Gemini": 5,
    "MIT Tech Review AI": 5,
    "Google DeepMind": 3,
@@ -227,6 +227,16 @@ window.KOMMANDO_DATA = {
   },
   "udvalgte": [
    {
+    "titel": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "side": "artikel/e4d613bdad9090d7.html",
+    "kategori": "Politik \u0026 jura",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-11-28T17:46:47+00:00",
+    "billede": ""
+   },
+   {
     "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "rubrik": "Gemini laver en plakat, du selv kan redigere",
     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -235,9 +245,29 @@ window.KOMMANDO_DATA = {
     "kilde": "Simon Willison AI",
     "dato": "2026-11-28T17:45:40+00:00",
     "billede": "data/img/6ff827dfbacd7113.webp"
+   },
+   {
+    "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "rubrik": "Kyle brugte Claude til at analysere dates",
+    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "side": "artikel/865ce55018452739.html",
+    "kategori": "Samfund \u0026 etik",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-11-29T21:29:31+00:00",
+    "billede": "data/img/2e1f5331a906d53c.webp"
    }
   ],
   "seneste": [
+   {
+    "titel": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "rubrik": "Simon Willison: Erfarne udviklere er stadig nødvendige",
+    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "side": "artikel/bba992f866d18084.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "Simon Willison AI",
+    "dato": "2026-11-29T23:58:09+00:00",
+    "billede": "data/img/24a8181a1206d111.jpg"
+   },
    {
     "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
     "rubrik": "Kyle brugte Claude til at analysere dates",
@@ -249,16 +279,6 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/2e1f5331a906d53c.webp"
    },
    {
-    "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
-    "rubrik": "Gemini laver en plakat, du selv kan redigere",
-    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "side": "artikel/a1b87781d5b1e213.html",
-    "kategori": "Hverdags-AI",
-    "kilde": "Simon Willison AI",
-    "dato": "2026-11-28T17:45:40+00:00",
-    "billede": "data/img/6ff827dfbacd7113.webp"
-   },
-   {
     "titel": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -267,6 +287,16 @@ window.KOMMANDO_DATA = {
     "kilde": "TechCrunch AI",
     "dato": "2026-11-28T17:46:47+00:00",
     "billede": ""
+   },
+   {
+    "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "rubrik": "Gemini laver en plakat, du selv kan redigere",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "side": "artikel/a1b87781d5b1e213.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "Simon Willison AI",
+    "dato": "2026-11-28T17:45:40+00:00",
+    "billede": "data/img/6ff827dfbacd7113.webp"
    },
    {
     "titel": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -347,23 +377,14 @@ window.KOMMANDO_DATA = {
     "kilde": "Hugging Face",
     "dato": "2026-11-26T05:05:36+00:00",
     "billede": "data/img/95d9cdb60261716a.webp"
-   },
-   {
-    "titel": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "rubrik": "Character.AI vil sælge private chats på auktion",
-    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "side": "artikel/a07adeabc9e7c59f.html",
-    "kategori": "Politik \u0026 jura",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-11-25T17:35:58+00:00",
-    "billede": "data/img/9b0df4f9430c1645.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-11-29T22:50:53.977317+00:00",
-  "status": "godkendt",
+  "opdateret": "2026-11-30T08:55:48.737792+00:00",
+  "status": "reserve",
   "model": "gpt-6.1-terra",
+  "forklaring": "Udgavekontrol fejlede: HTTPError",
   "modelkald": 6,
   "kildehentninger": 3,
   "regelbaseret_udvalg": [
@@ -372,7 +393,9 @@ window.KOMMANDO_DATA = {
    "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
   ],
   "udgivet_udvalg": [
-   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
   ],
   "vaerktoejer": [
    {
@@ -398,21 +421,21 @@ window.KOMMANDO_DATA = {
   ],
   "kildegrundlag": [
    {
+    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "grundlag": "kildetekst"
+   },
+   {
     "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
     "grundlag": "kildetekst"
    },
    {
-    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "grundlag": "kildetekst"
-   },
-   {
-    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "grundlag": "kildetekst"
    }
   ]
  },
  "hjerner_status": {
-  "opdateret": "2026-11-29T22:50:52.744787+00:00",
+  "opdateret": "2026-11-30T08:55:48.060885+00:00",
   "daglig_model": "deepseek-flash",
   "udbyder": "deepseek",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -877,8 +900,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-11-29T22:50:53.977317+00:00",
-  "artikler_i_alt": 88,
+  "opdateret": "2026-11-30T08:55:48.737792+00:00",
+  "artikler_i_alt": 87,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1127,7 +1150,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 4,
+    "i_listen": 5,
     "som_ekstra": 4,
     "seneste": [
      {
@@ -1165,6 +1188,15 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+     },
+     {
+      "rubrik": "Simon Willison: Erfarne udviklere er stadig nødvendige",
+      "dato": "2026-11-29T23:58:09",
+      "foerst_set": "2026-11-30T08:55:48",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "side": "artikel/bba992f866d18084.html",
+      "hvor": "forside",
+      "under": ""
      },
      {
       "rubrik": "Gemini laver en plakat, du selv kan redigere",
@@ -1214,7 +1246,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 24,
+    "i_listen": 23,
     "som_ekstra": 2,
     "seneste": [
      {
@@ -1337,7 +1369,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 14,
+    "i_listen": 12,
     "som_ekstra": 7,
     "seneste": [
      {
@@ -1598,24 +1630,24 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 25,
-    "i_listen": 17,
-    "som_ekstra": 1,
+    "i_listen": 18,
+    "som_ekstra": 0,
     "seneste": [
-     {
-      "rubrik": "OpenAI-skribent foreslår fælles mål for AI",
-      "dato": "",
-      "foerst_set": "2026-11-22T22:00:04",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "side": "",
-      "hvor": "under",
-      "under": "OpenAI-forsker foreslår mål for AI-grænser"
-     },
      {
       "rubrik": "GPT-6.2 designer proteiner, der binder sig",
       "dato": "2026-11-24T13:00:00",
       "foerst_set": "2026-11-25T03:43:33",
       "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "side": "artikel/2fb78c77ddc3c48b.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Clay tager salgsresearch ind i ChatGPT og Codex",
+      "dato": "2026-11-24T00:00:00",
+      "foerst_set": "2026-11-25T03:43:33",
+      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "side": "artikel/57c260d39b61c459.html",
       "hvor": "forside",
       "under": ""
      },
@@ -1784,19 +1816,14 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-11-29T22:54:24.113050+00:00",
+  "opdateret": "2026-11-30T09:07:48.945419+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 32,
+  "besoeg_i_alt": 31,
   "sidevisninger_i_alt": 46,
   "ai_chat_besoeg": 0,
   "serie": [
-   {
-    "dato": "2026-10-31",
-    "besoeg": 10,
-    "visninger": 10
-   },
    {
     "dato": "2026-11-01",
     "besoeg": 0,
@@ -1941,34 +1968,33 @@ window.KOMMANDO_DATA = {
     "dato": "2026-11-29",
     "besoeg": 10,
     "visninger": 30
+   },
+   {
+    "dato": "2026-11-30",
+    "besoeg": 0,
+    "visninger": 10
    }
   ],
   "sider": [
    {
     "sti": "/",
     "besoeg": 31,
-    "visninger": 44
-   },
-   {
-    "sti": "/om.html",
-    "besoeg": 1,
-    "visninger": 1
-   },
-   {
-    "sti": "/cookies.html",
-    "besoeg": 0,
-    "visninger": 1
+    "visninger": 46
    }
   ],
   "artikler": [],
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 29
+    "besoeg": 27
    },
    {
     "fra": "www.google.com",
     "besoeg": 2
+   },
+   {
+    "fra": "duckduckgo.com",
+    "besoeg": 1
    },
    {
     "fra": "www.bing.com",

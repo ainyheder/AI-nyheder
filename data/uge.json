@@ -1,10 +1,10 @@
 {
- "rubrik": "Nye AI-evner møder spørgsmål om kontrol",
- "indledning": "En ny model og mere selvstændige agenter fyldte i perioden, mens forskning og konkrete sager viste både muligheder og begrænsninger.",
+ "rubrik": "AI går fra svar til handling – og møder kontrol",
+ "indledning": "Perioden viser AI som både beregning, arbejdskraft og stridspunkt: Nye modeller og agenter flytter arbejde, mens chipforsyning og private data bliver politiske.",
  "historier": [
   {
-   "overskrift": "GLM-5.4 gentager modellens lag",
-   "tekst": "Z.ai har gjort GLM-5.4 tilgængelig med en arkitektur, der bearbejder mellemresultater flere gange. Ifølge selskabet giver det et dybere netværk uden flere parametre. Simon Willison fik adgang via et Coding Plan-abonnement, men hans afprøvning dokumenterer ikke modellens evner til programmering.",
+   "overskrift": "GLM-5.4 gentager lag uden flere parametre",
+   "tekst": "Z.ai har frigivet GLM-5.4, der gentager en gruppe lag flere gange i stedet for at øge antallet af parametre. Ifølge Z.ai giver det et dybere netværk. Simon Willison har testet adgang via Coding Plan, men kilden dokumenterer ikke, hvor godt modellen klarer programmeringsopgaver.",
    "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
    "kategori": "Lanceringer",
    "billede": "data/img/95e9133106ff272e.webp",
@@ -16,8 +16,8 @@
    "artikel_signatur": "cdf30242e716e3d6c3f8728856e0a5a2b609506ac035f341fe63aa9b5ba3f78c"
   },
   {
-   "overskrift": "Claude Ship kan godkende kodeændringer",
-   "tekst": "Anthropic lancerer Claude Ship, hvor AI-agenter kan gennemgå, rette og efter regler fastlagt af udviklerholdet godkende kodeændringer. De nye agenter PR Steward og Claude Approvals er i beta. Værktøjerne rulles ud til Team- og Enterprise-kunder med kodelagre på GitHub.",
+   "overskrift": "Claude Ship lader agenter godkende rutinekode",
+   "tekst": "Anthropic lancerer Claude Ship, hvor AI-agenter kan gennemgå, rette og godkende rutineændringer i kode efter regler, som udviklerholdet selv skriver. Code Review er generelt tilgængeligt, mens PR Steward og Claude Approvals er i beta. Anthropic anbefaler først at lade agenten observere og sætte udgiftsgrænser.",
    "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
    "kategori": "Lanceringer",
    "billede": "data/img/8a0aa80b86236e39.webp",
@@ -38,8 +38,8 @@
    "artikel_signatur": "76cb8bed39d1b672ab94c2b6443b2c7a55b45178ab32afc7b896b543242e6346"
   },
   {
-   "overskrift": "GPT-6.2 foreslog proteiner til laboratorietest",
-   "tekst": "I forskning fra OpenAI og Onava foreslog en endnu ikke frigivet version af GPT-6.2 former til små proteiner. For hvert af fem målproteiner viste mindst ét fremstillet forslag tegn på binding. Specialiserede modeller hjalp med sekvenser og udvælgelse til testen.",
+   "overskrift": "GPT-6.2 designede proteiner med tegn på binding",
+   "tekst": "OpenAI og Onava bad GPT-6.2 designe små proteiner, der skulle binde sig til fem udvalgte målproteiner. I laboratorieforsøg viste mindst ét design tegn på binding for hvert mål. Specialiserede modeller hjalp med aminosyresekvenser og udvælgelse. Forsøget viser binding, ikke at proteinerne er klar til brug.",
    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "kategori": "Forskning",
    "billede": "",
@@ -51,21 +51,8 @@
    "artikel_signatur": "a2ffd9140f9aa74ec4c107ae0ddf908481be8ca66ae17fad635c93ef2b7cccad"
   },
   {
-   "overskrift": "GPT-6 Astra klarede fysikopgaver",
-   "tekst": "GPT-6 Astra løste ifølge forskere 49 af 50 hidtil upublicerede opgaver i teoretisk fysik og fandt fejl i nogle af forskernes egne svar. Opgaverne havde allerede kendte løsninger. Testen viser derfor ikke, om modellen kan besvare åbne forskningsspørgsmål.",
-   "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-   "kategori": "Forskning",
-   "billede": "data/img/8ae063fe812da6c9.webp",
-   "dato": "2026-11-25T12:00:28+00:00",
-   "andre": [],
-   "titel": "AI may soon change what it means to be a theoretical physicist",
-   "rubrik": "GPT-6 Astra fandt fejl i fysikernes svar",
-   "resume_da": "Modellen løste 49 af 50 hidtil upublicerede fysikopgaver. Testen målte dog beregninger med kendte løsninger, ikke evnen til at besvare åbne forskningsspørgsmål.",
-   "artikel_signatur": "43ca24d1f06f0aedec735b06be7189a9d640bfae32d8d3e08f67c36620c23edd"
-  },
-  {
-   "overskrift": "Amazon så AI-agenter udnytte ukendt sikkerhedshul",
-   "tekst": "Ifølge Amazon fandt og udnyttede AI-agenter et hidtil ukendt sikkerhedshul på en universitetsserver. Hackerne brugte Cairn, et åbent værktøj til sikkerhedstest, og greb også selv ind undervejs. Angrebene lykkedes ikke hver gang: Andre forsøg varede i timevis uden resultat.",
+   "overskrift": "Amazon: AI-agenter fandt ukendt sikkerhedshul",
+   "tekst": "Amazon oplyser, at hackere lod AI-agenter kortlægge servere og skaffe adgang. På en universitetsserver fandt agenterne et hidtil ukendt sikkerhedshul og kunne efter cirka 11 minutter skrive filer; en senere session gav fuld administratoradgang. Værktøjet Cairn fordelte opgaverne. Andre forsøg mislykkedes efter flere timer.",
    "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
    "kategori": "Samfund & etik",
    "billede": "data/img/d8a21a44ed18b5e9.webp",
@@ -77,8 +64,21 @@
    "artikel_signatur": "c0df00c524e1e81a245bb09768588e9aabca383c08a28fe0c84f811693ab2930"
   },
   {
-   "overskrift": "Delstater vil standse salg af Character.AI-chats",
-   "tekst": "42 amerikanske delstatsjustitsministre forsøger at standse en planlagt auktion over private Character.AI-samtaler under selskabets konkursbehandling. De hævder, at en køber ikke vil være bundet af selskabets privatlivspolitik. Det er uklart, hvem der står bag den kendte budgiver, og hvad dataene skal bruges til.",
+   "overskrift": "Nvidia pauser serverleverancer i Sydøstasien",
+   "tekst": "Nvidia har bedt partnere som Dell og Super Micro sætte serverleverancer til Malaysia, Singapore, Thailand og Indonesien på pause. Nvidia vil undersøge, om regionale partnere overholder amerikanske eksportkrav. Pausen kommer, efter at USA lukkede et smuthul, som gav kinesiske virksomheder fjernadgang til Nvidia-regnekraft gennem datacentre i landene. Varigheden er uafklaret.",
+   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "kategori": "Penge & marked",
+   "billede": "data/img/e13a9ea58dbd4989.webp",
+   "dato": "2026-11-26T20:03:54+00:00",
+   "andre": [],
+   "titel": "Nvidia hits pause on chip shipments to Southeast Asia",
+   "rubrik": "Nvidia beder partnere pause serverleverancer til fire lande",
+   "resume_da": "Pausen rammer Malaysia, Singapore, Thailand og Indonesien. Nvidia vil undersøge, om regionale partnere overholder amerikanske eksportkrav.",
+   "artikel_signatur": "4d89de5fe8b10089b09623c079868cd713ef10e89c2660245c1b78d8809a1fb9"
+  },
+  {
+   "overskrift": "Character.AI vil sælge private samtaler på auktion",
+   "tekst": "Character.AI vil sælge private samtaler på auktion den 1. december under sin konkurs. 42 amerikanske delstatsjustitsministre forsøger at stoppe salget og peger på IP-adresser og risiko for videresalg. Kun budgiveren Smirks and Pangs Acquisition LLC er kendt. Selskabet har tidligere lovet brugerne, at deres personoplysninger ikke ville blive solgt.",
    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
    "kategori": "Politik & jura",
    "billede": "data/img/9b0df4f9430c1645.webp",
@@ -101,35 +101,35 @@
  ],
  "overblik": [
   {
-   "tekst": "Periodens tydeligste tekniske nyhed var GLM-5.4: Z.ai har gjort en model tilgængelig, som gentager dele af sin egen behandling for at arbejde videre på et svar. Hvor meget det forbedrer eksempelvis programmering, er ikke dokumenteret i den tilgængelige afprøvning. Anthropic flyttede samtidig en praktisk grænse med Claude Ship, der kan få lov til at godkende kodeændringer efter holdets regler. Her er det især agentens nye rolle i arbejdsprocessen, der er nyheden.",
+   "tekst": "Periodens vigtigste bevægelse er, at AI ikke bare skal svare bedre, men gøre mere selv. Z.ai's GLM-5.4 gentager en gruppe lag og arbejder videre på mellemresultatet, så modellen ifølge producenten får et dybere netværk uden flere parametre. Anthropic går et andet skridt med Claude Ship: Her kan agenter ikke kun gennemgå kode, men også godkende rutineændringer efter regler, som udviklerne skriver. Den ene ændrer modelberegningen, den anden en arbejdsproces.",
    "links": [
     "https://simonwillison.net/2026/Nov/23/glm-54/",
     "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
    ]
   },
   {
-   "tekst": "Forskningen viste andre konkrete evner med vigtige forbehold. En version af GPT-6.2 foreslog proteinformer, som med hjælp fra specialiserede modeller blev gjort klar til laboratorietest; mindst ét forslag bandt sig til hvert af fem mål. GPT-6 Astra klarede 49 af 50 fysikopgaver og fandt fejl i menneskers svar. Det sidste var krævende beregninger med kendte løsninger, ikke bevis for, at modellen kan løse åbne forskningsspørgsmål.",
+   "tekst": "Uden for software viser GPT-6.2 og Amazon-sagen to forskellige sider af samme udvikling. OpenAI og Onava bad GPT-6.2 foreslå proteinformer; for hvert af fem mål viste mindst ét design tegn på binding i laboratoriet, men specialiserede modeller var stadig nødvendige. Amazon beskriver samtidig AI-agenter, der fandt et hidtil ukendt sikkerhedshul og kunne skrive filer på serveren efter cirka 11 minutter; senere fik de fuld administratoradgang, mens andre forsøg mislykkedes. Fælles er, at modellerne arbejder i en ramme, som mennesker sætter; forskellen er, om resultatet skal valideres i et laboratorium eller af et forsvar.",
    "links": [
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/"
+    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
    ]
   },
   {
-   "tekst": "Selvstændige værktøjer kan også bruges til angreb. Amazon beskriver, hvordan hackere fik agenter til at finde og udnytte et ukendt hul på en universitetsserver, selv om andre forsøg mislykkedes. En anden form for kontrolspørgsmål opstod i Character.AI’s konkurs: 42 amerikanske delstatsjustitsministre vil standse en auktion over private chats. Sagen handler ikke om modellernes evner, men om hvem der kan få adgang til de samtaler, brugerne har betroet en tjeneste.",
+   "tekst": "Også forudsætningerne bliver politiske. Nvidia har bedt partnere sætte serverleverancer til Malaysia, Singapore, Thailand og Indonesien på pause for at undersøge amerikanske eksportkrav, efter at USA lukkede et smuthul. Character.AI vil samtidig sælge private samtaler på auktion under konkursen, og 42 delstatsjustitsministre forsøger at stoppe salget. Den ene strid drejer sig om regnekraft, den anden om data og tillid. Begge viser, at adgang ikke kun afgøres af modellernes evner.",
    "links": [
-    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
     "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
    ]
   }
  ],
- "tendens": "",
+ "tendens": "Det er uafklaret, hvor længe Nvidias pause for serverleverancer varer, og hvor omfattende den er. TechCrunch oplyser ikke, om pausen også gælder andre lande eller andre typer leverancer.",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "0f7e6cac8c6c2bcc10d817833896bfe782d83b6257fab335e350f64979240143",
- "dato": "2026-11-29T22:53:58.936001+00:00",
- "opdateret": "2026-11-29T22:53:58.936001+00:00",
- "periode_fra": "2026-11-21T23:00:00+00:00",
- "periode_til": "2026-11-28T23:00:00+00:00",
+ "basis_signatur": "82c48b0288ed5134db63ebdae3034f46204f26572d7380c81856bccdb37c5d10",
+ "dato": "2026-11-30T09:06:25.092439+00:00",
+ "opdateret": "2026-11-30T09:06:25.092439+00:00",
+ "periode_fra": "2026-11-22T23:00:00+00:00",
+ "periode_til": "2026-11-29T23:00:00+00:00",
  "stats": {
   "historier": 54,
   "kilder": 8
