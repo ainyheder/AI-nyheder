@@ -1,42 +1,396 @@
 {
-  "opdateret": "2026-11-30T08:55:48.737792+00:00",
-  "antal": 87,
+  "opdateret": "2026-11-30T14:52:58.329499+00:00",
+  "antal": 93,
   "artikler": [
     {
-      "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "resume": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "dato": "2026-11-29T21:29:31+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
-      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
-      "rubrik": "Kyle brugte Claude til at analysere dates",
-      "resume_da": "En ny profil fortæller, hvordan en hedgefondforvalter i New York optog sine dates uden deres viden og bad en chatbot om feedback.",
+      "titel": "Introducing Mistral Multimodal Embed",
+      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "resume": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "dato": "2026-11-30T12:00:18+00:00",
+      "kilde": "Mistral AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
+      "resume_da": "Clipstral samler tre medietyper i ét fælles rum og udgives med åbne vægte – men kun med Mistrals egne benchmarktal.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Telefonen optog samtalerne i skjul",
-          "tekst": "Før de dates, han glædede sig mest til, lagde Kyle sin telefon med skærmen nedad på bordet. Dermed skjulte han, at appen Granola optog samtalen og skrev den ud som tekst.\n\nBagefter lagde han teksten ind i Anthropic-chatbotten Claude og bad om en efterretningsrapport om daten. Det fremgår af en profil i The New York Times, som TechCrunch omtaler. Avisen bruger kun hans mellemnavn, Kyle.\n\nKyle havde tidligere brugt AI til at forbedre sine billeder på datingappen Hinge. Han mente, at billederne gav ham mange match, men oplevede, at kontakten ofte stoppede efter en eller to dates."
+          "overskrift": "Tre medietyper bliver til tal",
+          "tekst": "Mistral har frigivet Mistral Multimodal Embed, internt kaldet Clipstral, som åbne vægte på Hugging Face under navnet mistral-multimodal-embed-1B. Modellen er en såkaldt embedding-model: den oversætter billeder, videoklip og tekst til talrækker, så de kan måles mod hinanden.\n\nAlt lander i ét fælles rum på 1.024 dimensioner. Et billede og den sætning, der beskriver det, placeres tæt sammen, og så bliver søgning et spørgsmål om at finde den nærmeste nabo. Vægte og kode er udgivet under Apache 2.0, så andre kan hente og køre modellen selv."
         },
         {
-          "overskrift": "Kvinderne kendte ikke til optagelserne",
-          "tekst": "Da journalisten fortalte nogle af kvinderne om optagelserne, reagerede en af dem chokeret. En anden kaldte dem bizarre og sagde, at hun især var generet af Kyles store tillid til AI.\n\nOptagelserne fandt sted i New York, hvor det ifølge TechCrunch er nok, at én deltager i en samtale samtykker til at optage den. Andre amerikanske delstater har andre regler. Kyle sagde senere, at han fortrød optagelserne."
+          "overskrift": "Tre encodere i én pakke",
+          "tekst": "Bag tallet 1,24 mia. parametre sidder tre dele: en vision transformer på 409 mio. parametre til billeder, en spatio-temporal encoder på 50 mio. til video og en tekstencoder på 783 mio. Til sammen giver det 1.024-dimensionelle vektorer.\n\nModellen læser billeder og videoklip i deres oprindelige opløsning og billedforhold i stedet for at presse dem ned i en fast ramme. Tekstsiden tager imod vilkårligt lange passager og flere sprog."
         },
         {
-          "overskrift": "Hinge lukkede senere Kyles konto",
-          "tekst": "I oktober blev Kyle udelukket fra Hinge. Udelukkelsen gjaldt også andre datingapps ejet af Match, herunder Tinder og The League.\n\nHinge har ikke oplyst årsagen. Kilden dokumenterer derfor ikke, om optagelserne eller hans brug af AI havde betydning for udelukkelsen."
+          "overskrift": "Søgning, sortering og oprydning",
+          "tekst": "Fordi alt deler rum, kan en søgning starte med en sætning, et billede eller et videoklip. Ifølge Mistral dækker samme mekanisme også nul-skuds-klassifikation, hvor modellen sorterer materiale i kategorier uden at være trænet på netop de kategorier.\n\nDen tredje anvendelse er oprydning i store samlinger: at finde dubletter eller par, hvor tekst og billede ikke passer sammen. Mistral fremhæver, at modellen er lille nok til hurtig inferens og fleksibel udrulning."
+        },
+        {
+          "overskrift": "Bedst blandt modeller under 4 mia.",
+          "tekst": "Mistral har sammenlignet Clipstral med 14 åbne encodere under én protokol: 37 benchmarks fordelt på billedsøgning, billedklassifikation, videosøgning og videoklassifikation, hvor hver model får lov at køre ved 224, 336, 672 og 1036 pixels og med tre input-transformationer.\n\nBlandt modeller op til 4 mia. parametre er Clipstral bedst til både billed- og videosøgning og nummer to i begge klassifikationskategorier – kun overgået af modeller, der er 1,7–2 gange større. Søgning måles som recall@1, altså hvor ofte det første resultat er det rigtige, mens klassifikation måles som top-1-nøjagtighed."
+        },
+        {
+          "overskrift": "Skrappere end de gamle encodere",
+          "tekst": "Mistral peger på, at eksisterende åbne encodere kun delvist klarer virkelige samlinger: nogle mister præcision ved høj opløsning, de fleste stopper teksten ved 32–77 tokens og håndterer kun engelsk, og mange understøtter slet ikke video.\n\nClipstral er bygget til at tage hele blandingen i én model. Det er værd at bemærke, at også den større Qwen3-VL-Embedding-8B er med i sammenligningen som reference og scorer højere på nogle opgaver."
+        },
+        {
+          "overskrift": "Tallene er Mistrals egne",
+          "tekst": "Alle benchmarkresultater stammer fra Mistrals eget setup og er ikke efterprøvet af uafhængige parter. Tallene viser, hvordan modellen klarer sig, når den får lov at vælge den bedste opløsning og transformation per datasæt – ikke hvordan den præsterer i en given kundes produktion.\n\nKilden siger heller intet om prisfastsættelse eller vilkår for en hosted API-tjeneste. Det, der er dokumenteret, er de åbne vægte, koden og den tekniske rapport."
         }
       ],
-      "noegletal": [],
+      "noegletal": [
+        {
+          "tal": "1,24 mia.",
+          "label": "Parametre i alt, åben vægt under Apache 2.0"
+        },
+        {
+          "tal": "1.024",
+          "label": "Dimensioner i det fælles embedding-rum"
+        },
+        {
+          "tal": "80,2 %",
+          "label": "Mistrals middel-recall@1 for billedsøgning, modeller op til 4 mia."
+        },
+        {
+          "tal": "64,0 %",
+          "label": "Middel-recall@1 for videosøgning, samme protokol"
+        },
+        {
+          "tal": "37",
+          "label": "Benchmarks i evalueringen: 6 billedsøgning, 18 billedklassifikation, 5 videosøgning, 8 videoklassifikation"
+        }
+      ],
       "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A face-down phone feeds a solid paper transcript into a folded analysis report bearing Claude’s distinctive warm terracotta-orange, many-rayed asterisk. The transcript carries raised sound-wave lines, while the report shows simple chart shapes, depicting a secretly recorded date conversation turned into AI feedback. Make the Claude mark large and front-facing, with thick, opaque forms and clearly separated contours.",
-      "billedmotiv_instruks": "7b905df72cff15a83a37",
-      "billede": "data/img/2e1f5331a906d53c.webp",
+      "detaljer": [
+        "Modellen kræver trust_remote_code=True og er testet med Python 3.13 og transformers 4.57 til 5.23",
+        "Kører på CPU i float32 og på NVIDIA-GPU i bfloat16 ifølge modelkortet",
+        "Repoet indeholder vægte, tokenizer, billedprocessor og al inferenskode samlet",
+        "Klassifikation er nul-skuds: kategorierne skal ikke være trænet ind i modellen"
+      ],
+      "betydning": "Én lille åben model kan gøre store, rodede mediearkiver søgbare på tværs af sprog og formater – hvis de lovede tal holder i andres hænder.",
+      "pointer": [
+        "Embedding: billeder, video og tekst bliver til sammenlignelige tal",
+        "Åbne vægte på Hugging Face under Apache 2.0",
+        "Bedst under 4 mia. parametre til søgning ifølge Mistral selv"
+      ],
+      "billedmotiv": "A large solid cube with Mistral's black angular M emblem on its front, beside a solid media card showing a mountain photo and a small film strip, and a solid text block; both slide into the cube and emerge as a neat row of identical short bars.",
+      "billedmotiv_instruks": "5139b44a0b5a23766042",
       "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Mistral udgiver Clipstral, en åben 1,2 mia.-parameter multimodal embeddingmodel.",
+        "forbehold": "Producentens påstande om hastighed og ydeevne er ikke uafhængigt testet.",
+        "emne": "mistral clipstral"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:39:31.901134+00:00"
+      },
+      "redaktoer_opgave_id": "d4a1e94e9b9b5f6d",
+      "redaktoer_kilder": [
+        {
+          "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
+          "kilde": "huggingface.co"
+        }
+      ],
+      "prio": 7,
+      "billede": "data/img/8f595baed697b8b0.webp",
+      "side": "artikel/8e448f26274dfefa.html"
+    },
+    {
+      "titel": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "resume": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+      "dato": "2026-11-30T08:14:30-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "rubrik": "Amazon bygger kontorprogrammer til AI-agenter",
+      "resume_da": "Quick Docs, Sheets og Slides lader AI-agenter redigere filer med egen markør. Docs kan prøves i december, prisen starter ved 20 dollar pr. bruger.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Agenten får sin egen markør",
+          "tekst": "AWS præsenterede mandag Quick Docs, Quick Sheets og Quick Slides: et sæt kontorprogrammer til dokumenter, regneark og præsentationer, som Amazon selv kalder AI-native. Det nye er, at AI-agenter ikke bare skriver tekst på kommando.\n\nAgenten kan ifølge Amazon opdatere oplysninger i filen, svare på kommentarer, reagere på feedback og lave sporede ændringer, mens den viser sin egen markør, så medarbejderen kan følge med i, hvor den arbejder. Hver bruger kan desuden trække sin egen kontekst ind i filen, altså oplysninger om projekter, samtaler og tidligere beslutninger.\n\nDet er Amazons egne løfter. Hvor godt agenterne reelt håndterer opgaverne, kan først vurderes, når programmerne er tilgængelige."
+        },
+        {
+          "overskrift": "Import af Word og Excel",
+          "tekst": "Quick Docs åbner i preview i december, mens Quick Sheets og Quick Slides følger i januar 2027. Prisen for AWS Quick starter på 20 dollar pr. bruger pr. måned.\n\nBrugerne kan importere Microsoft Word-, Excel- og PowerPoint-filer og eksportere til de samme formater. Ifølge Amazons agentic-AI-chef, Swami Sivasubramanian, er firmaet dog ikke selv helt holdt op med at bruge Words, Excels og PowerPoints filformater.\n\nProgrammerne bliver tilgængelige online, og native versioner er planlagt til HP-enheder. The Verge har spurgt Amazon, om appsene bliver forbeholdt AWS-kunder, når de kommer ud af preview, men ikke fået svar."
+        },
+        {
+          "overskrift": "WorkDocs blev lukket i stilhed",
+          "tekst": "Det er ikke Amazons første forsøg på kontorprogrammer. Selskabet lukkede sin tidligere Word-alternativ, WorkDocs, som aldrig fik rigtig fodfæste.\n\nQuick blev oprindeligt lanceret som Amazon Quick Suite og fik senere integrationer til Word, Excel, PowerPoint og Outlook. Ifølge AWS' marketingchef, Julia White, er de nye apps bygget med hjælp fra AI-kodningsagenter, hvilket forkortede udviklingstiden betydeligt.\n\nKonkurrencen er skærpet: OpenAI introducerede Space og Pages i ChatGPT i september, og Anthropic har lanceret Docs og Slides til Claude."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "20 dollar pr. bruger pr. måned",
+          "label": "Laveste pris for AWS Quick ifølge TechCrunch"
+        }
+      ],
+      "figurer": [],
+      "andre": [
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "rubrik": "AWS lancerer Quick Docs, Quick Sheets, Quick Slides",
+          "resume_da": "De tre AI-native apps indgår i AWS Quick og skal understøtte mennesker og agenter, der arbejder sammen i skyen.",
+          "dato": "2026-11-30 13:47:50+00:00",
+          "foerst_set": "2026-11-30T14:35:18.925143+00:00"
+        }
+      ],
+      "detaljer": [
+        "Quick Docs i preview fra december, Quick Sheets og Quick Slides fra januar 2027",
+        "Agenterne kan efterlade kommentarer og lave sporede ændringer i filer",
+        "Native versioner af appsene er planlagt til HP-enheder",
+        "Amazon har ikke svaret på, om appsene bliver forbeholdt AWS-kunder"
+      ],
+      "betydning": "Amazon går efter Microsoft 365 og Google Workspace med filer, hvor mennesker og AI-agenter arbejder side om side. Om agenterne kan leve op til løfterne, er uafklaret.",
+      "pointer": [
+        "Tre nye AWS-apps: Docs, Sheets og Slides",
+        "Agenter redigerer filer og viser egen markør",
+        "Preview fra december, pris fra 20 dollar"
+      ],
+      "billedmotiv": "A thick solid document sheet with Amazon's curved smile arrow in its corner, a large solid cursor arrow dragging a highlighted text block across the page and leaving a visible tracked-change stripe; a solid spreadsheet tile sits beside the sheet.",
+      "billedmotiv_instruks": "e47fa4513c5710a9ae0b",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "a93d502b5ed3035e"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Amazon AWS lancerer Quick Docs, Sheets og Slides til mennesker og agenter i skyen.",
+        "forbehold": "Ingen pris, adgang eller uafhængig test fremgår.",
+        "emne": "aws quick"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:39:21.282877+00:00"
+      },
+      "historie_dato": "2026-11-30T13:14:30+00:00",
+      "redaktoer_opgave_id": "373480736ab1aaae",
+      "redaktoer_kilder": [
+        {
+          "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "kilde": "TechCrunch AI"
+        }
+      ],
+      "prio": 6,
+      "side": "artikel/11cdf4b9390b2e06.html"
+    },
+    {
+      "titel": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "resume": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "dato": "2026-11-30T14:40:03+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
+      "eget_foerst_set": "2026-11-30T14:52:58.329499+00:00",
+      "rubrik": "OpenAI sagsøger Apple for at blokere hardwareplaner",
+      "resume_da": "OpenAI anklager Apple for at true leverandører og stjæle forretningshemmeligheder i en ny retssag om fremtidige personlige enheder.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI og Apple anklager hinanden i optakt til hardwarekonkurrence.",
+        "forbehold": "Kun overskrift og resume; ingen konkrete anklager eller dokumentation.",
+        "emne": "openai apple hardware"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Ny retssag mod Apple",
+          "tekst": "OpenAI har fredag anlagt sag ved en domstol i Californien mod Apple. Selskabet bag ChatGPT anklager Apple for at bruge sin størrelse og rigdom til at hindre konkurrence, blandt andet ved at true og presse leverandører, som også arbejder for OpenAI.\n\nOpenAI forbereder en række nye personlige enheder, som efter selskabets eget udsagn skal kunne konkurrere med Apple på Apples eget hjemmebane. Sagen er et modsvar på Apples anklage i sommer om, at OpenAI har stjålet fortrolige oplysninger."
+        },
+        {
+          "overskrift": "Fra partnere til modstandere",
+          "tekst": "For to år siden indgik de to selskaber et samarbejde om at integrere ChatGPT i iPhone. Siden har OpenAI købt designstudiet io, som ledes af Apples tidligere designchef Jony Ive, for 6,4 mia. dollar i maj sidste år.\n\nIfølge OpenAI delte en tidligere ansat, som vendte tilbage til Apple, detaljer om OpenAIs produktplaner og leverandører. Apple har i juli anklaget flere tidligere ansatte, herunder OpenAIs chef for hardware, Tang Tan, for at dele fortrolige oplysninger om Apples produktudvikling og forsyningskæde."
+        },
+        {
+          "overskrift": "Apple afviser og kalder det afledning",
+          "tekst": "OpenAI hævder også, at Apple opfordrede ansatte til at gemme virksomhedsfiler på personlige enheder og i private cloudkonti. I retsdokumentet beskriver OpenAI det som en fælde og citerer sangen 'Hotel California': Man kan tjekke ud, men aldrig forlade stedet.\n\nApple kalder OpenAIs modkrav et gennemsigtigt forsøg på at aflede opmærksomheden fra Apples sag og siger, at OpenAI allerede er blevet pålagt at stoppe med at bruge Apples fortrolige oplysninger."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "6,4 mia. dollar",
+          "label": "OpenAIs køb af designstudiet io i maj sidste år"
+        }
+      ],
+      "detaljer": [
+        "Apple hævder, at en anden tidligere ingeniør udnyttede en sårbarhed i Apples netværkslager.",
+        "OpenAI afviste i august at have taget Apples forretningshemmeligheder."
+      ],
+      "betydning": "Retssagen forværrer forholdet mellem de tidligere partnere, netop som OpenAI forbereder hardwareprodukter, der skal konkurrere med Apple.",
+      "pointer": [
+        "OpenAI sagsøger Apple i Californien",
+        "Beskylder Apple for at presse leverandører",
+        "Apple kalder modkravene en afledning"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:55:53.890282+00:00"
+      },
+      "historie_dato": "2026-11-28T17:46:47+00:00",
+      "andre": [
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
+          "resume_da": "Modkravet kommer efter Apples søgsmål mod OpenAI. De tidligere samarbejdspartnere beskylder nu begge hinanden for tyveri af forretningshemmeligheder.",
+          "dato": "2026-11-28T17:46:47+00:00",
+          "foerst_set": "2026-11-29T01:33:20.240747+00:00"
+        }
+      ],
+      "billedmotiv": "A solid courtroom gavel whose head is shaped like a smartphone lies between two large opaque emblems: the black interwoven six-loop OpenAI Blossom on the left and Apple’s bitten-apple silhouette on the right. The arrangement shows a legal fight over future personal devices. Sharp edges, clean separation, no people, no text.",
+      "billedmotiv_instruks": "ec62cfb3dfd399ed337b",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "70ec11b568c3a6d1"
+      },
+      "side": "artikel/f8346b1ef3e4ade6.html"
+    },
+    {
+      "titel": "This startup uses AI to predict building and bridge collapses from space",
+      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "resume": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "dato": "2026-11-30T14:23:06+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "rubrik": "Caelus vil forudse brokollaps fra rummet",
+      "resume_da": "Israelsk startup måler bevægelser i jord og beton ned til to millimeter via satellitbilleder og sælger risikoanalyser til forsikring og infrastruktur.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "To millimeter afslører ustabil grund",
+          "tekst": "Caelus Space sammenligner gentagne satellitbilleder af den samme bygning, bro eller vej og måler, hvor lidt jorden og konstruktionen har flyttet sig. Ifølge selskabet selv er nøjagtigheden omkring to millimeter.\n\nBevægelsen bliver derefter holdt op mod en database over tidligere geotekniske svigt, altså kendte mønstre for, hvordan grund og materialer er kollapset før. Det er den kombination, der skal gøre målingen til en risikovurdering.\n\nKunden behøver ikke sende ingeniører ud. \"Vi gør alt ud fra satellitbilleder,\" siger medstifter Amit Hellman til TechCrunch. \"Vi får kun en adresse.\""
+        },
+        {
+          "overskrift": "Forsikringen betaler for overblikket",
+          "tekst": "Det er forsikringsselskaber og ejere af veje og jernbaner, der skal købe analyserne. Forsikring kan bruge dem, når de afgør, om de vil dække en ejendom, og til løbende at holde øje med dem, de allerede har forsikret. Infrastrukturejere kan bruge dem til at finde de strækninger, der trænger til eftersyn.\n\nIfølge Hellman har Caelus allerede tre betalende kunder, blandt dem et større forsikringsselskab og et genforsikringsselskab.\n\nCaelus blev grundlagt sidste år af Hellman og Dror Sharf, der begge har omkring seks år i det israelske militær med analyse af drone- og satellitbilleder bag sig. Selskabet har rejst 3 mio. dollar i pre-seed fra Verdict Capital som eneste investor."
+        },
+        {
+          "overskrift": "Bagudrettet analyse er ikke et varsel",
+          "tekst": "Caelus mener, at selskabets modeller kunne have opdaget tegn på bevægelse mere end et år før kollapset af Champlain Towers South i Surfside, Florida, i 2021, hvor 98 mennesker døde. Samme melding gælder problemerne med Millennium Tower i San Francisco, hvis synkning og hældning endte med en fundamentsreparation til omkring 100 mio. dollar.\n\nMen begge påstande bygger på analyser lavet bagefter, ikke på varsler udsendt før skaden. Der findes ingen uafhængig validering i materialet, og de to millimeter er selskabets eget tal.\n\nSatellitovervågning af jordbevægelser er heller ikke nyt. Britiske SatSense og tyske LiveEO gør noget tilsvarende; Caelus hævder at kunne forudsige svigt, ikke blot måle bevægelse."
+        },
+        {
+          "overskrift": "Fire satellitter skal tættere på",
+          "tekst": "I dag leverer Caelus analyser på billeder fra eksisterende satellitter, der dækker den samme plet hver sjette dag. Det sætter en grænse for, hvor hurtigt et nyt tegn kan fanges.\n\nNæste skridt er at sende selskabets egne sensorer og eget udstyr i rummet. Ifølge Hellman kræver det kun fire satellitter i kredsløb at kunne overvåge en vilkårlig konstruktion i verden. Egne satellitter skulle give skarpere billeder flere gange dagligt og åbne et marked hos byggefirmaer, der vil følge deres anlæg løbende."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "2 mm",
+          "label": "Nøjagtighed på registrerede bevægelser, ifølge Caelus selv"
+        },
+        {
+          "tal": "Hver 6. dag",
+          "label": "Opdateringstakt med de eksisterende satellitter, Caelus bruger nu"
+        },
+        {
+          "tal": "3 mio. dollar",
+          "label": "Pre-seed-runde med Verdict Capital som eneste investor"
+        },
+        {
+          "tal": "4 satellitter",
+          "label": "Planlagt egen konstellation, nok til at dække hele verden ifølge selskabet"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "98 mennesker døde ved kollapset af Champlain Towers South i Surfside i 2021",
+        "Millennium Tower i San Francisco krævede fundamentsreparation til omkring 100 mio. dollar",
+        "Caelus har tre betalende kunder, herunder et større forsikringsselskab og et genforsikringsselskab",
+        "Verdict Capital er stiftet i år af Niko Bonatsos og Michael Fertik"
+      ],
+      "betydning": "Hvis metoden holder, kan forsikrere og infrastrukturejere screene tusindvis af konstruktioner uden ingeniørbesøg. Men uden uafhængig validering er værdien af varslerne endnu ubevist.",
+      "pointer": [
+        "AI sammenligner satellitbilleder og måler bevægelser ned til 2 mm",
+        "Kunden oplyser kun en adresse",
+        "Påstande om Surfside og Millennium Tower er bagudrettede analyser"
+      ],
+      "billedmotiv": "A solid concrete bridge span split into two aligned slabs with a narrow visible offset, a large measuring wedge between the slabs marking a tiny gap, and a compact satellite above with a rectangular solar panel and a downward-facing sensor.",
+      "billedmotiv_instruks": "5ec64c6e1247ec21985f",
+      "billede": "data/img/39081a54aa37bcfb.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Caelus Space bruger AI på satellitbilleder til at opdage små strukturelle forskydninger i bygninger og broer.",
+        "forbehold": "Ingen metode, kunder eller validering fremgår.",
+        "emne": "caelus space"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:40:08.455757+00:00"
+      },
+      "redaktoer_opgave_id": "31ad0dd459f8a667",
+      "redaktoer_kilder": [],
+      "prio": 4,
+      "side": "artikel/4653c68c6e6308fe.html"
+    },
+    {
+      "titel": "Greater Zurich: A frontier lab for physical AI",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "resume": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+      "dato": "2026-11-30T13:00:00+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-11-30T14:52:58.329499+00:00",
+      "eget_foerst_set": "2026-11-30T14:52:58.329499+00:00",
+      "rubrik": "Enact Intelligence rejser 30 mio. dollar",
+      "resume_da": "Zurich-startup vil give robotter en følelse af berøring. Ifølge sponsoreret indhold skal pengene fra LeCun, Mensch og Wolf bringe fysisk AI tættere på fabrikker.",
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -45,79 +399,53 @@
         "brugbarhed": 1,
         "dokumentation": 2,
         "dansk": 0,
-        "type": "andet",
+        "type": "forretning",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "En hedgefondforvalter optog ifølge artiklen sine dates i hemmelighed.",
-        "forbehold": "Materialet forklarer ikke, hvordan AI blev brugt.",
-        "emne": "ai og privatliv"
+        "begrundelse": "Enact Intelligence rejser 30 mio. dollar til robotter med berøringssans.",
+        "forbehold": "Tidlig pre-seed; ingen model eller testresultater oplyst.",
+        "emne": "enact intelligence"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-29T22:52:47.278229+00:00"
-      },
+      "kat_ai": true,
       "prio": 4,
-      "side": "artikel/865ce55018452739.html"
-    },
-    {
-      "titel": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "resume": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "dato": "2026-11-28T17:46:47+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
-      "resume_da": "Modkravet kommer efter Apples søgsmål mod OpenAI. De tidligere samarbejdspartnere beskylder nu begge hinanden for tyveri af forretningshemmeligheder.",
-      "brief": "",
       "sektioner": [
         {
-          "overskrift": "OpenAI anklager Apple for modarbejdelse",
-          "tekst": "OpenAI har anlagt en modsag mod Apple og beskylder virksomheden for ulovligt at presse leverandører til ikke at arbejde med OpenAI. Det skriver TechCrunch med henvisning til Bloomberg.\n\nIfølge søgsmålet reagerede Apple, da OpenAI forberedte sig på at gå ind på markedet for hardware, altså fysiske enheder. OpenAI hævder også, at Apple brugte omfattende begrænsninger i ansættelsesforhold til at begrænse OpenAIs adgang til dygtige ingeniører.\n\nOpenAI beskylder desuden Apple for at stjæle virksomhedens forretningshemmeligheder, det vil sige fortrolige oplysninger med værdi for virksomheden."
+          "overskrift": "Robotten skal mærke glasset",
+          "tekst": "En robot kan genkende et drikkeglas på et splitsekund. Det svære er at gribe det fast uden at knuse det. Det er kernen i fysisk AI, hvor maskiner skal handle i den fysiske verden, ikke kun tale eller skrive.\n\nZurich-startup Enact Intelligence har rejst 30 mio. dollar i en tidlig finansieringsrunde, en såkaldt pre-seed-runde. Ifølge det sponserede indlæg fra Greater Zurich Area er runden bakket op af AI-pioneren Yann LeCun, Mistral-direktør Arthur Mensch og Hugging Face-medstifter Thomas Wolf. Selskabet vil give robotter en følelse af berøring."
         },
         {
-          "overskrift": "Apple afviser og peger på søgsmål",
-          "tekst": "Apple kalder over for Financial Times modsagen et forsøg på at aflede opmærksomheden fra Apples eget søgsmål. Ifølge Apple har OpenAI allerede fået påbud om at stoppe med at bruge Apples fortrolige oplysninger.\n\nApple har tidligere hævdet, at ledere hos OpenAI, herunder hardwarechef Tang Tan, bad jobkandidater tage Apple-komponenter med til samtaler og vejledte dem i at omgå sikkerhedsprocedurer. OpenAI har svaret, at selskabet ikke er interesseret i andre virksomheders forretningshemmeligheder.\n\nDe gensidige anklager står i kontrast til samarbejdet i 2024, hvor OpenAIs chatbot ChatGPT blev koblet sammen med Apples stemmeassistent Siri. Anklagerne er parternes påstande i retssagerne."
+          "overskrift": "Fra laboratorium til alpeland",
+          "tekst": "Greater Zurich Area er ikke bare byen Zurich. Ifølge det sponserede indlæg strækker området sig over ti kantoner fra Schaffhausen ved den tyske grænse til Ticino syd for Alperne.\n\nHer går en idé fra universitetstavle til simulering, præcisionsværksted og videre til fabrik eller alpinsk skråning, hedder det. University of Zurich har bygget AI-dronen Swift, som ifølge indlægget slog verdensmestre i droneflyvning. ETH Zurichs firbenede robot ANYmal lærte selv at gå op ad et bjerg, og ZHAW-projektet HERCULES træner humanoider til rengøring og sterilisering af medicinsk udstyr."
+        },
+        {
+          "overskrift": "Tæt klynge og industrielle tests",
+          "tekst": "Tallene i indlægget skal læses som aktørens egne tal. Greater Zurich Area huser 68 af Schweiz' 109 centrale robotvirksomheder, 57 i kantonen Zurich alene, ifølge Raiffeisen Economic Research.\n\nSchweiziske robotstartups har rejst 1,1 mia. dollar i venturekapital siden 2020, med et topår i 2025 på 419 mio. dollar, oplyses det. Hexagon Robotics' humanoide AEON er designet og samlet i Greater Zurich. Efter valideringsprogrammer med BMW Group og Schaeffler planlægger Schaeffler mindst 1.000 AEON'er på verdensplan inden 2032."
         }
       ],
-      "noegletal": [],
+      "brief": "",
       "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A legal document bearing the intact black six-loop OpenAI Blossom faces a solid clamp bearing Apple's recognisable black bitten-apple mark. The clamp presses on a hardware component positioned between it and the document, representing OpenAI's allegation of pressure on suppliers. Both marks are prominent and front-facing; all three forms are opaque, thick and sharply outlined.",
-      "billedmotiv_instruks": "847220f384cad7d77b36",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "4561a0bcc62fe282"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI har anlagt et modsøgsmål og anklager Apple for ulovligt at presse leverandører.",
-        "forbehold": "Materialet uddyber ikke anklagen eller dokumenterer, at den er korrekt.",
-        "emne": "openai og apple"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
+      "noegletal": [],
+      "detaljer": [
+        "Kilden er et sponsoreret indlæg fra Greater Zurich Area, ikke MIT Technology Reviews redaktion.",
+        "Google åbnede sit Zurich-ingeniørsted for over to årtier siden; det er størst uden for USA.",
+        "Disney brugte fysikmotoren Newton til robotten Olaf i Disneyland Paris."
+      ],
+      "betydning": "For almindelige brugere betyder fokus på berøring og test i virkeligheden især ét: robotter kan først blive nyttige i fabrikker og på hospitaler, når de kan gentage en opgave sikkert.",
+      "pointer": [
+        "30 mio. dollar til robotberøring",
+        "68 af 109 robotvirksomheder i regionen",
+        "Schaeffler planlægger 1.000 AEON'er inden 2032"
+      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-11-29T01:35:37.138569+00:00"
+        "kontrolleret": "2026-11-30T14:57:20.113708+00:00"
       },
-      "prio": 4,
-      "side": "artikel/e4d613bdad9090d7.html"
+      "billedmotiv": "A solid robotic gripper with soft tactile pads gently cradles an opaque drinking glass, one fingertip pressing just enough to show touch sensing without cracking it. The gripper is the main form and the glass the supporting form, both with bold opaque edges and clean separation. No logo, no surroundings, no text.",
+      "billedmotiv_instruks": "f9915f81389672c17e4d",
+      "billede": "data/img/eeb315a39f532808.webp",
+      "side": "artikel/bfff920f04f8ea47.html"
     },
     {
       "titel": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
@@ -206,6 +534,67 @@
       "side": "artikel/a07adeabc9e7c59f.html"
     },
     {
+      "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "resume": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most…",
+      "dato": "2026-11-28T17:45:40+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
+      "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
+      "rubrik": "Gemini laver en plakat, du selv kan redigere",
+      "resume_da": "Simon Willison bad Gemini 4 Neon om en plakat for kakapoens bevarelse. Resultatet kan ændres direkte, fordi modellen skrev grafikken som kode.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "En plakat skrevet som kode",
+          "tekst": "Gemini 4 Neon lavede en plakat i 1970’er-stil for et projekt, der skal bevare den truede kakapo. Modellen skrev den som SVG: et billedformat, hvor tekst og grafiske elementer er beskrevet i redigerbar kode.\n\nDet betyder, at man kan rette teksten direkte i filen eller åbne plakaten i et grafikprogram som Inkscape eller Adobe Illustrator og ændre elementerne visuelt."
+        },
+        {
+          "overskrift": "Willison måtte hjælpe med rettelser",
+          "tekst": "Simon Willison bad modellen undersøge emnet, før den lavede plakaten. Ifølge ham søgte Google-værktøjet AI Studio på nettet efter oplysningerne, og han har kontrolleret, at tallene på plakaten er korrekte.\n\nResultatet krævede flere forsøg. Willison bad blandt andet om et mere realistisk kakapo-ansigt og henviste til billedsøgning. Han påpegede også, at en tekst ikke passede i sit felt.\n\nAI Studio kunne ikke selv vise SVG-billedet, så modellen kunne ifølge Willison ikke opdage visuelle fejl uden hjælp."
+        },
+        {
+          "overskrift": "Redigerbarhed frem for flade billeder",
+          "tekst": "Almindelige billedmodeller leverer typisk et samlet billede af farvede billedpunkter. Man kan bede modellen ændre billedet, men kan normalt ikke selv flytte eller rette hvert enkelt element på samme måde som i en SVG-fil.\n\nWillison vurderer derfor, at kodebaserede billeder ofte er bedre til blandt andet diagrammer og plakater. Det er hans egen vurdering, ikke resultatet af en sammenlignende test. Han fremhæver stadig særlige billedmodeller til fotorealistiske billeder.\n\nHan tilføjer, at Ideogram 4.0 oplyser, at brugere kan styre placeringen af elementer gennem særlige instruktioner."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "billedmotiv": "A 1970s-style kakapo conservation poster bearing the Google Gemini mark, a concave four-point spark in Google's blue, red, yellow and green gradient. The kakapo illustration and a solid caption panel lift separately from the poster, revealing their individually editable layers. Use thick, opaque shapes with crisp, clearly separated contours; the Gemini mark is prominent and front-facing.",
+      "billedmotiv_instruks": "a4364b485d730dd414fb",
+      "billede": "data/img/6ff827dfbacd7113.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Simon Willison vurderer, at nyere tekstmodeller kan skabe brugbare illustrationer med kode.",
+        "forbehold": "Uddraget indeholder ingen konkrete sammenlignende testresultater.",
+        "emne": "kodebaserede ai-illustrationer"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-29T22:52:46.009438+00:00"
+      },
+      "redaktoer_opgave_id": "72cb8858ff107c67",
+      "redaktoer_kilder": [],
+      "prio": 4,
+      "side": "artikel/a1b87781d5b1e213.html"
+    },
+    {
       "titel": "Nvidia hits pause on chip shipments to Southeast Asia",
       "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "resume": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
@@ -272,29 +661,29 @@
       "side": "artikel/4c9ff179b519e288.html"
     },
     {
-      "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "resume": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most…",
-      "dato": "2026-11-28T17:45:40+00:00",
-      "kilde": "Simon Willison AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "rubrik": "Gemini laver en plakat, du selv kan redigere",
-      "resume_da": "Simon Willison bad Gemini 4 Neon om en plakat for kakapoens bevarelse. Resultatet kan ændres direkte, fordi modellen skrev grafikken som kode.",
+      "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "resume": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "dato": "2026-11-29T21:29:31+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "rubrik": "Kyle brugte Claude til at analysere dates",
+      "resume_da": "En ny profil fortæller, hvordan en hedgefondforvalter i New York optog sine dates uden deres viden og bad en chatbot om feedback.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "En plakat skrevet som kode",
-          "tekst": "Gemini 4 Neon lavede en plakat i 1970’er-stil for et projekt, der skal bevare den truede kakapo. Modellen skrev den som SVG: et billedformat, hvor tekst og grafiske elementer er beskrevet i redigerbar kode.\n\nDet betyder, at man kan rette teksten direkte i filen eller åbne plakaten i et grafikprogram som Inkscape eller Adobe Illustrator og ændre elementerne visuelt."
+          "overskrift": "Telefonen optog samtalerne i skjul",
+          "tekst": "Før de dates, han glædede sig mest til, lagde Kyle sin telefon med skærmen nedad på bordet. Dermed skjulte han, at appen Granola optog samtalen og skrev den ud som tekst.\n\nBagefter lagde han teksten ind i Anthropic-chatbotten Claude og bad om en efterretningsrapport om daten. Det fremgår af en profil i The New York Times, som TechCrunch omtaler. Avisen bruger kun hans mellemnavn, Kyle.\n\nKyle havde tidligere brugt AI til at forbedre sine billeder på datingappen Hinge. Han mente, at billederne gav ham mange match, men oplevede, at kontakten ofte stoppede efter en eller to dates."
         },
         {
-          "overskrift": "Willison måtte hjælpe med rettelser",
-          "tekst": "Simon Willison bad modellen undersøge emnet, før den lavede plakaten. Ifølge ham søgte Google-værktøjet AI Studio på nettet efter oplysningerne, og han har kontrolleret, at tallene på plakaten er korrekte.\n\nResultatet krævede flere forsøg. Willison bad blandt andet om et mere realistisk kakapo-ansigt og henviste til billedsøgning. Han påpegede også, at en tekst ikke passede i sit felt.\n\nAI Studio kunne ikke selv vise SVG-billedet, så modellen kunne ifølge Willison ikke opdage visuelle fejl uden hjælp."
+          "overskrift": "Kvinderne kendte ikke til optagelserne",
+          "tekst": "Da journalisten fortalte nogle af kvinderne om optagelserne, reagerede en af dem chokeret. En anden kaldte dem bizarre og sagde, at hun især var generet af Kyles store tillid til AI.\n\nOptagelserne fandt sted i New York, hvor det ifølge TechCrunch er nok, at én deltager i en samtale samtykker til at optage den. Andre amerikanske delstater har andre regler. Kyle sagde senere, at han fortrød optagelserne."
         },
         {
-          "overskrift": "Redigerbarhed frem for flade billeder",
-          "tekst": "Almindelige billedmodeller leverer typisk et samlet billede af farvede billedpunkter. Man kan bede modellen ændre billedet, men kan normalt ikke selv flytte eller rette hvert enkelt element på samme måde som i en SVG-fil.\n\nWillison vurderer derfor, at kodebaserede billeder ofte er bedre til blandt andet diagrammer og plakater. Det er hans egen vurdering, ikke resultatet af en sammenlignende test. Han fremhæver stadig særlige billedmodeller til fotorealistiske billeder.\n\nHan tilføjer, at Ideogram 4.0 oplyser, at brugere kan styre placeringen af elementer gennem særlige instruktioner."
+          "overskrift": "Hinge lukkede senere Kyles konto",
+          "tekst": "I oktober blev Kyle udelukket fra Hinge. Udelukkelsen gjaldt også andre datingapps ejet af Match, herunder Tinder og The League.\n\nHinge har ikke oplyst årsagen. Kilden dokumenterer derfor ikke, om optagelserne eller hans brug af AI havde betydning for udelukkelsen."
         }
       ],
       "noegletal": [],
@@ -302,35 +691,33 @@
       "detaljer": [],
       "betydning": "",
       "pointer": [],
-      "billedmotiv": "A 1970s-style kakapo conservation poster bearing the Google Gemini mark, a concave four-point spark in Google's blue, red, yellow and green gradient. The kakapo illustration and a solid caption panel lift separately from the poster, revealing their individually editable layers. Use thick, opaque shapes with crisp, clearly separated contours; the Gemini mark is prominent and front-facing.",
-      "billedmotiv_instruks": "a4364b485d730dd414fb",
-      "billede": "data/img/6ff827dfbacd7113.webp",
+      "billedmotiv": "A face-down phone feeds a solid paper transcript into a folded analysis report bearing Claude’s distinctive warm terracotta-orange, many-rayed asterisk. The transcript carries raised sound-wave lines, while the report shows simple chart shapes, depicting a secretly recorded date conversation turned into AI feedback. Make the Claude mark large and front-facing, with thick, opaque forms and clearly separated contours.",
+      "billedmotiv_instruks": "7b905df72cff15a83a37",
+      "billede": "data/img/2e1f5331a906d53c.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
         "nyhed": 2,
         "betydning": 2,
-        "brugbarhed": 2,
+        "brugbarhed": 1,
         "dokumentation": 2,
         "dansk": 0,
-        "type": "analyse",
+        "type": "andet",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Simon Willison vurderer, at nyere tekstmodeller kan skabe brugbare illustrationer med kode.",
-        "forbehold": "Uddraget indeholder ingen konkrete sammenlignende testresultater.",
-        "emne": "kodebaserede ai-illustrationer"
+        "begrundelse": "En hedgefondforvalter optog ifølge artiklen sine dates i hemmelighed.",
+        "forbehold": "Materialet forklarer ikke, hvordan AI blev brugt.",
+        "emne": "ai og privatliv"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-11-29T22:52:46.009438+00:00"
+        "kontrolleret": "2026-11-29T22:52:47.278229+00:00"
       },
-      "redaktoer_opgave_id": "72cb8858ff107c67",
-      "redaktoer_kilder": [],
       "prio": 4,
-      "side": "artikel/a1b87781d5b1e213.html"
+      "side": "artikel/865ce55018452739.html"
     },
     {
       "titel": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
@@ -709,6 +1096,67 @@
       "side": "artikel/d3778604bcc77de9.html"
     },
     {
+      "titel": "AI learns from us. How can we learn from AI?",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "resume": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+      "dato": "2026-11-30T10:00:00+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-11-30T14:52:58.329499+00:00",
+      "eget_foerst_set": "2026-11-30T14:52:58.329499+00:00",
+      "rubrik": "Boguddrag: AlphaZero som læremester for mennesker",
+      "resume_da": "I et boguddrag beskriver forskeren Been Kim, hvordan hun bruger AlphaZero til at lære skakstormestre nye koncepter. Målet er at overføre AI-viden til mennesker.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "MIT Tech Review bringer uddrag af bog om AI's rolle i videnskaben.",
+        "forbehold": "Boguddrag, ikke ny forskning.",
+        "emne": "ai og videnskab"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 3,
+      "sektioner": [
+        {
+          "overskrift": "AI'ens løsninger kan være os fremmede",
+          "tekst": "Et nyt boguddrag fra MIT Technology Review sætter fokus på et grundlæggende problem: Jo dygtigere neurale netværk – en type AI, der efterligner hjernens måde at bearbejde information på – bliver, jo sværere kan det være for mennesker at forstå, hvad de egentlig har lært. Uddraget er fra bogen The Prediction Revolution: AI and the Future of Science af AI-journalisten Grace Huckins, som udkommer 3. december i USA.\n\nFysikeren Mario Krenn fra University of Tübingen advarer ifølge uddraget om, at fysikere i fremtiden kan stå med computerløsninger, de ikke forstår. Han siger i uddraget, at hele målet med fysik er at forstå alt fra første principper, og at det derfor er absolut uacceptabelt."
+        },
+        {
+          "overskrift": "Been Kim vil overføre viden til mennesker",
+          "tekst": "Forskeren Been Kim fra Google DeepMind har ifølge uddraget arbejdet med at forstå AI i over et årti. Efter en periode med tvivl om feltets fremgang besluttede hun sig for en ny tilgang: I stedet for at forklare hele netværket vil hun finde måder at overføre i det mindste noget af dets viden til mennesker.\n\nHun lod sig inspirere af pædagogik. En god lærer påtvinger ikke eleven sin egen måde at tænke på, men vurderer, hvad eleven ved, og hjælper dem videre. Kim leder efter den \"zone for nærmeste udvikling\", hvor mennesker kan lære af AI med vejledning. Det er okay, hvis mennesket ikke forstår hele systemet – målet er at lære noget.\n\nTil at teste tilgangen brugte hun skakprogrammet AlphaZero, udviklet af Google DeepMind, som på et tidspunkt var verdens bedste skaksystem. Hendes elever var skakstormestre. Kim forsøgte at finde få koncepter, som netværket brugte til at identificere lovende træk. Disse koncepter var kodet i netværkets neurale aktivitetsmønstre og skulle opfylde visse kriterier."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "I 2018 viste Kim og kolleger, at populære teknikker til at forstå AI ikke gav indsigt i netværkets arbejde.",
+        "Mario Krenn kalder scenariet 'fremtidens videnskabs dystopi'."
+      ],
+      "betydning": "Hvis Kims tilgang lykkes, kan forskere måske drage nytte af AI'ens uforståelige viden i stedet for at stå tilbage med svar, de ikke kan bruge.",
+      "pointer": [
+        "Neurale netværk kan løse problemer på måder, mennesker ikke forstår",
+        "Been Kim bruger pædagogik til at overføre AI-viden til mennesker",
+        "AlphaZero blev brugt som lærer for skakstormestre"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:57:43.320884+00:00"
+      },
+      "billedmotiv": "A solid chessboard with a black knight stands beside a raised block bearing Google’s four-colour G emblem; a simple graduation cap rests on the board along a marked learning path. The knight is being moved from the AI side toward the cap, showing AlphaZero’s concepts transferred to human learners. Opaque shapes, sharp edges, no people or text.",
+      "billedmotiv_instruks": "1fb20ed230f2fa8e3ce4",
+      "side": "artikel/4a3bdb0d97b32a28.html"
+    },
+    {
       "titel": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "resume": "",
@@ -774,6 +1222,61 @@
       "side": "artikel/bacf1389cf533ea1.html"
     },
     {
+      "titel": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "resume": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we…",
+      "dato": "2026-11-29T23:58:09+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-30T08:55:48.737792+00:00",
+      "eget_foerst_set": "2026-11-30T08:55:48.737792+00:00",
+      "rubrik": "Simon Willison: Erfarne udviklere er stadig nødvendige",
+      "resume_da": "AI-værktøjer overtager mere af arbejdet med at skrive kode, men erfaring med sikkerhed, hastighed og tekniske valg er fortsat vigtig, mener udvikleren.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Koden fylder mindre i arbejdet",
+          "tekst": "AI-værktøjer, der kan hjælpe med at skrive kode, har ændret softwareudvikling det seneste år, fortæller Simon Willison i Lenny Rachitskys podcast. Willison mener, at selve det at taste kode er ved at fylde mindre i udviklernes arbejde.\n\nTil gengæld skal nogen stadig afgøre, hvad der kan bygges, og om det er en god idé. Udviklere skal også afveje forskellige løsninger og sikre, at programmerne er sikre og fungerer hurtigt nok.\n\nFor nogle udviklere er ændringen samtidig et tab: Willison peger på, at det netop var arbejdet med at skrive kode, mange bedst kunne lide ved jobbet."
+        },
+        {
+          "overskrift": "Erfaring giver fart og dømmekraft",
+          "tekst": "Willison siger, at hans egne tekniske færdigheder er grunden til, at han kan arbejde så hurtigt med værktøjerne. Hans pointe er, at det ikke er nok at få skrevet kode; man skal også kunne vurdere de valg, der ligger bag et program.\n\nHan har svært ved at forestille sig, at en person uden teknisk indsigt og specialviden kan skabe software, der er velegnet til andre end personen selv. Det er hans vurdering, ikke en dokumenteret grænse for, hvad andre kan bygge.\n\nPodcasten blev optaget 16. november 2026 og omtalt af Willison 29. november. Samtalen fulgte op på et tidligere interview fra april."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Hvis Willisons vurdering holder, ændrer AI ikke kun, hvor hurtigt kode kan skrives, men også hvilke dele af udviklernes arbejde der bliver vigtigst.",
+      "pointer": [],
+      "billedmotiv": "A large upright code editor window with a thick solid frame; most of its code lines break away and fall aside, leaving a heavy shield with a check mark and a stopwatch locked in the center, their edges sharply separated.",
+      "billedmotiv_instruks": "5fd0373c5e0804a74dd6",
+      "billede": "data/img/24a8181a1206d111.jpg",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Simon Willison diskuterer, hvordan kodeagenter har ændret softwareudvikling.",
+        "forbehold": "Uddraget gengiver ingen konkrete konklusioner fra samtalen.",
+        "emne": "kodeagenter"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T08:58:51.129368+00:00"
+      },
+      "prio": 3,
+      "side": "artikel/bba992f866d18084.html"
+    },
+    {
       "titel": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
       "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
       "resume": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from…",
@@ -835,61 +1338,6 @@
       },
       "prio": 7,
       "side": "artikel/9407fd61b5504010.html"
-    },
-    {
-      "titel": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "resume": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we…",
-      "dato": "2026-11-29T23:58:09+00:00",
-      "kilde": "Simon Willison AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-30T08:55:48.737792+00:00",
-      "eget_foerst_set": "2026-11-30T08:55:48.737792+00:00",
-      "rubrik": "Simon Willison: Erfarne udviklere er stadig nødvendige",
-      "resume_da": "AI-værktøjer overtager mere af arbejdet med at skrive kode, men erfaring med sikkerhed, hastighed og tekniske valg er fortsat vigtig, mener udvikleren.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Simon Willison diskuterer, hvordan kodeagenter har ændret softwareudvikling.",
-        "forbehold": "Uddraget gengiver ingen konkrete konklusioner fra samtalen.",
-        "emne": "kodeagenter"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 3,
-      "sektioner": [
-        {
-          "overskrift": "Koden fylder mindre i arbejdet",
-          "tekst": "AI-værktøjer, der kan hjælpe med at skrive kode, har ændret softwareudvikling det seneste år, fortæller Simon Willison i Lenny Rachitskys podcast. Willison mener, at selve det at taste kode er ved at fylde mindre i udviklernes arbejde.\n\nTil gengæld skal nogen stadig afgøre, hvad der kan bygges, og om det er en god idé. Udviklere skal også afveje forskellige løsninger og sikre, at programmerne er sikre og fungerer hurtigt nok.\n\nFor nogle udviklere er ændringen samtidig et tab: Willison peger på, at det netop var arbejdet med at skrive kode, mange bedst kunne lide ved jobbet."
-        },
-        {
-          "overskrift": "Erfaring giver fart og dømmekraft",
-          "tekst": "Willison siger, at hans egne tekniske færdigheder er grunden til, at han kan arbejde så hurtigt med værktøjerne. Hans pointe er, at det ikke er nok at få skrevet kode; man skal også kunne vurdere de valg, der ligger bag et program.\n\nHan har svært ved at forestille sig, at en person uden teknisk indsigt og specialviden kan skabe software, der er velegnet til andre end personen selv. Det er hans vurdering, ikke en dokumenteret grænse for, hvad andre kan bygge.\n\nPodcasten blev optaget 16. november 2026 og omtalt af Willison 29. november. Samtalen fulgte op på et tidligere interview fra april."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [],
-      "betydning": "Hvis Willisons vurdering holder, ændrer AI ikke kun, hvor hurtigt kode kan skrives, men også hvilke dele af udviklernes arbejde der bliver vigtigst.",
-      "pointer": [],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-30T08:58:51.129368+00:00"
-      },
-      "billedmotiv": "A large upright code editor window with a thick solid frame; most of its code lines break away and fall aside, leaving a heavy shield with a check mark and a stopwatch locked in the center, their edges sharply separated.",
-      "billedmotiv_instruks": "5fd0373c5e0804a74dd6",
-      "billede": "data/img/24a8181a1206d111.jpg",
-      "side": "artikel/bba992f866d18084.html"
     },
     {
       "titel": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
@@ -1385,6 +1833,80 @@
       "side": "artikel/b6d56875ce7b4448.html"
     },
     {
+      "titel": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "resume": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
+      "dato": "2026-11-25T16:51:26-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "rubrik": "Google-patent vil gøre dig til AI-hovedperson",
+      "resume_da": "Et afvist patent beskriver et personligt AI-video-feed, hvor brugerens data og ansigt kan drive nye film og reklamer.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et feed bygget på dine data",
+          "tekst": "Google indgav sidste år en patentansøgning på systemet My Channel, som skal skabe et personligt feed af AI-genererede videoer og reklamer. Ansøgningen blev offentliggjort sidste uge, men er blevet afvist. Google kan ifølge The Verge appellere eller sende en ændret version, så et færdigt produkt er ikke sikkert."
+        },
+        {
+          "overskrift": "Sådan udvælger systemet indhold",
+          "tekst": "Ifølge patentet bruger My Channel demografi og seerhistorik til at skrive prompter, som sendes til en sprogmodel (LLM), altså et AI-system, der kan behandle og skrive tekst. Modellen skal derefter generere videoer målrettet personens interesser. Systemet inddrager også IP-adresser, GPS-position og alder samt aktuelle sportsresultater og aktivitet på sociale medier. Videoerne skabes på Googles servere."
+        },
+        {
+          "overskrift": "Din avatar skal spille hovedrollen",
+          "tekst": "Patentet beskriver også, at My Channel kan lave digitale avatare af brugeren ud fra fotos, video og lyd. Avataren kan blive 'hovedpersonen' i det indhold, systemet producerer. Ifølge patentet kan det lave hele film i forskellige genrer og koble sig til andre streamingtjenester for at få flere data."
+        },
+        {
+          "overskrift": "Kritik: Et spejl i stedet for kunst",
+          "tekst": "The Verge kalder udsigten dyster. Avisen skriver, at et endeløst personligt AI-feed kan gøre det lettere at undgå indhold uden for ens vante smag, og at genererede videoer ikke kan have samme kreative hensigt som menneskeskabte historier. Det er en vurdering, ikke noget patentet dokumenterer."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Patentet beskriver både AI-genererede videoer og målrettede reklamer.",
+        "My Channel kan ifølge patentet trække på andre streamingtjenester.",
+        "Google kan appellere afslaget eller indsende en ændret ansøgning."
+      ],
+      "betydning": "Hvis Google genindsender patentet og får medhold, kan et personligt AI-feed blive en ny måde at sammensætte underholdning på. Intet tyder på, at det er på vej nu.",
+      "pointer": [
+        "Patentet er afvist, men kan genindsendes",
+        "Systemet bruger personlige data til at styre AI-video",
+        "Brugerens avatar kan blive hovedperson"
+      ],
+      "billedmotiv": "A thick solid patent document sheet with Google's four-colour G in the corner and a simple film strip embossed across it, with a large red circular rejection stamp pressing onto the film strip; a small solid data tile sits beside the sheet.",
+      "billedmotiv_instruks": "bab5ad721e5a74a90584",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "c52ae8116b9a6dff"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "En afvist Google-patentansøgning beskriver personlige feeds med AI-genererede videoer og reklamer.",
+        "forbehold": "Ansøgningen er afvist; det er uvist, om Google anker eller ændrer den.",
+        "emne": "google my channel"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:42:34.646970+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/6d162717023fa73f.html"
+    },
+    {
       "titel": "UK warns AI-driven cyberattacks are exposing years of weak security",
       "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
       "resume": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
@@ -1516,67 +2038,6 @@
       "side": "artikel/dad9742e3b9b29ab.html"
     },
     {
-      "titel": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "resume": "",
-      "dato": "2026-11-26T05:05:36+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-26T08:52:24.410533+00:00",
-      "eget_foerst_set": "2026-11-26T08:52:24.410533+00:00",
-      "rubrik": "Nvidia åbner data og giver dokumentmodel et hastighedsløft",
-      "resume_da": "Nemotron 3.5 Parse kan udlede værdier fra diagrammer uden tal på søjlerne. Nye træningsdata skal gøre modellen lettere at tilpasse.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Modellen læser diagrammer og tabeller",
-          "tekst": "NVIDIA Nemotron 3.5 Parse omdanner billeder af dokumentsider til strukturerede data. Den finder blandt andet overskrifter, afsnit, tabeller og diagrammer og angiver, hvor de står på siden.\n\nModellen kan også udlede tal fra et søjlediagram, selv når værdierne ikke er skrevet ved søjlerne. Her bruger den akserne og søjlernes højde. I tabeller forsøger den at bevare forholdet mellem rækker, kolonner og celler."
-        },
-        {
-          "overskrift": "Fremstillede eksempler lærer modellen strukturen",
-          "tekst": "Nvidia åbner tre datasæt med fremstillede diagrammer, tabeller og dokumentsider på flere sprog. Hvert eksempel kobler et billede med et kendt svar. De kan bruges til at videreuddanne en dokumentmodel til en bestemt dokumenttype eller et bestemt sprog.\n\nNvidia trænede først modellen på eksempler med kendte svar og fortsatte derefter med en metode, der belønner gode udtræk. I selskabets sammenligning markerede en gentagelsestest 126 svar før og 29 efter den ekstra træning. Sammenligningen gjaldt udviklingsversioner, ikke den færdige model.\n\nAntallet af svar, der nåede en grænse på 9.000 tekstdele, faldt samtidig fra 185 til 35."
-        },
-        {
-          "overskrift": "Hastigheden afhænger af belastningen",
-          "tekst": "Nvidias DFlash2 bruger en lille hjælpemodel til at foreslå tekst, som Parse derefter kontrollerer. Det kan mindske antallet af trin, der skal til for at behandle en side.\n\nI Nvidias egne målinger på én H200-processor var gennemløbet 7,62 gange højere med DFlash2 ved én samtidig opgave og 1,52 gange højere ved 512 samtidige opgaver, sammenlignet med Parse 3.5 uden teknikken.\n\nVed 512 samtidige opgaver behandlede Parse 3.5 henholdsvis 13,48 og 20,44 sider i sekundet uden og med DFlash2. Parse 2.0 nåede 2,98 sider i sekundet. Testen brugte de samme 2.078 sider; tallene for Parse 3.5 er midterværdier fra tre forsøg, mens Parse 2.0 blev målt én gang."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "De åbne eksempler giver udviklere mulighed for at tilpasse dokumentmodeller med kendte svar frem for selv at fremstille alle træningseksempler.",
-      "pointer": [],
-      "billedmotiv": "A document page bearing Nvidia’s recognisable green eye emblem shows a solid bar chart with an axis but no values on its bars. An attached structured table contains aligned cells representing the extracted values. The emblem faces forward and spans roughly a quarter of the composition. Use thick, opaque forms, sharp edges and clearly separated contours.",
-      "billedmotiv_instruks": "7e45280426879625e1e9",
-      "billede": "data/img/95d9cdb60261716a.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Omtale af åbne data, finjustering og hurtigere inferens for Nemotron 3.5 Parse.",
-        "forbehold": "Materialet beskriver ikke de konkrete data, ændringer eller resultater.",
-        "emne": "nemotron 3.5 parse"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-26T21:54:47.907633+00:00"
-      },
-      "redaktoer_opgave_id": "44256ddd8af32f20",
-      "redaktoer_kilder": [],
-      "prio": 4,
-      "side": "artikel/1fcdbabd38e1fabd.html"
-    },
-    {
       "titel": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
       "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
       "resume": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
@@ -1658,6 +2119,67 @@
       "historie_dato": "2026-11-23T18:26:47+00:00",
       "prio": 6,
       "side": "artikel/59fa948318c763a2.html"
+    },
+    {
+      "titel": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "resume": "",
+      "dato": "2026-11-26T05:05:36+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Forskning",
+      "foerst_set": "2026-11-26T08:52:24.410533+00:00",
+      "eget_foerst_set": "2026-11-26T08:52:24.410533+00:00",
+      "rubrik": "Nvidia åbner data og giver dokumentmodel et hastighedsløft",
+      "resume_da": "Nemotron 3.5 Parse kan udlede værdier fra diagrammer uden tal på søjlerne. Nye træningsdata skal gøre modellen lettere at tilpasse.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Modellen læser diagrammer og tabeller",
+          "tekst": "NVIDIA Nemotron 3.5 Parse omdanner billeder af dokumentsider til strukturerede data. Den finder blandt andet overskrifter, afsnit, tabeller og diagrammer og angiver, hvor de står på siden.\n\nModellen kan også udlede tal fra et søjlediagram, selv når værdierne ikke er skrevet ved søjlerne. Her bruger den akserne og søjlernes højde. I tabeller forsøger den at bevare forholdet mellem rækker, kolonner og celler."
+        },
+        {
+          "overskrift": "Fremstillede eksempler lærer modellen strukturen",
+          "tekst": "Nvidia åbner tre datasæt med fremstillede diagrammer, tabeller og dokumentsider på flere sprog. Hvert eksempel kobler et billede med et kendt svar. De kan bruges til at videreuddanne en dokumentmodel til en bestemt dokumenttype eller et bestemt sprog.\n\nNvidia trænede først modellen på eksempler med kendte svar og fortsatte derefter med en metode, der belønner gode udtræk. I selskabets sammenligning markerede en gentagelsestest 126 svar før og 29 efter den ekstra træning. Sammenligningen gjaldt udviklingsversioner, ikke den færdige model.\n\nAntallet af svar, der nåede en grænse på 9.000 tekstdele, faldt samtidig fra 185 til 35."
+        },
+        {
+          "overskrift": "Hastigheden afhænger af belastningen",
+          "tekst": "Nvidias DFlash2 bruger en lille hjælpemodel til at foreslå tekst, som Parse derefter kontrollerer. Det kan mindske antallet af trin, der skal til for at behandle en side.\n\nI Nvidias egne målinger på én H200-processor var gennemløbet 7,62 gange højere med DFlash2 ved én samtidig opgave og 1,52 gange højere ved 512 samtidige opgaver, sammenlignet med Parse 3.5 uden teknikken.\n\nVed 512 samtidige opgaver behandlede Parse 3.5 henholdsvis 13,48 og 20,44 sider i sekundet uden og med DFlash2. Parse 2.0 nåede 2,98 sider i sekundet. Testen brugte de samme 2.078 sider; tallene for Parse 3.5 er midterværdier fra tre forsøg, mens Parse 2.0 blev målt én gang."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "De åbne eksempler giver udviklere mulighed for at tilpasse dokumentmodeller med kendte svar frem for selv at fremstille alle træningseksempler.",
+      "pointer": [],
+      "billedmotiv": "A document page bearing Nvidia’s recognisable green eye emblem shows a solid bar chart with an axis but no values on its bars. An attached structured table contains aligned cells representing the extracted values. The emblem faces forward and spans roughly a quarter of the composition. Use thick, opaque forms, sharp edges and clearly separated contours.",
+      "billedmotiv_instruks": "7e45280426879625e1e9",
+      "billede": "data/img/95d9cdb60261716a.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Omtale af åbne data, finjustering og hurtigere inferens for Nemotron 3.5 Parse.",
+        "forbehold": "Materialet beskriver ikke de konkrete data, ændringer eller resultater.",
+        "emne": "nemotron 3.5 parse"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-26T21:54:47.907633+00:00"
+      },
+      "redaktoer_opgave_id": "44256ddd8af32f20",
+      "redaktoer_kilder": [],
+      "prio": 4,
+      "side": "artikel/1fcdbabd38e1fabd.html"
     },
     {
       "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -2403,6 +2925,72 @@
       "side": "artikel/5b23d2436c25024d.html"
     },
     {
+      "titel": "Quoting Jack Despain Zhou",
+      "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+      "resume": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their…",
+      "dato": "2026-11-26T15:09:31+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-26T21:52:10.722629+00:00",
+      "eget_foerst_set": "2026-11-26T21:52:10.722629+00:00",
+      "rubrik": "Jack Despain Zhou hører Claude overalt",
+      "resume_da": "En enkeltstående observation gengivet af Simon Willison: Den samme AI-stemme dukker op i videoer, oplæg og indbakker.",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Jack Despain Zhou mener, at AI-tekster bidrager til en udviskning af individuelle udtryk.",
+        "forbehold": "Uddraget bygger på en personlig observation, ikke en systematisk undersøgelse.",
+        "emne": "ai-tekster"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 3,
+      "sektioner": [
+        {
+          "overskrift": "Claude i videoer og indbakker",
+          "tekst": "Jack Despain Zhou beskriver en gentagelse, han møder i flere sammenhænge: Han åbner en YouTube-video og hører Claude. Han sidder i et konferenceoplæg og hører Claude. Han åbner sin e-mailindbakke og finder henvendelser og artikler fra folk, der tilsyneladende har seriøse kvalifikationer og er knyttet til tilsyneladende seriøse institutioner – og han ser Claude.\n\nClaude er en AI-model fra Anthropic, som bruges til at skrive og tale tekst på vegne af den, der tager den i brug. Pointen hos Zhou er ikke, at værktøjet findes, men at det samme værktøj nu optræder på steder, hvor modtageren tidligere ville forvente en bestemt persons egen stemme."
+        },
+        {
+          "overskrift": "En fælles stemme erstatter de mange",
+          "tekst": "Zhou kalder fænomenet en omfattende **de-individualisering**: Individualiteten forsvinder i mængden, fordi den enkelte afsender ikke længere taler med en genkendelig egen stemme.\n\nHan peger især på indbakken, hvor afsenderne ifølge ham stiller deres eget og andres omdømme bag tekster, der bærer den samme AI-stemme. Citatet er samlet af Simon Willison og offentliggjort 26. november 2026."
+        },
+        {
+          "overskrift": "Ingen måling bag iagttagelsen",
+          "tekst": "Der følger ingen optælling, undersøgelse eller metode med citatet. Det er en iagttagelse fra én person, gengivet i et kort uddrag, og den siger ikke, hvor udbredt fænomenet er, eller om det vokser.\n\nDet er heller ikke dokumenteret, hvordan Zhou afgør, at en given tekst eller stemme kommer fra netop Claude. Hvad der kan læses ud af kilden, er alene hans beskrivelse af tre kanaler: video, oplæg og e-mail."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "Zhou nævner tre kanaler: YouTube-videoer, konferenceoplæg og e-mailindbakken.",
+        "Simon Willison offentliggjorde citatet 26. november 2026."
+      ],
+      "betydning": "Hvis den samme AI-stemme går igen overalt, kan modtageren ikke længere bruge afsenderens måde at skrive på som tegn på, hvem der faktisk har skrevet.",
+      "pointer": [
+        "Zhou beskriver gentagelser i video, oplæg og e-mail",
+        "Han kalder udviklingen de-individualisering",
+        "Citatet rummer ingen målinger eller metode"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:57:18.269902+00:00"
+      },
+      "billedmotiv": "A solid microphone with a Claude terracotta-orange many-rayed starburst emblem on its body stands between a solid video-play triangle and a solid envelope; identical opaque speech bubbles emerge from both toward the microphone. The repeated voice shows Claude appearing in videos, talks and inboxes, replacing individual voices. Bold shapes, clean separation, no text.",
+      "billedmotiv_instruks": "991aa5db2599f3408222",
+      "billede": "data/img/5acd08f770b43328.webp",
+      "side": "artikel/486f14229efa8f15.html"
+    },
+    {
       "titel": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
       "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
       "resume": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
@@ -2784,6 +3372,61 @@
       "side": "artikel/f2826368332a3f31.html"
     },
     {
+      "titel": "How Gemini is changing the game for Golden State's organization and fans.",
+      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "resume": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "dato": "2026-11-24T16:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-11-24T19:41:33.958103+00:00",
+      "eget_foerst_set": "2026-11-24T19:41:33.958103+00:00",
+      "rubrik": "Google Gemini skal møde Warriors-fans på storskærmen",
+      "resume_da": "En udvidet aftale bringer også Googles AI-værktøj ind i Golden States arbejde med forretning og basketball.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Fans får interaktive funktioner",
+          "tekst": "Google Gemini skal blive en del af kampoplevelsen for Golden State Warriors og Golden State Valkyries. Ifølge Google vil fans møde interaktive funktioner på videoskærme i Chase Center og på digitale kanaler, når de følger med hjemmefra.\n\nGemini er Googles AI-værktøj. Google beskriver aftalen som et udvidet partnerskab med Golden State, men fortæller ikke nærmere, hvad fans skal kunne gøre med funktionerne, eller hvornår de bliver tilgængelige.\n\nAftalen omfatter både basketballholdene og Chase Center. Valkyries vandt WNBA-mesterskabet i 2026."
+        },
+        {
+          "overskrift": "Organisationen bygger egne AI-hjælpere",
+          "tekst": "Bag kulisserne tager Golden State Gemini til erhvervsbrug i brug. Organisationen vil ifølge Google bygge tilpassede AI-agenter, altså AI-hjælpere til bestemte opgaver, som skal hjælpe medarbejdere inden for både forretning og basketball.\n\nGoogle oplyser ikke, hvilke konkrete opgaver hjælperne skal løse, eller hvilke resultater de har skabt.\n\nGoogle har været stiftende partner for Chase Center siden 2019. Golden State har tidligere brugt Googles generative AI-værktøjer i sit arbejde, men kilden siger ikke, at det var Gemini."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "billedmotiv": "A basketball sits beside a bold arena-style video board displaying the concave four-point Google Gemini spark in its blue, red, yellow and green gradient. A solid interaction cursor points toward the board, suggesting the planned fan experience without specifying undisclosed features. Make the Gemini mark large and front-facing; use thick, opaque, clearly separated forms.",
+      "billedmotiv_instruks": "9d01d40c9b191ff5c37d",
+      "billede": "data/img/23a21850c96b603e.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google og Golden State vil bruge Gemini til fanoplevelser og forretningsdrift.",
+        "forbehold": "Materialet beskriver ikke de konkrete funktioner eller resultater.",
+        "emne": "google og golden state"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-25T03:48:10.391420+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/3cb7380077d7e092.html"
+    },
+    {
       "titel": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "link": "https://huggingface.co/blog/video-trainium3",
       "resume": "",
@@ -2848,61 +3491,6 @@
       "redaktoer_kilder": [],
       "prio": 2,
       "side": "artikel/0f9e4500bae518dd.html"
-    },
-    {
-      "titel": "How Gemini is changing the game for Golden State's organization and fans.",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "resume": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "dato": "2026-11-24T16:00:00+00:00",
-      "kilde": "Google Gemini",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-11-24T19:41:33.958103+00:00",
-      "eget_foerst_set": "2026-11-24T19:41:33.958103+00:00",
-      "rubrik": "Google Gemini skal møde Warriors-fans på storskærmen",
-      "resume_da": "En udvidet aftale bringer også Googles AI-værktøj ind i Golden States arbejde med forretning og basketball.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Fans får interaktive funktioner",
-          "tekst": "Google Gemini skal blive en del af kampoplevelsen for Golden State Warriors og Golden State Valkyries. Ifølge Google vil fans møde interaktive funktioner på videoskærme i Chase Center og på digitale kanaler, når de følger med hjemmefra.\n\nGemini er Googles AI-værktøj. Google beskriver aftalen som et udvidet partnerskab med Golden State, men fortæller ikke nærmere, hvad fans skal kunne gøre med funktionerne, eller hvornår de bliver tilgængelige.\n\nAftalen omfatter både basketballholdene og Chase Center. Valkyries vandt WNBA-mesterskabet i 2026."
-        },
-        {
-          "overskrift": "Organisationen bygger egne AI-hjælpere",
-          "tekst": "Bag kulisserne tager Golden State Gemini til erhvervsbrug i brug. Organisationen vil ifølge Google bygge tilpassede AI-agenter, altså AI-hjælpere til bestemte opgaver, som skal hjælpe medarbejdere inden for både forretning og basketball.\n\nGoogle oplyser ikke, hvilke konkrete opgaver hjælperne skal løse, eller hvilke resultater de har skabt.\n\nGoogle har været stiftende partner for Chase Center siden 2019. Golden State har tidligere brugt Googles generative AI-værktøjer i sit arbejde, men kilden siger ikke, at det var Gemini."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A basketball sits beside a bold arena-style video board displaying the concave four-point Google Gemini spark in its blue, red, yellow and green gradient. A solid interaction cursor points toward the board, suggesting the planned fan experience without specifying undisclosed features. Make the Gemini mark large and front-facing; use thick, opaque, clearly separated forms.",
-      "billedmotiv_instruks": "9d01d40c9b191ff5c37d",
-      "billede": "data/img/23a21850c96b603e.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google og Golden State vil bruge Gemini til fanoplevelser og forretningsdrift.",
-        "forbehold": "Materialet beskriver ikke de konkrete funktioner eller resultater.",
-        "emne": "google og golden state"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-25T03:48:10.391420+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/3cb7380077d7e092.html"
     },
     {
       "titel": "AI data centers throw another wrench into chaotic UN climate talks",
@@ -3570,24 +4158,7 @@
       "eget_foerst_set": "2026-11-25T03:43:33.973979+00:00",
       "rubrik": "Clay tager salgsresearch ind i ChatGPT og Codex",
       "resume_da": "Med GPT‑6 Sol, GPT‑6 Astra og GPT‑6 Luna kan Clay bruge samme Responses API til research og go-to-market-arbejde på flere prisniveauer.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "En kundecase beskriver Clays brug af ChatGPT, Codex og GPT-6 til salgsarbejde.",
-        "forbehold": "Materialet angiver ikke, om integrationerne er nye.",
-        "emne": "clay"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Sælgere får kundedata i ChatGPT",
@@ -3606,9 +4177,8 @@
           "tekst": "Indlægget peger også fremad: Jeff ser GPT‑Live‑1 som en måde at bruge Clay og Codex med stemme på og hjælpe mulige kunder med at lære et produkt at kende. Clay arbejder på funktioner til inbound-salg, hvor en agent kan vise et produkt eller en service. Decisions API nævnes som en mulig ny integration."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [],
+      "figurer": [],
       "detaljer": [],
       "betydning": "Hvis integrationerne fungerer som beskrevet, kan salgsteams samle research og go-to-market-arbejde i ChatGPT og Codex i stedet for at skifte mellem systemer.",
       "pointer": [
@@ -3616,14 +4186,32 @@
         "GPT‑6 Sol er primærmodel; Astra og Luna supplerer",
         "Astra kan skrive, teste og uploade kode"
       ],
+      "billedmotiv": "A solid ChatGPT workspace panel with the intact black interwoven six-loop OpenAI Blossom centered on its front; a thick sales dossier with a magnifying glass is being pulled into the panel by a blocky Codex workflow arm, while a company list and deal card unfold from the dossier.",
+      "billedmotiv_instruks": "0a7c4ad94840f864ecc9",
+      "billede": "data/img/ec1ed2535e76d1d3.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "En kundecase beskriver Clays brug af ChatGPT, Codex og GPT-6 til salgsarbejde.",
+        "forbehold": "Materialet angiver ikke, om integrationerne er nye.",
+        "emne": "clay"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-11-30T09:00:27.268893+00:00"
       },
-      "billedmotiv": "A solid ChatGPT workspace panel with the intact black interwoven six-loop OpenAI Blossom centered on its front; a thick sales dossier with a magnifying glass is being pulled into the panel by a blocky Codex workflow arm, while a company list and deal card unfold from the dossier.",
-      "billedmotiv_instruks": "0a7c4ad94840f864ecc9",
-      "billede": "data/img/ec1ed2535e76d1d3.webp",
+      "prio": 3,
       "side": "artikel/57c260d39b61c459.html"
     },
     {
@@ -3805,85 +4393,6 @@
       "side": "artikel/b8658038964280d2.html"
     },
     {
-      "titel": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "resume": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "dato": "2026-11-20T21:47:10+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "eget_foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "rubrik": "Meta genovervejer klimamål for 2030",
-      "resume_da": "Efterspørgslen efter AI-infrastruktur er vokset hurtigere end ventet, samtidig med at Metas samlede udledning er steget kraftigt.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Målet er ikke opgivet",
-          "tekst": "Meta genovervejer, om virksomheden kan nå sit mål om nettoudledning på nul i 2030. Det fremgår af selskabets bæredygtighedsrapport fra 19. november 2026.\n\nNettoudledning på nul betyder, at de udledninger, der er tilbage, opvejes ved at fjerne drivhusgasser. Meta har blandt andet arbejdet med vedvarende energi og teknologier til at fjerne CO₂.\n\nMeta siger, at de langsigtede ambitioner er uændrede, men at efterspørgslen efter AI-infrastruktur er vokset hurtigere end næsten alle forventede. Selskabet gennemgår derfor både tidsplanen for 2030 og sine delmål."
-        },
-        {
-          "overskrift": "Udstyr til datacentre øger udledningen",
-          "tekst": "Metas samlede udledning steg fra 15,6 millioner ton CO₂-ækvivalenter i 2024 til over 21,7 millioner ton i 2025. CO₂-ækvivalenter er et fælles mål, der omregner forskellige drivhusgassers klimapåvirkning.\n\nSelskabet tilskriver en stor del af stigningen udstyr og andre investeringer, herunder servere til datacentre. Også efter Metas tiltag voksede nettoudledningen: fra over 8,1 millioner til over 11,8 millioner ton, en stigning på 45 procent.\n\nMetas procentvise stigning i den samlede udledning var størst blandt de fire store amerikanske teknologiselskaber, selv om Metas samlede udledning formentlig fortsat er blandt de laveste i gruppen."
-        },
-        {
-          "overskrift": "Elproduktionen bruger mest vand",
-          "tekst": "Metas anlæg brugte mindre vand direkte: 790 millioner amerikanske gallons i 2025 mod 825 millioner året før. En amerikansk gallon svarer til cirka 3,8 liter.\n\nMen forbruget på anlæg i områder med vandmangel steg fra 198 til 246 millioner gallons. Vandforbruget knyttet til produktionen af den indkøbte elektricitet steg fra 19 milliarder til over 26 milliarder gallons."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Næsten 40 %",
-          "label": "Metas stigning i samlet udledning fra 2024 til 2025"
-        },
-        {
-          "tal": "25 %",
-          "label": "Microsofts stigning i samlet udledning fra 2024 til 2025"
-        },
-        {
-          "tal": "18 %",
-          "label": "Googles stigning i samlet udledning fra 2024 til 2025"
-        },
-        {
-          "tal": "16 %",
-          "label": "Amazons stigning i samlet udledning fra 2024 til 2025"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A server rack bearing Meta's blue infinity-loop symbol tilts a solid balance scale downward, lifting a net-zero target disc on the opposite side. A rising emissions arrow is embossed on the rack, linking the pressure on the climate goal to expanding infrastructure. Keep the front-facing mark prominent and all forms thick, opaque and sharply separated.",
-      "billedmotiv_instruks": "7ae473bf500685ebd435",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "0526b7fad93df348"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Meta genovervejer sine bæredygtighedsmål for 2030, mens AI-datacentre bidrager til rekordudledninger.",
-        "forbehold": "Materialet siger ikke, om målene bliver ændret.",
-        "emne": "meta og klima"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-21T01:46:06.719064+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/5652e6a0a79ec65e.html"
-    },
-    {
       "titel": "David Fincher is being dragged for suspected use of AI in his latest film",
       "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
       "resume": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it […]",
@@ -3941,6 +4450,84 @@
       },
       "prio": 3,
       "side": "artikel/8c13239162a0ffad.html"
+    },
+    {
+      "titel": "AutoFA: Towards Targeted AI Improvement",
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "resume": "",
+      "dato": "2026-11-30T13:56:10+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Forskning",
+      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "rubrik": "NVIDIA AutoFA finder gentagne fejlmønstre",
+      "resume_da": "Open source-værktøj analyserer fejl på tværs af opgaver og peger på data og test, der bør rettes.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Score viser ikke hvorfor",
+          "tekst": "NVIDIA har offentliggjort AutoFA, et open source-værktøj til fejlanalyse af AI-modeller. Det skal forklare, hvorfor en model fejler, ikke bare hvor ofte. En evalueringsscore ser nemlig ens ud, uanset om modellen misforstod et billede, udnyttede en genvej i testen eller blev straffet af et forkert facit.\n\nAutoFA skal gå fra samlede scorer og faste fejlkategorier til at finde gentagne fejlmønstre. Det skriver NVIDIA i et blogindlæg på Hugging Face."
+        },
+        {
+          "overskrift": "Modellen vælger et svar alligevel",
+          "tekst": "AutoFA kalder et fejlmønster en gentagen måde, hvorpå et evalueret system fejler på tværs af forløb og nogle gange benchmarks. Det er ikke en enkelt dårlig besvarelse eller en bestemt opgavetype.\n\nI et eksempel med CharXiv, hvor modellen Nemotron 3.5 Super VL skal læse diagrammer, så den korrekt, at blå overhaler gul, og at ingen linje bliver øverst. Alligevel valgte den den gule linje i alle tre forsøg, fordi den antog, at benchmarkopgaver normalt har en linje som svar. Fejlmønsteret er manglende evne til at afstå, når der ikke findes et korrekt svar.\n\nNVIDIA opgør, at mønsteret forklarer 26 % af fejlene på BabyVision, 21 % på CharXiv og 12 % på ChartQA Pro. Forslaget er træningsdata, hvor svaret kan være “none” eller “cannot tell”, så modellen lærer at afstå. Mere almindelig diagramdata rammer ikke vanen."
+        },
+        {
+          "overskrift": "Kodeagent opfinder egen regel",
+          "tekst": "På DeepSWE v1.1 fik kodeagenten GLM-5.3 en opgave i et rigtigt kodelager: Et scripting-sprog skulle kunne ændre ét tegn i en streng. Modellen læste s[-1] som sidste tegn, men antog så, at negative positioner er forbudte ved skrivning, en regel den kopierede fra arrays. Derfor slettede den sin egen test og dumpede den skjulte test på netop det tilfælde.\n\nFejlmønsteret er, at agenten fylder et hul i specifikationen med en strengere regel, ofte lånt fra nær kode eller viden, og forsvarer den mod modstridende beviser, også egne tests. Det er første- eller næsthyppigste fejlårsag på DeepSWE for GLM-5.3 (9 af 35), Kimi K3 (10 af 47) og Qwen 3.8 (10 af 48). Kimi K3 opfandt præcis samme regel på samme opgave."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "26 % / 21 % / 12 %",
+          "label": "Andel fejl forklaret af abstention-mønster på BabyVision, CharXiv og ChartQA Pro"
+        },
+        {
+          "tal": "9 af 35 / 10 af 47 / 10 af 48",
+          "label": "DeepSWE-fejl med opfundet regel for GLM-5.3, Kimi K3 og Qwen 3.8"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Blogindlægget er udgivet 30. november 2026 på Hugging Face.",
+        "AutoFA beskrives som open source og bygget til samarbejde."
+      ],
+      "betydning": "For udviklere kan et fejlmønster pege på en bestemt rettelse: andre træningsdata, et ændret belønningssignal, en ny testopsætning eller et rettet benchmark.",
+      "pointer": [
+        "Score viser antal fejl, ikke årsag.",
+        "AutoFA finder gentagne fejlmønstre.",
+        "Eksempler: at afstå og opfundne regler."
+      ],
+      "billedmotiv": "A thick solid square scan frame with NVIDIA's green eye-shaped mark at its top, enclosing a row of three identical red error cubes arranged in a repeated diagonal pattern; a solid magnifying handle extends from the frame and the cubes sit clearly apart.",
+      "billedmotiv_instruks": "9ea8b1c214de99c6e231",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 1,
+        "brugbarhed": 0,
+        "dokumentation": 0,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Kun titlen 'AutoFA: Towards Targeted AI Improvement' er tilgængelig.",
+        "forbehold": "Ingen tekst, metode, adgang eller resultater er oplyst.",
+        "emne": "autofa"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:43:02.735405+00:00"
+      },
+      "prio": 1,
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "24af0a03add6a488"
+      },
+      "side": "artikel/22d6234e35c9c5ff.html"
     },
     {
       "titel": "How iFood scales coding agents across 15,000 repositories",
@@ -5147,68 +5734,6 @@
       "side": "artikel/c4029f8d3d08f72b.html"
     },
     {
-      "titel": "This smell startup says its AI nose is as good as a human’s",
-      "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "resume": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation…",
-      "dato": "2026-11-18T10:20:30+00:00",
-      "kilde": "MIT Tech Review AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-18T17:30:51.294742+00:00",
-      "eget_foerst_set": "2026-11-18T17:30:51.294742+00:00",
-      "rubrik": "Osmo hævder, at AI matcher menneskers lugtesans",
-      "resume_da": "Duftfirmaet bruger menneskers beskrivelser og kemiske analyser til at træne en model, som allerede hjælper med at udvikle parfumer.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Modellen lærer lugte af mennesker",
-          "tekst": "Osmo hævder, at selskabets AI-model nu er omtrent lige så god som et gennemsnitligt menneske til at opdage og skelne mellem lugte. Til at skabe dufte svarer den ifølge firmaet til en nyuddannet parfumedesigner.\n\nModellen er trænet på kemiske analyser og menneskers beskrivelser af lugte. Trænede medarbejdere snuser til prøver og beskriver dem med et fælles duftordforråd, mens måleinstrumenter kortlægger de molekyler, der skaber lugten.\n\nOsmo har samlet over 10 millioner menneskelige beskrivelser og 800 millioner oplysninger om duftmolekyler og deres koncentrationer. Selskabet står selv bag påstanden om modellens evner."
-        },
-        {
-          "overskrift": "Fra tekst til færdig duft",
-          "tekst": "Modellen kan foreslå duftprofiler og de nødvendige molekyler ud fra en tekstbeskrivelse. En stor robot blander derefter ingredienser efter præcise opskrifter, både til forskning og til kunder.\n\nTeknologien er allerede brugt til at udvikle dufte til salg, blandt andet for Procter & Gamble. Osmo har også undersøgt stoffer, der kan holde sygdomsbærende insekter væk, med støtte fra Gates Foundation.\n\nI den undersøgelse fandt Osmo otte stoffer, der var mere afskrækkende end DEET, et aktivstof i insektmidler. Det er et forsøgsresultat, ikke en beskrivelse af et færdigt produkt."
-        },
-        {
-          "overskrift": "Kritikere efterlyser belæg og sammenhæng",
-          "tekst": "Lugtforskeren Avery Gilbert har kritiseret Osmo for markedsføringspåstande, som han mener mangler dokumentation. Han peger også på, at selskabets patentansøgninger fortsat bygger på menneskelige lugtepaneler og parfumedesignere.\n\nForskeren Michael Schmuker, der tidligere har rådgivet Osmo, kalder teknologien en bedrift. Han fremhæver dog, at den samme lugt kan opfattes forskelligt afhængigt af sammenhængen: Et molekyle kan indgå i både camembert og brugte bleer.\n\nOsmo ser muligheder for blandt andet sygdomsdiagnostik og trusselsdetektion, men kilden dokumenterer ikke, at teknologien allerede kan bruges til de formål."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Osmo kan allerede hjælpe duftbranchen med at udvikle nye produkter, men påstanden om en lugtesans på menneskeligt niveau møder kritik.",
-      "pointer": [],
-      "billedmotiv": "A solid scent-model block combines a speech bubble of descriptive marks with a connected molecular shape, representing Osmo training its model on human smell descriptions and chemical analyses. The two inputs meet at the block's opposite sides. Use thick, opaque forms and crisp, clearly separated contours in a standalone conceptual illustration.",
-      "billedmotiv_instruks": "1f89d0f1b89b244e6fed",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "0f7c135b5412e552"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Osmo bruger menneskelige duftbeskrivelser og kemiske analyser som træningsdata til en AI-model.",
-        "forbehold": "Påstanden om menneskeligt niveau er ikke underbygget med testresultater i materialet.",
-        "emne": "osmo"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-18T17:40:10.394039+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/cea875c8cb7c0ad0.html"
-    },
-    {
       "titel": "Managing frontier AI risk: From training to deployment",
       "link": "https://openai.com/index/managing-frontier-ai-risk",
       "resume": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
@@ -5273,6 +5798,69 @@
       "side": "artikel/62857bef727acad9.html"
     },
     {
+      "titel": "The AI Hype Index: AI is everywhere",
+      "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
+      "resume": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and…",
+      "dato": "2026-11-18T14:42:44+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-18T17:30:51.294742+00:00",
+      "eget_foerst_set": "2026-11-18T17:30:51.294742+00:00",
+      "rubrik": "MITs AI-indeks: AI er overalt",
+      "resume_da": "MIT Technology Reviews subjektive AI-indeks beskriver AI som allestedsnærværende: Google presser AI Overviews frem, og Tau Robotics sender humanoide robotter til at gøre rent i San Francisco.",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "MIT Technology Review samler eksempler på AI's udbredelse, herunder søgeoversigter og rengøringsrobotter.",
+        "forbehold": "Uddraget underbygger ikke en konkret ny udvikling.",
+        "emne": "ai-udbredelse"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 3,
+      "sektioner": [
+        {
+          "overskrift": "Google presser AI ind i søgningen",
+          "tekst": "MIT Technology Review har offentliggjort sin AI Hype Index, som mediet selv kalder en meget subjektiv vurdering af den seneste AI-buzz. Indekset peger på, at AI nu dukker op i alt fra søgning til rengøring og populærkultur.\n\nEt af eksemplerne er Google, som ifølge MIT Technology Review presser AI Overviews ind i søgeresultaterne. AI Overviews er korte, AI-genererede svar øverst i søgningen. Mediet skriver, at funktionen koster Google milliarder af dollars i tabte annonceindtægter. Artiklen dokumenterer ikke et præcist beløb eller regnskabsgrundlag."
+        },
+        {
+          "overskrift": "Robotter gør rent i San Francisco",
+          "tekst": "Tau Robotics er et mere håndgribeligt eksempel. Startupvirksomheden sender humanoide robotter ud for at gøre rent i hjem i San Francisco. Humanoide robotter er maskiner med en krop, der ligner menneskets, så de kan bruge redskaber og bevæge sig i rum, der er indrettet til mennesker.\n\nIfølge MIT Technology Review har robotterne stadig brug for meget menneskelig vejledning, men de lærer undervejs. Det gør eksemplet mindre til en færdig revolution end til en igangværende test i virkelige hjem."
+        },
+        {
+          "overskrift": "Hype er ikke et bevis",
+          "tekst": "Indekset blander også teknologi med underholdning. Artiklen nævner, at Andrew Garfield spiller Sam Altman i en film, og at Elon Musk har udgivet en Grok-fyldt udgave af The Odyssey. Det viser, hvor bredt AI-omtalen nu spreder sig.\n\nNetop derfor er grænsen vigtig: AI Hype Index måler, hvad der fylder i samtalen, ikke hvor modent eller nyttigt et produkt er. Mediet kalder selv indekset subjektivt, og læseren bør derfor skelne mellem buzz og dokumenteret effekt."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [],
+      "betydning": "For læsere er signalet, at AI-omtalen nu omfatter både søgning, rengøringsrobotter og populærkultur; indekset måler stemning, ikke hvor god teknologien er.",
+      "pointer": [
+        "MITs indeks er subjektivt",
+        "Google presser AI Overviews frem",
+        "Tau Robotics tester humanoide rengøringsrobotter"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:58:02.200992+00:00"
+      },
+      "billedmotiv": "A solid pressure gauge with its needle deep in the red zone is flanked by a magnifying glass above a blank search field and a small humanoid cleaning robot holding a mop. The gauge reads hype, while the two examples show AI pushed into search and household cleaning. Opaque shapes, sharp edges, no text or brand logos.",
+      "billedmotiv_instruks": "75af2a6093a24bc9d0f4",
+      "billede": "data/img/a6a4c2418e67cc0b.webp",
+      "side": "artikel/1294e01be55f9c59.html"
+    },
+    {
       "titel": "The Silent Consensus",
       "link": "https://openai.com/index/the-silent-consensus",
       "resume": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
@@ -5333,78 +5921,6 @@
       },
       "prio": 3,
       "side": "artikel/4739d25187174c21.html"
-    },
-    {
-      "titel": "Why your fine-tuning job takes longer than the FLOPs say",
-      "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "resume": "",
-      "dato": "2026-11-18T18:53:43+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-19T01:59:29.336973+00:00",
-      "eget_foerst_set": "2026-11-19T01:59:29.336973+00:00",
-      "rubrik": "Dharma-AI forudsiger tiden for AI-træning",
-      "resume_da": "En ny beregningsmodel ramte tættere på den faktiske varighed end et almindeligt overslag i en test med 272 træningsforløb.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Gamle overslag mangler dele af arbejdet",
-          "tekst": "Forskere fra Dharma-AI har udviklet en model, der forudsiger, hvor lang tid det tager at finjustere en sprogmodel. Finjustering er ekstra træning, der tilpasser en eksisterende model.\n\nEt almindeligt overslag tager udgangspunkt i antallet af matematiske operationer og computerkraften. Men et træningsforløb kræver også, at modellen hentes og indlæses, at resultater testes undervejs, og at modellen gemmes.\n\nPå et fælles anlæg kan flere opgaver desuden konkurrere om netværk og lagerplads. Derfor kan to opgaver med omtrent samme beregningsbehov tage meget forskellig tid."
-        },
-        {
-          "overskrift": "Ny model lærte af tidligere forløb",
-          "tekst": "Forskerne brugte oplysninger fra 272 gennemførte finjusteringer på NVIDIA H200-grafikprocessorer. Den nye model, CatBoost, lærte sammenhænge mellem opgavernes indstillinger og deres faktiske varighed.\n\nDen fik blandt andet oplysninger om, hvor ofte modellen skulle testes og gemmes, og hvor stor belastningen var på hver grafikprocessor. Alle oplysningerne var tilgængelige, før opgaven fik tildelt processorer.\n\nI testen var CatBoosts gennemsnitlige fejl langt mindre end fejlmarginen for det bedste almindelige overslag. Forskerne delte data op i fem dele og testede på skift modellen på en del, den ikke var trænet på."
-        },
-        {
-          "overskrift": "Ventetid er ikke medregnet",
-          "tekst": "Undersøgelsen måler tiden fra en opgave får sine grafikprocessorer, til den er færdig. Tid i kø er ikke med. Forløbene varede mellem 1,6 og 172,4 timer og blev gennemført på en fælles produktionsinfrastruktur.\n\nResultatet er en test på forskernes egne data, ikke dokumentation for, at modellen fungerer lige så godt på andre anlæg. Artiklen er en forhåndsomtale af et kommende forskningspaper."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "1,71 timer",
-          "label": "CatBoosts gennemsnitlige absolutte fejl ved femdelt test på 272 forløb"
-        },
-        {
-          "tal": "12,41 timer",
-          "label": "Gennemsnitlig absolut fejl for det bedste overslag baseret på beregninger"
-        },
-        {
-          "tal": "0,51 timer",
-          "label": "CatBoosts medianfejl ved samme femdelte test"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Bedre tidsoverslag kan hjælpe med at planlægge træningsopgaver og mindske perioder, hvor dyre grafikprocessorer står ubrugte.",
-      "pointer": [],
-      "billedmotiv": "A training-time prediction takes shape as a solid clock beside a stack of computing blocks, with thick segments representing loading, testing and saving added to the main computation. A short marker points close to the clock’s final position, illustrating a closer estimate of fine-tuning duration. Use opaque, sharply defined forms without lettering.",
-      "billedmotiv_instruks": "dfc908b3d7f82afa702a",
-      "billede": "data/img/a92632e102d2932a.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "guide",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Artiklen peger på, at FLOP-beregninger ikke alene bestemmer tiden til finjustering.",
-        "forbehold": "Det medsendte materiale indeholder ingen metode eller konkrete beregninger.",
-        "emne": "finjustering"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-21T13:01:23.487974+00:00"
-      },
-      "prio": 2,
-      "side": "artikel/5095af2e2b71cd6b.html"
     },
     {
       "titel": "See what 5 builders are making with Gemini 4 Carbon",
@@ -5827,25 +6343,33 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-11-30T08:55:48.737792+00:00",
+    "beregnet": "2026-11-30T14:52:58.329499+00:00",
     "udvalgte": [
-      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+      "https://mistral.ai/news/mistral-multimodal-embed/",
+      "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
     ],
     "raekkefoelge": [
-      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "https://mistral.ai/news/mistral-multimodal-embed/",
+      "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "https://huggingface.co/blog/nvidia/autofa",
+      "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
       "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "https://huggingface.co/blog/video-trainium3",
       "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
       "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
       "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
       "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
@@ -5896,7 +6420,6 @@
       "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
       "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
       "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
       "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
       "https://openai.com/index/combatting-adversarial-distillation",
       "https://openai.com/business/customer-stories/hebbia",
@@ -5904,10 +6427,9 @@
       "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
       "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
       "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
       "https://deepmind.google/blog/genie-4-is-now-available/",
       "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
+      "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
       "https://openai.com/index/the-silent-consensus",
       "https://openai.com/business/customer-stories/sumitomo-life",
       "https://openai.com/index/inside-the-codex-sandbox",
@@ -5922,6 +6444,6 @@
       "https://mistral.ai/news/build-with-studio/",
       "https://docs.x.ai/developers/release-notes#grok-imagine-image-quality-retired"
     ],
-    "ai_vurderet": 87
+    "ai_vurderet": 93
   }
 }
