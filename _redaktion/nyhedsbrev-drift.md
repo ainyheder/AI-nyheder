@@ -1,6 +1,6 @@
-Aktuel indstilling fra 14. september 2026: Alle tekstopgaver bruger `deepseek-flash` med `reasoning_effort: high`. Historiske kørsler nedenfor kan omtale max.
-
 # Nyhedsbrev — drift
+
+Nyhedsbrevet er slået fra. GitHub-workflowet er fjernet, og `aktiv` er sat til `false` i `opsaetning/nyhedsbrev.json`. Det stopper også Gmail-prøver, før de bruger AI eller sender mail. Noterne nedenfor beskriver den tidligere drift.
 
 ## Aktuel teststatus — tokenloft, 14. september 2026
 

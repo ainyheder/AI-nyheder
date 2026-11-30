@@ -72,12 +72,15 @@ def send_test(api, draft, source, run_id, folder, config=None):
 
 
 def main():
+    config = json.loads((n.ROOT / "opsaetning/nyhedsbrev.json").read_text())
+    if not config["aktiv"]:
+        print("Nyhedsbrevet er pauset i opsaetning/nyhedsbrev.json")
+        return
     # Genkørsel efter et uklart send-resultat skal undersøges, ikke automatisk gentages.
     if os.getenv("GITHUB_EVENT_NAME") != "workflow_dispatch" or os.getenv("GITHUB_RUN_ATTEMPT") != "1":
         raise ValueError("Kun en ny, manuel GitHub-testkørsel er tilladt")
     folder = Path("newsletter-test-output")
     folder.mkdir(exist_ok=False)
-    config = json.loads((n.ROOT / "opsaetning/nyhedsbrev.json").read_text())
     source = source_for_test(config)
     print("Seneste original: " + source["titel"] + " — " + source["dato"])
     draft = generate(source, config, folder)

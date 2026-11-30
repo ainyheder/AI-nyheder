@@ -2,6 +2,8 @@
 
 Internationale AI-nyheder på dansk med en læsevenlig forside, korte overblik og permanente artikelsider. Siden bruger almindelig HTML, CSS og JavaScript og fungerer direkte på den eksisterende GitHub Pages-opsætning. Der er intet byggetrin.
 
+Nyhedsbrevet er slået fra. Det daglige GitHub-workflow er fjernet, og både nyhedsbrev og Gmail-prøver springes over, før de bruger AI eller sender mails. Ugens overblik på hjemmesiden opdateres fortsat via crawleren.
+
 ## Kommandocentralen
 
 Åbn **`Indstillinger.html`**. Her er udgavens overblik, AI-redaktørens retning,
@@ -168,7 +170,7 @@ python3 crawler.py --opdater-forside
 
 Kommandoen opdaterer kun `forside`-metadata i `data/articles.json`. Artikeltekster og deres opdateringsdato ændres ikke.
 
-Et fuldt crawl startes med `python3 crawler.py`. Det bruger de konfigurerede API-nøgler og den eksisterende automatisering, herunder eventuelle aktiverede nyhedsbreve og sociale opslag. Til almindelig lokal designkontrol er et fuldt crawl unødvendigt.
+Et fuldt crawl startes med `python3 crawler.py`. Det bruger de konfigurerede API-nøgler og den eksisterende automatisering, herunder eventuelle aktiverede sociale opslag. Til almindelig lokal designkontrol er et fuldt crawl unødvendigt.
 
 ## GitHub og automatisk opdatering
 
@@ -322,7 +324,7 @@ samlet udvælgelse og rækkefølgen i crawleren med isolerede testdata.
 `python3 _redaktion/kontroller-udgave.py` kontrollerer de faktiske lokale
 artikeldata, referencer, XML-filer og mergekonflikter uden at ændre noget.
 Kontrollen før commit gælder hjemmesidens filer; den er ikke en transaktion
-omkring eventuelle nyhedsbreve eller sociale udsendelser, som fortsat er
+omkring eventuelle sociale udsendelser, som fortsat er
 selvstændige sideeffekter i crawleren. Et push, der kolliderer med en nyere
 ændring på GitHub, overskriver aldrig den nyere ændring med force-push.
 
@@ -354,8 +356,8 @@ Modeldialogen har et **Ræsonnement · reasoning**-felt:
   FLUX og billedmodeller uden justerbare niveauer har intet niveauvalg.
 
 Valget gemmes som `thinking` i det enkelte trin i `_redaktion/hjerner.json`,
-fx `"high"`, `"enabled"` eller `"budget:2048"`. Det følger også nyhedsbrevets
-kald og forsideagentens værktøjskald. Skift af model nulstiller ræsonnement til
+fx `"high"`, `"enabled"` eller `"budget:2048"`. Det følger også
+forsideagentens værktøjskald. Skift af model nulstiller ræsonnement til
 standard, så en udbyders niveau aldrig sendes til en anden. Ved fallback
 bruges reservemodellens standard. Ræsonnement ændrer ikke JSON-formatkravene.
 
@@ -377,7 +379,7 @@ fejlsvar og gyldige/ugyldige niveauer uden livekald. DOM-testen
 
 Knappen **Skift alle tekstmodeller** under Modeller & instrukser ændrer model
 og ræsonnement for alle teksttrin i oversigten på én gang, inklusive
-redaktøragenten, motivbeskrivelsen og begge nyhedsbrevstrin. Fællesvalget viser
+redaktøragenten og motivbeskrivelsen. Fællesvalget viser
 DeepSeek og MiMo, som også understøttes af redaktøragenten. Alle instrukser
 og øvrige felter bevares; **Generér illustrationer** ændres ikke. Ændringerne
 lægges i kladden og gemmes med den almindelige Gem-knap.
@@ -386,7 +388,7 @@ lægges i kladden og gemmes med den almindelige Gem-knap.
 
 Under **Indstillinger → Modeller & instrukser** kan du også vælge OpenAI-modeller til teksttrinene og forsideagenten, enkeltvis eller med **Skift alle tekstmodeller**. Eksisterende valg ændres ikke. Modelmenuen indeholder et udvalg, og flere GPT-model-ID'er kan tilføjes manuelt eller hentes med **Opdatér modelliste**. Adgang afhænger af din OpenAI-konto og modellens understøttelse af tekst og værktøjskald. For GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol og GPT-6 Luna kan ræsonnement vælges pr. trin; standarden bruges, hvis der ikke vælges et niveau.
 
-Tilføj `OPENAI_API_KEY` som repository secret på GitHub; modelopdatering, crawler og nyhedsbrev får derefter adgang til nøglen. Ved lokal kørsel sættes samme miljøvariabel lokalt. Et valgt OpenAI-trin falder tilbage til den daglige model ved manglende nøgle eller API-fejl. Brug af OpenAI API kan medføre udgifter.
+Tilføj `OPENAI_API_KEY` som repository secret på GitHub. Modelopdateringen og crawleren får derefter adgang til nøglen. Ved lokal kørsel sættes samme miljøvariabel lokalt. Et valgt OpenAI-trin falder tilbage til den daglige model ved manglende nøgle eller API-fejl. Brug af OpenAI API kan medføre udgifter.
 
 Ved xAI HTTP 403 kan crawleren bruge den officielle releaseoversigt i
 `docs.x.ai/developers/release-notes`. De daterede opdateringer får separate

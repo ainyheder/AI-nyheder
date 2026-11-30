@@ -324,9 +324,11 @@ async function run() {
     p.d.getElementById('model-form').dispatchEvent(new p.w.Event('submit',{bubbles:true,cancelable:true}));
     await p.app.saveChanges();
     const steps=JSON.parse(dir.content[CONFIG_PATHS[1]]).hjerner;
-    for(const name of ['brief','redaktoer','forside_agent','nyhedsbrev','nyhedsbrev_kontrol']) {
+    for(const name of ['brief','redaktoer','forside_agent']) {
       assert.equal(steps[name].model,'gpt-6.1-terra');assert.equal(steps[name].thinking,'medium');
     }
+    assert.equal(steps.nyhedsbrev,undefined);
+    assert.equal(steps.nyhedsbrev_kontrol,undefined);
     p.d.querySelector('[data-edit-model="brief"]').click();
     assert.equal(p.d.getElementById('step-thinking').value,'medium');
   }));
