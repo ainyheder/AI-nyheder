@@ -1,28 +1,24 @@
 {
-  "opdateret": "2026-12-01T03:00:49.196108+00:00",
+  "opdateret": "2026-12-01T23:01:56.732126+00:00",
   "status": "reserve",
   "model": "deepseek-flash",
   "reasoning_effort": "low",
   "regelbaseret_udvalg": [
-    "https://mistral.ai/news/mistral-multimodal-embed/",
-    "https://huggingface.co/blog/allenai/olmicro",
-    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "https://huggingface.co/blog/allenai/dr-tulu2"
   ],
-  "input_fingerprint": "130c24b5d32602e6",
-  "forklaring": "Den færdige udgave blev ikke godkendt mod kilderne",
-  "modelkald": 3,
-  "kildehentninger": 8,
+  "input_fingerprint": "a58de11f80ee2095",
+  "forklaring": "Udgavekontrol fejlede: HTTPError",
+  "modelkald": 4,
+  "kildehentninger": 5,
   "vaerktoejer": [
     {
-      "vaerktoej": "laes_kilde",
+      "vaerktoej": "find_kilder",
       "fejl": null
     },
     {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
+      "vaerktoej": "find_kilder",
       "fejl": null
     },
     {
@@ -52,42 +48,30 @@
   ],
   "kildegrundlag": [
     {
-      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
       "grundlag": "kildetekst"
     },
     {
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "link": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
       "grundlag": "kildetekst"
     },
     {
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "grundlag": "kildetekst"
     },
     {
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
       "grundlag": "kildetekst"
     },
     {
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "grundlag": "kildetekst"
     }
   ],
   "udgivet_udvalg": [
     "https://mistral.ai/news/mistral-multimodal-embed/",
-    "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
   ],
-  "afventer_artikler": 45
+  "afventer_artikler": 56
 }

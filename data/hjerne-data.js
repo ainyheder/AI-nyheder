@@ -1,5 +1,5 @@
 window.HJERNE_STATUS = {
- "opdateret": "2026-12-01T03:00:48.393006+00:00",
+ "opdateret": "2026-12-01T23:01:56.440752+00:00",
  "daglig_model": "deepseek-flash",
  "udbyder": "deepseek",
  "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",

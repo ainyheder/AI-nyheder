@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-01T03:00:49.196108+00:00",
- "artikler_i_alt": 84,
+ "opdateret": "2026-12-01T23:01:56.732126+00:00",
+ "artikler_i_alt": 90,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -84,9 +84,45 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 4,
-   "som_ekstra": 0,
+   "i_listen": 5,
+   "som_ekstra": 3,
    "seneste": [
+    {
+     "rubrik": "Googles Genie 4 ændrer verdener undervejs",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+     "side": "",
+     "hvor": "under",
+     "under": "Genie 4 ændrer digitale verdener undervejs"
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    },
+    {
+     "rubrik": "Google åbner Gemini 4 Carbon for betalende",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+    },
+    {
+     "rubrik": "Ask Family Link justerer indstillinger via samtale",
+     "dato": "2026-12-01T17:00:00",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+     "side": "artikel/7771ad27aa12752e.html",
+     "hvor": "forside",
+     "under": ""
+    },
     {
      "rubrik": "Orchestrator skifter Gemini 4-modeller midt i opgaven",
      "dato": "2026-11-30T17:00:00",
@@ -124,7 +160,12 @@ window.KILDER_STATUS = {
      "under": ""
     }
    ],
-   "overlap": []
+   "overlap": [
+    [
+     "Google DeepMind",
+     3
+    ]
+   ]
   },
   {
    "navn": "xAI News",
@@ -232,8 +273,26 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 6,
-   "som_ekstra": 1,
+   "som_ekstra": 3,
    "seneste": [
+    {
+     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+     "dato": "",
+     "foerst_set": "2026-11-19T13:47:54",
+     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    },
+    {
+     "rubrik": "Gemini 4 Carbon åbner for alle",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+    },
     {
      "rubrik": "Fable 5.2 fejlede på højeste ræsonnementsniveau",
      "dato": "",
@@ -300,6 +359,10 @@ window.KILDER_STATUS = {
    ],
    "overlap": [
     [
+     "Google DeepMind",
+     2
+    ],
+    [
      "Anthropic News",
      1
     ]
@@ -315,7 +378,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 24,
+   "i_listen": 22,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -355,11 +418,65 @@ window.KILDER_STATUS = {
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
     },
     {
+     "rubrik": "GPT-6.2 Astra snyder mindst i ny sikkerhedstest",
+     "dato": "2026-12-01T18:59:25",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+     "side": "artikel/756cb3c09786c933.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google omdøber Preferred Sources til Favorites",
+     "dato": "2026-12-01T16:01:24",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "side": "artikel/28063e7e8a4385a2.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Huang forsvarer Nvidia-salg til Kina i kongres",
+     "dato": "2026-12-01T15:10:22",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "side": "artikel/c97acefcc458e418.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Meta sælger Muse Charm til 299 dollar",
+     "dato": "2026-12-01T20:11:18",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "side": "artikel/1b420c75be6e664a.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "SpaceX vil slippe under forureningsgrænse i Texas",
+     "dato": "2026-12-01T20:16:23",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+     "side": "artikel/4fe9699e43536745.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "ChatGPT 6.2 Astra finder kunstner bag 1808-skitsebog",
      "dato": "2026-11-30T20:09:28",
      "foerst_set": "2026-12-01T03:00:49",
      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
      "side": "artikel/acd6906d6a9a6a9f.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Gemini 4 Argon foreslog kemisk forsøgsplan",
+     "dato": "2026-11-30T17:00:00",
+     "foerst_set": "2026-12-01T03:00:49",
+     "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+     "side": "artikel/24b907e80d483be9.html",
      "hvor": "forside",
      "under": ""
     },
@@ -407,60 +524,6 @@ window.KILDER_STATUS = {
      "side": "artikel/68cb453f0cfefa66.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Caelus vil forudse brokollaps fra rummet",
-     "dato": "2026-11-30T14:23:06",
-     "foerst_set": "2026-11-30T14:35:18",
-     "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-     "side": "artikel/4653c68c6e6308fe.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Kyle brugte Claude til at analysere dates",
-     "dato": "2026-11-29T21:29:31",
-     "foerst_set": "2026-11-29T22:50:53",
-     "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-     "side": "artikel/865ce55018452739.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Anthropic afviser sabotage: Claude kan være for forsigtig",
-     "dato": "2026-11-28T20:45:00",
-     "foerst_set": "2026-11-29T01:33:20",
-     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-     "side": "artikel/68423e5cf564057f.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Sakana AI vil bruge Sawara i industrien",
-     "dato": "2026-11-28T14:00:00",
-     "foerst_set": "2026-11-28T17:09:02",
-     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-     "side": "artikel/d3778604bcc77de9.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Nvidia beder partnere pause serverleverancer til fire lande",
-     "dato": "2026-11-26T20:03:54",
-     "foerst_set": "2026-11-26T21:52:10",
-     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-     "side": "artikel/4c9ff179b519e288.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Character.AI vil sælge private chats på auktion",
-     "dato": "2026-11-25T17:35:58",
-     "foerst_set": "2026-11-26T00:38:08",
-     "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-     "side": "artikel/a07adeabc9e7c59f.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -488,9 +551,18 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 15,
-   "som_ekstra": 5,
+   "i_listen": 16,
+   "som_ekstra": 7,
    "seneste": [
+    {
+     "rubrik": "Valve aflyser Steam Next Fest i februar 2027",
+     "dato": "",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+     "side": "",
+     "hvor": "under",
+     "under": "Valve aflyser Steam Next Fest i februar"
+    },
     {
      "rubrik": "Apple indgår nyhedsaftaler til Siri AI",
      "dato": "",
@@ -528,6 +600,15 @@ window.KILDER_STATUS = {
      "under": "Amazon og Meta forhandler om Muse-adgang"
     },
     {
+     "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+    },
+    {
      "rubrik": "Anthropic opgraderer Claude til svære tekniske opgaver",
      "dato": "",
      "foerst_set": "2026-11-09T19:04:48",
@@ -535,6 +616,51 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
+    },
+    {
+     "rubrik": "Google afkobler AI-træning fra søgehistorik",
+     "dato": "2026-12-01T17:15:33",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "side": "artikel/d938a956305919b2.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Jensen Huang: Jeg troede ikke på spionanklage",
+     "dato": "2026-12-01T10:21:28",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "side": "artikel/911ea08fef65d739.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google vil gøre Search til personlig AI-agent",
+     "dato": "2026-12-01T15:45:10",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "side": "artikel/7c1ba4c115c883e1.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Muse Charm koster 299 dollar",
+     "dato": "2026-12-01T12:34:13",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+     "side": "artikel/94a9d480b60a797c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Anthropic finder teoretisk svaghed i gitterkryptografi",
+     "dato": "2026-12-01T16:07:43",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+     "side": "artikel/2efc86aff7b26e2a.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "College Board-brud kan spores til ARTEX",
@@ -547,7 +673,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Nvidia opretter tre roller til eksportkontrol",
-     "dato": "2026-11-30T10:03:11",
+     "dato": "2026-11-30T15:03:11",
      "foerst_set": "2026-12-01T03:00:49",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
      "side": "artikel/585d844d5211d803.html",
@@ -565,7 +691,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Amazon bygger kontorprogrammer til AI-agenter",
-     "dato": "2026-11-30T08:14:30",
+     "dato": "2026-11-30T13:14:30",
      "foerst_set": "2026-11-30T14:35:18",
      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
      "side": "artikel/11cdf4b9390b2e06.html",
@@ -583,7 +709,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Samsung undersøger nye vinkler på gamle fotos",
-     "dato": "2026-11-28T13:54:58",
+     "dato": "2026-11-28T18:54:58",
      "foerst_set": "2026-11-29T01:33:20",
      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
      "side": "artikel/fe0929ed6a70eeaa.html",
@@ -592,55 +718,10 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Androids AI bygger widgets – men busplanen driller",
-     "dato": "2026-11-27T09:00:00",
+     "dato": "2026-11-27T14:00:00",
      "foerst_set": "2026-11-27T21:36:02",
      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
      "side": "artikel/87888e32631326be.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "SpaceX får lov til AI-satellitter",
-     "dato": "2026-11-25T17:44:51",
-     "foerst_set": "2026-11-26T00:38:08",
-     "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-     "side": "artikel/4d16d40e18b4b18e.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Nothing viser øretelefoner, der optager samtaler",
-     "dato": "2026-11-25T16:00:59",
-     "foerst_set": "2026-11-26T00:38:08",
-     "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-     "side": "artikel/0cb6d0baeb4947fe.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google-patent vil gøre dig til AI-hovedperson",
-     "dato": "2026-11-25T21:51:26",
-     "foerst_set": "2026-11-26T00:38:08",
-     "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-     "side": "artikel/6d162717023fa73f.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Akai åbner instrumenter for AI-ændringer",
-     "dato": "2026-11-25T13:00:00",
-     "foerst_set": "2026-11-25T14:52:19",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-     "side": "artikel/62d538fd46658027.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Tidal vil fjerne AI-genereret musik",
-     "dato": "2026-11-24T17:17:09",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-     "side": "artikel/31bde7b6ca68e4a6.html",
      "hvor": "forside",
      "under": ""
     }
@@ -652,10 +733,10 @@ window.KILDER_STATUS = {
     ],
     [
      "Ars Technica AI",
-     1
+     2
     ],
     [
-     "MIT Tech Review AI",
+     "Google DeepMind",
      1
     ],
     [
@@ -674,7 +755,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 3,
+   "i_listen": 4,
    "som_ekstra": 2,
    "seneste": [
     {
@@ -696,6 +777,24 @@ window.KILDER_STATUS = {
      "under": "OpenAI modsagsøger Apple for hemmelighedstyveri"
     },
     {
+     "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
+     "dato": "2026-12-01T19:17:08",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+     "side": "artikel/acebe20627149f16.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Valve aflyser Steam Next Fest i februar",
+     "dato": "2026-11-30T22:19:21",
+     "foerst_set": "2026-12-01T03:00:49",
+     "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+     "side": "artikel/b3f84be7b68d31ca.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "GPT-6 Astra fandt fejl i fysikernes svar",
      "dato": "2026-11-25T12:00:28",
      "foerst_set": "2026-11-25T14:52:19",
@@ -712,21 +811,12 @@ window.KILDER_STATUS = {
      "side": "artikel/fe54c6aaa8824096.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Amazon: AI-agenter fandt ukendt sikkerhedshul",
-     "dato": "2026-11-24T12:30:05",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-     "side": "artikel/dad9742e3b9b29ab.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "The Verge AI",
-     1
+     2
     ],
     [
      "TechCrunch AI",
@@ -744,17 +834,35 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 6,
-   "i_listen": 5,
-   "som_ekstra": 1,
+   "i_listen": 6,
+   "som_ekstra": 0,
    "seneste": [
     {
-     "rubrik": "Aaronson: Rygte om RSA-gennembrud",
-     "dato": "",
-     "foerst_set": "2026-12-01T03:00:49",
-     "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "side": "",
-     "hvor": "under",
-     "under": "Anthropic afkræfter rygter om brud på RSA-2048"
+     "rubrik": "Anthropic finder hurtigere angreb på ML-KEM",
+     "dato": "2026-12-01T10:25:16",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "side": "artikel/3525699842eb4abc.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CrowdStrike: AIDR skal spore AI-agenters handlinger",
+     "dato": "2026-12-01T13:00:00",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+     "side": "artikel/a2ed34448d008689.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "MIT-rapport: AI-agenter øger trafikken 450%",
+     "dato": "2026-12-01T12:00:00",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+     "side": "artikel/1dc831bda624a0c3.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Enact Intelligence rejser 30 mio. dollar",
@@ -782,32 +890,9 @@ window.KILDER_STATUS = {
      "side": "artikel/20ed3c7d1f7fda5e.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "MIT Technology Review: AI-agenter presser virksomheders netværk",
-     "dato": "2026-11-24T15:15:16",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-     "side": "artikel/ba625c17c59cc4b2.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Nagel afviser Anthropics argument om bevidst AI",
-     "dato": "2026-11-23T17:36:08",
-     "foerst_set": "2026-11-23T20:30:41",
-     "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-     "side": "artikel/e3357160a21f62e3.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
-   "overlap": [
-    [
-     "The Verge AI",
-     1
-    ]
-   ]
+   "overlap": []
   },
   {
    "navn": "OpenAI Blog",
@@ -822,6 +907,15 @@ window.KILDER_STATUS = {
    "i_listen": 17,
    "som_ekstra": 0,
    "seneste": [
+    {
+     "rubrik": "GPT-6 Cyber lander på Amazon Bedrock",
+     "dato": "2026-12-01T16:30:00",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://openai.com/index/openai-aws-reinvent-2026",
+     "side": "artikel/a9a14baf8353ca1b.html",
+     "hvor": "forside",
+     "under": ""
+    },
     {
      "rubrik": "Netomi lader OpenAI-modeller forme hele hjemmesiden",
      "dato": "2026-11-30T08:00:00",
@@ -920,15 +1014,6 @@ window.KILDER_STATUS = {
      "side": "artikel/c2d364619a446974.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "OpenAI lader Codex opspore hastighedsfejl",
-     "dato": "2026-11-19T08:00:00",
-     "foerst_set": "2026-11-19T23:12:19",
-     "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-     "side": "artikel/6ea811258a465008.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": []
@@ -940,13 +1025,63 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 4,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+     "dato": "2026-11-18T18:13:42",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+     "side": "artikel/5d2eb708222dfe77.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+     "dato": "2026-11-18T21:35:43",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+     "side": "artikel/88e5a492fec09122.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
+     "dato": "2026-11-10T16:03:47",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+     "side": "artikel/e38c92a7cefc59fe.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "Google Gemini",
+     3
+    ],
+    [
+     "Simon Willison AI",
+     2
+    ],
+    [
+     "The Verge AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",
