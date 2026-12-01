@@ -1,23 +1,10 @@
 {
- "rubrik": "Mere kapabel AI møder skærpede grænser for kode, data og chips",
- "indledning": "Ugen viser både et teknologisk ryk og en række forsøg på at trække grænser: nye modeller og agenter får større selvstændighed, mens platforme, domstole og eksportkrav sætter rammer.",
+ "rubrik": "Nye modelgreb, forskningsbeviser og skærpet kontrol",
+ "indledning": "Perioden viser AI som både forskningsværktøj og politisk infrastruktur: nye arkitekturer og proteindesign går side om side med udskudt træning og skærpet chipkontrol.",
  "historier": [
   {
-   "overskrift": "Google viser Gemini 4 Hydrogen",
-   "tekst": "Google har vist Gemini 4 Hydrogen som en ny model til både almindeligt arbejde og samarbejde mellem flere modeller. Ifølge Google kan den bruges i Gemini-appen og Search, og selskabet fremhæver tidlige 3D-projekter. Eksemplerne er Googles egne og ikke en uafhængig test.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-   "kategori": "Hverdags-AI",
-   "billede": "",
-   "dato": "2026-11-23T18:00:00+00:00",
-   "andre": [],
-   "titel": "See what 6 builders are making with Gemini 4 Hydrogen",
-   "rubrik": "Gemini 4 Hydrogen skaber klikbar møl",
-   "resume_da": "En animation med lyd og en tredimensionel ørkenranch er blandt de tidlige projekter, Google fremhæver for sin nye AI-model.",
-   "artikel_signatur": "80b2a1317d7f0ca7d9446839a400dbe5d928de6fb1f93f0d7a88c69189489e43"
-  },
-  {
-   "overskrift": "GLM-5.4 gentager lag uden flere parametre",
-   "tekst": "Z.ai har frigivet GLM-5.4 med en Loop Transformer, hvor en gruppe lag kører flere gange og arbejder videre på mellemresultatet. Ifølge Z.ai giver det et dybere netværk uden flere parametre. Simon Willison har testet adgang via Coding Plan og sammenlignet billeder; kilden dokumenterer ikke kodeevner.",
+   "overskrift": "Z.ai frigiver GLM-5.4 med Loop Transformer",
+   "tekst": "Z.ai har frigivet GLM-5.4, første model med Loop Transformer, hvor en gruppe lag kører flere gange uden at øge parameterantallet. Simon Willison har testet adgang via Coding Plan og sammenlignet billeder; kilden indeholder ikke test af programmeringsevne.",
    "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
    "kategori": "Lanceringer",
    "billede": "data/img/95e9133106ff272e.webp",
@@ -29,109 +16,125 @@
    "artikel_signatur": "cdf30242e716e3d6c3f8728856e0a5a2b609506ac035f341fe63aa9b5ba3f78c"
   },
   {
-   "overskrift": "Anthropic lader agenter godkende kode",
-   "tekst": "Anthropic lancerer Claude Ship, hvor AI-agenter kan gennemgå, rette og godkende rutinemæssige kodeændringer efter regler, som udviklerholdet skriver. Code Review er generelt tilgængeligt, mens PR Steward og Claude Approvals er i beta. Anthropic anbefaler først en observerende tilstand.",
-   "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/8a0aa80b86236e39.webp",
-   "dato": "2026-11-23T22:05:50+00:00",
-   "andre": [
-    {
-     "kilde": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-     "rubrik": "Claude Ship kan rette og godkende kode",
-     "resume_da": "Anthropics nye værktøjer kan gribe ind, når et kodeforslag støder på problemer, og godkende rutineændringer, hvis virksomhedens regler tillader det.",
-     "dato": "2026-11-23T15:00:00-05:00",
-     "foerst_set": "2026-11-23T20:30:41.511519+00:00"
-    }
-   ],
-   "titel": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-   "rubrik": "Anthropic lader Claude godkende kodeændringer",
-   "resume_da": "Udviklere kan opstille regler for, hvornår en AI-agent må godkende ændringer, og hvornår et menneske skal tage stilling.",
-   "artikel_signatur": "76cb8bed39d1b672ab94c2b6443b2c7a55b45178ab32afc7b896b543242e6346"
-  },
-  {
-   "overskrift": "Tidal vil fjerne millioner af AI-sange",
-   "tekst": "Tidal vil fra 9. december fjerne musik, der udelukkende er AI-genereret, og forventer over 29 millioner slettede numre ved årets udgang. Sange med AI-hjælp er fortsat tilladt. Tjenesten vil afvise 80.000-85.000 nye AI-numre dagligt og bruger metadata og værktøjer til at identificere dem.",
-   "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-   "kategori": "Samfund & etik",
-   "billede": "data/img/f9acaf42b48a8386.webp",
-   "dato": "2026-11-24T16:46:00+00:00",
+   "overskrift": "GPT-6.2 Astra designer små proteiner",
+   "tekst": "OpenAI oplyser, at GPT-6.2 Astra har foreslået små proteiner, som i laboratorieforsøg viste tegn på binding til fem målproteiner. Specialiserede modeller hjalp med sekvenser og udvælgelse. Forsøgene viser binding, ikke at proteinerne er klar til brug.",
+   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "kategori": "Forskning",
+   "billede": "",
+   "dato": "2026-11-24T13:00:00+00:00",
    "andre": [],
-   "titel": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-   "rubrik": "Tidal vil fjerne millioner af AI-sange",
-   "resume_da": "Musiktjenesten begynder fjernelsen 9. december. Sange, der er lavet med hjælp fra AI, vil fortsat være tilladt.",
-   "artikel_signatur": "e679fb428cfb5f0692a2918c164ccdd8fdfd806c0052ddf83de09a3b2a38eb83"
+   "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "rubrik": "GPT-6.2 designer proteiner, der binder sig",
+   "resume_da": "Laboratorieforsøg viste tegn på binding til fem udvalgte proteiner. Specialiserede modeller hjalp dog med at gøre forslagene klar til test.",
+   "artikel_signatur": "a2ffd9140f9aa74ec4c107ae0ddf908481be8ca66ae17fad635c93ef2b7cccad"
   },
   {
-   "overskrift": "Character.AI vil sælge private chats på auktion",
-   "tekst": "Character.AI planlægger at sælge private samtaler på auktion 1. december under konkursbehandlingen. 42 amerikanske delstatsjustitsministre vil stoppe salget og peger på IP-adresser og risiko for videresalg. En kendt budgiver er Smirks and Pangs Acquisition LLC; det er uklart, hvem der står bag.",
-   "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "overskrift": "Anthropic udskyder næste pre-training",
+   "tekst": "Anthropic udskyder pre-training af sin næste model med mindst seks uger til januar og flytter over 100 tekniske medarbejdere til sikkerhed og alignment. Samtidig foreslår CEO Dario Amodei lovkrav om ventetid, men selskabet forpligter sig kun til 14 dage i et eksperiment.",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
    "kategori": "Politik & jura",
-   "billede": "data/img/9b0df4f9430c1645.webp",
-   "dato": "2026-11-25T17:35:58+00:00",
+   "billede": "data/img/0f88d929b2564f40.webp",
+   "dato": "2026-11-30T15:59:45+00:00",
    "andre": [
     {
+     "kilde": "Ars Technica AI",
+     "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+     "rubrik": "Anthropic udskyder modeltræning til januar",
+     "resume_da": "Selskabet vil lukke sikkerhedshuller og indfører en 14-dages venteperiode mod AI-selvforbedring.",
+     "dato": "2026-11-30T17:22:08+00:00",
+     "foerst_set": "2026-12-01T03:00:49.196108+00:00"
+    },
+    {
      "kilde": "The Verge AI",
-     "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-     "rubrik": "42 statsadvokater vil standse Character.AI-datasalg",
-     "resume_da": "De anklager selskabet for at planlægge en auktion over private chats fra mere end 21 millioner amerikanske konti under konkursbehandlingen.",
-     "dato": "2026-11-26 04:54:40-05:00",
-     "foerst_set": "2026-11-26T21:52:10.722629+00:00"
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+     "rubrik": "Anthropic udskyder næste pretræning i mindst seks uger",
+     "resume_da": "Dario Amodei vil have en fartgrænse for AI-udvikling og udskyder samtidig Anthropics næste pretræning i mindst seks uger for at styrke sikkerhed og alignment.",
+     "dato": "2026-11-30T10:10:04-05:00",
+     "foerst_set": "2026-12-01T03:00:49.196108+00:00"
     }
    ],
-   "titel": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-   "rubrik": "Character.AI vil sælge private chats på auktion",
-   "resume_da": "En gruppe på 42 amerikanske justitsministre forsøger at stoppe salget af brugerdata i forbindelse med AI-selskabets konkurs.",
-   "artikel_signatur": "665fbb60ece69fe63c1e6483d9aaab3a1e50d97b9eaab48ab26369dc03fcb128"
+   "titel": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "rubrik": "Anthropic udskyder pre-training i mindst seks uger",
+   "resume_da": "CEO Dario Amodei flytter over 100 ansatte til sikkerhedsarbejde og foreslår samtidig lovkrav om ventetid på 60-90 dage for nye modeller.",
+   "artikel_signatur": "d48afb5f04cdebd928f48b3c9c6bfaaab2b446d94802b8f5016134afce762eb0"
   },
   {
-   "overskrift": "Nvidia pauser serverleverancer i Sydøstasien",
-   "tekst": "Nvidia har bedt partnere som Dell og Super Micro sætte serverleverancer til Malaysia, Singapore, Thailand og Indonesien på pause. Pausen skal undersøge, om regionale partnere overholder amerikanske eksportkrav. Kinesiske virksomheder har brugt Nvidia-chips via datacentre i landene; varighed og omfang er uafklaret.",
-   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "kategori": "Penge & marked",
-   "billede": "data/img/e13a9ea58dbd4989.webp",
-   "dato": "2026-11-26T20:03:54+00:00",
-   "andre": [],
-   "titel": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "rubrik": "Nvidia beder partnere pause serverleverancer til fire lande",
-   "resume_da": "Pausen rammer Malaysia, Singapore, Thailand og Indonesien. Nvidia vil undersøge, om regionale partnere overholder amerikanske eksportkrav.",
-   "artikel_signatur": "4d89de5fe8b10089b09623c079868cd713ef10e89c2660245c1b78d8809a1fb9"
+   "overskrift": "AWS lancerer AI-native kontorprogrammer",
+   "tekst": "AWS har præsenteret Quick Docs, Quick Sheets og Quick Slides, hvor AI-agenter kan redigere filer, svare på kommentarer og lave sporede ændringer. Quick Docs åbner i preview i december, de øvrige i januar 2027; prisen starter på 20 dollar pr. bruger om måneden.",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "kategori": "Lanceringer",
+   "billede": "",
+   "dato": "2026-11-30T08:14:30-05:00",
+   "andre": [
+    {
+     "kilde": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+     "rubrik": "AWS lancerer Quick Docs, Quick Sheets, Quick Slides",
+     "resume_da": "De tre AI-native apps indgår i AWS Quick og skal understøtte mennesker og agenter, der arbejder sammen i skyen.",
+     "dato": "2026-11-30 13:47:50+00:00",
+     "foerst_set": "2026-11-30T14:35:18.925143+00:00"
+    }
+   ],
+   "titel": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "rubrik": "Amazon bygger kontorprogrammer til AI-agenter",
+   "resume_da": "Quick Docs, Sheets og Slides lader AI-agenter redigere filer med egen markør. Docs kan prøves i december, prisen starter ved 20 dollar pr. bruger.",
+   "artikel_signatur": "f38fcaf2f5f5e7972faae0b7db50a5099a7cfef654b59c53673e374b7c82d56c"
+  },
+  {
+   "overskrift": "Nvidia strammer eksportkontrol",
+   "tekst": "Nvidia opretter tre nye compliance- og sikkerhedsroller og kræver, at ikke-amerikanske neocloud-kunder bruger Fleet Intelligence til at spore, hvor købte produkter ender. Selskabet følger også nye amerikanske regler for fjernadgang til avancerede chips.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "kategori": "Politik & jura",
+   "billede": "",
+   "dato": "2026-11-30T10:03:11-05:00",
+   "andre": [
+    {
+     "kilde": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+     "rubrik": "Nvidia kræver GPU-sporing uden for USA",
+     "resume_da": "Nye chefer og obligatorisk Fleet Intelligence skal gøre GPU-data lettere at kontrollere for amerikanske eksportmyndigheder.",
+     "dato": "2026-11-30T16:15:45+00:00",
+     "foerst_set": "2026-12-01T03:00:49.196108+00:00"
+    }
+   ],
+   "titel": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "rubrik": "Nvidia opretter tre roller til eksportkontrol",
+   "resume_da": "Nvidia kræver, at ikke-amerikanske neocloud-kunder bruger Fleet Intelligence til at spore, hvor købte produkter ender, og følger nye fjernadgangsregler.",
+   "artikel_signatur": "4f9e8934b314ee61a408a43ccd9527c3e81634e6a7bc7c4527fed8c2c2f02f7e"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens vigtigste fælles træk er, at AI ikke bare bliver bedre til at svare, men flyttes ind i længere arbejdsgange og nye modelarkitekturer. Google viser Gemini 4 Hydrogen som en model til både almindeligt arbejde og samarbejde mellem flere modeller, med eksempler som interaktive 3D-scener; samtidig frigiver Z.ai GLM-5.4, hvor en gruppe lag kører flere gange for at give mere dybde uden flere parametre. Anthropic går et skridt videre med Claude Ship, hvor agenter kan rette og efter regler godkende kodeændringer. Forskellen er, at Google og Z.ai især ændrer modellens evner, mens Anthropic ændrer selve arbejdsdelingen mellem menneske og agent.",
+   "tekst": "To spor løber gennem perioden: modellerne bliver både mere effektive i arkitekturen og mere brugbare som forskningsværktøj, mens adgangen til dem bliver et politisk og kommercielt spørgsmål. Z.ai's GLM-5.4 gentager lag i et såkaldt Loop Transformer og viser en vej til dybere netværk uden flere parametre; Simon Willison har testet adgangen, men kilden dokumenterer ikke programmeringsevne. OpenAI går en anden vej med GPT-6.2 Astra, som ifølge OpenAI har designet små proteiner, der i laboratorieforsøg viste tegn på binding til fem målproteiner. Det er en anden slags evidens: arkitektur mod anvendt videnskab.",
    "links": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
     "https://simonwillison.net/2026/Nov/23/glm-54/",
-    "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
    ]
   },
   {
-   "tekst": "Kontrolspørgsmålet vokser samtidig i to forskellige spor. Tidal sætter en hård grænse for fuldt AI-genereret musik og vil fjerne over 29 millioner numre, fordi tjenesten vil beskytte kunstnere og lyttere mod AI-slop. Character.AI-sagen handler derimod om data, som allerede er skabt i samtaler: 42 delstatsjustitsministre vil stoppe et konkursauktionssalg af private chats. Begge steder forsøger aktører at definere, hvad AI-indhold og brugerdata må bruges til, men Tidal gør det som platformregel, mens Character.AI-sagen afgøres i konkursretten.",
+   "tekst": "Samtidig strammer både selskaber og stater rammerne. Anthropic udskyder pre-training af sin næste model i mindst seks uger og flytter over 100 medarbejdere til sikkerhed og alignment; CEO Dario Amodei foreslår lovkrav om ventetid, men selskabet forpligter sig kun til 14 dage i et eksperiment. Nvidia svarer på eksportkontrol med nye compliance-roller og krav om sporing via Fleet Intelligence, så myndigheder og kunder kan se, hvor chips ender. Det viser, at frontier AI ikke kun konkurrerer på evner, men også på dokumentation og adgang.",
    "links": [
-    "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-    "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
    ]
   },
   {
-   "tekst": "Under det hele ligger hardware- og eksportbåndet. Nvidia har bedt partnere pause serverleverancer til fire sydøstasiatiske lande, mens selskabet undersøger overholdelse af amerikanske eksportkrav. Det viser, at de nye model- og agentevner ikke kun afhænger af software, men også af hvor regnekraften står, og hvem der må bruge den. Der er ikke én fælles årsag i historierne, men samme spænding: mere kapabel AI møder flere regler for indhold, data og chips.",
+   "tekst": "På produktfronten flytter AI ind i hverdagens arbejdsgange. AWS lancerer Quick Docs, Sheets og Slides, hvor agenter kan redigere filer og lave sporede ændringer, med preview i december og januar. Det minder om, at modelnyhederne først bliver mærkbare, når de lander i værktøjer, folk allerede bruger – og at løfterne først kan vurderes, når programmerne er tilgængelige. Tilsammen peger perioden mod mere specialiserede modeller, tættere kobling til forskning og arbejde samt flere kontrolpunkter omkring dem.",
    "links": [
-    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
    ]
   }
  ],
- "tendens": "Uafklaret: Tidal har ikke forklaret, hvordan tjenesten konkret genkender fuldt AI-genereret musik; kilden nævner metadata og et detektionsværktøj, men ikke en uafhængig test.",
+ "tendens": "Følg om Anthropics 14-dages venteperiode bliver mere end et eksperiment, og om Nvidias Fleet Intelligence i praksis kan dokumentere, hvor avancerede chips ender. Begge er annoncerede tiltag; deres effekt er ikke afprøvet i perioden.",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "4a3d2a6e14e276f7faa97f1e44518f6a4437a0e9beec59cb3a74ab34baff39b9",
- "dato": "2026-11-30T15:05:45.988633+00:00",
- "opdateret": "2026-11-30T15:05:45.988633+00:00",
- "periode_fra": "2026-11-22T23:00:00+00:00",
- "periode_til": "2026-11-29T23:00:00+00:00",
+ "basis_signatur": "aa7e79507432707b0e210f7b1fa147c88cc12fc5b39f7d1dc5697745d84a8524",
+ "dato": "2026-12-01T03:29:09.843297+00:00",
+ "opdateret": "2026-12-01T03:29:09.843297+00:00",
+ "periode_fra": "2026-11-23T23:00:00+00:00",
+ "periode_til": "2026-11-30T23:00:00+00:00",
  "stats": {
   "historier": 55,
-  "kilder": 8
+  "kilder": 9
  }
 }

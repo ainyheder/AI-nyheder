@@ -1,17 +1,17 @@
 {
-  "opdateret": "2026-11-30T14:52:58.329499+00:00",
+  "opdateret": "2026-12-01T03:00:49.196108+00:00",
   "status": "reserve",
   "model": "deepseek-flash",
   "reasoning_effort": "low",
   "regelbaseret_udvalg": [
     "https://mistral.ai/news/mistral-multimodal-embed/",
-    "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+    "https://huggingface.co/blog/allenai/olmicro",
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
   ],
-  "input_fingerprint": "d81f670b20a52ec0",
-  "forklaring": "Redaktionsmødet fejlede: ValueError",
-  "modelkald": 2,
-  "kildehentninger": 4,
+  "input_fingerprint": "130c24b5d32602e6",
+  "forklaring": "Den færdige udgave blev ikke godkendt mod kilderne",
+  "modelkald": 3,
+  "kildehentninger": 8,
   "vaerktoejer": [
     {
       "vaerktoej": "laes_kilde",
@@ -30,11 +30,35 @@
       "fejl": null
     },
     {
-      "vaerktoej": "find_kilder",
+      "vaerktoej": "laes_kilde",
+      "fejl": null
+    },
+    {
+      "vaerktoej": "laes_kilde",
+      "fejl": null
+    },
+    {
+      "vaerktoej": "laes_kilde",
+      "fejl": null
+    },
+    {
+      "vaerktoej": "laes_kilde",
+      "fejl": null
+    },
+    {
+      "vaerktoej": "aflever_udgave",
       "fejl": null
     }
   ],
   "kildegrundlag": [
+    {
+      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "grundlag": "kildetekst"
+    },
+    {
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "grundlag": "kildetekst"
+    },
     {
       "link": "https://mistral.ai/news/mistral-multimodal-embed/",
       "grundlag": "kildetekst"
@@ -44,18 +68,26 @@
       "grundlag": "kildetekst"
     },
     {
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
       "grundlag": "kildetekst"
     },
     {
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "grundlag": "kildetekst"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "grundlag": "kildetekst"
+    },
+    {
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
       "grundlag": "kildetekst"
     }
   ],
   "udgivet_udvalg": [
     "https://mistral.ai/news/mistral-multimodal-embed/",
-    "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+    "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
   ],
-  "afventer_artikler": 59
+  "afventer_artikler": 45
 }
