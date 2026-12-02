@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-12-01T23:01:56.732126+00:00",
+  "opdateret": "2026-12-02T21:58:04.658191+00:00",
   "kladder": [
     {
       "titel": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
@@ -45,6 +45,7 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Mistral lancerer Voxtral Transcribe 3 til 50 sprog",
       "resume_da": "Modellen lover realtidstranskription og diarisering på over 50 sprog; Mistral kalder selv resultatet state-of-the-art.",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -61,41 +62,7 @@
         "emne": "mistral voxtral transcribe 3"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 6,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "resume": "",
-      "dato": "2026-12-01T17:01:46+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "CellGemma forudsiger cellerespons for kræftforskning",
-      "resume_da": "Google DeepMind præsenterer modellen; materialet angiver ikke adgang eller testresultater.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Google DeepMind præsenterer CellGemma, en model der skal forudsige celleresponser og accelerere kræftforskning.",
-        "forbehold": "Materialet oplyser ikke adgang, modeldetaljer eller testresultater.",
-        "emne": "cellgemma"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
@@ -125,6 +92,39 @@
         "begrundelse": "AllenAI introducerer DR Tulu 2 som en åben deep research-agent trænet i simulerede miljøer.",
         "forbehold": "Kilden kalder den en agent; materialet specificerer ikke modelvægte, adgang eller testresultater.",
         "emne": "dr tulu 2"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 5,
+      "afventer": [
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "resume": "",
+      "dato": "2026-12-01T17:01:46+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "CellGemma forudsiger cellerespons for kræftforskning",
+      "resume_da": "Google DeepMind præsenterer modellen; materialet angiver ikke adgang eller testresultater.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google DeepMind præsenterer CellGemma, en model der skal forudsige celleresponser og accelerere kræftforskning.",
+        "forbehold": "Materialet oplyser ikke adgang, modeldetaljer eller testresultater.",
+        "emne": "cellgemma"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "kat_ai": true,
@@ -200,6 +200,21 @@
       ]
     },
     {
+      "titel": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "resume": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "dato": "2026-12-02T17:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "SpaceX is planning to launch $19 billion of chips into space every year",
       "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
       "resume": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
@@ -224,39 +239,6 @@
         "begrundelse": "SpaceX og Nvidia viser chipkonfiguration til Starmind-konstellationen med plan om chips for 19 mia. dollars årligt.",
         "forbehold": "Planlagte tal og tidslinje er ikke bekræftet i drift.",
         "emne": "spacex nvidia starmind"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "resume": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "dato": "2026-12-01T17:15:52+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Dommer irettesætter advokat for AI-brug i retten",
-      "resume_da": "Advokaten fortsatte med at bruge AI til at besvare spørgsmål under resten af retsmødet, efter dommeren greb ind.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Dommer irettesatte advokat, der næsten udelukkende brugte realtids-AI i retten, og advokaten fortsatte under resten af høringen.",
-        "forbehold": "Kun kort uddrag; detaljer om sagen og dommerens begrundelse fremgår ikke.",
-        "emne": "advokat ai i retten"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "kat_ai": true,
@@ -299,6 +281,39 @@
       ]
     },
     {
+      "titel": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "resume": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "dato": "2026-12-01T17:15:52+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Dommer irettesætter advokat for AI-brug i retten",
+      "resume_da": "Advokaten fortsatte med at bruge AI til at besvare spørgsmål under resten af retsmødet, efter dommeren greb ind.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Dommer irettesatte advokat, der næsten udelukkende brugte realtids-AI i retten, og advokaten fortsatte under resten af høringen.",
+        "forbehold": "Kun kort uddrag; detaljer om sagen og dommerens begrundelse fremgår ikke.",
+        "emne": "advokat ai i retten"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "afventer": [
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
       "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
       "resume": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
@@ -328,6 +343,81 @@
       "kat_ai": true,
       "prio": 5,
       "afventer": [
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "resume": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "dato": "2026-12-02T20:46:53+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "resume": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "dato": "2026-12-02T20:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "resume": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "dato": "2026-12-02T19:29:16+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "resume": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "dato": "2026-12-02T19:21:36+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "resume": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+      "dato": "2026-12-02T14:01:43-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
     },
@@ -368,7 +458,7 @@
       "titel": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
       "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
       "resume": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
-      "dato": "2026-12-01T09:55:32-05:00",
+      "dato": "2026-12-01T14:55:32+00:00",
       "kilde": "The Verge AI",
       "kategori": "Lanceringer",
       "foerst_set": "2026-12-01T23:01:56.732126+00:00",
@@ -394,6 +484,321 @@
       "kat_ai": true,
       "prio": 4,
       "afventer": [
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "resume": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "dato": "2026-12-02T17:02:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "See what 14 builders are making with Gemini 4 models",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "resume": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+      "dato": "2026-12-02T17:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "resume": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "dato": "2026-12-02T16:55:23+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "resume": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "dato": "2026-12-02T16:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "resume": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+      "dato": "2026-12-02T11:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "resume": "",
+      "dato": "2026-12-02T15:59:23+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "resume": "",
+      "dato": "2026-12-02T15:06:47+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "resume": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "dato": "2026-12-02T14:35:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "resume": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+      "dato": "2026-12-02T09:30:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "resume": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "dato": "2026-12-02T14:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "resume": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "dato": "2026-12-02T13:01:50+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "resume": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "dato": "2026-12-02T13:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Motional goes driverless in Las Vegas",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "resume": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "dato": "2026-12-02T13:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "resume": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+      "dato": "2026-12-02T07:27:57-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Will Congress hunt Jensen Huang for sport?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "resume": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
+      "dato": "2026-12-02T07:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "link": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "resume": "",
+      "dato": "2026-12-02T10:46:44+00:00",
+      "kilde": "Mistral AI",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Content authenticity and detection tools for generative AI transparency",
+      "link": "https://mistral.ai/news/content-authenticity/",
+      "resume": "",
+      "dato": "2026-12-02T10:43:32+00:00",
+      "kilde": "Mistral AI",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "link": "https://mistral.ai/news/glm-5-4/",
+      "resume": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "dato": "2026-12-02T05:19:19+00:00",
+      "kilde": "Mistral AI",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "resume": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "dato": "2026-12-02T01:05:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Voice Code Bench joins the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "resume": "",
+      "dato": "2026-12-02T00:00:00+00:00",
+      "kilde": "Hugging Face",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "resume": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "dato": "2026-12-02T00:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "eget_foerst_set": "2026-12-02T21:58:04.658191+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
     },
@@ -441,6 +846,7 @@
       "eget_foerst_set": "2026-12-01T03:00:49.196108+00:00",
       "rubrik": "Rygte om faktoriseringsgennembrud vækker krypto-frygt",
       "resume_da": "Et frontier-lab siges at have en matematisk metode, der gør faktorisering af store tal lettere; hvis sandt, kan det true kryptering.",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -457,7 +863,6 @@
         "emne": "ai trussel mod kryptering"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 4,
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
@@ -507,6 +912,7 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "MIT Tech Review: Agentisk AI kræver anden databehandling",
       "resume_da": "Ifølge artiklen er klassisk binær computing præcis og forudsigelig, mens agentisk AI og robotter arbejder med tvetydige, probabilistiske opgaver.",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -523,7 +929,6 @@
         "emne": "kognitivt netværk agentisk ai"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 3,
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
@@ -573,6 +978,7 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "VAKRA deler erfaringer med CUGA om konfiguration",
       "resume_da": "Materialet har kun titlen og ingen uddybning af, hvad VAKRA lærte CUGA.",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -589,41 +995,7 @@
         "emne": "vakra cuga agent harness"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 2,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "resume": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "dato": "2026-11-24T13:07:53+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
-      "rubrik": "Mass Spec Skills hjælper med at identificere molekyler",
-      "resume_da": "Værktøjet hjælper forskere med at fortolke massespektre i Google Antigravity.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google præsenterer Mass Spec Skills til fortolkning af massespektre i Google Antigravity.",
-        "forbehold": "Materialet oplyser ikke resultater, begrænsninger eller adgangsvilkår.",
-        "emne": "mass spec skills"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 6,
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
@@ -639,6 +1011,7 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Cursor omdøbes til Grok Build ifølge citat",
       "resume_da": "Citatet skelner mellem flere Grok Build-navne og nævner SpaceX-ejerskab; det bekræfter ikke selv ændringen.",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -655,41 +1028,7 @@
         "emne": "grok build navneforvirring"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 2,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "resume": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "dato": "2026-11-23T16:59:40+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "rubrik": "DeepMind bruger agenter til hurtigere kvantealgoritmer",
-      "resume_da": "Google DeepMind kombinerer agentteams og formel verifikation for at forbedre kvantealgoritmer til fusion og kemi.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "DeepMind beskriver brug af agentteams og formel verifikation til at forbedre kvantealgoritmer for fusion og kemi.",
-        "forbehold": "Kun kort omtale; ingen konkrete resultater eller begrænsninger i materialet.",
-        "emne": "google deepmind kvantealgoritmer"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
@@ -861,72 +1200,6 @@
       ]
     },
     {
-      "titel": "How to build and maintain an agentic evaluation",
-      "link": "https://huggingface.co/blog/agentic-evals",
-      "resume": "",
-      "dato": "2026-11-23T00:00:00+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "eget_foerst_set": "2026-11-23T20:30:41.511519+00:00",
-      "rubrik": "Hugging Face guider til agent-evaluering",
-      "resume_da": "Materialet består kun af titlen; den beskriver, hvordan man bygger og vedligeholder evalueringer af agenter.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 1,
-        "dansk": 0,
-        "type": "guide",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Guide til at bygge og vedligeholde agent-evalueringer; kun titel.",
-        "forbehold": "Ingen brødtekst.",
-        "emne": "agent-evaluering"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "link": "https://huggingface.co/blog/inkling2mini",
-      "resume": "",
-      "dato": "2026-11-20T00:00:00+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "eget_foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "rubrik": "Hugging Face præsenterer Inkling 2 Mini",
-      "resume_da": "Den er præsenteret til lokal brug.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Inkling 2 Mini er præsenteret som en model til lokal brug.",
-        "forbehold": "Materialet oplyser ikke om adgang, modelvægte eller testresultater.",
-        "emne": "inkling 2 mini"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 5,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
       "titel": "grok-build-0.1 end of life",
       "link": "https://docs.x.ai/developers/release-notes#grok-build-01-end-of-life",
       "resume": "grok-build-0.1 reached end of life on November 19, 2026 and is no longer served on the API.",
@@ -1087,138 +1360,6 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 3,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "resume": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "dato": "2026-11-10T12:02:28+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-11-10T12:55:44.065731+00:00",
-      "eget_foerst_set": "2026-11-10T12:55:44.065731+00:00",
-      "rubrik": "AlphaProof Code verificerer Signal-kryptering med Lean",
-      "resume_da": "DeepMind oplyser, at agenter skrev tre millioner linjer Lean-beviser for at verificere kernen i Signals kryptering.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "DeepMind introducerer AlphaProof Code, hvis agenter skrev tre millioner Lean-beviser for at verificere kernen i Signals kryptering.",
-        "forbehold": "Kun producentens egen beskrivelse; ingen uafhængig vurdering af resultatet.",
-        "emne": "alphaproof code"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 7,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "resume": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "dato": "2026-11-09T19:51:47+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-11-10T21:56:03.050309+00:00",
-      "eget_foerst_set": "2026-11-10T21:56:03.050309+00:00",
-      "rubrik": "Gemini Robotics 2.5 skal øge robotfærdigheder",
-      "resume_da": "DeepMind kalder modellen sin mest kapable vision-sprog-handlingsmodel og fremhæver forbedret fingerfærdighed, pålidelighed og sikkerhed.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "DeepMind lancerer Gemini Robotics 2.5, en vision-sprog-handlingsmodel med forbedret fingerfærdighed, pålidelighed og sikkerhed.",
-        "forbehold": "Producentens egne påstande; ingen uafhængige test eller adgangsoplysninger.",
-        "emne": "gemini robotics 2.5"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 7,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Opening the datasets behind our AI weather models",
-      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "resume": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "dato": "2026-11-10T11:13:04+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-13T12:33:55.476940+00:00",
-      "eget_foerst_set": "2026-11-13T12:33:55.476940+00:00",
-      "rubrik": "DeepMind åbner data bag AI-vejrmodeller",
-      "resume_da": "Google DeepMind giver adgang til grundlæggende nedbørs- og geostationære satellitdatasæt til at observere planeten.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "DeepMind åbner nedbørs- og satellitdatasæt, som ligger bag selskabets AI-vejrmodeller.",
-        "forbehold": "Omfang, licensvilkår og praktisk anvendelighed fremgår ikke.",
-        "emne": "deepmind vejrdata"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Agentic cheminformatics with Google Antigravity",
-      "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "resume": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "dato": "2026-11-03T17:01:49+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-04T12:26:57.700834+00:00",
-      "eget_foerst_set": "2026-11-04T12:26:57.700834+00:00",
-      "rubrik": "Google Antigravity fremskynder lægemiddelforskning",
-      "resume_da": "DeepMind beskriver, hvordan Antigravity og Cheminformatics Skills søger forbindelser og foreslår nye rigidificerede makrocykler i lægemiddelforskningsarbejdsgange.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "DeepMind beskriver Antigravity og Cheminformatics Skills til lægemiddelforskning, herunder søgning efter forbindelser og forslag til nye makrocykler.",
-        "forbehold": "Ingen modeludgivelse; ingen resultater, adgang eller uafhængig validering fremgår.",
-        "emne": "google antigravity cheminformatics"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
       "afventer": [
         "Mangler en færdig artikel med mindst to udfoldede afsnit"
       ]
@@ -1678,39 +1819,6 @@
         "begrundelse": "FAA undersøger et styrt med en Amazon-leveringsdrone.",
         "forbehold": "Materialet beskriver ikke en konkret AI-rolle i hændelsen.",
         "emne": "amazon prime air"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 1,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-      "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-      "resume": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
-      "dato": "2026-11-24T14:56:50+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-11-24T19:41:33.958103+00:00",
-      "eget_foerst_set": "2026-11-24T19:41:33.958103+00:00",
-      "rubrik": "Trumps og Vances pres fik Jensen Huang tilbage",
-      "resume_da": "Huang-allierede fik de to til at presse Nvidias bestyrelse til at tage ham tilbage.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": false,
-        "model_lancering": false,
-        "begrundelse": "Ifølge artiklen pressede Trump og Vance Nvidias bestyrelse til at tage Jensen Huang tilbage.",
-        "forbehold": "Materialet beskriver ikke dokumentationen for presset eller en konkret forbindelse til AI.",
-        "emne": "nvidia og jensen huang"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 1,
@@ -87428,7 +87536,7 @@
       "titel": "The College Board says SAT test taker data was breached with help from AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
       "resume": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
-      "dato": "2026-11-30T15:32:52-05:00",
+      "dato": "2026-11-30T20:32:52+00:00",
       "kilde": "The Verge AI",
       "kategori": "Samfund & etik",
       "foerst_set": "2026-12-01T03:00:49.196108+00:00",
@@ -87580,7 +87688,7 @@
       "titel": "OpenAI countersues Apple for allegedly stealing trade secrets",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "resume": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
-      "dato": "2026-11-30T14:14:07-05:00",
+      "dato": "2026-11-30T19:14:07+00:00",
       "kilde": "The Verge AI",
       "kategori": "Penge & marked",
       "foerst_set": "2026-11-29T01:33:20.240747+00:00",
@@ -87922,7 +88030,7 @@
       "titel": "Anthropic says its AI hasn’t broken current encryption standards",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
       "resume": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
-      "dato": "2026-11-30T18:06:28-05:00",
+      "dato": "2026-11-30T23:06:28+00:00",
       "kilde": "The Verge AI",
       "kategori": "Samfund & etik",
       "foerst_set": "2026-12-01T03:00:49.196108+00:00",
@@ -88378,6 +88486,35 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Google afkobler AI-træning fra søgehistorik",
       "resume_da": "En ny indstilling skal lade brugere beholde deres Search Services History og samtidig blokere fremtidig aktivitet fra at træne Googles generative AI-modeller.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Google vender tidligere krav",
+          "tekst": "Google er på vej med en ny indstilling, der lader dig sige nej til, at selskabets AI-modeller træner på din aktivitet, uden at du slår din søgehistorik fra. Det er en tilbagerulning af en ændring fra tidligere i år.\n\nTidligere måtte du slå indstillingen Search Services History fra for at forhindre AI-træning på tværs af Googles tjenester. Dengang gjaldt det ifølge The Verge Search, Maps, Shopping, Flights, News, Hotels og Translate."
+        },
+        {
+          "overskrift": "Sådan virker den nye kontrol",
+          "tekst": "Når indstillingen ruller ud i de kommende måneder, kan du justere den fra Googles side Search Services History. Her kan du beholde historikken tændt og samtidig sige nej til, at din fremtidige aktivitet i søgetjenester bruges til at træne generative AI-modeller, altså AI-modeller der kan skabe nyt indhold.\n\nGoogle beskriver de omfattede søgetjenester som Google Search, Maps og Shopping. Indstillingen handler om fremtidig aktivitet."
+        },
+        {
+          "overskrift": "Historikken beholder søgefunktioner",
+          "tekst": "Search Services History styrer ikke kun AI-træning. Indstillingen afgør også, om Google må bruge din aktivitet til at personliggøre oplevelsen i selskabets apps.\n\nMed ændringen kan du beholde autocomplete, altså forslag til søgeord, og gennemse dine tidligere søgninger, mens du blokerer for, at aktiviteten bruges til AI-træning. Det gør valget mere finmasket end den tidligere politik."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Ændringen kan gøre det lettere at sige nej til AI-træning uden at miste de personlige funktioner, som søgehistorikken driver.",
+      "pointer": [
+        "Ny indstilling adskiller AI-træning og søgehistorik.",
+        "Google vender tidligere politik fra.",
+        "Ruller ud i de kommende måneder."
+      ],
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "2667e5f013f66240"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -88394,41 +88531,12 @@
         "emne": "google ai-træning privatliv"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "sektioner": [
-        {
-          "overskrift": "Google vender tidligere krav",
-          "tekst": "Google er på vej med en ny indstilling, der lader dig sige nej til, at selskabets AI-modeller træner på din aktivitet, uden at du slår din søgehistorik fra. Det er en tilbagerulning af en ændring fra tidligere i år.\n\nTidligere måtte du slå indstillingen Search Services History fra for at forhindre AI-træning på tværs af Googles tjenester. Dengang gjaldt det ifølge The Verge Search, Maps, Shopping, Flights, News, Hotels og Translate."
-        },
-        {
-          "overskrift": "Sådan virker den nye kontrol",
-          "tekst": "Når indstillingen ruller ud i de kommende måneder, kan du justere den fra Googles side Search Services History. Her kan du beholde historikken tændt og samtidig sige nej til, at din fremtidige aktivitet i søgetjenester bruges til at træne generative AI-modeller, altså AI-modeller der kan skabe nyt indhold.\n\nGoogle beskriver de omfattede søgetjenester som Google Search, Maps og Shopping. Indstillingen handler om fremtidig aktivitet."
-        },
-        {
-          "overskrift": "Historikken beholder søgefunktioner",
-          "tekst": "Search Services History styrer ikke kun AI-træning. Indstillingen afgør også, om Google må bruge din aktivitet til at personliggøre oplevelsen i selskabets apps.\n\nMed ændringen kan du beholde autocomplete, altså forslag til søgeord, og gennemse dine tidligere søgninger, mens du blokerer for, at aktiviteten bruges til AI-træning. Det gør valget mere finmasket end den tidligere politik."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [],
-      "betydning": "Ændringen kan gøre det lettere at sige nej til AI-træning uden at miste de personlige funktioner, som søgehistorikken driver.",
-      "pointer": [
-        "Ny indstilling adskiller AI-træning og søgehistorik.",
-        "Google vender tidligere politik fra.",
-        "Ruller ud i de kommende måneder."
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:08:39.853079+00:00"
       },
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "2667e5f013f66240"
-      },
+      "prio": 6,
       "side": "artikel/d938a956305919b2.html"
     },
     {
@@ -88510,7 +88618,11 @@
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:09:25.745113+00:00"
       },
-      "side": "artikel/28063e7e8a4385a2.html"
+      "side": "artikel/28063e7e8a4385a2.html",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "2ae3a602913bd7db"
+      }
     },
     {
       "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -88523,6 +88635,41 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
       "resume_da": "Et AI-assisteret angreb på MLWE er teoretisk og ubrugeligt i praksis, men viser at sikkerhedsmarginen er tyndere end antaget.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et angreb der ikke kan bruges",
+          "tekst": "Da papiret blev offentliggjort, indeholdt det ikke den praktiske metode til at knække verdens nutidige kryptering, som opsigtsvækkende overskrifter havde lovet. Det beskriver i stedet et angreb på MLWE, module learning with errors, som er det matematiske grundlag for to af de nye post-kvante-standarder, ML-KEM og ML-DSA.\n\nAngrebet er så uhyrligt teoretisk, at det ikke udgør nogen trussel. Anvendt på ML-KEM-512, den svageste variant af ML-KEM, kræver algoritmen mellemliggende matematiske problemer med mere end 2^10.400 dimensioner – hvert dimension er en uafhængig koordinat i det rum, der analyseres. Til sammenligning anslås det observerbare univers at rumme omkring 10^80 atomer.\n\nIfølge forskerne bag papiret kræver et angreb på ML-KEM-512 over 2^1.000 kvanteoperationer. Det er stadig prisen for det mindste parametersæt, og den ligger langt over, hvad nogen reelt kan mønstre."
+        },
+        {
+          "overskrift": "Kvantetid giver alligevel grund til eftertanke",
+          "tekst": "MLWE blev hidtil regnet som et problem, der kun kan løses i eksponentiel tid: for hver bit man tilføjer til nøglen, tager et brute force-angreb dobbelt så lang tid. Papiret viser, at den fordobling på et tidspunkt flader ud, hvis angrebet kører på en kvantecomputer. Angrebet kan nemlig løse problemerne i det, der kaldes quasi-polynomial tid – hurtigere end eksponentiel tid, men langsommere end polynomial.\n\nDet er den teoretiske pointe. Sikkerheden i de strukturerede gitter-krypteringer, som ML-KEM og ML-DSA bygger på, hviler ikke længere på et problem, der i sig selv kræver eksponentiel skalering for en kvantecomputer.\n\nKrypteringseksperten Scott Aaronson skrev, at netop det vil presse kryptografer til at gentænke brugen af MLWE. Ustrukturerede gitre, som altid har været anset for sværere at angribe, er ikke berørt."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "Over 2^1.000",
+          "label": "Kvanteoperationer krævet for et angreb på ML-KEM-512 ifølge forskerne"
+        },
+        {
+          "tal": "Mere end 2^10.400",
+          "label": "Dimensioner i de mellemliggende problemer for ML-KEM-512"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "ML-KEM og ML-DSA holder ringgraden fast på 256 og øger sikkerheden ved at tilføje flere moduler.",
+        "Sophie Schmieg fra Google mener ikke, papiret burde have været gennem en mediestorm.",
+        "Eli Ben-Sasson: sikkerhedsmarginen på strukturerede gitre er blevet tyndere."
+      ],
+      "betydning": "Forvent at kryptografer nu ser kritisk på strukturerede gitre og MLWE, når standarder og sikkerhedsmarginer skal vurderes igen.",
+      "pointer": [
+        "Angrebet er teoretisk og ubrugeligt i praksis",
+        "AI fandt en svaghed i den algebraiske struktur",
+        "Ustrukturerede gitre er ikke ramt"
+      ],
+      "billede": "data/img/3e5404354b275270.webp",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -88539,47 +88686,12 @@
         "emne": "anthropic krypteringsforskning"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "sektioner": [
-        {
-          "overskrift": "Et angreb der ikke kan bruges",
-          "tekst": "Da papiret blev offentliggjort, indeholdt det ikke den praktiske metode til at knække verdens nutidige kryptering, som opsigtsvækkende overskrifter havde lovet. Det beskriver i stedet et angreb på MLWE, module learning with errors, som er det matematiske grundlag for to af de nye post-kvante-standarder, ML-KEM og ML-DSA.\n\nAngrebet er så uhyrligt teoretisk, at det ikke udgør nogen trussel. Anvendt på ML-KEM-512, den svageste variant af ML-KEM, kræver algoritmen mellemliggende matematiske problemer med mere end 2^10.400 dimensioner – hvert dimension er en uafhængig koordinat i det rum, der analyseres. Til sammenligning anslås det observerbare univers at rumme omkring 10^80 atomer.\n\nIfølge forskerne bag papiret kræver et angreb på ML-KEM-512 over 2^1.000 kvanteoperationer. Det er stadig prisen for det mindste parametersæt, og den ligger langt over, hvad nogen reelt kan mønstre."
-        },
-        {
-          "overskrift": "Kvantetid giver alligevel grund til eftertanke",
-          "tekst": "MLWE blev hidtil regnet som et problem, der kun kan løses i eksponentiel tid: for hver bit man tilføjer til nøglen, tager et brute force-angreb dobbelt så lang tid. Papiret viser, at den fordobling på et tidspunkt flader ud, hvis angrebet kører på en kvantecomputer. Angrebet kan nemlig løse problemerne i det, der kaldes quasi-polynomial tid – hurtigere end eksponentiel tid, men langsommere end polynomial.\n\nDet er den teoretiske pointe. Sikkerheden i de strukturerede gitter-krypteringer, som ML-KEM og ML-DSA bygger på, hviler ikke længere på et problem, der i sig selv kræver eksponentiel skalering for en kvantecomputer.\n\nKrypteringseksperten Scott Aaronson skrev, at netop det vil presse kryptografer til at gentænke brugen af MLWE. Ustrukturerede gitre, som altid har været anset for sværere at angribe, er ikke berørt."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "Over 2^1.000",
-          "label": "Kvanteoperationer krævet for et angreb på ML-KEM-512 ifølge forskerne"
-        },
-        {
-          "tal": "Mere end 2^10.400",
-          "label": "Dimensioner i de mellemliggende problemer for ML-KEM-512"
-        }
-      ],
-      "detaljer": [
-        "ML-KEM og ML-DSA holder ringgraden fast på 256 og øger sikkerheden ved at tilføje flere moduler.",
-        "Sophie Schmieg fra Google mener ikke, papiret burde have været gennem en mediestorm.",
-        "Eli Ben-Sasson: sikkerhedsmarginen på strukturerede gitre er blevet tyndere."
-      ],
-      "betydning": "Forvent at kryptografer nu ser kritisk på strukturerede gitre og MLWE, når standarder og sikkerhedsmarginer skal vurderes igen.",
-      "pointer": [
-        "Angrebet er teoretisk og ubrugeligt i praksis",
-        "AI fandt en svaghed i den algebraiske struktur",
-        "Ustrukturerede gitre er ikke ramt"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:10:25.129936+00:00"
       },
-      "billede": "data/img/3e5404354b275270.webp",
+      "prio": 6,
       "side": "artikel/acebe20627149f16.html"
     },
     {
@@ -88653,7 +88765,8 @@
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:09:36.020669+00:00"
       },
-      "side": "artikel/c97acefcc458e418.html"
+      "side": "artikel/c97acefcc458e418.html",
+      "billede": "data/img/bfe5d1c719358f5a.webp"
     },
     {
       "titel": "OpenAI and AWS expand partnership at re:Invent",
@@ -88666,24 +88779,7 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "GPT-6 Cyber lander på Amazon Bedrock",
       "resume_da": "Kvalificerede AWS-kunder kan bruge GPT‑6 Cyber og andre OpenAI-modeller på Bedrock til at finde sårbarheder og teste forsvar; JPMorgan er et eksempel.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI og AWS udvider samarbejdet for at hjælpe virksomheder med cyberforsvar og AI i produktion.",
-        "forbehold": "Ingen konkrete produktnavne, priser eller vilkår fremgår af materialet.",
-        "emne": "openai aws"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Cybermodeller skal finde sårbarheder",
@@ -88702,8 +88798,6 @@
           "tekst": "AWS Continuum for kode-sårbarheder skal kobles med Daybreak, så teams kan prioritere svagheder ud fra beviser i kundens AWS-miljø, herunder netværksstier og adgangstilladelser. Udviklere kan tage et fund og beviserne med ind i Codex via Daybreak, tilpasse et foreslået patch og teste, om det lukker sårbarheden uden at ændre adfærd, kunderne er afhængige af."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [
         {
           "tal": "25 mio. USD",
@@ -88718,6 +88812,7 @@
           "label": "Dato hvor kreditterne udløber"
         }
       ],
+      "figurer": [],
       "detaljer": [
         "GPT‑6.2 Cyber kommer snart til Bedrock med stærkere cyberydelse og mere effektiv tokenbrug.",
         "Amazon Bedrock Managed Agents for OpenAI er i offentlig preview.",
@@ -88730,10 +88825,32 @@
         "Op til 25 mio. dollar i AWS-kreditter",
         "JPMorgan tester cyberforsvar på Bedrock"
       ],
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI og AWS udvider samarbejdet for at hjælpe virksomheder med cyberforsvar og AI i produktion.",
+        "forbehold": "Ingen konkrete produktnavne, priser eller vilkår fremgår af materialet.",
+        "emne": "openai aws"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:12:52.478324+00:00"
+      },
+      "prio": 6,
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "1705a85d19655818"
       },
       "side": "artikel/a9a14baf8353ca1b.html"
     },
@@ -88748,6 +88865,40 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Jensen Huang: Jeg troede ikke på spionanklage",
       "resume_da": "Nvidia-chefen afviser i skriftlig erklæring, at Alice Huang var kinesisk aktiv, og undskylder utroskab foran Kongressen.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Huang afviser kendskab til spionage",
+          "tekst": "Jensen Huang skriver i sine indledende bemærkninger til en høring på Capitol Hill, at han **\"ikke troede\"**, at Alice Huang var spion eller en kinesisk aktiv under deres \"interaktioner\". Erklæringen blev offentliggjort, samme dag som lovgivere skulle afhøre ham om de sikkerhedsrisici, hans forhold til den tidligere Megaspeed-leder rejser.\n\nHan skriver også, at han aldrig modtog en \"defensiv efterretningsbriefing\" om Alice Huang fra den amerikanske regering. Dermed gør han gældende, at han ikke var advaret om hende."
+        },
+        {
+          "overskrift": "Genindsat efter signaler fra regeringen",
+          "tekst": "Sidste måned trådte Huang tilbage som topchef for Nvidia, efter at rapporter pegede på en udenomsægteskabelig affære med Alice Huang og to Nvidia-ansatte, heriblandt healthcare-direktøren Kimberly Powell. Nvidias bestyrelse genindsatte ham den 23. november, efter at have indhentet input fra \"seniorniveauer\" i den amerikanske regering og vurderet, at hans tilbagevenden ikke udgør en national sikkerhedsrisiko.\n\nI erklæringen undskylder han: \"Jeg begik alvorlige fejl i mit privatliv. Jeg var min kone utro.\" Han tilføjer, at handlingerne har gjort skade på hende, deres børn og familierne, og at han tager fuldt ansvar."
+        },
+        {
+          "overskrift": "Vil have amerikanske chips ud først",
+          "tekst": "Høringen handler også om AI-politik. Huang opstiller tre principper. Verdens AI-infrastruktur bør bygges på amerikansk teknologi, og han advarer mod at gentage 5G-forløbet og overlade infrastruktur til Kina. Begrænsninger på amerikanske leverandører kan ifølge ham give Huawei et beskyttet hjemmemarked at vokse på.\n\nHan mener samtidig, at USA altid skal have adgang til de mest avancerede chips først og til flere af dem end noget andet land. Endelig fremhæver han åbne modeller som vigtige for amerikansk konkurrencekraft og for, at forskere kan undersøge AI'ens sikkerhed."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "23. november",
+          "label": "Dato for bestyrelsens genindsættelse af Huang som Nvidia-topchef"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Huangs forældre sendte ham til USA som niårig.",
+        "Han lærte engelsk i Kentucky og arbejdede på Denny's i Oregon.",
+        "Han var med til at stifte Nvidia for 33 år siden."
+      ],
+      "betydning": "Høringen blander selskabets sikkerhedsspørgsmål med AI-politik, hvor Huangs syn på Kina og åbne modeller nu bliver prøvet politisk.",
+      "pointer": [
+        "Huang nægter at have troet på spionanklage",
+        "Afslog at have fået efterretningsbriefing",
+        "Bestyrelsen genindsatte ham 23. november"
+      ],
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -88764,46 +88915,13 @@
         "emne": "nvidia huang kongressen"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "sektioner": [
-        {
-          "overskrift": "Huang afviser kendskab til spionage",
-          "tekst": "Jensen Huang skriver i sine indledende bemærkninger til en høring på Capitol Hill, at han **\"ikke troede\"**, at Alice Huang var spion eller en kinesisk aktiv under deres \"interaktioner\". Erklæringen blev offentliggjort, samme dag som lovgivere skulle afhøre ham om de sikkerhedsrisici, hans forhold til den tidligere Megaspeed-leder rejser.\n\nHan skriver også, at han aldrig modtog en \"defensiv efterretningsbriefing\" om Alice Huang fra den amerikanske regering. Dermed gør han gældende, at han ikke var advaret om hende."
-        },
-        {
-          "overskrift": "Genindsat efter signaler fra regeringen",
-          "tekst": "Sidste måned trådte Huang tilbage som topchef for Nvidia, efter at rapporter pegede på en udenomsægteskabelig affære med Alice Huang og to Nvidia-ansatte, heriblandt healthcare-direktøren Kimberly Powell. Nvidias bestyrelse genindsatte ham den 23. november, efter at have indhentet input fra \"seniorniveauer\" i den amerikanske regering og vurderet, at hans tilbagevenden ikke udgør en national sikkerhedsrisiko.\n\nI erklæringen undskylder han: \"Jeg begik alvorlige fejl i mit privatliv. Jeg var min kone utro.\" Han tilføjer, at handlingerne har gjort skade på hende, deres børn og familierne, og at han tager fuldt ansvar."
-        },
-        {
-          "overskrift": "Vil have amerikanske chips ud først",
-          "tekst": "Høringen handler også om AI-politik. Huang opstiller tre principper. Verdens AI-infrastruktur bør bygges på amerikansk teknologi, og han advarer mod at gentage 5G-forløbet og overlade infrastruktur til Kina. Begrænsninger på amerikanske leverandører kan ifølge ham give Huawei et beskyttet hjemmemarked at vokse på.\n\nHan mener samtidig, at USA altid skal have adgang til de mest avancerede chips først og til flere af dem end noget andet land. Endelig fremhæver han åbne modeller som vigtige for amerikansk konkurrencekraft og for, at forskere kan undersøge AI'ens sikkerhed."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "23. november",
-          "label": "Dato for bestyrelsens genindsættelse af Huang som Nvidia-topchef"
-        }
-      ],
-      "detaljer": [
-        "Huangs forældre sendte ham til USA som niårig.",
-        "Han lærte engelsk i Kentucky og arbejdede på Denny's i Oregon.",
-        "Han var med til at stifte Nvidia for 33 år siden."
-      ],
-      "betydning": "Høringen blander selskabets sikkerhedsspørgsmål med AI-politik, hvor Huangs syn på Kina og åbne modeller nu bliver prøvet politisk.",
-      "pointer": [
-        "Huang nægter at have troet på spionanklage",
-        "Afslog at have fået efterretningsbriefing",
-        "Bestyrelsen genindsatte ham 23. november"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:13:17.994400+00:00"
       },
+      "prio": 6,
+      "billede": "data/img/ceb84d1b0ad82aad.webp",
       "side": "artikel/911ea08fef65d739.html"
     },
     {
@@ -88866,7 +88984,8 @@
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:14:03.866723+00:00"
       },
-      "side": "artikel/957ec146a54a1e6a.html"
+      "side": "artikel/957ec146a54a1e6a.html",
+      "billede": "data/img/891a5e3161bf6502.webp"
     },
     {
       "titel": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
@@ -88879,6 +88998,30 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Google vil gøre Search til personlig AI-agent",
       "resume_da": "Ifølge et internt dokument skal Google Search i 2027 kunne svare på personlige spørgsmål og udføre handlinger for brugeren.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Search skal kende dig og handle for dig",
+          "tekst": "Google vil ifølge et internt dokument gøre Search til en “personlig knowledge agent”, der kender dine interesser og kan handle på dine vegne. Business Insider har set dokumentet, som beskriver planer for 2027 og frem. Ifølge rapporten skriver Google Search-chef Liz Reid, at målet er at “fundamentalt ændre opfattelsen af Google Search” til noget, der kan hjælpe med personlige livsspørgsmål.\n\nPlanen er at kombinere søgemaskinen med en chatbot og en AI-agent – en AI, der kan udføre handlinger. Google vil inddrage brugerens favoritwebsteder, abonnementer, tredjepartsapps, interesser og projekter. “Vi kan ikke bygge den mest personlige knowledge agent uden at kende dig ekstremt godt,” står der i dokumentet ifølge Business Insider. “Search bliver bedre, jo mere du bruger det.”"
+        },
+        {
+          "overskrift": "AI er allerede i Search og Discover",
+          "tekst": "Google har allerede fyldt Search med AI-genererede søgeoversigter og en chatbot-lignende søgeoplevelse. Sidste måned opdaterede Google sin hjemmeside med AI-søgninger. Ifølge dokumentet skal Discover-feeden blive “drevet af AI” for at vise relevant information, “selv hvis ingen har skrevet om emnet før”. Google bragte AI-nyhedssammendrag til Discover sidste år og begyndte i august at lade brugere bruge AI til at tilpasse feeden.\n\nDokumentet siger også: “Viden er ikke nok. Vi vil spare dig tid og kræfter ved at handle for dig.” Det viser, at Google ikke kun vil forbedre søgeresultater, men gøre Search til et værktøj, der udfører opgaver."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Hvis planen gennemføres, vil Google Search i højere grad fungere som en personlig assistent, der kender brugerens vaner og kan udføre opgaver – ikke bare vise links.",
+      "pointer": [
+        "Search skal kende dine interesser og abonnementer.",
+        "Google vil kombinere søgning, chatbot og AI-agent."
+      ],
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "38a46955c69c2589"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -88895,36 +89038,12 @@
         "emne": "google search ai-agent"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
-      "sektioner": [
-        {
-          "overskrift": "Search skal kende dig og handle for dig",
-          "tekst": "Google vil ifølge et internt dokument gøre Search til en “personlig knowledge agent”, der kender dine interesser og kan handle på dine vegne. Business Insider har set dokumentet, som beskriver planer for 2027 og frem. Ifølge rapporten skriver Google Search-chef Liz Reid, at målet er at “fundamentalt ændre opfattelsen af Google Search” til noget, der kan hjælpe med personlige livsspørgsmål.\n\nPlanen er at kombinere søgemaskinen med en chatbot og en AI-agent – en AI, der kan udføre handlinger. Google vil inddrage brugerens favoritwebsteder, abonnementer, tredjepartsapps, interesser og projekter. “Vi kan ikke bygge den mest personlige knowledge agent uden at kende dig ekstremt godt,” står der i dokumentet ifølge Business Insider. “Search bliver bedre, jo mere du bruger det.”"
-        },
-        {
-          "overskrift": "AI er allerede i Search og Discover",
-          "tekst": "Google har allerede fyldt Search med AI-genererede søgeoversigter og en chatbot-lignende søgeoplevelse. Sidste måned opdaterede Google sin hjemmeside med AI-søgninger. Ifølge dokumentet skal Discover-feeden blive “drevet af AI” for at vise relevant information, “selv hvis ingen har skrevet om emnet før”. Google bragte AI-nyhedssammendrag til Discover sidste år og begyndte i august at lade brugere bruge AI til at tilpasse feeden.\n\nDokumentet siger også: “Viden er ikke nok. Vi vil spare dig tid og kræfter ved at handle for dig.” Det viser, at Google ikke kun vil forbedre søgeresultater, men gøre Search til et værktøj, der udfører opgaver."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [],
-      "betydning": "Hvis planen gennemføres, vil Google Search i højere grad fungere som en personlig assistent, der kender brugerens vaner og kan udføre opgaver – ikke bare vise links.",
-      "pointer": [
-        "Search skal kende dine interesser og abonnementer.",
-        "Google vil kombinere søgning, chatbot og AI-agent."
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:14:30.582848+00:00"
       },
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "38a46955c69c2589"
-      },
+      "prio": 5,
       "side": "artikel/7c1ba4c115c883e1.html"
     },
     {
@@ -89015,35 +89134,7 @@
       "eget_foerst_set": "2026-12-01T03:00:49.196108+00:00",
       "rubrik": "Valve aflyser Steam Next Fest i februar",
       "resume_da": "Valve dropper februar 2027-udgaven af demo-festen på Steam, fordi gennemgangen af nye spil er løbet løbsk. Juni-udgaven er stadig planlagt.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Valve aflyser Steam Next Fest i februar, fordi platformens gennemgang ikke kan følge med stigningen i spil, som omtales som AI-slop.",
-        "forbehold": "Årsagsforbindelsen til AI er beskrevet som 'AI slop', men omfanget er ikke dokumenteret.",
-        "emne": "valve steam ai slop"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 6,
-      "historie_dato": "2026-11-30T22:19:21+00:00",
-      "andre": [
-        {
-          "kilde": "The Verge AI",
-          "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-          "rubrik": "Valve aflyser Steam Next Fest i februar 2027",
-          "resume_da": "Aflysningen skyldes ifølge Valve en markant stigning i indsendelser; selskabet vil forbedre gennemgangen af spil.",
-          "dato": "2026-12-01 06:48:41-05:00",
-          "foerst_set": "2026-12-01T23:01:56.732126+00:00"
-        }
-      ],
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Gennemgangen kan ikke følge med",
@@ -89058,8 +89149,6 @@
           "tekst": "Valve holder fast i Next Fest i juni 2027. Her vil selskabet give anbefalingsmotoren »en afmålt mængde tilfældighed«, så demoer uden stor opmærksomhed kan komme op til overfladen. Valve vil også forbedre indsendelsesprocessen, så udviklere selv kan løse problemer uden at vente på en gennemgang, og ansætter flere medarbejdere til at håndtere mængden.\n\nPresset mærkes andre steder i spilløkosystemet. Siden decomp.dev, hvor frivillige genskaber spilkode, lukker, fordi AI har gjort et svært og tidskrævende arbejde til »et hult tal-spil«, siger vedligeholderen Luke Street."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [
         {
           "tal": "3-5 hverdage",
@@ -89078,6 +89167,17 @@
           "label": "Andel Steam-spil i oktober 2026 med selvrapporteret AI-indhold, ifølge en Reddit-opgørelse"
         }
       ],
+      "figurer": [],
+      "andre": [
+        {
+          "kilde": "The Verge AI",
+          "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+          "rubrik": "Valve aflyser Steam Next Fest i februar 2027",
+          "resume_da": "Aflysningen skyldes ifølge Valve en markant stigning i indsendelser; selskabet vil forbedre gennemgangen af spil.",
+          "dato": "2026-12-01 06:48:41-05:00",
+          "foerst_set": "2026-12-01T23:01:56.732126+00:00"
+        }
+      ],
       "detaljer": [
         "Aflysningen gælder kun februar 2027-udgaven; juni 2027 er stadig planlagt.",
         "Valve vil dele flere detaljer om forbedringer af Steam Direct-godkendelsen i de kommende uger.",
@@ -89089,11 +89189,30 @@
         "Valve nævner ikke AI som årsag",
         "Flere ansatte skal løse puklen"
       ],
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Valve aflyser Steam Next Fest i februar, fordi platformens gennemgang ikke kan følge med stigningen i spil, som omtales som AI-slop.",
+        "forbehold": "Årsagsforbindelsen til AI er beskrevet som 'AI slop', men omfanget er ikke dokumenteret.",
+        "emne": "valve steam ai slop"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:16:47.476563+00:00"
       },
+      "historie_dato": "2026-11-30T22:19:21+00:00",
+      "prio": 6,
       "side": "artikel/b3f84be7b68d31ca.html"
     },
     {
@@ -89183,24 +89302,7 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Muse Charm koster 299 dollar",
       "resume_da": "Meta gør sin lille AI-enhed bestillingsklar via Muse og lover 12 måneders Verizon 5G med i prisen.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Meta afslører Muse Charm til 299 dollars, kan bestilles nu via Muse-agenten og kommer i butikker torsdag.",
-        "forbehold": "Pris og butiksstart bygger på Metas oplysninger og Bloomberg.",
-        "emne": "meta muse charm pris"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Lille skærmenhed til Muse-chat",
@@ -89215,8 +89317,6 @@
           "tekst": "Meta tillader allerede, at man bygger Muse-gadgets af open source-hardware, og har en hjemmeside med vejledninger. The Verge-journalisten Sean Hollister har selv lavet en.\n\nMeta har altså både en officiel vej til selv at bygge Muse-gadgets og nu en færdig Muse Charm."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [
         {
           "tal": "299 dollar",
@@ -89235,6 +89335,7 @@
           "label": "Angivet beskyttelse mod støv og stænk"
         }
       ],
+      "figurer": [],
       "detaljer": [],
       "betydning": "Muse Charm flytter Muse-chatten fra telefon og app over i en lille separat enhed med egen skærm og 5G.",
       "pointer": [
@@ -89242,12 +89343,30 @@
         "Koster 299 dollar",
         "Torsdag i Metas butikker ifølge Bloomberg"
       ],
+      "billede": "data/img/95848b62ed663a55.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Meta afslører Muse Charm til 299 dollars, kan bestilles nu via Muse-agenten og kommer i butikker torsdag.",
+        "forbehold": "Pris og butiksstart bygger på Metas oplysninger og Bloomberg.",
+        "emne": "meta muse charm pris"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:17:02.542105+00:00"
       },
-      "billede": "data/img/95848b62ed663a55.webp",
+      "prio": 5,
       "side": "artikel/94a9d480b60a797c.html"
     },
     {
@@ -89342,6 +89461,36 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Ask Family Link justerer indstillinger via samtale",
       "resume_da": "Google lancerer Ask Family Link i USA: en Gemini-drevet assistent, der hjælper forældre med at justere indstillinger og forstå børns digitale vaner gennem samtale.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Forældre kan spørge sig til indstillinger",
+          "tekst": "I Family Link-appen kan forældre nu bede om hjælp i en samtale. Ask Family Link er en Gemini-drevet assistent, der ifølge Google kan justere indstillinger, forklare børns digitale vaner og give vejledning.\n\nAppen har i forvejen daglige grænser, tidsplaner for skærmfri tid og tilpassede sikkerhedsindstillinger for YouTube, Google Search, Google Play og andre Google-tjenester. Assistenten skal kombinere AI og vejledning og gøre det lettere for travle forældre at finde en balance."
+        },
+        {
+          "overskrift": "Skærmtidsdata træner ikke Gemini",
+          "tekst": "Google oplyser, at Ask Family Link har strenge privatlivsregler. Forældre kan se og slette chathistorik og ændre privatlivsindstillinger.\n\n**Børns skærmtidsdata og forældreindstillinger bruges ikke til at træne generative AI-modeller**, selv om assistenten er drevet af Gemini. Generative AI-modeller er AI-modeller, der kan skabe nyt indhold."
+        },
+        {
+          "overskrift": "Først i USA og på engelsk",
+          "tekst": "Lanceringen begynder i USA på engelsk. Google planlægger at udbrede Ask Family Link til flere markeder og sprog senere."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Family Link kan sætte daglige grænser og tidsplaner for skærmfri tid.",
+        "Indstillinger kan tilpasses YouTube, Google Search, Google Play og andre Google-tjenester.",
+        "Ask Family Link ligger i Family Link-appen og er drevet af Gemini.",
+        "Chathistorik kan ses og slettes, og privatlivsindstillinger kan ændres."
+      ],
+      "betydning": "Forældre kan få hjælp til at justere indstillinger og forstå børns digitale vaner via samtale i appen. Det kan lette opsætningen, men funktionen er foreløbig kun i USA på engelsk.",
+      "pointer": [
+        "Ask Family Link er en Gemini-assistent i Family Link.",
+        "Den starter i USA på engelsk.",
+        "Skærmtidsdata bruges ikke til AI-træning."
+      ],
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -89358,41 +89507,15 @@
         "emne": "family link"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
-      "sektioner": [
-        {
-          "overskrift": "Forældre kan spørge sig til indstillinger",
-          "tekst": "I Family Link-appen kan forældre nu bede om hjælp i en samtale. Ask Family Link er en Gemini-drevet assistent, der ifølge Google kan justere indstillinger, forklare børns digitale vaner og give vejledning.\n\nAppen har i forvejen daglige grænser, tidsplaner for skærmfri tid og tilpassede sikkerhedsindstillinger for YouTube, Google Search, Google Play og andre Google-tjenester. Assistenten skal kombinere AI og vejledning og gøre det lettere for travle forældre at finde en balance."
-        },
-        {
-          "overskrift": "Skærmtidsdata træner ikke Gemini",
-          "tekst": "Google oplyser, at Ask Family Link har strenge privatlivsregler. Forældre kan se og slette chathistorik og ændre privatlivsindstillinger.\n\n**Børns skærmtidsdata og forældreindstillinger bruges ikke til at træne generative AI-modeller**, selv om assistenten er drevet af Gemini. Generative AI-modeller er AI-modeller, der kan skabe nyt indhold."
-        },
-        {
-          "overskrift": "Først i USA og på engelsk",
-          "tekst": "Lanceringen begynder i USA på engelsk. Google planlægger at udbrede Ask Family Link til flere markeder og sprog senere."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Family Link kan sætte daglige grænser og tidsplaner for skærmfri tid.",
-        "Indstillinger kan tilpasses YouTube, Google Search, Google Play og andre Google-tjenester.",
-        "Ask Family Link ligger i Family Link-appen og er drevet af Gemini.",
-        "Chathistorik kan ses og slettes, og privatlivsindstillinger kan ændres."
-      ],
-      "betydning": "Forældre kan få hjælp til at justere indstillinger og forstå børns digitale vaner via samtale i appen. Det kan lette opsætningen, men funktionen er foreløbig kun i USA på engelsk.",
-      "pointer": [
-        "Ask Family Link er en Gemini-assistent i Family Link.",
-        "Den starter i USA på engelsk.",
-        "Skærmtidsdata bruges ikke til AI-træning."
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:18:06.636046+00:00"
+      },
+      "prio": 5,
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "f307df0fe82c8fe5"
       },
       "side": "artikel/7771ad27aa12752e.html"
     },
@@ -89407,6 +89530,35 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Anthropic finder hurtigere angreb på ML-KEM",
       "resume_da": "Anthropics algoritme løser dele af matematikken bag ML-KEM og ML-DSA hurtigere, men kun ved enorme nøgler og med en kvantecomputer.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et teoretisk angreb på gitterkryptografi",
+          "tekst": "Anthropic har offentliggjort et nyt resultat i gitterkryptografi, en metode der skjuler hemmeligheder i højdimensionelle gitre. Sådanne gitre er nemme at navigere med den rigtige nøgle og svære uden.\n\nSelskabet har fundet en algoritme, der kan løse nogle af de matematiske problemer bag de to post-kvante-standarder ML-KEM og ML-DSA hurtigere end tidligere kendte metoder. Ifølge Anthropic gælder det kun for meget store nøgler."
+        },
+        {
+          "overskrift": "Kræver en kvantecomputer af galaktisk skala",
+          "tekst": "Resultatet kommer efter dages rygter om et muligt gennembrud, der kunne true almindelig kryptering. Men angrebet kræver ifølge Anthropic og ekspertpanelet Cryptography Incident Review Group en stor kvantecomputer og langt mere regnekraft end de tidligere bedste angreb.\n\nCIRG kalder skalaen “galaktisk” og understreger, at selv de tidligere angreb allerede er langt uden for praktisk rækkevidde. Anthropic siger selv, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag. Ali El Kaafarani, chef for sikkerhedsfirmaet PQShield, kalder det et teoretisk resultat og et eksempel på, at AI accelererer kryptanalyse."
+        },
+        {
+          "overskrift": "Tilliden til strukturen er svækket",
+          "tekst": "Alligevel er signalet ikke helt uden betydning. Anthropic skriver, at resultatet sænker selskabets langsigtede tillid til de såkaldte strukturerede gitre, som både ML-KEM og ML-DSA bygger på. Det er en begrænset indikation på, at svagheder kan dukke op senere.\n\nBåde Anthropic og CIRG anbefaler at fortsætte skiftet til post-kvante-kryptografi. Ifølge CIRG vil en udsættelse forlænge brugen af systemer, der kan brydes med langt færre kvanteressourcer."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "ML-KEM og ML-DSA er to post-kvante-standarder.",
+        "RSA er en bredt brugt kryptering, som bygger på faktorisering.",
+        "CIRG er et nyt panel med 21 kryptoeksperter."
+      ],
+      "betydning": "Anbefalingen er at fortsætte migrationen til post-kvante-kryptografi; den umiddelbare risiko ligger stadig i RSA og elliptisk kurve-kryptografi, som bruges bredt i dag.",
+      "pointer": [
+        "Ingen praktisk risiko i dag",
+        "Angrebet kræver stor kvantecomputer",
+        "Skiftet til post-kvante fortsætter"
+      ],
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -89423,41 +89575,12 @@
         "emne": "anthropic kvantekryptering"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
-      "sektioner": [
-        {
-          "overskrift": "Et teoretisk angreb på gitterkryptografi",
-          "tekst": "Anthropic har offentliggjort et nyt resultat i gitterkryptografi, en metode der skjuler hemmeligheder i højdimensionelle gitre. Sådanne gitre er nemme at navigere med den rigtige nøgle og svære uden.\n\nSelskabet har fundet en algoritme, der kan løse nogle af de matematiske problemer bag de to post-kvante-standarder ML-KEM og ML-DSA hurtigere end tidligere kendte metoder. Ifølge Anthropic gælder det kun for meget store nøgler."
-        },
-        {
-          "overskrift": "Kræver en kvantecomputer af galaktisk skala",
-          "tekst": "Resultatet kommer efter dages rygter om et muligt gennembrud, der kunne true almindelig kryptering. Men angrebet kræver ifølge Anthropic og ekspertpanelet Cryptography Incident Review Group en stor kvantecomputer og langt mere regnekraft end de tidligere bedste angreb.\n\nCIRG kalder skalaen “galaktisk” og understreger, at selv de tidligere angreb allerede er langt uden for praktisk rækkevidde. Anthropic siger selv, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag. Ali El Kaafarani, chef for sikkerhedsfirmaet PQShield, kalder det et teoretisk resultat og et eksempel på, at AI accelererer kryptanalyse."
-        },
-        {
-          "overskrift": "Tilliden til strukturen er svækket",
-          "tekst": "Alligevel er signalet ikke helt uden betydning. Anthropic skriver, at resultatet sænker selskabets langsigtede tillid til de såkaldte strukturerede gitre, som både ML-KEM og ML-DSA bygger på. Det er en begrænset indikation på, at svagheder kan dukke op senere.\n\nBåde Anthropic og CIRG anbefaler at fortsætte skiftet til post-kvante-kryptografi. Ifølge CIRG vil en udsættelse forlænge brugen af systemer, der kan brydes med langt færre kvanteressourcer."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "ML-KEM og ML-DSA er to post-kvante-standarder.",
-        "RSA er en bredt brugt kryptering, som bygger på faktorisering.",
-        "CIRG er et nyt panel med 21 kryptoeksperter."
-      ],
-      "betydning": "Anbefalingen er at fortsætte migrationen til post-kvante-kryptografi; den umiddelbare risiko ligger stadig i RSA og elliptisk kurve-kryptografi, som bruges bredt i dag.",
-      "pointer": [
-        "Ingen praktisk risiko i dag",
-        "Angrebet kræver stor kvantecomputer",
-        "Skiftet til post-kvante fortsætter"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:18:37.744889+00:00"
       },
+      "prio": 5,
       "side": "artikel/3525699842eb4abc.html"
     },
     {
@@ -89471,6 +89594,45 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "CrowdStrike: AIDR skal spore AI-agenters handlinger",
       "resume_da": "AI-agenter udfører kæder af handlinger, som sikkerhedsværktøjer ikke kan følge. CrowdStrike fremhæver AI detection and response som nyt værn.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "AI-agenter går fra svar til handling",
+          "tekst": "En salgschef beder en AI-agent forberede en kundebriefing. Agenten søger i interne filer, CRM-systemet og e-mailtråde, kalder produktivitetsværktøjer og opsummerer resultatet. Resultatet ser troværdigt ud, men ingen kan forklare, hvilke filer, identiteter, applikationer eller tilladelser agenten brugte, eller om den krydsede godkendte grænser og eksponerede følsomme oplysninger.\n\nDen slags agenter er nu computer-brugende, siger Oliver Friedrichs, general manager for AI detection and response hos CrowdStrike: »De kan tilgå mange af de samme ting og udføre mange af de samme handlinger, som vi kan som slutbrugere på Windows, Mac og Linux.«"
+        },
+        {
+          "overskrift": "AIDR følger agentens spor",
+          "tekst": "AI detection and response (AIDR) skal give organisationer mulighed for at opdage AI, spore agentaktivitet, håndhæve politik og opdage og reagere på trusler og risikable handlinger under udførelsen. Endpointet er et fundamentalt udsigtspunkt, fordi agenter udfører lokale processer der. Telemetri fra endpointet kan korreleres med identitets-, SaaS- og cloudaktivitet.\n\nBehovet vokser: I McKinsey-undersøgelsen fra august 2026 rapporterede 40 procent af respondenterne i organisationer med mere end 1 milliard dollars i årlig omsætning, at de skalerer AI-agenter i mindst én forretningsfunktion. I 2025 var tallet 27 procent."
+        },
+        {
+          "overskrift": "CrowdStrike står bag indlægget",
+          "tekst": "Artiklen er et sponsoreret indlæg fra CrowdStrike, produceret af MIT Technology Review Insights, og ikke af redaktionen. Det betyder, at påstandene om AIDR og behovet for runtime-sikkerhed kommer fra en leverandør med kommerciel interesse i løsningen.\n\nKilden dokumenterer ikke, hvor udbredt AIDR er, eller hvor godt det virker i praksis. Den beskriver et behov og en metode, men effekten er ikke uafhængigt efterprøvet."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "40%",
+          "label": "Af respondenter i virksomheder med over 1 mia. dollars i omsætning, der skalerer AI-agenter i mindst én funktion (McKinsey, august 2026)"
+        },
+        {
+          "tal": "27%",
+          "label": "Samme gruppe i 2025"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Kilden er sponsoreret af CrowdStrike og produceret af MIT Technology Review Insights.",
+        "Oliver Friedrichs er general manager for AI detection and response hos CrowdStrike.",
+        "AIDR står for AI detection and response.",
+        "Endpoint-telemetri kan korreleres med identitets-, SaaS- og cloudaktivitet."
+      ],
+      "betydning": "Virksomheder, der tager AI-agenter i brug, vil skulle investere i runtime-overvågning, hvis de vil kunne forklare og begrænse agenternes handlinger.",
+      "pointer": [
+        "AI-agenter udfører kæder af handlinger, ikke kun svar",
+        "AIDR skal spore agentaktivitet på endpoint og i skyen",
+        "Kilden er sponsoreret af CrowdStrike"
+      ],
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -89487,51 +89649,13 @@
         "emne": "ai-agenter virksomhedssikkerhed"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "sektioner": [
-        {
-          "overskrift": "AI-agenter går fra svar til handling",
-          "tekst": "En salgschef beder en AI-agent forberede en kundebriefing. Agenten søger i interne filer, CRM-systemet og e-mailtråde, kalder produktivitetsværktøjer og opsummerer resultatet. Resultatet ser troværdigt ud, men ingen kan forklare, hvilke filer, identiteter, applikationer eller tilladelser agenten brugte, eller om den krydsede godkendte grænser og eksponerede følsomme oplysninger.\n\nDen slags agenter er nu computer-brugende, siger Oliver Friedrichs, general manager for AI detection and response hos CrowdStrike: »De kan tilgå mange af de samme ting og udføre mange af de samme handlinger, som vi kan som slutbrugere på Windows, Mac og Linux.«"
-        },
-        {
-          "overskrift": "AIDR følger agentens spor",
-          "tekst": "AI detection and response (AIDR) skal give organisationer mulighed for at opdage AI, spore agentaktivitet, håndhæve politik og opdage og reagere på trusler og risikable handlinger under udførelsen. Endpointet er et fundamentalt udsigtspunkt, fordi agenter udfører lokale processer der. Telemetri fra endpointet kan korreleres med identitets-, SaaS- og cloudaktivitet.\n\nBehovet vokser: I McKinsey-undersøgelsen fra august 2026 rapporterede 40 procent af respondenterne i organisationer med mere end 1 milliard dollars i årlig omsætning, at de skalerer AI-agenter i mindst én forretningsfunktion. I 2025 var tallet 27 procent."
-        },
-        {
-          "overskrift": "CrowdStrike står bag indlægget",
-          "tekst": "Artiklen er et sponsoreret indlæg fra CrowdStrike, produceret af MIT Technology Review Insights, og ikke af redaktionen. Det betyder, at påstandene om AIDR og behovet for runtime-sikkerhed kommer fra en leverandør med kommerciel interesse i løsningen.\n\nKilden dokumenterer ikke, hvor udbredt AIDR er, eller hvor godt det virker i praksis. Den beskriver et behov og en metode, men effekten er ikke uafhængigt efterprøvet."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "40%",
-          "label": "Af respondenter i virksomheder med over 1 mia. dollars i omsætning, der skalerer AI-agenter i mindst én funktion (McKinsey, august 2026)"
-        },
-        {
-          "tal": "27%",
-          "label": "Samme gruppe i 2025"
-        }
-      ],
-      "detaljer": [
-        "Kilden er sponsoreret af CrowdStrike og produceret af MIT Technology Review Insights.",
-        "Oliver Friedrichs er general manager for AI detection and response hos CrowdStrike.",
-        "AIDR står for AI detection and response.",
-        "Endpoint-telemetri kan korreleres med identitets-, SaaS- og cloudaktivitet."
-      ],
-      "betydning": "Virksomheder, der tager AI-agenter i brug, vil skulle investere i runtime-overvågning, hvis de vil kunne forklare og begrænse agenternes handlinger.",
-      "pointer": [
-        "AI-agenter udfører kæder af handlinger, ikke kun svar",
-        "AIDR skal spore agentaktivitet på endpoint og i skyen",
-        "Kilden er sponsoreret af CrowdStrike"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:20:04.046198+00:00"
       },
+      "prio": 4,
+      "billede": "data/img/b8ad67812e1d199a.jpg",
       "side": "artikel/a2ed34448d008689.html"
     },
     {
@@ -89545,6 +89669,43 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "MIT-rapport: AI-agenter øger trafikken 450%",
       "resume_da": "MIT Technology Review-rapport: AI-agenter belaster virksomhedsnetværk med 450% mere trafik, og kun halvdelen mener, netværket kan følge med.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "AI-agenter presser netværket",
+          "tekst": "I en sponsorrapport fra MIT Technology Review Insights beskrives virksomhedsnetværk som hårdt pressede af AI. Ifølge rapporten genererer opgaver, som AI-agenter udfører, estimeret 450% mere netværkstrafik end de samme opgaver udført af mennesker. AI-agenter er programmer, der kan udføre opgaver på vegne af brugerne.\n\nSamtidig viser et nyere studie, som rapporten henviser til, at så få som halvdelen af virksomhederne mener, at deres nuværende netværk kan håndtere AI's krav til båndbredde og latenstid. Latenstid er den tid, data bruger på at bevæge sig frem og tilbage."
+        },
+        {
+          "overskrift": "Inferens flytter tættere på",
+          "tekst": "Rapporten peger på en arkitekturændring: AI-inferens, altså når en model bruges til at svare eller handle, kræver realtidsbehandling og er følsom over for latenstid. Derfor er det ifølge rapporten hverken økonomisk eller praktisk at lægge inferens i fjerne hyperscale-clouds. Store virksomheder kan få brug for inferens på eller nær deres egne lokaler, hvilket vender flere års cloud-first-konsolidering.\n\nDet øger presset på fysisk netværkskapacitet og afslører flaskehalse i ældre underliggende infrastruktur, når agenttrafik og lokal inferens lægges sammen."
+        },
+        {
+          "overskrift": "NaaS gør modernisering løbende",
+          "tekst": "Rapporten anbefaler at behandle netværksmodernisering som en løbende strategi frem for et engangsprojekt. Network-as-a-Service (NaaS), hvor netværksdrift leveres som en service, og AI-drevet observability kan ifølge rapporten give hurtigere og mere fleksibel klargøring og lavere omkostninger. Observability betyder overvågning af, hvordan netværket og systemerne opfører sig.\n\nRapporten nævner også datasuverænitet: Nye regler kræver, at data og AI-behandling bliver inden for landets grænser, hvilket komplicerer drift for globale virksomheder og kræver nye investeringer."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "450%",
+          "label": "Anslået merforbrug af netværkstrafik, når AI-agenter udfører opgaver frem for mennesker"
+        },
+        {
+          "tal": "Halvdelen",
+          "label": "Virksomheder, der ifølge et nyere studie mener, at deres nuværende netværk kan håndtere AI's krav"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Rapporten er sponsorindhold fra MIT Technology Review Insights, ikke redaktionelt stof.",
+        "NaaS står for Network-as-a-Service: netværksdrift leveret som en service."
+      ],
+      "betydning": "Hvis rapportens estimater holder, må virksomheder planlægge netværket efter AI-agenter og lokal inferens. Det kan gøre netværksvalg og datasuverænitet til en fast del af AI-strategien.",
+      "pointer": [
+        "AI-agenter kan øge netværkstrafikken markant",
+        "Inferens kræver lav latenstid tæt på brugerne",
+        "NaaS og AI-overvågning kan forenkle driften"
+      ],
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -89561,49 +89722,13 @@
         "emne": "virksomhedsnetværk agentisk ai"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "sektioner": [
-        {
-          "overskrift": "AI-agenter presser netværket",
-          "tekst": "I en sponsorrapport fra MIT Technology Review Insights beskrives virksomhedsnetværk som hårdt pressede af AI. Ifølge rapporten genererer opgaver, som AI-agenter udfører, estimeret 450% mere netværkstrafik end de samme opgaver udført af mennesker. AI-agenter er programmer, der kan udføre opgaver på vegne af brugerne.\n\nSamtidig viser et nyere studie, som rapporten henviser til, at så få som halvdelen af virksomhederne mener, at deres nuværende netværk kan håndtere AI's krav til båndbredde og latenstid. Latenstid er den tid, data bruger på at bevæge sig frem og tilbage."
-        },
-        {
-          "overskrift": "Inferens flytter tættere på",
-          "tekst": "Rapporten peger på en arkitekturændring: AI-inferens, altså når en model bruges til at svare eller handle, kræver realtidsbehandling og er følsom over for latenstid. Derfor er det ifølge rapporten hverken økonomisk eller praktisk at lægge inferens i fjerne hyperscale-clouds. Store virksomheder kan få brug for inferens på eller nær deres egne lokaler, hvilket vender flere års cloud-first-konsolidering.\n\nDet øger presset på fysisk netværkskapacitet og afslører flaskehalse i ældre underliggende infrastruktur, når agenttrafik og lokal inferens lægges sammen."
-        },
-        {
-          "overskrift": "NaaS gør modernisering løbende",
-          "tekst": "Rapporten anbefaler at behandle netværksmodernisering som en løbende strategi frem for et engangsprojekt. Network-as-a-Service (NaaS), hvor netværksdrift leveres som en service, og AI-drevet observability kan ifølge rapporten give hurtigere og mere fleksibel klargøring og lavere omkostninger. Observability betyder overvågning af, hvordan netværket og systemerne opfører sig.\n\nRapporten nævner også datasuverænitet: Nye regler kræver, at data og AI-behandling bliver inden for landets grænser, hvilket komplicerer drift for globale virksomheder og kræver nye investeringer."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "450%",
-          "label": "Anslået merforbrug af netværkstrafik, når AI-agenter udfører opgaver frem for mennesker"
-        },
-        {
-          "tal": "Halvdelen",
-          "label": "Virksomheder, der ifølge et nyere studie mener, at deres nuværende netværk kan håndtere AI's krav"
-        }
-      ],
-      "detaljer": [
-        "Rapporten er sponsorindhold fra MIT Technology Review Insights, ikke redaktionelt stof.",
-        "NaaS står for Network-as-a-Service: netværksdrift leveret som en service."
-      ],
-      "betydning": "Hvis rapportens estimater holder, må virksomheder planlægge netværket efter AI-agenter og lokal inferens. Det kan gøre netværksvalg og datasuverænitet til en fast del af AI-strategien.",
-      "pointer": [
-        "AI-agenter kan øge netværkstrafikken markant",
-        "Inferens kræver lav latenstid tæt på brugerne",
-        "NaaS og AI-overvågning kan forenkle driften"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:20:33.605829+00:00"
       },
+      "prio": 4,
+      "billede": "data/img/31d5a0c6d4595fb0.webp",
       "side": "artikel/1dc831bda624a0c3.html"
     },
     {
@@ -89617,6 +89742,37 @@
       "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
       "rubrik": "Anthropic finder teoretisk svaghed i gitterkryptografi",
       "resume_da": "Anthropics nye forskning punkterer RSA-rygtet, men peger på en mulig, teoretisk svaghed i post-kvante-kryptografi.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "RSA-rygtet blev ikke bekræftet",
+          "tekst": "I dage gik der rygter om, at en intern Anthropic-AI-model havde brudt 2048-bit RSA, en krypteringsstandard som internetplatforme, finansiel infrastruktur og kryptovaluta bygger på.\n\nMandag udgav Anthropic fire papirer om kryptografi. Selskabet understreger, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag."
+        },
+        {
+          "overskrift": "Svagheden ligger i gitterstrukturer",
+          "tekst": "Papirerne beskriver en teoretisk fremgangsmåde, som fremtidige kvantecomputere hypotetisk kan køre mod bestemte strukturerede gitterstrukturer. Gitterstrukturer er en gren af matematikken, som post-kvante-kryptografi bygger på for at modstå angreb fra kvantecomputere.\n\nIfølge Christopher Peikert, professor ved University of Michigan og medlem af Cryptography Incident Review Group, kræver fremgangsmåden en skala, der er langt større end nutidens systemer. Anthropic kalder den »galaktisk«, fordi energiforbruget ville være enormt."
+        },
+        {
+          "overskrift": "Ingen akut fare for kryptovaluta",
+          "tekst": "Nadim Kobeissi, anvendt kryptograf og direktør i Symbolic Software, siger, at resultatet er bemærkelsesværdigt teoretisk, men uden praktisk betydning for eksempelvis RSA og kryptovaluta i dag. Han mener ikke, at sandsynligheden for et sådant angreb er høj.\n\nCoinbases sikkerhedschef, Jeff Lunglhofer, skrev på X, at lækkede oplysninger tydede på fund, der er interessante, men »ikke en nødsituation«."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Anthropic udgav fire papirer om kryptografi mandag.",
+        "Peikert er medlem af den nye Cryptography Incident Review Group.",
+        "NIST har en international konkurrence om mere robuste standarder.",
+        "Kobeissi har set et tidligt udkast til Anthropics resultater."
+      ],
+      "betydning": "Hvis resultatet holder, kan post-kvante-kryptografi give mindre sikkerhed end forventet, men kun på lang sigt og under usikre forudsætninger.",
+      "pointer": [
+        "RSA-rygtet er ikke bekræftet",
+        "Svagheden kræver en teoretisk kvantecomputer",
+        "Ingen praktisk effekt i dag"
+      ],
+      "billede": "data/img/80c2c8a257c8b973.webp",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -89633,43 +89789,12 @@
         "emne": "anthropic rsa-kryptering rygte"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "sektioner": [
-        {
-          "overskrift": "RSA-rygtet blev ikke bekræftet",
-          "tekst": "I dage gik der rygter om, at en intern Anthropic-AI-model havde brudt 2048-bit RSA, en krypteringsstandard som internetplatforme, finansiel infrastruktur og kryptovaluta bygger på.\n\nMandag udgav Anthropic fire papirer om kryptografi. Selskabet understreger, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag."
-        },
-        {
-          "overskrift": "Svagheden ligger i gitterstrukturer",
-          "tekst": "Papirerne beskriver en teoretisk fremgangsmåde, som fremtidige kvantecomputere hypotetisk kan køre mod bestemte strukturerede gitterstrukturer. Gitterstrukturer er en gren af matematikken, som post-kvante-kryptografi bygger på for at modstå angreb fra kvantecomputere.\n\nIfølge Christopher Peikert, professor ved University of Michigan og medlem af Cryptography Incident Review Group, kræver fremgangsmåden en skala, der er langt større end nutidens systemer. Anthropic kalder den »galaktisk«, fordi energiforbruget ville være enormt."
-        },
-        {
-          "overskrift": "Ingen akut fare for kryptovaluta",
-          "tekst": "Nadim Kobeissi, anvendt kryptograf og direktør i Symbolic Software, siger, at resultatet er bemærkelsesværdigt teoretisk, men uden praktisk betydning for eksempelvis RSA og kryptovaluta i dag. Han mener ikke, at sandsynligheden for et sådant angreb er høj.\n\nCoinbases sikkerhedschef, Jeff Lunglhofer, skrev på X, at lækkede oplysninger tydede på fund, der er interessante, men »ikke en nødsituation«."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Anthropic udgav fire papirer om kryptografi mandag.",
-        "Peikert er medlem af den nye Cryptography Incident Review Group.",
-        "NIST har en international konkurrence om mere robuste standarder.",
-        "Kobeissi har set et tidligt udkast til Anthropics resultater."
-      ],
-      "betydning": "Hvis resultatet holder, kan post-kvante-kryptografi give mindre sikkerhed end forventet, men kun på lang sigt og under usikre forudsætninger.",
-      "pointer": [
-        "RSA-rygtet er ikke bekræftet",
-        "Svagheden kræver en teoretisk kvantecomputer",
-        "Ingen praktisk effekt i dag"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-01T23:20:52.457479+00:00"
       },
-      "billede": "data/img/80c2c8a257c8b973.webp",
+      "prio": 4,
       "side": "artikel/2efc86aff7b26e2a.html"
     }
   ]
