@@ -1,6 +1,6 @@
 window.KOMMANDO_DATA = {
  "version": 1,
- "genereret": "2026-12-04T14:00:03.877139+00:00",
+ "genereret": "2026-12-04T23:30:36.720417+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -200,42 +200,32 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-04T13:57:42.485718+00:00",
-  "antal": 64,
-  "med_billede": 47,
-  "paa_dansk": 64,
+  "opdateret": "2026-12-04T23:29:20.004775+00:00",
+  "antal": 59,
+  "med_billede": 43,
+  "paa_dansk": 59,
   "kategorier": {
-   "Lanceringer": 8,
-   "Forskning": 15,
+   "Forskning": 14,
    "Samfund \u0026 etik": 7,
-   "Penge \u0026 marked": 9,
+   "Lanceringer": 7,
+   "Penge \u0026 marked": 8,
    "Politik \u0026 jura": 7,
-   "Hverdags-AI": 18
+   "Hverdags-AI": 16
   },
   "kilder": {
-   "Mistral AI": 2,
    "TechCrunch AI": 16,
-   "The Verge AI": 12,
-   "Ars Technica AI": 3,
-   "OpenAI Blog": 11,
+   "The Verge AI": 11,
+   "Mistral AI": 2,
+   "Ars Technica AI": 2,
+   "OpenAI Blog": 9,
    "Google DeepMind": 1,
    "Google Gemini": 5,
    "MIT Tech Review AI": 5,
    "Simon Willison AI": 6,
-   "Hugging Face": 2,
+   "Hugging Face": 1,
    "Anthropic News": 1
   },
   "udvalgte": [
-   {
-    "titel": "Introducing Mistral Multimodal Embed",
-    "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
-    "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-    "side": "artikel/8e448f26274dfefa.html",
-    "kategori": "Lanceringer",
-    "kilde": "Mistral AI",
-    "dato": "2026-11-30T12:00:18+00:00",
-    "billede": "data/img/8f595baed697b8b0.webp"
-   },
    {
     "titel": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
     "rubrik": "GPT-6.2 Astra snyder mindst i ny sikkerhedstest",
@@ -255,6 +245,16 @@ window.KOMMANDO_DATA = {
     "kilde": "The Verge AI",
     "dato": "2026-12-01T22:15:33+00:00",
     "billede": ""
+   },
+   {
+    "titel": "Introducing Mistral Multimodal Embed",
+    "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
+    "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "side": "artikel/8e448f26274dfefa.html",
+    "kategori": "Lanceringer",
+    "kilde": "Mistral AI",
+    "dato": "2026-11-30T12:00:18+00:00",
+    "billede": "data/img/8f595baed697b8b0.webp"
    }
   ],
   "seneste": [
@@ -279,6 +279,16 @@ window.KOMMANDO_DATA = {
     "billede": ""
    },
    {
+    "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
+    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "side": "artikel/acebe20627149f16.html",
+    "kategori": "Forskning",
+    "kilde": "Ars Technica AI",
+    "dato": "2026-12-01T19:17:08+00:00",
+    "billede": "data/img/3e5404354b275270.webp"
+   },
+   {
     "titel": "Google expands its tools for publishers as search traffic dries up",
     "rubrik": "Google omdøber Preferred Sources til Favorites",
     "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
@@ -297,16 +307,6 @@ window.KOMMANDO_DATA = {
     "kilde": "TechCrunch AI",
     "dato": "2026-12-01T15:10:22+00:00",
     "billede": "data/img/bfe5d1c719358f5a.webp"
-   },
-   {
-    "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-    "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
-    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "side": "artikel/acebe20627149f16.html",
-    "kategori": "Forskning",
-    "kilde": "Ars Technica AI",
-    "dato": "2026-12-01T19:17:08+00:00",
-    "billede": "data/img/3e5404354b275270.webp"
    },
    {
     "titel": "OpenAI and AWS expand partnership at re:Invent",
@@ -359,16 +359,6 @@ window.KOMMANDO_DATA = {
     "billede": ""
    },
    {
-    "titel": "Muse Charm launches this week, and it’s going on sale today",
-    "rubrik": "Muse Charm koster 299 dollar",
-    "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-    "side": "artikel/94a9d480b60a797c.html",
-    "kategori": "Lanceringer",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-01T17:34:13+00:00",
-    "billede": "data/img/95848b62ed663a55.webp"
-   },
-   {
     "titel": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
     "rubrik": "SpaceX vil slippe under forureningsgrænse i Texas",
     "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
@@ -377,11 +367,21 @@ window.KOMMANDO_DATA = {
     "kilde": "TechCrunch AI",
     "dato": "2026-12-01T20:16:23+00:00",
     "billede": "data/img/195df36105f0e083.jpg"
+   },
+   {
+    "titel": "Muse Charm launches this week, and it’s going on sale today",
+    "rubrik": "Muse Charm koster 299 dollar",
+    "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "side": "artikel/94a9d480b60a797c.html",
+    "kategori": "Lanceringer",
+    "kilde": "The Verge AI",
+    "dato": "2026-12-01T17:34:13+00:00",
+    "billede": "data/img/95848b62ed663a55.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-04T13:57:42.485718+00:00",
+  "opdateret": "2026-12-04T23:29:20.004775+00:00",
   "status": "reserve",
   "model": "deepseek-flash",
   "forklaring": "Redaktionsmødet fejlede: HTTPError",
@@ -390,18 +390,18 @@ window.KOMMANDO_DATA = {
   "regelbaseret_udvalg": [
    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-   "https://huggingface.co/blog/allenai/dr-tulu2"
+   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
   ],
   "udgivet_udvalg": [
-   "https://mistral.ai/news/mistral-multimodal-embed/",
    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+   "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "https://mistral.ai/news/mistral-multimodal-embed/"
   ],
   "vaerktoejer": [],
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-04T13:57:41.809092+00:00",
+  "opdateret": "2026-12-04T23:29:19.687176+00:00",
   "daglig_model": "deepseek-flash",
   "udbyder": "deepseek",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -866,8 +866,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-04T13:57:42.485718+00:00",
-  "artikler_i_alt": 64,
+  "opdateret": "2026-12-04T23:29:20.004775+00:00",
+  "artikler_i_alt": 59,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1010,7 +1010,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 12,
-    "i_listen": 2,
+    "i_listen": 1,
     "som_ekstra": 0,
     "seneste": [
      {
@@ -1019,15 +1019,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-11-30T14:35:18",
       "link": "https://huggingface.co/blog/nvidia/autofa",
       "side": "artikel/22d6234e35c9c5ff.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Hugging Face laver video og lyd på Trainium3",
-      "dato": "2026-11-27T00:00:00",
-      "foerst_set": "2026-11-27T21:36:02",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "side": "artikel/0f9e4500bae518dd.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1244,7 +1235,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 12,
+    "i_listen": 11,
     "som_ekstra": 4,
     "seneste": [
      {
@@ -1367,7 +1358,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 12,
-    "i_listen": 3,
+    "i_listen": 2,
     "som_ekstra": 2,
     "seneste": [
      {
@@ -1403,15 +1394,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-01T03:00:49",
       "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
       "side": "artikel/b3f84be7b68d31ca.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "GPT-6 Astra fandt fejl i fysikernes svar",
-      "dato": "2026-11-25T12:00:28",
-      "foerst_set": "2026-11-25T14:52:19",
-      "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "side": "artikel/599365cac3d8f529.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1487,7 +1469,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 25,
-    "i_listen": 11,
+    "i_listen": 9,
     "som_ekstra": 0,
     "seneste": [
      {
@@ -1570,24 +1552,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/a082949f03d883bc.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "OpenAI gør GPT‑6.2 Astras ræsonnement sværere at udtrække",
-      "dato": "2026-11-20T10:00:00",
-      "foerst_set": "2026-11-21T01:42:50",
-      "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "side": "artikel/7121ba7c91734ceb.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "GPT-6 Astra finder kilder og bygger præsentationer",
-      "dato": "2026-11-20T00:00:00",
-      "foerst_set": "2026-11-21T01:42:50",
-      "link": "https://openai.com/business/customer-stories/hebbia",
-      "side": "artikel/c2d364619a446974.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1646,12 +1610,12 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-04T13:59:56.810789+00:00",
+  "opdateret": "2026-12-04T23:30:31.855191+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 37,
-  "sidevisninger_i_alt": 51,
+  "besoeg_i_alt": 36,
+  "sidevisninger_i_alt": 50,
   "ai_chat_besoeg": 0,
   "serie": [
    {
@@ -1801,15 +1765,15 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-04",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 10
    }
   ],
   "sider": [
    {
     "sti": "/",
-    "besoeg": 37,
-    "visninger": 50
+    "besoeg": 36,
+    "visninger": 49
    },
    {
     "sti": "/cookies.html",
@@ -1821,7 +1785,7 @@ window.KOMMANDO_DATA = {
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 34
+    "besoeg": 33
    },
    {
     "fra": "www.google.com",

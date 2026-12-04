@@ -1,115 +1,7 @@
 {
-  "opdateret": "2026-12-04T13:57:42.485718+00:00",
-  "antal": 64,
+  "opdateret": "2026-12-04T23:29:20.004775+00:00",
+  "antal": 59,
   "artikler": [
-    {
-      "titel": "Introducing Mistral Multimodal Embed",
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "resume": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-      "dato": "2026-11-30T12:00:18+00:00",
-      "kilde": "Mistral AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
-      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
-      "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
-      "resume_da": "Clipstral samler tre medietyper i ét fælles rum og udgives med åbne vægte – men kun med Mistrals egne benchmarktal.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Tre medietyper bliver til tal",
-          "tekst": "Mistral har frigivet Mistral Multimodal Embed, internt kaldet Clipstral, som åbne vægte på Hugging Face under navnet mistral-multimodal-embed-1B. Modellen er en såkaldt embedding-model: den oversætter billeder, videoklip og tekst til talrækker, så de kan måles mod hinanden.\n\nAlt lander i ét fælles rum på 1.024 dimensioner. Et billede og den sætning, der beskriver det, placeres tæt sammen, og så bliver søgning et spørgsmål om at finde den nærmeste nabo. Vægte og kode er udgivet under Apache 2.0, så andre kan hente og køre modellen selv."
-        },
-        {
-          "overskrift": "Tre encodere i én pakke",
-          "tekst": "Bag tallet 1,24 mia. parametre sidder tre dele: en vision transformer på 409 mio. parametre til billeder, en spatio-temporal encoder på 50 mio. til video og en tekstencoder på 783 mio. Til sammen giver det 1.024-dimensionelle vektorer.\n\nModellen læser billeder og videoklip i deres oprindelige opløsning og billedforhold i stedet for at presse dem ned i en fast ramme. Tekstsiden tager imod vilkårligt lange passager og flere sprog."
-        },
-        {
-          "overskrift": "Søgning, sortering og oprydning",
-          "tekst": "Fordi alt deler rum, kan en søgning starte med en sætning, et billede eller et videoklip. Ifølge Mistral dækker samme mekanisme også nul-skuds-klassifikation, hvor modellen sorterer materiale i kategorier uden at være trænet på netop de kategorier.\n\nDen tredje anvendelse er oprydning i store samlinger: at finde dubletter eller par, hvor tekst og billede ikke passer sammen. Mistral fremhæver, at modellen er lille nok til hurtig inferens og fleksibel udrulning."
-        },
-        {
-          "overskrift": "Bedst blandt modeller under 4 mia.",
-          "tekst": "Mistral har sammenlignet Clipstral med 14 åbne encodere under én protokol: 37 benchmarks fordelt på billedsøgning, billedklassifikation, videosøgning og videoklassifikation, hvor hver model får lov at køre ved 224, 336, 672 og 1036 pixels og med tre input-transformationer.\n\nBlandt modeller op til 4 mia. parametre er Clipstral bedst til både billed- og videosøgning og nummer to i begge klassifikationskategorier – kun overgået af modeller, der er 1,7–2 gange større. Søgning måles som recall@1, altså hvor ofte det første resultat er det rigtige, mens klassifikation måles som top-1-nøjagtighed."
-        },
-        {
-          "overskrift": "Skrappere end de gamle encodere",
-          "tekst": "Mistral peger på, at eksisterende åbne encodere kun delvist klarer virkelige samlinger: nogle mister præcision ved høj opløsning, de fleste stopper teksten ved 32–77 tokens og håndterer kun engelsk, og mange understøtter slet ikke video.\n\nClipstral er bygget til at tage hele blandingen i én model. Det er værd at bemærke, at også den større Qwen3-VL-Embedding-8B er med i sammenligningen som reference og scorer højere på nogle opgaver."
-        },
-        {
-          "overskrift": "Tallene er Mistrals egne",
-          "tekst": "Alle benchmarkresultater stammer fra Mistrals eget setup og er ikke efterprøvet af uafhængige parter. Tallene viser, hvordan modellen klarer sig, når den får lov at vælge den bedste opløsning og transformation per datasæt – ikke hvordan den præsterer i en given kundes produktion.\n\nKilden siger heller intet om prisfastsættelse eller vilkår for en hosted API-tjeneste. Det, der er dokumenteret, er de åbne vægte, koden og den tekniske rapport."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "1,24 mia.",
-          "label": "Parametre i alt, åben vægt under Apache 2.0"
-        },
-        {
-          "tal": "1.024",
-          "label": "Dimensioner i det fælles embedding-rum"
-        },
-        {
-          "tal": "80,2 %",
-          "label": "Mistrals middel-recall@1 for billedsøgning, modeller op til 4 mia."
-        },
-        {
-          "tal": "64,0 %",
-          "label": "Middel-recall@1 for videosøgning, samme protokol"
-        },
-        {
-          "tal": "37",
-          "label": "Benchmarks i evalueringen: 6 billedsøgning, 18 billedklassifikation, 5 videosøgning, 8 videoklassifikation"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Modellen kræver trust_remote_code=True og er testet med Python 3.13 og transformers 4.57 til 5.23",
-        "Kører på CPU i float32 og på NVIDIA-GPU i bfloat16 ifølge modelkortet",
-        "Repoet indeholder vægte, tokenizer, billedprocessor og al inferenskode samlet",
-        "Klassifikation er nul-skuds: kategorierne skal ikke være trænet ind i modellen"
-      ],
-      "betydning": "Én lille åben model kan gøre store, rodede mediearkiver søgbare på tværs af sprog og formater – hvis de lovede tal holder i andres hænder.",
-      "pointer": [
-        "Embedding: billeder, video og tekst bliver til sammenlignelige tal",
-        "Åbne vægte på Hugging Face under Apache 2.0",
-        "Bedst under 4 mia. parametre til søgning ifølge Mistral selv"
-      ],
-      "billedmotiv": "A large solid cube with Mistral's black angular M emblem on its front, beside a solid media card showing a mountain photo and a small film strip, and a solid text block; both slide into the cube and emerge as a neat row of identical short bars.",
-      "billedmotiv_instruks": "5139b44a0b5a23766042",
-      "billede": "data/img/8f595baed697b8b0.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Mistral udgiver Clipstral, en åben 1,2 mia.-parameter multimodal embeddingmodel.",
-        "forbehold": "Producentens påstande om hastighed og ydeevne er ikke uafhængigt testet.",
-        "emne": "mistral clipstral"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-30T14:39:31.901134+00:00"
-      },
-      "redaktoer_opgave_id": "d4a1e94e9b9b5f6d",
-      "redaktoer_kilder": [
-        {
-          "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
-          "kilde": "huggingface.co"
-        }
-      ],
-      "prio": 7,
-      "side": "artikel/8e448f26274dfefa.html"
-    },
     {
       "titel": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
@@ -262,6 +154,184 @@
       },
       "prio": 6,
       "side": "artikel/d938a956305919b2.html"
+    },
+    {
+      "titel": "Introducing Mistral Multimodal Embed",
+      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "resume": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "dato": "2026-11-30T12:00:18+00:00",
+      "kilde": "Mistral AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
+      "resume_da": "Clipstral samler tre medietyper i ét fælles rum og udgives med åbne vægte – men kun med Mistrals egne benchmarktal.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Tre medietyper bliver til tal",
+          "tekst": "Mistral har frigivet Mistral Multimodal Embed, internt kaldet Clipstral, som åbne vægte på Hugging Face under navnet mistral-multimodal-embed-1B. Modellen er en såkaldt embedding-model: den oversætter billeder, videoklip og tekst til talrækker, så de kan måles mod hinanden.\n\nAlt lander i ét fælles rum på 1.024 dimensioner. Et billede og den sætning, der beskriver det, placeres tæt sammen, og så bliver søgning et spørgsmål om at finde den nærmeste nabo. Vægte og kode er udgivet under Apache 2.0, så andre kan hente og køre modellen selv."
+        },
+        {
+          "overskrift": "Tre encodere i én pakke",
+          "tekst": "Bag tallet 1,24 mia. parametre sidder tre dele: en vision transformer på 409 mio. parametre til billeder, en spatio-temporal encoder på 50 mio. til video og en tekstencoder på 783 mio. Til sammen giver det 1.024-dimensionelle vektorer.\n\nModellen læser billeder og videoklip i deres oprindelige opløsning og billedforhold i stedet for at presse dem ned i en fast ramme. Tekstsiden tager imod vilkårligt lange passager og flere sprog."
+        },
+        {
+          "overskrift": "Søgning, sortering og oprydning",
+          "tekst": "Fordi alt deler rum, kan en søgning starte med en sætning, et billede eller et videoklip. Ifølge Mistral dækker samme mekanisme også nul-skuds-klassifikation, hvor modellen sorterer materiale i kategorier uden at være trænet på netop de kategorier.\n\nDen tredje anvendelse er oprydning i store samlinger: at finde dubletter eller par, hvor tekst og billede ikke passer sammen. Mistral fremhæver, at modellen er lille nok til hurtig inferens og fleksibel udrulning."
+        },
+        {
+          "overskrift": "Bedst blandt modeller under 4 mia.",
+          "tekst": "Mistral har sammenlignet Clipstral med 14 åbne encodere under én protokol: 37 benchmarks fordelt på billedsøgning, billedklassifikation, videosøgning og videoklassifikation, hvor hver model får lov at køre ved 224, 336, 672 og 1036 pixels og med tre input-transformationer.\n\nBlandt modeller op til 4 mia. parametre er Clipstral bedst til både billed- og videosøgning og nummer to i begge klassifikationskategorier – kun overgået af modeller, der er 1,7–2 gange større. Søgning måles som recall@1, altså hvor ofte det første resultat er det rigtige, mens klassifikation måles som top-1-nøjagtighed."
+        },
+        {
+          "overskrift": "Skrappere end de gamle encodere",
+          "tekst": "Mistral peger på, at eksisterende åbne encodere kun delvist klarer virkelige samlinger: nogle mister præcision ved høj opløsning, de fleste stopper teksten ved 32–77 tokens og håndterer kun engelsk, og mange understøtter slet ikke video.\n\nClipstral er bygget til at tage hele blandingen i én model. Det er værd at bemærke, at også den større Qwen3-VL-Embedding-8B er med i sammenligningen som reference og scorer højere på nogle opgaver."
+        },
+        {
+          "overskrift": "Tallene er Mistrals egne",
+          "tekst": "Alle benchmarkresultater stammer fra Mistrals eget setup og er ikke efterprøvet af uafhængige parter. Tallene viser, hvordan modellen klarer sig, når den får lov at vælge den bedste opløsning og transformation per datasæt – ikke hvordan den præsterer i en given kundes produktion.\n\nKilden siger heller intet om prisfastsættelse eller vilkår for en hosted API-tjeneste. Det, der er dokumenteret, er de åbne vægte, koden og den tekniske rapport."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "1,24 mia.",
+          "label": "Parametre i alt, åben vægt under Apache 2.0"
+        },
+        {
+          "tal": "1.024",
+          "label": "Dimensioner i det fælles embedding-rum"
+        },
+        {
+          "tal": "80,2 %",
+          "label": "Mistrals middel-recall@1 for billedsøgning, modeller op til 4 mia."
+        },
+        {
+          "tal": "64,0 %",
+          "label": "Middel-recall@1 for videosøgning, samme protokol"
+        },
+        {
+          "tal": "37",
+          "label": "Benchmarks i evalueringen: 6 billedsøgning, 18 billedklassifikation, 5 videosøgning, 8 videoklassifikation"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Modellen kræver trust_remote_code=True og er testet med Python 3.13 og transformers 4.57 til 5.23",
+        "Kører på CPU i float32 og på NVIDIA-GPU i bfloat16 ifølge modelkortet",
+        "Repoet indeholder vægte, tokenizer, billedprocessor og al inferenskode samlet",
+        "Klassifikation er nul-skuds: kategorierne skal ikke være trænet ind i modellen"
+      ],
+      "betydning": "Én lille åben model kan gøre store, rodede mediearkiver søgbare på tværs af sprog og formater – hvis de lovede tal holder i andres hænder.",
+      "pointer": [
+        "Embedding: billeder, video og tekst bliver til sammenlignelige tal",
+        "Åbne vægte på Hugging Face under Apache 2.0",
+        "Bedst under 4 mia. parametre til søgning ifølge Mistral selv"
+      ],
+      "billedmotiv": "A large solid cube with Mistral's black angular M emblem on its front, beside a solid media card showing a mountain photo and a small film strip, and a solid text block; both slide into the cube and emerge as a neat row of identical short bars.",
+      "billedmotiv_instruks": "5139b44a0b5a23766042",
+      "billede": "data/img/8f595baed697b8b0.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Mistral udgiver Clipstral, en åben 1,2 mia.-parameter multimodal embeddingmodel.",
+        "forbehold": "Producentens påstande om hastighed og ydeevne er ikke uafhængigt testet.",
+        "emne": "mistral clipstral"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:39:31.901134+00:00"
+      },
+      "redaktoer_opgave_id": "d4a1e94e9b9b5f6d",
+      "redaktoer_kilder": [
+        {
+          "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
+          "kilde": "huggingface.co"
+        }
+      ],
+      "prio": 7,
+      "side": "artikel/8e448f26274dfefa.html"
+    },
+    {
+      "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "resume": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "dato": "2026-12-01T19:17:08+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
+      "resume_da": "Et AI-assisteret angreb på MLWE er teoretisk og ubrugeligt i praksis, men viser at sikkerhedsmarginen er tyndere end antaget.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et angreb der ikke kan bruges",
+          "tekst": "Da papiret blev offentliggjort, indeholdt det ikke den praktiske metode til at knække verdens nutidige kryptering, som opsigtsvækkende overskrifter havde lovet. Det beskriver i stedet et angreb på MLWE, module learning with errors, som er det matematiske grundlag for to af de nye post-kvante-standarder, ML-KEM og ML-DSA.\n\nAngrebet er så uhyrligt teoretisk, at det ikke udgør nogen trussel. Anvendt på ML-KEM-512, den svageste variant af ML-KEM, kræver algoritmen mellemliggende matematiske problemer med mere end 2^10.400 dimensioner – hvert dimension er en uafhængig koordinat i det rum, der analyseres. Til sammenligning anslås det observerbare univers at rumme omkring 10^80 atomer.\n\nIfølge forskerne bag papiret kræver et angreb på ML-KEM-512 over 2^1.000 kvanteoperationer. Det er stadig prisen for det mindste parametersæt, og den ligger langt over, hvad nogen reelt kan mønstre."
+        },
+        {
+          "overskrift": "Kvantetid giver alligevel grund til eftertanke",
+          "tekst": "MLWE blev hidtil regnet som et problem, der kun kan løses i eksponentiel tid: for hver bit man tilføjer til nøglen, tager et brute force-angreb dobbelt så lang tid. Papiret viser, at den fordobling på et tidspunkt flader ud, hvis angrebet kører på en kvantecomputer. Angrebet kan nemlig løse problemerne i det, der kaldes quasi-polynomial tid – hurtigere end eksponentiel tid, men langsommere end polynomial.\n\nDet er den teoretiske pointe. Sikkerheden i de strukturerede gitter-krypteringer, som ML-KEM og ML-DSA bygger på, hviler ikke længere på et problem, der i sig selv kræver eksponentiel skalering for en kvantecomputer.\n\nKrypteringseksperten Scott Aaronson skrev, at netop det vil presse kryptografer til at gentænke brugen af MLWE. Ustrukturerede gitre, som altid har været anset for sværere at angribe, er ikke berørt."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "Over 2^1.000",
+          "label": "Kvanteoperationer krævet for et angreb på ML-KEM-512 ifølge forskerne"
+        },
+        {
+          "tal": "Mere end 2^10.400",
+          "label": "Dimensioner i de mellemliggende problemer for ML-KEM-512"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "ML-KEM og ML-DSA holder ringgraden fast på 256 og øger sikkerheden ved at tilføje flere moduler.",
+        "Sophie Schmieg fra Google mener ikke, papiret burde have været gennem en mediestorm.",
+        "Eli Ben-Sasson: sikkerhedsmarginen på strukturerede gitre er blevet tyndere."
+      ],
+      "betydning": "Forvent at kryptografer nu ser kritisk på strukturerede gitre og MLWE, når standarder og sikkerhedsmarginer skal vurderes igen.",
+      "pointer": [
+        "Angrebet er teoretisk og ubrugeligt i praksis",
+        "AI fandt en svaghed i den algebraiske struktur",
+        "Ustrukturerede gitre er ikke ramt"
+      ],
+      "billede": "data/img/3e5404354b275270.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 4,
+        "dansk": 0,
+        "type": "forskning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Ars Technica forklarer, hvad Anthropics nye krypteringsalgoritme reelt betyder, selv om den er stærkt upraktisk.",
+        "forbehold": "Praktisk anvendelighed er fortsat meget begrænset.",
+        "emne": "anthropic krypteringsforskning"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T23:10:25.129936+00:00"
+      },
+      "prio": 6,
+      "side": "artikel/acebe20627149f16.html"
     },
     {
       "titel": "Google expands its tools for publishers as search traffic dries up",
@@ -421,76 +491,6 @@
       },
       "side": "artikel/c97acefcc458e418.html",
       "billede": "data/img/bfe5d1c719358f5a.webp"
-    },
-    {
-      "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "resume": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "dato": "2026-12-01T19:17:08+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
-      "resume_da": "Et AI-assisteret angreb på MLWE er teoretisk og ubrugeligt i praksis, men viser at sikkerhedsmarginen er tyndere end antaget.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Et angreb der ikke kan bruges",
-          "tekst": "Da papiret blev offentliggjort, indeholdt det ikke den praktiske metode til at knække verdens nutidige kryptering, som opsigtsvækkende overskrifter havde lovet. Det beskriver i stedet et angreb på MLWE, module learning with errors, som er det matematiske grundlag for to af de nye post-kvante-standarder, ML-KEM og ML-DSA.\n\nAngrebet er så uhyrligt teoretisk, at det ikke udgør nogen trussel. Anvendt på ML-KEM-512, den svageste variant af ML-KEM, kræver algoritmen mellemliggende matematiske problemer med mere end 2^10.400 dimensioner – hvert dimension er en uafhængig koordinat i det rum, der analyseres. Til sammenligning anslås det observerbare univers at rumme omkring 10^80 atomer.\n\nIfølge forskerne bag papiret kræver et angreb på ML-KEM-512 over 2^1.000 kvanteoperationer. Det er stadig prisen for det mindste parametersæt, og den ligger langt over, hvad nogen reelt kan mønstre."
-        },
-        {
-          "overskrift": "Kvantetid giver alligevel grund til eftertanke",
-          "tekst": "MLWE blev hidtil regnet som et problem, der kun kan løses i eksponentiel tid: for hver bit man tilføjer til nøglen, tager et brute force-angreb dobbelt så lang tid. Papiret viser, at den fordobling på et tidspunkt flader ud, hvis angrebet kører på en kvantecomputer. Angrebet kan nemlig løse problemerne i det, der kaldes quasi-polynomial tid – hurtigere end eksponentiel tid, men langsommere end polynomial.\n\nDet er den teoretiske pointe. Sikkerheden i de strukturerede gitter-krypteringer, som ML-KEM og ML-DSA bygger på, hviler ikke længere på et problem, der i sig selv kræver eksponentiel skalering for en kvantecomputer.\n\nKrypteringseksperten Scott Aaronson skrev, at netop det vil presse kryptografer til at gentænke brugen af MLWE. Ustrukturerede gitre, som altid har været anset for sværere at angribe, er ikke berørt."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Over 2^1.000",
-          "label": "Kvanteoperationer krævet for et angreb på ML-KEM-512 ifølge forskerne"
-        },
-        {
-          "tal": "Mere end 2^10.400",
-          "label": "Dimensioner i de mellemliggende problemer for ML-KEM-512"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "ML-KEM og ML-DSA holder ringgraden fast på 256 og øger sikkerheden ved at tilføje flere moduler.",
-        "Sophie Schmieg fra Google mener ikke, papiret burde have været gennem en mediestorm.",
-        "Eli Ben-Sasson: sikkerhedsmarginen på strukturerede gitre er blevet tyndere."
-      ],
-      "betydning": "Forvent at kryptografer nu ser kritisk på strukturerede gitre og MLWE, når standarder og sikkerhedsmarginer skal vurderes igen.",
-      "pointer": [
-        "Angrebet er teoretisk og ubrugeligt i praksis",
-        "AI fandt en svaghed i den algebraiske struktur",
-        "Ustrukturerede gitre er ikke ramt"
-      ],
-      "billede": "data/img/3e5404354b275270.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 4,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Ars Technica forklarer, hvad Anthropics nye krypteringsalgoritme reelt betyder, selv om den er stærkt upraktisk.",
-        "forbehold": "Praktisk anvendelighed er fortsat meget begrænset.",
-        "emne": "anthropic krypteringsforskning"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:10:25.129936+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/acebe20627149f16.html"
     },
     {
       "titel": "OpenAI and AWS expand partnership at re:Invent",
@@ -771,87 +771,6 @@
       "side": "artikel/7c1ba4c115c883e1.html"
     },
     {
-      "titel": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "resume": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "dato": "2026-11-30T20:09:28+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-01T03:00:49.196108+00:00",
-      "eget_foerst_set": "2026-12-01T03:00:49.196108+00:00",
-      "rubrik": "ChatGPT 6.2 Astra finder kunstner bag 1808-skitsebog",
-      "resume_da": "OpenAIs nye model identificerede en ukendt fransk adelsmand som tegner efter 20 minutters søgen i historiske arkiver.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI's seneste model identificerede en ukendt fransk adelsmand bag en anonym skitsebog fra 1808.",
-        "forbehold": "Materialet dokumenterer ikke, hvilken model eller hvordan identifikationen blev valideret.",
-        "emne": "openai historisk mysterium"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "sektioner": [
-        {
-          "overskrift": "En adelsmand træder frem af arkivet",
-          "tekst": "En skitsebog fra 1808 skildrer scener, en kunstner så langs De Store Søer i det, der i dag er Canada. Hvem der tegnede den, har været uklart. Det løste OpenAI's nye model **ChatGPT 6.2 Astra** på 20 minutter, da historikeren Mark Humphries satte den til at granske primærkilder fra pelshandelens tid.\n\nModellen pegede på en obskur fransk adelsmand, Vicomte de Chabot. Humphries, professor ved Wilfrid Laurier University i Waterloo, Canada, tjekkede selv efter og fandt en dagbogsnotat, hvor de Chabot beskriver, hvordan han tegnede et af billederne. Det bekræftede identiteten."
-        },
-        {
-          "overskrift": "Fundet lå i en fodnote fra 2014",
-          "tekst": "Vejen til svaret gik gennem et usandsynligt sted: en fodnote i en ph.d.-afhandling fra 2014 om flygtninge fra den franske revolution. Fodnoten henviste til de Chabots skrevne journaler, som lå i to arkiver, men stort set var ukendte for historikere.\n\nDet er netop det spring, der imponerer Humphries. Pelshandels- og Canada-historikere ville aldrig læse den afhandling, forklarer han. Modellen kunne derimod **triangulere** mellem spredte, tilsyneladende urelaterede kilder og samle brikkerne."
-        },
-        {
-          "overskrift": "Fundet tog 20 minutter, formidlingen tre dage",
-          "tekst": "Humphries understreger, at selve opdagelsen næppe var karriereskabende for en historiker. Det nye er, at et sprogmodel kunne søge på tværs af databaser på en måde, han ikke forventer af mennesker.\n\nHan sammenligner med matematikken for 11 måneder siden, hvor AI fandt resultater, før nogen forstod mekanismerne. Alligevel mener han ikke, at modellerne er klar til avanceret historisk fortolkning. Det tog ham **tre hele arbejdsdage** at skrive fundet op på den måde, han ønskede."
-        },
-        {
-          "overskrift": "Historikeren regner stadig med at skrive bøger",
-          "tekst": "Humphries tror fortsat, at han om fem år sidder med bøgerne, fordi læserne vil høre mennesker fortælle om menneskers erfaringer. Han beskæftiger lige så mange ph.d.-studerende som før AI, og de arbejder nu mere med at analysere kilder end med at transskribere dem.\n\nAlligevel er han ikke sikker på, hvad udviklingen betyder for hans fag. »Lige nu er det det, der fascinerer mig mest, og ganske ærligt også det, der skræmmer mig,« siger han."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "20 minutter",
-          "label": "ChatGPT 6.2 Astras søgning efter kunstneren bag skitsebogen"
-        },
-        {
-          "tal": "3 arbejdsdage",
-          "label": "Historikeren Mark Humphries' egen tid til at skrive fundet op"
-        }
-      ],
-      "detaljer": [
-        "Skitsebogen skildrer scener set langs De Store Søer i 1808.",
-        "De Chabots journaler lå i to arkiver og var stort set ukendte.",
-        "Humphries fik tidlig adgang til ChatGPT 6.2 Astra til test.",
-        "Fodnoten stammede fra en ph.d.-afhandling fra 2014."
-      ],
-      "betydning": "Sprogmodeller kan nu forbinde viden på tværs af fagområder, ingen enkelt forsker ville overskue — men fortolkningen er stadig menneskets.",
-      "pointer": [
-        "Astra fandt kunstneren bag en 1808-skitsebog",
-        "Fundet byggede på en ukendt fodnote fra 2014",
-        "Humphries: ikke klar til avanceret fortolkning"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T03:08:53.204349+00:00"
-      },
-      "billedmotiv": "An open 1808 sketchbook with a solid page showing a drawn lakeshore scene, lying beside a solid dark archive box bearing the black interwoven six-loop OpenAI Blossom emblem at about a quarter of the motif's width; two small solid document cards are joined to the book by short thick connectors, showing scattered sources linked together.",
-      "billedmotiv_instruks": "1268fb176bb5e7196397",
-      "billede": "data/img/7030452800c9549b.webp",
-      "side": "artikel/acd6906d6a9a6a9f.html"
-    },
-    {
       "titel": "Meta’s Muse Charm is officially on sale",
       "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
       "resume": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
@@ -927,84 +846,6 @@
         "signatur": "3c2b334329bd07e8"
       },
       "side": "artikel/1b420c75be6e664a.html"
-    },
-    {
-      "titel": "Muse Charm launches this week, and it’s going on sale today",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "resume": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
-      "dato": "2026-12-01T17:34:13+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Muse Charm koster 299 dollar",
-      "resume_da": "Meta gør sin lille AI-enhed bestillingsklar via Muse og lover 12 måneders Verizon 5G med i prisen.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Lille skærmenhed til Muse-chat",
-          "tekst": "Meta har offentliggjort, at Muse Charm koster 299 dollar, og at man kan bestille den allerede nu ved at spørge sin Muse AI-agent. Ifølge Bloomberg lander den i Metas butikker torsdag.\n\nEnheden er lille og har en skærm; The Verge beskriver den som en AI-fokuseret Tamagotchi. Ideen er, at man chatter med Muse via gadgetten i stedet for at tage telefonen op, skrive i en app eller browser eller bruge smartbriller."
-        },
-        {
-          "overskrift": "12 måneders 5G følger med",
-          "tekst": "Muse Charm virker med iPhone og Android. Oveni får man 12 måneders Verizon 5G uden ekstra betaling, så enheden kan bruges væk fra telefonen og uden Wi-Fi.\n\nMeta oplyser også op til 24 timers batteri, kamera for og bag samt IP54-beskyttelse. IP54 angiver, at den er beskyttet mod støv og stænk.\n\nIfølge The Verge skal enheden kunne bruges, når man ikke er på Wi-Fi, og når telefonen ikke er taget frem. Det er den centrale forskel fra at chatte i en app eller browser."
-        },
-        {
-          "overskrift": "Byg-selv findes allerede",
-          "tekst": "Meta tillader allerede, at man bygger Muse-gadgets af open source-hardware, og har en hjemmeside med vejledninger. The Verge-journalisten Sean Hollister har selv lavet en.\n\nMeta har altså både en officiel vej til selv at bygge Muse-gadgets og nu en færdig Muse Charm."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "299 dollar",
-          "label": "Pris for Muse Charm"
-        },
-        {
-          "tal": "12 måneder",
-          "label": "Verizon 5G inkluderet uden ekstra betaling"
-        },
-        {
-          "tal": "24 timer",
-          "label": "Oplyst batteritid"
-        },
-        {
-          "tal": "IP54",
-          "label": "Angivet beskyttelse mod støv og stænk"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Muse Charm flytter Muse-chatten fra telefon og app over i en lille separat enhed med egen skærm og 5G.",
-      "pointer": [
-        "Kan bestilles nu via Muse AI-agent",
-        "Koster 299 dollar",
-        "Torsdag i Metas butikker ifølge Bloomberg"
-      ],
-      "billede": "data/img/95848b62ed663a55.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Meta afslører Muse Charm til 299 dollars, kan bestilles nu via Muse-agenten og kommer i butikker torsdag.",
-        "forbehold": "Pris og butiksstart bygger på Metas oplysninger og Bloomberg.",
-        "emne": "meta muse charm pris"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:17:02.542105+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/94a9d480b60a797c.html"
     },
     {
       "titel": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
@@ -1086,6 +927,165 @@
       },
       "billede": "data/img/195df36105f0e083.jpg",
       "side": "artikel/4fe9699e43536745.html"
+    },
+    {
+      "titel": "Muse Charm launches this week, and it’s going on sale today",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "resume": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+      "dato": "2026-12-01T17:34:13+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Muse Charm koster 299 dollar",
+      "resume_da": "Meta gør sin lille AI-enhed bestillingsklar via Muse og lover 12 måneders Verizon 5G med i prisen.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Lille skærmenhed til Muse-chat",
+          "tekst": "Meta har offentliggjort, at Muse Charm koster 299 dollar, og at man kan bestille den allerede nu ved at spørge sin Muse AI-agent. Ifølge Bloomberg lander den i Metas butikker torsdag.\n\nEnheden er lille og har en skærm; The Verge beskriver den som en AI-fokuseret Tamagotchi. Ideen er, at man chatter med Muse via gadgetten i stedet for at tage telefonen op, skrive i en app eller browser eller bruge smartbriller."
+        },
+        {
+          "overskrift": "12 måneders 5G følger med",
+          "tekst": "Muse Charm virker med iPhone og Android. Oveni får man 12 måneders Verizon 5G uden ekstra betaling, så enheden kan bruges væk fra telefonen og uden Wi-Fi.\n\nMeta oplyser også op til 24 timers batteri, kamera for og bag samt IP54-beskyttelse. IP54 angiver, at den er beskyttet mod støv og stænk.\n\nIfølge The Verge skal enheden kunne bruges, når man ikke er på Wi-Fi, og når telefonen ikke er taget frem. Det er den centrale forskel fra at chatte i en app eller browser."
+        },
+        {
+          "overskrift": "Byg-selv findes allerede",
+          "tekst": "Meta tillader allerede, at man bygger Muse-gadgets af open source-hardware, og har en hjemmeside med vejledninger. The Verge-journalisten Sean Hollister har selv lavet en.\n\nMeta har altså både en officiel vej til selv at bygge Muse-gadgets og nu en færdig Muse Charm."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "299 dollar",
+          "label": "Pris for Muse Charm"
+        },
+        {
+          "tal": "12 måneder",
+          "label": "Verizon 5G inkluderet uden ekstra betaling"
+        },
+        {
+          "tal": "24 timer",
+          "label": "Oplyst batteritid"
+        },
+        {
+          "tal": "IP54",
+          "label": "Angivet beskyttelse mod støv og stænk"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Muse Charm flytter Muse-chatten fra telefon og app over i en lille separat enhed med egen skærm og 5G.",
+      "pointer": [
+        "Kan bestilles nu via Muse AI-agent",
+        "Koster 299 dollar",
+        "Torsdag i Metas butikker ifølge Bloomberg"
+      ],
+      "billede": "data/img/95848b62ed663a55.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Meta afslører Muse Charm til 299 dollars, kan bestilles nu via Muse-agenten og kommer i butikker torsdag.",
+        "forbehold": "Pris og butiksstart bygger på Metas oplysninger og Bloomberg.",
+        "emne": "meta muse charm pris"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T23:17:02.542105+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/94a9d480b60a797c.html"
+    },
+    {
+      "titel": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "resume": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "dato": "2026-11-30T20:09:28+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-01T03:00:49.196108+00:00",
+      "eget_foerst_set": "2026-12-01T03:00:49.196108+00:00",
+      "rubrik": "ChatGPT 6.2 Astra finder kunstner bag 1808-skitsebog",
+      "resume_da": "OpenAIs nye model identificerede en ukendt fransk adelsmand som tegner efter 20 minutters søgen i historiske arkiver.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forskning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI's seneste model identificerede en ukendt fransk adelsmand bag en anonym skitsebog fra 1808.",
+        "forbehold": "Materialet dokumenterer ikke, hvilken model eller hvordan identifikationen blev valideret.",
+        "emne": "openai historisk mysterium"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "En adelsmand træder frem af arkivet",
+          "tekst": "En skitsebog fra 1808 skildrer scener, en kunstner så langs De Store Søer i det, der i dag er Canada. Hvem der tegnede den, har været uklart. Det løste OpenAI's nye model **ChatGPT 6.2 Astra** på 20 minutter, da historikeren Mark Humphries satte den til at granske primærkilder fra pelshandelens tid.\n\nModellen pegede på en obskur fransk adelsmand, Vicomte de Chabot. Humphries, professor ved Wilfrid Laurier University i Waterloo, Canada, tjekkede selv efter og fandt en dagbogsnotat, hvor de Chabot beskriver, hvordan han tegnede et af billederne. Det bekræftede identiteten."
+        },
+        {
+          "overskrift": "Fundet lå i en fodnote fra 2014",
+          "tekst": "Vejen til svaret gik gennem et usandsynligt sted: en fodnote i en ph.d.-afhandling fra 2014 om flygtninge fra den franske revolution. Fodnoten henviste til de Chabots skrevne journaler, som lå i to arkiver, men stort set var ukendte for historikere.\n\nDet er netop det spring, der imponerer Humphries. Pelshandels- og Canada-historikere ville aldrig læse den afhandling, forklarer han. Modellen kunne derimod **triangulere** mellem spredte, tilsyneladende urelaterede kilder og samle brikkerne."
+        },
+        {
+          "overskrift": "Fundet tog 20 minutter, formidlingen tre dage",
+          "tekst": "Humphries understreger, at selve opdagelsen næppe var karriereskabende for en historiker. Det nye er, at et sprogmodel kunne søge på tværs af databaser på en måde, han ikke forventer af mennesker.\n\nHan sammenligner med matematikken for 11 måneder siden, hvor AI fandt resultater, før nogen forstod mekanismerne. Alligevel mener han ikke, at modellerne er klar til avanceret historisk fortolkning. Det tog ham **tre hele arbejdsdage** at skrive fundet op på den måde, han ønskede."
+        },
+        {
+          "overskrift": "Historikeren regner stadig med at skrive bøger",
+          "tekst": "Humphries tror fortsat, at han om fem år sidder med bøgerne, fordi læserne vil høre mennesker fortælle om menneskers erfaringer. Han beskæftiger lige så mange ph.d.-studerende som før AI, og de arbejder nu mere med at analysere kilder end med at transskribere dem.\n\nAlligevel er han ikke sikker på, hvad udviklingen betyder for hans fag. »Lige nu er det det, der fascinerer mig mest, og ganske ærligt også det, der skræmmer mig,« siger han."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "20 minutter",
+          "label": "ChatGPT 6.2 Astras søgning efter kunstneren bag skitsebogen"
+        },
+        {
+          "tal": "3 arbejdsdage",
+          "label": "Historikeren Mark Humphries' egen tid til at skrive fundet op"
+        }
+      ],
+      "detaljer": [
+        "Skitsebogen skildrer scener set langs De Store Søer i 1808.",
+        "De Chabots journaler lå i to arkiver og var stort set ukendte.",
+        "Humphries fik tidlig adgang til ChatGPT 6.2 Astra til test.",
+        "Fodnoten stammede fra en ph.d.-afhandling fra 2014."
+      ],
+      "betydning": "Sprogmodeller kan nu forbinde viden på tværs af fagområder, ingen enkelt forsker ville overskue — men fortolkningen er stadig menneskets.",
+      "pointer": [
+        "Astra fandt kunstneren bag en 1808-skitsebog",
+        "Fundet byggede på en ukendt fodnote fra 2014",
+        "Humphries: ikke klar til avanceret fortolkning"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T03:08:53.204349+00:00"
+      },
+      "billedmotiv": "An open 1808 sketchbook with a solid page showing a drawn lakeshore scene, lying beside a solid dark archive box bearing the black interwoven six-loop OpenAI Blossom emblem at about a quarter of the motif's width; two small solid document cards are joined to the book by short thick connectors, showing scattered sources linked together.",
+      "billedmotiv_instruks": "1268fb176bb5e7196397",
+      "billede": "data/img/7030452800c9549b.webp",
+      "side": "artikel/acd6906d6a9a6a9f.html"
     },
     {
       "titel": "Ask Family Link makes managing parental controls easier",
@@ -1979,6 +1979,72 @@
       "billede": "data/img/ff7f215b0b56148f.webp"
     },
     {
+      "titel": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "resume": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+      "dato": "2026-12-01T21:07:43+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Anthropic finder teoretisk svaghed i gitterkryptografi",
+      "resume_da": "Anthropics nye forskning punkterer RSA-rygtet, men peger på en mulig, teoretisk svaghed i post-kvante-kryptografi.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "RSA-rygtet blev ikke bekræftet",
+          "tekst": "I dage gik der rygter om, at en intern Anthropic-AI-model havde brudt 2048-bit RSA, en krypteringsstandard som internetplatforme, finansiel infrastruktur og kryptovaluta bygger på.\n\nMandag udgav Anthropic fire papirer om kryptografi. Selskabet understreger, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag."
+        },
+        {
+          "overskrift": "Svagheden ligger i gitterstrukturer",
+          "tekst": "Papirerne beskriver en teoretisk fremgangsmåde, som fremtidige kvantecomputere hypotetisk kan køre mod bestemte strukturerede gitterstrukturer. Gitterstrukturer er en gren af matematikken, som post-kvante-kryptografi bygger på for at modstå angreb fra kvantecomputere.\n\nIfølge Christopher Peikert, professor ved University of Michigan og medlem af Cryptography Incident Review Group, kræver fremgangsmåden en skala, der er langt større end nutidens systemer. Anthropic kalder den »galaktisk«, fordi energiforbruget ville være enormt."
+        },
+        {
+          "overskrift": "Ingen akut fare for kryptovaluta",
+          "tekst": "Nadim Kobeissi, anvendt kryptograf og direktør i Symbolic Software, siger, at resultatet er bemærkelsesværdigt teoretisk, men uden praktisk betydning for eksempelvis RSA og kryptovaluta i dag. Han mener ikke, at sandsynligheden for et sådant angreb er høj.\n\nCoinbases sikkerhedschef, Jeff Lunglhofer, skrev på X, at lækkede oplysninger tydede på fund, der er interessante, men »ikke en nødsituation«."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Anthropic udgav fire papirer om kryptografi mandag.",
+        "Peikert er medlem af den nye Cryptography Incident Review Group.",
+        "NIST har en international konkurrence om mere robuste standarder.",
+        "Kobeissi har set et tidligt udkast til Anthropics resultater."
+      ],
+      "betydning": "Hvis resultatet holder, kan post-kvante-kryptografi give mindre sikkerhed end forventet, men kun på lang sigt og under usikre forudsætninger.",
+      "pointer": [
+        "RSA-rygtet er ikke bekræftet",
+        "Svagheden kræver en teoretisk kvantecomputer",
+        "Ingen praktisk effekt i dag"
+      ],
+      "billede": "data/img/80c2c8a257c8b973.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "rygte",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Artiklen gengiver rygter om, at en intern Anthropic-model skulle have brudt 2048-bit RSA, men bekræfter ikke bruddet.",
+        "forbehold": "Rygte uden dokumenteret bevis; afvises delvist af efterfølgende omtale.",
+        "emne": "anthropic rsa-kryptering rygte"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T23:20:52.457479+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/2efc86aff7b26e2a.html"
+    },
+    {
       "titel": "Securing the enterprise with AI detection and response",
       "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
       "resume": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
@@ -2125,72 +2191,6 @@
       },
       "prio": 4,
       "side": "artikel/1dc831bda624a0c3.html"
-    },
-    {
-      "titel": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "resume": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
-      "dato": "2026-12-01T21:07:43+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Anthropic finder teoretisk svaghed i gitterkryptografi",
-      "resume_da": "Anthropics nye forskning punkterer RSA-rygtet, men peger på en mulig, teoretisk svaghed i post-kvante-kryptografi.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "RSA-rygtet blev ikke bekræftet",
-          "tekst": "I dage gik der rygter om, at en intern Anthropic-AI-model havde brudt 2048-bit RSA, en krypteringsstandard som internetplatforme, finansiel infrastruktur og kryptovaluta bygger på.\n\nMandag udgav Anthropic fire papirer om kryptografi. Selskabet understreger, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag."
-        },
-        {
-          "overskrift": "Svagheden ligger i gitterstrukturer",
-          "tekst": "Papirerne beskriver en teoretisk fremgangsmåde, som fremtidige kvantecomputere hypotetisk kan køre mod bestemte strukturerede gitterstrukturer. Gitterstrukturer er en gren af matematikken, som post-kvante-kryptografi bygger på for at modstå angreb fra kvantecomputere.\n\nIfølge Christopher Peikert, professor ved University of Michigan og medlem af Cryptography Incident Review Group, kræver fremgangsmåden en skala, der er langt større end nutidens systemer. Anthropic kalder den »galaktisk«, fordi energiforbruget ville være enormt."
-        },
-        {
-          "overskrift": "Ingen akut fare for kryptovaluta",
-          "tekst": "Nadim Kobeissi, anvendt kryptograf og direktør i Symbolic Software, siger, at resultatet er bemærkelsesværdigt teoretisk, men uden praktisk betydning for eksempelvis RSA og kryptovaluta i dag. Han mener ikke, at sandsynligheden for et sådant angreb er høj.\n\nCoinbases sikkerhedschef, Jeff Lunglhofer, skrev på X, at lækkede oplysninger tydede på fund, der er interessante, men »ikke en nødsituation«."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Anthropic udgav fire papirer om kryptografi mandag.",
-        "Peikert er medlem af den nye Cryptography Incident Review Group.",
-        "NIST har en international konkurrence om mere robuste standarder.",
-        "Kobeissi har set et tidligt udkast til Anthropics resultater."
-      ],
-      "betydning": "Hvis resultatet holder, kan post-kvante-kryptografi give mindre sikkerhed end forventet, men kun på lang sigt og under usikre forudsætninger.",
-      "pointer": [
-        "RSA-rygtet er ikke bekræftet",
-        "Svagheden kræver en teoretisk kvantecomputer",
-        "Ingen praktisk effekt i dag"
-      ],
-      "billede": "data/img/80c2c8a257c8b973.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "rygte",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Artiklen gengiver rygter om, at en intern Anthropic-model skulle have brudt 2048-bit RSA, men bekræfter ikke bruddet.",
-        "forbehold": "Rygte uden dokumenteret bevis; afvises delvist af efterfølgende omtale.",
-        "emne": "anthropic rsa-kryptering rygte"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:20:52.457479+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/2efc86aff7b26e2a.html"
     },
     {
       "titel": "Anthropic says its AI hasn’t broken current encryption standards",
@@ -3151,75 +3151,6 @@
       "side": "artikel/918119b97d22407d.html"
     },
     {
-      "titel": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "resume": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-      "dato": "2026-11-27T14:00:00+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "eget_foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "rubrik": "Androids AI bygger widgets – men busplanen driller",
-      "resume_da": "The Verges test viser, at personlige felter på hjemmeskærmen kan laves ud fra en beskrivelse. Men de giver ikke altid de ønskede oplysninger.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Et vejrfelt lavet med ord",
-          "tekst": "Med Create My Widget kan man beskrive et felt, man vil have på sin Android-hjemmeskærm, og lade AI bygge det. En widget er et lille felt på hjemmeskærmen, som kan vise oplysninger eller give hurtig adgang til en funktion.\n\nThe Verges journalist Allison Johnson testede værktøjet på en Pixel 11 Pro. Hun lavede blandt andet et felt, der viser en bestemt tekst, når det regner, og en anden, når det ikke gør.\n\nGoogle lover, at man kan skabe personlige widgets ved at beskrive dem med almindelige ord. Virksomheden fremhæver blandt andet muligheden for at vælge netop de vejroplysninger, man vil se."
-        },
-        {
-          "overskrift": "Bustiderne krævede stadig en søgning",
-          "tekst": "Johnson ville også have et felt med busankomster i realtid fra sit stoppested. I stedet fik hun et felt, der ved tryk bad Googles AI-assistent Gemini søge efter ankomsttiderne.\n\nSvaret beskrev, hvor ofte bussen kører, og hvornår den kunne forventes ifølge køreplanen. Det var ikke den hurtige oversigt over faktiske ankomster, hun havde håbet på.\n\nIfølge Johnson fungerer mange af felterne som genveje til en forespørgsel til Gemini. Andre holder sig til bestemte skabeloner, eksempelvis en nedtælling til en begivenhed eller oplysninger om et sportshold."
-        },
-        {
-          "overskrift": "Betaen er begyndt på Pixel",
-          "tekst": "Google præsenterede Create My Widget på sin I/O-konference i foråret som del af Androids Gemini Intelligence. Funktionen er i beta, altså en afprøvningsversion, og udrulningen til Pixel-telefoner er begyndt.\n\nGoogles bredere plan omfatter udvalgte Samsung- og Google-telefoner og senere flere typer enheder. Det fremgår ikke af kildematerialet, om Create My Widget er tilgængelig i Danmark."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Testen viser, at en personlig widget kan være nem at lave, men at et felt ikke nødvendigvis skaffer de præcise oplysninger, brugeren beder om.",
-      "pointer": [],
-      "billedmotiv": "A solid smartphone bearing Google's recognisable four-colour G displays a raised bus widget that leads to a magnifying glass, illustrating a search for arrivals rather than a live timetable. Place the front-facing G prominently on the opaque phone, about one quarter of the motif's width. Use thick, sharply edged forms with clearly separated contours.",
-      "billedmotiv_instruks": "cfcad1e70cfaca55fd21",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "fb71ca9418bd6c57"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Artiklen omtaler selvbyggede Android-widgets og et ønske om at se busankomster i realtid.",
-        "forbehold": "Uddraget dokumenterer ikke, om widgetten virker, eller hvordan funktionen er tilgængelig.",
-        "emne": "android-widgets"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-27T21:38:31.333085+00:00"
-      },
-      "redaktoer_opgave_id": "296124480006540f",
-      "redaktoer_kilder": [
-        {
-          "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence/",
-          "kilde": "blog.google"
-        }
-      ],
-      "prio": 4,
-      "side": "artikel/87888e32631326be.html"
-    },
-    {
       "titel": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "resume": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
@@ -3484,67 +3415,6 @@
       "side": "artikel/c0ca864256d1106e.html"
     },
     {
-      "titel": "AI may soon change what it means to be a theoretical physicist",
-      "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "resume": "Frontier AI is already solving problems that once took top physicists a full day.",
-      "dato": "2026-11-25T12:00:28+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-25T14:52:19.913653+00:00",
-      "eget_foerst_set": "2026-11-25T14:52:19.913653+00:00",
-      "rubrik": "GPT-6 Astra fandt fejl i fysikernes svar",
-      "resume_da": "Modellen løste 49 af 50 hidtil upublicerede fysikopgaver. Testen målte dog beregninger med kendte løsninger, ikke evnen til at besvare åbne forskningsspørgsmål.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Upublicerede opgaver gav en sværere test",
-          "tekst": "Fysikeren Suvrat Raju ville teste, om AI kunne løse reelle problemer i teoretisk fysik. Derfor samlede han og kollegerne opgaver fra fysikere, som allerede havde fundet svarene, men ikke offentliggjort dem.\n\nDet var vigtigt, fordi en AI-model kan have mødt tidligere offentliggjorte opgaver og svar under sin træning. De upublicerede problemer krævede ifølge kilden omkring en dags arbejde for en fysiker på højt niveau.\n\nI den færdige test, TheoPhysEval, løste modellen GPT-6 Astra 49 af 50 opgaver korrekt. Forskerne oplyser, at beregningerne i gennemsnit kostede under 3 dollar pr. korrekt svar, og at hvert svar kom efter én instruktion fra et menneske."
-        },
-        {
-          "overskrift": "Modellen fandt fejl hos mennesker",
-          "tekst": "Først så det ud til, at GPT-6 Astra havde løst knap 90 procent af opgaverne. Forskerne gav derefter modellen de menneskeskrevne løsninger og bad den finde sine fejl.\n\nHer påpegede modellen i stedet subtile fejl i nogle af de menneskelige svar. Ifølge kilden viste det sig, at modellen faktisk havde svaret korrekt på 49 opgaver. Den sidste beskrives som et slags trickspørgsmål."
-        },
-        {
-          "overskrift": "Beregninger er ikke hele forskningen",
-          "tekst": "Resultatet viser styrke i veldefinerede beregninger, hvor der findes et svar at kontrollere imod. Det er noget andet end åbne forskningsspørgsmål, hvor svaret endnu ikke er kendt.\n\nFysikeren Daniel Harlow fortæller til Ars Technica, at en stor del af arbejdet i hans del af fysikken består i at finde ud af, hvad man skal gøre. Når han når til selve beregningen, er det meste af arbejdet allerede udført."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Testen peger på, at AI kan hjælpe med krævende beregninger og opdage fejl i løsninger, men den viser ikke, at modellen selv kan løse åbne forskningsspørgsmål.",
-      "pointer": [],
-      "billedmotiv": "A prominent black OpenAI six-loop Blossom sits beside a thick physics calculation sheet, where one mathematical result is crossed out and replaced by a corrected result. The visible correction represents GPT-6 Astra finding an error in a researcher’s answer. Keep the emblem front-facing and the sheet, symbols and correction marks solid, sharp and clearly separated.",
-      "billedmotiv_instruks": "e73778dc04b6f59033a2",
-      "billede": "data/img/8ae063fe812da6c9.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Ars Technica beskriver, hvordan avanceret AI kan ændre arbejdet for teoretiske fysikere.",
-        "forbehold": "Uddraget oplyser ikke metode, konkrete opgaver eller uafhængige testresultater.",
-        "emne": "ai og teoretisk fysik"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-27T09:02:33.488955+00:00"
-      },
-      "redaktoer_opgave_id": "a6d42db595e74c8c",
-      "redaktoer_kilder": [],
-      "prio": 4,
-      "side": "artikel/599365cac3d8f529.html"
-    },
-    {
       "titel": "Searching for distant planets with Astra",
       "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "resume": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
@@ -3786,72 +3656,6 @@
       },
       "prio": 4,
       "side": "artikel/3cb7380077d7e092.html"
-    },
-    {
-      "titel": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "resume": "",
-      "dato": "2026-11-27T00:00:00+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "eget_foerst_set": "2026-11-27T21:36:02.999120+00:00",
-      "rubrik": "Hugging Face laver video og lyd på Trainium3",
-      "resume_da": "I et forsøg på en stor Amazon-maskine skabte modellen LTX-2.5 et ti sekunder langt klip med lyd på 22–23 sekunder efter indlæsning.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Et forsøg på Amazons maskine",
-          "tekst": "Hugging Face har afprøvet LTX-2.5, en model fra Lightricks, der laver video og lyd samtidig. Forsøget kørte på en stor maskine med Amazons Trainium3-chips, som er udviklet til AI.\n\nEfter at modellerne var indlæst, tog et klip på ti sekunder med lyd 22–23 sekunder at lave. Opløsningen var 2048 × 1024 billedpunkter, og forsøget brugte halvdelen af maskinen."
-        },
-        {
-          "overskrift": "Scener deler billeder for sammenhæng",
-          "tekst": "Forsøget handlede også om at samle korte film af flere scener. Hver scene fik en tekstbeskrivelse af blandt andet motiv, bevægelse, kamera, lys og lyd.\n\nFor at bevare motivet fra scene til scene lod Hugging Face en ny scene begynde eller slutte med billeder fra en anden. I en film om en sæl blev den centrale scene lavet først, og scenerne før og efter blev kædet til den."
-        },
-        {
-          "overskrift": "Opsætningen krævede flere ændringer",
-          "tekst": "LTX-2.5 kunne ikke uden videre køre på maskinens chips. Hugging Face måtte blandt andet fordele modellen og arbejdet mellem flere dele af chip-systemet og få resten af maskinen til at følge med.\n\nLightricks oplyser, at firmaets online API, en tjeneste til at lave video, bruger 23,7 sekunder på et klip på ti sekunder i 1080p. Sammenligningen bygger på firmaets eget tal og forskellige opløsninger og betingelser."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "5 minutter og 20 sekunder",
-          "label": "Tid for et ti sekunders klip i det første forsøg; målopløsningen kunne endnu ikke nås. Selve beregningerne tog cirka 45 sekunder."
-        }
-      ],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Forsøget viser, at Hugging Faces opsætning kan lave korte klip med lyd på Trainium3, men resultatet krævede tilpasninger og er ikke en direkte hastighedstest mod Lightricks’ tjeneste.",
-      "pointer": [],
-      "billedmotiv": "A thick AI chip bearing Hugging Face’s recognisable yellow smiling face with two open hands generates a solid filmstrip and a row of chunky audio-wave bars together. Adjacent film frames share the same seal silhouette, showing continuity between scenes. Place the front-facing emblem prominently on the chip, with crisp, opaque shapes and clearly separated contours.",
-      "billedmotiv_instruks": "1bd94270161a2a76a21c",
-      "billede": "data/img/e027a13268fe6a25.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "guide",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Artiklen handler om videogenerering med LTX-2.5 på Trainium3.",
-        "forbehold": "Materialet beskriver ikke fremgangsmåde, resultater eller adgang.",
-        "emne": "ltx-2.5 og trainium3"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-28T08:23:32.325343+00:00"
-      },
-      "redaktoer_opgave_id": "2bd474da48097f26",
-      "redaktoer_kilder": [],
-      "prio": 2,
-      "side": "artikel/0f9e4500bae518dd.html"
     },
     {
       "titel": "See what 5 builders are making with Gemini 4 Neon",
@@ -4315,142 +4119,6 @@
       "side": "artikel/6e7f073ccc2e7965.html"
     },
     {
-      "titel": "Combatting adversarial distillation",
-      "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "resume": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "dato": "2026-11-20T10:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "eget_foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "rubrik": "OpenAI gør GPT‑6.2 Astras ræsonnement sværere at udtrække",
-      "resume_da": "I en intern test faldt andelen af vellykkede forsøg på at hente modellens beskyttede mellemregninger markant sammenlignet med en ældre version.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Mellemregninger kan lære andre modeller",
-          "tekst": "OpenAI har styrket beskyttelsen af de mellemtrin, som GPT‑6.2 Astra og GPT‑6.2 Sol danner på vej mod et svar. Trinene kan indeholde oplysninger, som ikke fremgår af det svar, brugeren får.\n\nEn anden model kan lære af disse oplysninger gennem destillation: træning på materiale, som en anden model har produceret. OpenAI advarer om, at en aktør kan bruge teknikken til at overføre evner uden at overføre de samme sikkerhedsregler.\n\nDet kan være et problem for cybersikkerhed. En model, der hjælper med at finde sikkerhedshuller, kan producere træningsmateriale til en anden model, som også kan lære færdigheder, der kan bruges til angreb."
-        },
-        {
-          "overskrift": "Intern test viser mindre lækage",
-          "tekst": "OpenAI sammenlignede den oprindelige beskyttelse i GPT‑6 Astra med den opdaterede beskyttelse i GPT‑6.2 Astra. Automatiserede angreb forsøgte at hente beskyttede mellemregninger fra modellens svar på en tidligere anmodning.\n\nDen gennemsnitlige andel af vellykkede angreb faldt fra 54,0 til 0,2 procent. Tallene gælder den interne test og viser ikke, at alle forsøg på at udtrække mellemregninger kan standses."
-        },
-        {
-          "overskrift": "Effekten afhænger af træningen",
-          "tekst": "I et andet internt forsøg trænede OpenAI modeller på materiale fra lærermodeller, der arbejdede med programmering og defensiv cybersikkerhed. En model fik adgang til de præcise mellemregninger, mens en anden fik opsummeringer.\n\nModellen med præcise mellemregninger klarede sig generelt bedre efter den første træning. Efter yderligere træning var billedet blandet: Den klarede sig bedst ved det højeste testede forbrug af computerkraft, mens modellen med opsummeringer klarede sig bedst ved lavere forbrug.\n\nOpenAI kombinerer beskyttelse af enkelte forespørgsler med undersøgelser af mønstre på tværs af forespørgsler og konti for at opdage koordinerede forsøg på at udtrække modellernes evner."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "54,0 %",
-          "label": "Gennemsnitligt vellykkede angreb mod GPT‑6 Astra med oprindelig beskyttelse i OpenAI's interne test"
-        },
-        {
-          "tal": "0,2 %",
-          "label": "Gennemsnitligt vellykkede angreb mod GPT‑6.2 Astra med opdateret beskyttelse i samme type test"
-        }
-      ],
-      "figurer": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/v3SwlCju2INrQ6LXdq8eB/d0aca54aed53ede3aee7ffc0c40b0646/combatting-adversarial-distillation-diagram-light.png?w=3840&amp;q=90&amp;fm=webp",
-          "tekst": "Our defenses against adversarial distillation combine safeguards for individual requests with campaign detection and enforcement. Findings from…",
-          "kilde": "OpenAI Blog"
-        }
-      ],
-      "detaljer": [],
-      "betydning": "Beskyttelse af mellemregninger kan begrænse overførsel af følsomme cyberfærdigheder, også når den oprindelige opgave er tilladt.",
-      "pointer": [],
-      "billedmotiv": "An OpenAI model block bearing the intact black interwoven six-loop OpenAI Blossom protects a stack of intermediate reasoning tiles behind a solid barrier, while a separate answer tile passes outward. The blocked path shows the strengthened protection against extracting hidden reasoning, without suggesting that every attack is stopped. Use opaque, sharply outlined forms.",
-      "billedmotiv_instruks": "929d60037d61c0105208",
-      "billede": "data/img/52573d4dadfd1e15.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "sikkerhed",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI beskriver en strategi med flere lag mod udtræk af AI-modellers evner.",
-        "forbehold": "Materialet indeholder ingen resultater, der viser strategiens effektivitet.",
-        "emne": "openai og modeldistillation"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-21T01:46:50.814843+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/7121ba7c91734ceb.html"
-    },
-    {
-      "titel": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "link": "https://openai.com/business/customer-stories/hebbia",
-      "resume": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "dato": "2026-11-20T00:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "eget_foerst_set": "2026-11-21T01:42:50.990268+00:00",
-      "rubrik": "GPT-6 Astra finder kilder og bygger præsentationer",
-      "resume_da": "Hebbia har testet en tidlig version af OpenAI-modellen til finansiel research og PowerPoint. Modellen klarede sig bedre end de øvrige testede modeller på flere mål.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Fra dokumenter til svar med kilder",
-          "tekst": "Når en bank skal vurdere et muligt opkøb, kan arbejdet kræve gennemgang af regnskaber, kundekontrakter og præsentationer. Hebbias værktøj Matrix samler researchen og forbinder svarene med de dokumenter, de bygger på.\n\nHebbia har testet en tidlig version af GPT-6 Astra til at vælge relevante dokumenter eller oplysninger i Matrix som grundlag for et svar. Modellen blev også testet i at omsætte analysen til PowerPoint-præsentationer efter brugerens anvisninger."
-        },
-        {
-          "overskrift": "Relevante uddrag og bredere kildevalg",
-          "tekst": "I Hebbias test lå GPT-6 Astra 13,6 procentpoint over det bedste testede alternativ, når den skulle henvise til de krævede typer af kilder. Samtidig var 99,5 procent af de uddrag, modellen henviste til, relevante for spørgsmålet.\n\nEt relevant uddrag er ikke i sig selv en garanti for, at hele svaret er korrekt. I Matrix kan brugeren åbne en henvisning og se den fremhævede passage i det oprindelige dokument."
-        },
-        {
-          "overskrift": "Præsentationerne fulgte flere af kravene",
-          "tekst": "GPT-6 Astra opfyldte 97,9 procent af de relevante præsentationskrav i testen. Det var 14,4 procentpoint mere end det bedste testede alternativ på dette mål. Modellen blev også vurderet bedst på præsentationernes kvalitet.\n\nHebbia testede den tidlige modelversion i august og september 2026. Alle modeller fik de samme finansielle researchopgaver og blev bedømt efter de samme kriterier. Fageksperter skrev eller gennemgik kriterierne med udgangspunkt i kildedokumenterne."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Fodnoter i præsentationerne kan også føre tilbage til kildematerialet.",
-        "Testresultaterne dokumenterer ikke, at GPT-6 Astra er åbent tilgængelig i Matrix."
-      ],
-      "betydning": "Henvisningerne gør det muligt at kontrollere, hvor oplysningerne kommer fra, før en præsentation bruges til en finansiel beslutning.",
-      "pointer": [],
-      "billedmotiv": "A stack of financial source documents feeds into a presentation slide, linked by a thick citation connector; an OpenAI emblem with the intact black interwoven six-loop Blossom sits prominently beside them. The connection shows GPT-6 Astra selecting supporting sources and building a presentation, not merely generating a generic answer. Use solid, opaque forms with crisp contours.",
-      "billedmotiv_instruks": "53db61654dbd85530ddd",
-      "billede": "data/img/1767f8c8e76236c6.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Hebbia rapporterer forbedringer i finansiel research ved test af GPT-6 Astra før udgivelsen.",
-        "forbehold": "Kundecasen oplyser ikke testmetode eller konkrete resultater og bekræfter ikke en modeludgivelse.",
-        "emne": "hebbia og gpt-6 astra"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-21T01:46:43.743520+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/c2d364619a446974.html"
-    },
-    {
       "titel": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
       "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "resume": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
@@ -4641,16 +4309,16 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-04T13:57:42.485718+00:00",
+    "beregnet": "2026-12-04T23:29:20.004775+00:00",
     "udvalgte": [
-      "https://mistral.ai/news/mistral-multimodal-embed/",
-      "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
-    ],
-    "raekkefoelge": [
-      "https://mistral.ai/news/mistral-multimodal-embed/",
       "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "https://mistral.ai/news/mistral-multimodal-embed/"
+    ],
+    "raekkefoelge": [
+      "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "https://mistral.ai/news/mistral-multimodal-embed/",
       "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
       "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
       "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
@@ -4692,10 +4360,7 @@
       "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "https://huggingface.co/blog/video-trainium3",
       "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
       "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
       "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
@@ -4708,11 +4373,9 @@
       "https://simonwillison.net/2026/Nov/23/glm-54/",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
       "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "https://openai.com/index/combatting-adversarial-distillation",
-      "https://openai.com/business/customer-stories/hebbia",
       "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "https://mistral.ai/news/build-with-studio/"
     ],
-    "ai_vurderet": 64
+    "ai_vurderet": 59
   }
 }
