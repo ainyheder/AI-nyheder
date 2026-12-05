@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-12-05T08:19:57.769612+00:00",
+  "opdateret": "2026-12-05T17:28:11.799861+00:00",
   "antal": 62,
   "artikler": [
     {
@@ -1157,71 +1157,6 @@
       "side": "artikel/7771ad27aa12752e.html"
     },
     {
-      "titel": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "resume": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-      "dato": "2026-12-01T10:25:16+00:00",
-      "kilde": "MIT Tech Review AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Anthropic finder hurtigere angreb på ML-KEM",
-      "resume_da": "Anthropics algoritme løser dele af matematikken bag ML-KEM og ML-DSA hurtigere, men kun ved enorme nøgler og med en kvantecomputer.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Et teoretisk angreb på gitterkryptografi",
-          "tekst": "Anthropic har offentliggjort et nyt resultat i gitterkryptografi, en metode der skjuler hemmeligheder i højdimensionelle gitre. Sådanne gitre er nemme at navigere med den rigtige nøgle og svære uden.\n\nSelskabet har fundet en algoritme, der kan løse nogle af de matematiske problemer bag de to post-kvante-standarder ML-KEM og ML-DSA hurtigere end tidligere kendte metoder. Ifølge Anthropic gælder det kun for meget store nøgler."
-        },
-        {
-          "overskrift": "Kræver en kvantecomputer af galaktisk skala",
-          "tekst": "Resultatet kommer efter dages rygter om et muligt gennembrud, der kunne true almindelig kryptering. Men angrebet kræver ifølge Anthropic og ekspertpanelet Cryptography Incident Review Group en stor kvantecomputer og langt mere regnekraft end de tidligere bedste angreb.\n\nCIRG kalder skalaen “galaktisk” og understreger, at selv de tidligere angreb allerede er langt uden for praktisk rækkevidde. Anthropic siger selv, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag. Ali El Kaafarani, chef for sikkerhedsfirmaet PQShield, kalder det et teoretisk resultat og et eksempel på, at AI accelererer kryptanalyse."
-        },
-        {
-          "overskrift": "Tilliden til strukturen er svækket",
-          "tekst": "Alligevel er signalet ikke helt uden betydning. Anthropic skriver, at resultatet sænker selskabets langsigtede tillid til de såkaldte strukturerede gitre, som både ML-KEM og ML-DSA bygger på. Det er en begrænset indikation på, at svagheder kan dukke op senere.\n\nBåde Anthropic og CIRG anbefaler at fortsætte skiftet til post-kvante-kryptografi. Ifølge CIRG vil en udsættelse forlænge brugen af systemer, der kan brydes med langt færre kvanteressourcer."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "ML-KEM og ML-DSA er to post-kvante-standarder.",
-        "RSA er en bredt brugt kryptering, som bygger på faktorisering.",
-        "CIRG er et nyt panel med 21 kryptoeksperter."
-      ],
-      "betydning": "Anbefalingen er at fortsætte migrationen til post-kvante-kryptografi; den umiddelbare risiko ligger stadig i RSA og elliptisk kurve-kryptografi, som bruges bredt i dag.",
-      "pointer": [
-        "Ingen praktisk risiko i dag",
-        "Angrebet kræver stor kvantecomputer",
-        "Skiftet til post-kvante fortsætter"
-      ],
-      "billede": "data/img/597c662eb61f2241.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "gennembrud",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Anthropic offentliggør fremskridt i kryptering mod kvanteangreb, mere afdæmpet end rygterne.",
-        "forbehold": "Teknisk betydning og praktisk anvendelighed er endnu uafklaret.",
-        "emne": "anthropic kvantekryptering"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:18:37.744889+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/3525699842eb4abc.html"
-    },
-    {
       "titel": "Amazon launches AI office apps to challenge Microsoft and Google",
       "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
       "resume": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
@@ -1314,6 +1249,71 @@
       ],
       "prio": 6,
       "side": "artikel/11cdf4b9390b2e06.html"
+    },
+    {
+      "titel": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "resume": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+      "dato": "2026-12-01T10:25:16+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Anthropic finder hurtigere angreb på ML-KEM",
+      "resume_da": "Anthropics algoritme løser dele af matematikken bag ML-KEM og ML-DSA hurtigere, men kun ved enorme nøgler og med en kvantecomputer.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et teoretisk angreb på gitterkryptografi",
+          "tekst": "Anthropic har offentliggjort et nyt resultat i gitterkryptografi, en metode der skjuler hemmeligheder i højdimensionelle gitre. Sådanne gitre er nemme at navigere med den rigtige nøgle og svære uden.\n\nSelskabet har fundet en algoritme, der kan løse nogle af de matematiske problemer bag de to post-kvante-standarder ML-KEM og ML-DSA hurtigere end tidligere kendte metoder. Ifølge Anthropic gælder det kun for meget store nøgler."
+        },
+        {
+          "overskrift": "Kræver en kvantecomputer af galaktisk skala",
+          "tekst": "Resultatet kommer efter dages rygter om et muligt gennembrud, der kunne true almindelig kryptering. Men angrebet kræver ifølge Anthropic og ekspertpanelet Cryptography Incident Review Group en stor kvantecomputer og langt mere regnekraft end de tidligere bedste angreb.\n\nCIRG kalder skalaen “galaktisk” og understreger, at selv de tidligere angreb allerede er langt uden for praktisk rækkevidde. Anthropic siger selv, at resultaterne ikke har praktiske konsekvenser for sikkerheden i dag. Ali El Kaafarani, chef for sikkerhedsfirmaet PQShield, kalder det et teoretisk resultat og et eksempel på, at AI accelererer kryptanalyse."
+        },
+        {
+          "overskrift": "Tilliden til strukturen er svækket",
+          "tekst": "Alligevel er signalet ikke helt uden betydning. Anthropic skriver, at resultatet sænker selskabets langsigtede tillid til de såkaldte strukturerede gitre, som både ML-KEM og ML-DSA bygger på. Det er en begrænset indikation på, at svagheder kan dukke op senere.\n\nBåde Anthropic og CIRG anbefaler at fortsætte skiftet til post-kvante-kryptografi. Ifølge CIRG vil en udsættelse forlænge brugen af systemer, der kan brydes med langt færre kvanteressourcer."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "ML-KEM og ML-DSA er to post-kvante-standarder.",
+        "RSA er en bredt brugt kryptering, som bygger på faktorisering.",
+        "CIRG er et nyt panel med 21 kryptoeksperter."
+      ],
+      "betydning": "Anbefalingen er at fortsætte migrationen til post-kvante-kryptografi; den umiddelbare risiko ligger stadig i RSA og elliptisk kurve-kryptografi, som bruges bredt i dag.",
+      "pointer": [
+        "Ingen praktisk risiko i dag",
+        "Angrebet kræver stor kvantecomputer",
+        "Skiftet til post-kvante fortsætter"
+      ],
+      "billede": "data/img/597c662eb61f2241.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "gennembrud",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Anthropic offentliggør fremskridt i kryptering mod kvanteangreb, mere afdæmpet end rygterne.",
+        "forbehold": "Teknisk betydning og praktisk anvendelighed er endnu uafklaret.",
+        "emne": "anthropic kvantekryptering"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T23:18:37.744889+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/3525699842eb4abc.html"
     },
     {
       "titel": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
@@ -2592,6 +2592,65 @@
       "side": "artikel/bfff920f04f8ea47.html"
     },
     {
+      "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "resume": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "dato": "2026-11-29T21:29:31+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
+      "rubrik": "Kyle brugte Claude til at analysere dates",
+      "resume_da": "En ny profil fortæller, hvordan en hedgefondforvalter i New York optog sine dates uden deres viden og bad en chatbot om feedback.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Telefonen optog samtalerne i skjul",
+          "tekst": "Før de dates, han glædede sig mest til, lagde Kyle sin telefon med skærmen nedad på bordet. Dermed skjulte han, at appen Granola optog samtalen og skrev den ud som tekst.\n\nBagefter lagde han teksten ind i Anthropic-chatbotten Claude og bad om en efterretningsrapport om daten. Det fremgår af en profil i The New York Times, som TechCrunch omtaler. Avisen bruger kun hans mellemnavn, Kyle.\n\nKyle havde tidligere brugt AI til at forbedre sine billeder på datingappen Hinge. Han mente, at billederne gav ham mange match, men oplevede, at kontakten ofte stoppede efter en eller to dates."
+        },
+        {
+          "overskrift": "Kvinderne kendte ikke til optagelserne",
+          "tekst": "Da journalisten fortalte nogle af kvinderne om optagelserne, reagerede en af dem chokeret. En anden kaldte dem bizarre og sagde, at hun især var generet af Kyles store tillid til AI.\n\nOptagelserne fandt sted i New York, hvor det ifølge TechCrunch er nok, at én deltager i en samtale samtykker til at optage den. Andre amerikanske delstater har andre regler. Kyle sagde senere, at han fortrød optagelserne."
+        },
+        {
+          "overskrift": "Hinge lukkede senere Kyles konto",
+          "tekst": "I oktober blev Kyle udelukket fra Hinge. Udelukkelsen gjaldt også andre datingapps ejet af Match, herunder Tinder og The League.\n\nHinge har ikke oplyst årsagen. Kilden dokumenterer derfor ikke, om optagelserne eller hans brug af AI havde betydning for udelukkelsen."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "billedmotiv": "A face-down phone feeds a solid paper transcript into a folded analysis report bearing Claude’s distinctive warm terracotta-orange, many-rayed asterisk. The transcript carries raised sound-wave lines, while the report shows simple chart shapes, depicting a secretly recorded date conversation turned into AI feedback. Make the Claude mark large and front-facing, with thick, opaque forms and clearly separated contours.",
+      "billedmotiv_instruks": "7b905df72cff15a83a37",
+      "billede": "data/img/2e1f5331a906d53c.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "En hedgefondforvalter optog ifølge artiklen sine dates i hemmelighed.",
+        "forbehold": "Materialet forklarer ikke, hvordan AI blev brugt.",
+        "emne": "ai og privatliv"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-29T22:52:47.278229+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/865ce55018452739.html"
+    },
+    {
       "titel": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
       "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
       "resume": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
@@ -2662,65 +2721,6 @@
       "billedmotiv_instruks": "42ae11768a25b8a23356",
       "billede": "data/img/774a4402cbdb4148.webp",
       "side": "artikel/68cb453f0cfefa66.html"
-    },
-    {
-      "titel": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "resume": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "dato": "2026-11-29T21:29:31+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-11-29T22:50:53.977317+00:00",
-      "eget_foerst_set": "2026-11-29T22:50:53.977317+00:00",
-      "rubrik": "Kyle brugte Claude til at analysere dates",
-      "resume_da": "En ny profil fortæller, hvordan en hedgefondforvalter i New York optog sine dates uden deres viden og bad en chatbot om feedback.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Telefonen optog samtalerne i skjul",
-          "tekst": "Før de dates, han glædede sig mest til, lagde Kyle sin telefon med skærmen nedad på bordet. Dermed skjulte han, at appen Granola optog samtalen og skrev den ud som tekst.\n\nBagefter lagde han teksten ind i Anthropic-chatbotten Claude og bad om en efterretningsrapport om daten. Det fremgår af en profil i The New York Times, som TechCrunch omtaler. Avisen bruger kun hans mellemnavn, Kyle.\n\nKyle havde tidligere brugt AI til at forbedre sine billeder på datingappen Hinge. Han mente, at billederne gav ham mange match, men oplevede, at kontakten ofte stoppede efter en eller to dates."
-        },
-        {
-          "overskrift": "Kvinderne kendte ikke til optagelserne",
-          "tekst": "Da journalisten fortalte nogle af kvinderne om optagelserne, reagerede en af dem chokeret. En anden kaldte dem bizarre og sagde, at hun især var generet af Kyles store tillid til AI.\n\nOptagelserne fandt sted i New York, hvor det ifølge TechCrunch er nok, at én deltager i en samtale samtykker til at optage den. Andre amerikanske delstater har andre regler. Kyle sagde senere, at han fortrød optagelserne."
-        },
-        {
-          "overskrift": "Hinge lukkede senere Kyles konto",
-          "tekst": "I oktober blev Kyle udelukket fra Hinge. Udelukkelsen gjaldt også andre datingapps ejet af Match, herunder Tinder og The League.\n\nHinge har ikke oplyst årsagen. Kilden dokumenterer derfor ikke, om optagelserne eller hans brug af AI havde betydning for udelukkelsen."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A face-down phone feeds a solid paper transcript into a folded analysis report bearing Claude’s distinctive warm terracotta-orange, many-rayed asterisk. The transcript carries raised sound-wave lines, while the report shows simple chart shapes, depicting a secretly recorded date conversation turned into AI feedback. Make the Claude mark large and front-facing, with thick, opaque forms and clearly separated contours.",
-      "billedmotiv_instruks": "7b905df72cff15a83a37",
-      "billede": "data/img/2e1f5331a906d53c.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "En hedgefondforvalter optog ifølge artiklen sine dates i hemmelighed.",
-        "forbehold": "Materialet forklarer ikke, hvordan AI blev brugt.",
-        "emne": "ai og privatliv"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-29T22:52:47.278229+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/865ce55018452739.html"
     },
     {
       "titel": "AI learns from us. How can we learn from AI?",
@@ -4584,7 +4584,7 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-05T08:19:57.769612+00:00",
+    "beregnet": "2026-12-05T17:28:11.799861+00:00",
     "udvalgte": [
       "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
