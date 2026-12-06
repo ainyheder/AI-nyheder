@@ -1,6 +1,6 @@
 window.KOMMANDO_DATA = {
  "version": 1,
- "genereret": "2026-12-05T17:29:48.506973+00:00",
+ "genereret": "2026-12-06T01:53:46.573319+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -200,28 +200,28 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-05T17:28:11.799861+00:00",
-  "antal": 62,
-  "med_billede": 45,
-  "paa_dansk": 62,
+  "opdateret": "2026-12-06T01:52:40.472731+00:00",
+  "antal": 56,
+  "med_billede": 40,
+  "paa_dansk": 56,
   "kategorier": {
-   "Forskning": 14,
-   "Samfund \u0026 etik": 7,
-   "Lanceringer": 10,
-   "Penge \u0026 marked": 8,
+   "Forskning": 13,
+   "Samfund \u0026 etik": 6,
+   "Lanceringer": 9,
+   "Penge \u0026 marked": 6,
    "Politik \u0026 jura": 7,
-   "Hverdags-AI": 16
+   "Hverdags-AI": 15
   },
   "kilder": {
-   "TechCrunch AI": 16,
-   "The Verge AI": 11,
-   "Mistral AI": 2,
+   "TechCrunch AI": 14,
+   "The Verge AI": 9,
    "Ars Technica AI": 2,
+   "Mistral AI": 2,
    "OpenAI Blog": 9,
    "Google DeepMind": 4,
    "Google Gemini": 5,
    "MIT Tech Review AI": 5,
-   "Simon Willison AI": 6,
+   "Simon Willison AI": 4,
    "Hugging Face": 1,
    "Anthropic News": 1
   },
@@ -381,7 +381,7 @@ window.KOMMANDO_DATA = {
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-05T17:28:11.799861+00:00",
+  "opdateret": "2026-12-06T01:52:40.472731+00:00",
   "status": "reserve",
   "model": "deepseek-flash",
   "forklaring": "Redaktionsmødet fejlede: HTTPError",
@@ -401,7 +401,7 @@ window.KOMMANDO_DATA = {
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-05T17:28:11.477382+00:00",
+  "opdateret": "2026-12-06T01:52:40.031470+00:00",
   "daglig_model": "deepseek-flash",
   "udbyder": "deepseek",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -866,8 +866,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-05T17:28:11.799861+00:00",
-  "artikler_i_alt": 62,
+  "opdateret": "2026-12-06T01:52:40.472731+00:00",
+  "artikler_i_alt": 56,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1061,7 +1061,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 6,
+    "i_listen": 4,
     "som_ekstra": 3,
     "seneste": [
      {
@@ -1126,24 +1126,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/7caad847a5890e35.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "GPT-6.2 Astra fandt skitsebogens ophavsmand",
-      "dato": "2026-11-24T16:53:59",
-      "foerst_set": "2026-11-24T19:41:33",
-      "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "side": "artikel/c0ca864256d1106e.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "GLM-5.4 gentager lag i ny model",
-      "dato": "2026-11-23T23:40:49",
-      "foerst_set": "2026-11-24T04:56:53",
-      "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "side": "artikel/9407fd61b5504010.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1157,8 +1139,8 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 16,
-    "som_ekstra": 4,
+    "i_listen": 14,
+    "som_ekstra": 3,
     "seneste": [
      {
       "rubrik": "Nvidia kræver GPU-sporing uden for USA",
@@ -1177,15 +1159,6 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Amazon bygger kontorprogrammer til AI-agenter"
-     },
-     {
-      "rubrik": "OpenAI sagsøger Apple for pres på leverandører",
-      "dato": "",
-      "foerst_set": "2026-11-29T01:33:20",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "side": "",
-      "hvor": "under",
-      "under": "OpenAI modsagsøger Apple for hemmelighedstyveri"
      },
      {
       "rubrik": "Anthropic lancerer Mythos 5.2 og Fable 5.2",
@@ -1267,6 +1240,15 @@ window.KOMMANDO_DATA = {
       "side": "artikel/24b907e80d483be9.html",
       "hvor": "forside",
       "under": ""
+     },
+     {
+      "rubrik": "Siri AI får nyheder fra AP og BBC",
+      "dato": "2026-11-30T15:05:53",
+      "foerst_set": "2026-12-01T03:00:49",
+      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "side": "artikel/090b7bccd051c6a9.html",
+      "hvor": "forside",
+      "under": ""
      }
     ]
    },
@@ -1280,7 +1262,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 11,
+    "i_listen": 9,
     "som_ekstra": 5,
     "seneste": [
      {
@@ -1404,7 +1386,7 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 12,
     "i_listen": 2,
-    "som_ekstra": 2,
+    "som_ekstra": 1,
     "seneste": [
      {
       "rubrik": "Anthropic udskyder modeltræning til januar",
@@ -1414,15 +1396,6 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Anthropic udskyder pre-training i mindst seks uger"
-     },
-     {
-      "rubrik": "OpenAI sagsøger Apple for at blokere hardwareplaner",
-      "dato": "",
-      "foerst_set": "2026-11-29T01:33:20",
-      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "side": "",
-      "hvor": "under",
-      "under": "OpenAI modsagsøger Apple for hemmelighedstyveri"
      },
      {
       "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
@@ -1682,7 +1655,7 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-05T17:29:43.964199+00:00",
+  "opdateret": "2026-12-06T01:53:43.747182+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
@@ -1690,11 +1663,6 @@ window.KOMMANDO_DATA = {
   "sidevisninger_i_alt": 53,
   "ai_chat_besoeg": 0,
   "serie": [
-   {
-    "dato": "2026-11-06",
-    "besoeg": 20,
-    "visninger": 20
-   },
    {
     "dato": "2026-11-07",
     "besoeg": 0,
@@ -1837,6 +1805,11 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-05",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
+    "dato": "2026-12-06",
     "besoeg": 0,
     "visninger": 0
    }
