@@ -1,6 +1,6 @@
 {
-  "opdateret": "2026-12-06T01:52:40.472731+00:00",
-  "antal": 56,
+  "opdateret": "2026-12-06T13:53:25.895143+00:00",
+  "antal": 55,
   "artikler": [
     {
       "titel": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
@@ -226,114 +226,6 @@
       "side": "artikel/acebe20627149f16.html"
     },
     {
-      "titel": "Introducing Mistral Multimodal Embed",
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "resume": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-      "dato": "2026-11-30T12:00:18+00:00",
-      "kilde": "Mistral AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
-      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
-      "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
-      "resume_da": "Clipstral samler tre medietyper i ét fælles rum og udgives med åbne vægte – men kun med Mistrals egne benchmarktal.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Tre medietyper bliver til tal",
-          "tekst": "Mistral har frigivet Mistral Multimodal Embed, internt kaldet Clipstral, som åbne vægte på Hugging Face under navnet mistral-multimodal-embed-1B. Modellen er en såkaldt embedding-model: den oversætter billeder, videoklip og tekst til talrækker, så de kan måles mod hinanden.\n\nAlt lander i ét fælles rum på 1.024 dimensioner. Et billede og den sætning, der beskriver det, placeres tæt sammen, og så bliver søgning et spørgsmål om at finde den nærmeste nabo. Vægte og kode er udgivet under Apache 2.0, så andre kan hente og køre modellen selv."
-        },
-        {
-          "overskrift": "Tre encodere i én pakke",
-          "tekst": "Bag tallet 1,24 mia. parametre sidder tre dele: en vision transformer på 409 mio. parametre til billeder, en spatio-temporal encoder på 50 mio. til video og en tekstencoder på 783 mio. Til sammen giver det 1.024-dimensionelle vektorer.\n\nModellen læser billeder og videoklip i deres oprindelige opløsning og billedforhold i stedet for at presse dem ned i en fast ramme. Tekstsiden tager imod vilkårligt lange passager og flere sprog."
-        },
-        {
-          "overskrift": "Søgning, sortering og oprydning",
-          "tekst": "Fordi alt deler rum, kan en søgning starte med en sætning, et billede eller et videoklip. Ifølge Mistral dækker samme mekanisme også nul-skuds-klassifikation, hvor modellen sorterer materiale i kategorier uden at være trænet på netop de kategorier.\n\nDen tredje anvendelse er oprydning i store samlinger: at finde dubletter eller par, hvor tekst og billede ikke passer sammen. Mistral fremhæver, at modellen er lille nok til hurtig inferens og fleksibel udrulning."
-        },
-        {
-          "overskrift": "Bedst blandt modeller under 4 mia.",
-          "tekst": "Mistral har sammenlignet Clipstral med 14 åbne encodere under én protokol: 37 benchmarks fordelt på billedsøgning, billedklassifikation, videosøgning og videoklassifikation, hvor hver model får lov at køre ved 224, 336, 672 og 1036 pixels og med tre input-transformationer.\n\nBlandt modeller op til 4 mia. parametre er Clipstral bedst til både billed- og videosøgning og nummer to i begge klassifikationskategorier – kun overgået af modeller, der er 1,7–2 gange større. Søgning måles som recall@1, altså hvor ofte det første resultat er det rigtige, mens klassifikation måles som top-1-nøjagtighed."
-        },
-        {
-          "overskrift": "Skrappere end de gamle encodere",
-          "tekst": "Mistral peger på, at eksisterende åbne encodere kun delvist klarer virkelige samlinger: nogle mister præcision ved høj opløsning, de fleste stopper teksten ved 32–77 tokens og håndterer kun engelsk, og mange understøtter slet ikke video.\n\nClipstral er bygget til at tage hele blandingen i én model. Det er værd at bemærke, at også den større Qwen3-VL-Embedding-8B er med i sammenligningen som reference og scorer højere på nogle opgaver."
-        },
-        {
-          "overskrift": "Tallene er Mistrals egne",
-          "tekst": "Alle benchmarkresultater stammer fra Mistrals eget setup og er ikke efterprøvet af uafhængige parter. Tallene viser, hvordan modellen klarer sig, når den får lov at vælge den bedste opløsning og transformation per datasæt – ikke hvordan den præsterer i en given kundes produktion.\n\nKilden siger heller intet om prisfastsættelse eller vilkår for en hosted API-tjeneste. Det, der er dokumenteret, er de åbne vægte, koden og den tekniske rapport."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "1,24 mia.",
-          "label": "Parametre i alt, åben vægt under Apache 2.0"
-        },
-        {
-          "tal": "1.024",
-          "label": "Dimensioner i det fælles embedding-rum"
-        },
-        {
-          "tal": "80,2 %",
-          "label": "Mistrals middel-recall@1 for billedsøgning, modeller op til 4 mia."
-        },
-        {
-          "tal": "64,0 %",
-          "label": "Middel-recall@1 for videosøgning, samme protokol"
-        },
-        {
-          "tal": "37",
-          "label": "Benchmarks i evalueringen: 6 billedsøgning, 18 billedklassifikation, 5 videosøgning, 8 videoklassifikation"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Modellen kræver trust_remote_code=True og er testet med Python 3.13 og transformers 4.57 til 5.23",
-        "Kører på CPU i float32 og på NVIDIA-GPU i bfloat16 ifølge modelkortet",
-        "Repoet indeholder vægte, tokenizer, billedprocessor og al inferenskode samlet",
-        "Klassifikation er nul-skuds: kategorierne skal ikke være trænet ind i modellen"
-      ],
-      "betydning": "Én lille åben model kan gøre store, rodede mediearkiver søgbare på tværs af sprog og formater – hvis de lovede tal holder i andres hænder.",
-      "pointer": [
-        "Embedding: billeder, video og tekst bliver til sammenlignelige tal",
-        "Åbne vægte på Hugging Face under Apache 2.0",
-        "Bedst under 4 mia. parametre til søgning ifølge Mistral selv"
-      ],
-      "billedmotiv": "A large solid cube with Mistral's black angular M emblem on its front, beside a solid media card showing a mountain photo and a small film strip, and a solid text block; both slide into the cube and emerge as a neat row of identical short bars.",
-      "billedmotiv_instruks": "5139b44a0b5a23766042",
-      "billede": "data/img/8f595baed697b8b0.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Mistral udgiver Clipstral, en åben 1,2 mia.-parameter multimodal embeddingmodel.",
-        "forbehold": "Producentens påstande om hastighed og ydeevne er ikke uafhængigt testet.",
-        "emne": "mistral clipstral"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-30T14:39:31.901134+00:00"
-      },
-      "redaktoer_opgave_id": "d4a1e94e9b9b5f6d",
-      "redaktoer_kilder": [
-        {
-          "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
-          "kilde": "huggingface.co"
-        }
-      ],
-      "prio": 7,
-      "side": "artikel/8e448f26274dfefa.html"
-    },
-    {
       "titel": "Google expands its tools for publishers as search traffic dries up",
       "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
       "resume": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
@@ -491,6 +383,114 @@
       },
       "side": "artikel/c97acefcc458e418.html",
       "billede": "data/img/bfe5d1c719358f5a.webp"
+    },
+    {
+      "titel": "Introducing Mistral Multimodal Embed",
+      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "resume": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "dato": "2026-11-30T12:00:18+00:00",
+      "kilde": "Mistral AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
+      "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
+      "resume_da": "Clipstral samler tre medietyper i ét fælles rum og udgives med åbne vægte – men kun med Mistrals egne benchmarktal.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Tre medietyper bliver til tal",
+          "tekst": "Mistral har frigivet Mistral Multimodal Embed, internt kaldet Clipstral, som åbne vægte på Hugging Face under navnet mistral-multimodal-embed-1B. Modellen er en såkaldt embedding-model: den oversætter billeder, videoklip og tekst til talrækker, så de kan måles mod hinanden.\n\nAlt lander i ét fælles rum på 1.024 dimensioner. Et billede og den sætning, der beskriver det, placeres tæt sammen, og så bliver søgning et spørgsmål om at finde den nærmeste nabo. Vægte og kode er udgivet under Apache 2.0, så andre kan hente og køre modellen selv."
+        },
+        {
+          "overskrift": "Tre encodere i én pakke",
+          "tekst": "Bag tallet 1,24 mia. parametre sidder tre dele: en vision transformer på 409 mio. parametre til billeder, en spatio-temporal encoder på 50 mio. til video og en tekstencoder på 783 mio. Til sammen giver det 1.024-dimensionelle vektorer.\n\nModellen læser billeder og videoklip i deres oprindelige opløsning og billedforhold i stedet for at presse dem ned i en fast ramme. Tekstsiden tager imod vilkårligt lange passager og flere sprog."
+        },
+        {
+          "overskrift": "Søgning, sortering og oprydning",
+          "tekst": "Fordi alt deler rum, kan en søgning starte med en sætning, et billede eller et videoklip. Ifølge Mistral dækker samme mekanisme også nul-skuds-klassifikation, hvor modellen sorterer materiale i kategorier uden at være trænet på netop de kategorier.\n\nDen tredje anvendelse er oprydning i store samlinger: at finde dubletter eller par, hvor tekst og billede ikke passer sammen. Mistral fremhæver, at modellen er lille nok til hurtig inferens og fleksibel udrulning."
+        },
+        {
+          "overskrift": "Bedst blandt modeller under 4 mia.",
+          "tekst": "Mistral har sammenlignet Clipstral med 14 åbne encodere under én protokol: 37 benchmarks fordelt på billedsøgning, billedklassifikation, videosøgning og videoklassifikation, hvor hver model får lov at køre ved 224, 336, 672 og 1036 pixels og med tre input-transformationer.\n\nBlandt modeller op til 4 mia. parametre er Clipstral bedst til både billed- og videosøgning og nummer to i begge klassifikationskategorier – kun overgået af modeller, der er 1,7–2 gange større. Søgning måles som recall@1, altså hvor ofte det første resultat er det rigtige, mens klassifikation måles som top-1-nøjagtighed."
+        },
+        {
+          "overskrift": "Skrappere end de gamle encodere",
+          "tekst": "Mistral peger på, at eksisterende åbne encodere kun delvist klarer virkelige samlinger: nogle mister præcision ved høj opløsning, de fleste stopper teksten ved 32–77 tokens og håndterer kun engelsk, og mange understøtter slet ikke video.\n\nClipstral er bygget til at tage hele blandingen i én model. Det er værd at bemærke, at også den større Qwen3-VL-Embedding-8B er med i sammenligningen som reference og scorer højere på nogle opgaver."
+        },
+        {
+          "overskrift": "Tallene er Mistrals egne",
+          "tekst": "Alle benchmarkresultater stammer fra Mistrals eget setup og er ikke efterprøvet af uafhængige parter. Tallene viser, hvordan modellen klarer sig, når den får lov at vælge den bedste opløsning og transformation per datasæt – ikke hvordan den præsterer i en given kundes produktion.\n\nKilden siger heller intet om prisfastsættelse eller vilkår for en hosted API-tjeneste. Det, der er dokumenteret, er de åbne vægte, koden og den tekniske rapport."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "1,24 mia.",
+          "label": "Parametre i alt, åben vægt under Apache 2.0"
+        },
+        {
+          "tal": "1.024",
+          "label": "Dimensioner i det fælles embedding-rum"
+        },
+        {
+          "tal": "80,2 %",
+          "label": "Mistrals middel-recall@1 for billedsøgning, modeller op til 4 mia."
+        },
+        {
+          "tal": "64,0 %",
+          "label": "Middel-recall@1 for videosøgning, samme protokol"
+        },
+        {
+          "tal": "37",
+          "label": "Benchmarks i evalueringen: 6 billedsøgning, 18 billedklassifikation, 5 videosøgning, 8 videoklassifikation"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Modellen kræver trust_remote_code=True og er testet med Python 3.13 og transformers 4.57 til 5.23",
+        "Kører på CPU i float32 og på NVIDIA-GPU i bfloat16 ifølge modelkortet",
+        "Repoet indeholder vægte, tokenizer, billedprocessor og al inferenskode samlet",
+        "Klassifikation er nul-skuds: kategorierne skal ikke være trænet ind i modellen"
+      ],
+      "betydning": "Én lille åben model kan gøre store, rodede mediearkiver søgbare på tværs af sprog og formater – hvis de lovede tal holder i andres hænder.",
+      "pointer": [
+        "Embedding: billeder, video og tekst bliver til sammenlignelige tal",
+        "Åbne vægte på Hugging Face under Apache 2.0",
+        "Bedst under 4 mia. parametre til søgning ifølge Mistral selv"
+      ],
+      "billedmotiv": "A large solid cube with Mistral's black angular M emblem on its front, beside a solid media card showing a mountain photo and a small film strip, and a solid text block; both slide into the cube and emerge as a neat row of identical short bars.",
+      "billedmotiv_instruks": "5139b44a0b5a23766042",
+      "billede": "data/img/8f595baed697b8b0.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Mistral udgiver Clipstral, en åben 1,2 mia.-parameter multimodal embeddingmodel.",
+        "forbehold": "Producentens påstande om hastighed og ydeevne er ikke uafhængigt testet.",
+        "emne": "mistral clipstral"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-30T14:39:31.901134+00:00"
+      },
+      "redaktoer_opgave_id": "d4a1e94e9b9b5f6d",
+      "redaktoer_kilder": [
+        {
+          "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
+          "kilde": "huggingface.co"
+        }
+      ],
+      "prio": 7,
+      "side": "artikel/8e448f26274dfefa.html"
     },
     {
       "titel": "OpenAI and AWS expand partnership at re:Invent",
@@ -929,84 +929,6 @@
       "side": "artikel/4fe9699e43536745.html"
     },
     {
-      "titel": "Muse Charm launches this week, and it’s going on sale today",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "resume": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
-      "dato": "2026-12-01T17:34:13+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Muse Charm koster 299 dollar",
-      "resume_da": "Meta gør sin lille AI-enhed bestillingsklar via Muse og lover 12 måneders Verizon 5G med i prisen.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Lille skærmenhed til Muse-chat",
-          "tekst": "Meta har offentliggjort, at Muse Charm koster 299 dollar, og at man kan bestille den allerede nu ved at spørge sin Muse AI-agent. Ifølge Bloomberg lander den i Metas butikker torsdag.\n\nEnheden er lille og har en skærm; The Verge beskriver den som en AI-fokuseret Tamagotchi. Ideen er, at man chatter med Muse via gadgetten i stedet for at tage telefonen op, skrive i en app eller browser eller bruge smartbriller."
-        },
-        {
-          "overskrift": "12 måneders 5G følger med",
-          "tekst": "Muse Charm virker med iPhone og Android. Oveni får man 12 måneders Verizon 5G uden ekstra betaling, så enheden kan bruges væk fra telefonen og uden Wi-Fi.\n\nMeta oplyser også op til 24 timers batteri, kamera for og bag samt IP54-beskyttelse. IP54 angiver, at den er beskyttet mod støv og stænk.\n\nIfølge The Verge skal enheden kunne bruges, når man ikke er på Wi-Fi, og når telefonen ikke er taget frem. Det er den centrale forskel fra at chatte i en app eller browser."
-        },
-        {
-          "overskrift": "Byg-selv findes allerede",
-          "tekst": "Meta tillader allerede, at man bygger Muse-gadgets af open source-hardware, og har en hjemmeside med vejledninger. The Verge-journalisten Sean Hollister har selv lavet en.\n\nMeta har altså både en officiel vej til selv at bygge Muse-gadgets og nu en færdig Muse Charm."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "299 dollar",
-          "label": "Pris for Muse Charm"
-        },
-        {
-          "tal": "12 måneder",
-          "label": "Verizon 5G inkluderet uden ekstra betaling"
-        },
-        {
-          "tal": "24 timer",
-          "label": "Oplyst batteritid"
-        },
-        {
-          "tal": "IP54",
-          "label": "Angivet beskyttelse mod støv og stænk"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Muse Charm flytter Muse-chatten fra telefon og app over i en lille separat enhed med egen skærm og 5G.",
-      "pointer": [
-        "Kan bestilles nu via Muse AI-agent",
-        "Koster 299 dollar",
-        "Torsdag i Metas butikker ifølge Bloomberg"
-      ],
-      "billede": "data/img/95848b62ed663a55.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Meta afslører Muse Charm til 299 dollars, kan bestilles nu via Muse-agenten og kommer i butikker torsdag.",
-        "forbehold": "Pris og butiksstart bygger på Metas oplysninger og Bloomberg.",
-        "emne": "meta muse charm pris"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:17:02.542105+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/94a9d480b60a797c.html"
-    },
-    {
       "titel": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
       "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
       "resume": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
@@ -1086,6 +1008,84 @@
       "billedmotiv_instruks": "1268fb176bb5e7196397",
       "billede": "data/img/7030452800c9549b.webp",
       "side": "artikel/acd6906d6a9a6a9f.html"
+    },
+    {
+      "titel": "Muse Charm launches this week, and it’s going on sale today",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "resume": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+      "dato": "2026-12-01T17:34:13+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Muse Charm koster 299 dollar",
+      "resume_da": "Meta gør sin lille AI-enhed bestillingsklar via Muse og lover 12 måneders Verizon 5G med i prisen.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Lille skærmenhed til Muse-chat",
+          "tekst": "Meta har offentliggjort, at Muse Charm koster 299 dollar, og at man kan bestille den allerede nu ved at spørge sin Muse AI-agent. Ifølge Bloomberg lander den i Metas butikker torsdag.\n\nEnheden er lille og har en skærm; The Verge beskriver den som en AI-fokuseret Tamagotchi. Ideen er, at man chatter med Muse via gadgetten i stedet for at tage telefonen op, skrive i en app eller browser eller bruge smartbriller."
+        },
+        {
+          "overskrift": "12 måneders 5G følger med",
+          "tekst": "Muse Charm virker med iPhone og Android. Oveni får man 12 måneders Verizon 5G uden ekstra betaling, så enheden kan bruges væk fra telefonen og uden Wi-Fi.\n\nMeta oplyser også op til 24 timers batteri, kamera for og bag samt IP54-beskyttelse. IP54 angiver, at den er beskyttet mod støv og stænk.\n\nIfølge The Verge skal enheden kunne bruges, når man ikke er på Wi-Fi, og når telefonen ikke er taget frem. Det er den centrale forskel fra at chatte i en app eller browser."
+        },
+        {
+          "overskrift": "Byg-selv findes allerede",
+          "tekst": "Meta tillader allerede, at man bygger Muse-gadgets af open source-hardware, og har en hjemmeside med vejledninger. The Verge-journalisten Sean Hollister har selv lavet en.\n\nMeta har altså både en officiel vej til selv at bygge Muse-gadgets og nu en færdig Muse Charm."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "299 dollar",
+          "label": "Pris for Muse Charm"
+        },
+        {
+          "tal": "12 måneder",
+          "label": "Verizon 5G inkluderet uden ekstra betaling"
+        },
+        {
+          "tal": "24 timer",
+          "label": "Oplyst batteritid"
+        },
+        {
+          "tal": "IP54",
+          "label": "Angivet beskyttelse mod støv og stænk"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Muse Charm flytter Muse-chatten fra telefon og app over i en lille separat enhed med egen skærm og 5G.",
+      "pointer": [
+        "Kan bestilles nu via Muse AI-agent",
+        "Koster 299 dollar",
+        "Torsdag i Metas butikker ifølge Bloomberg"
+      ],
+      "billede": "data/img/95848b62ed663a55.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Meta afslører Muse Charm til 299 dollars, kan bestilles nu via Muse-agenten og kommer i butikker torsdag.",
+        "forbehold": "Pris og butiksstart bygger på Metas oplysninger og Bloomberg.",
+        "emne": "meta muse charm pris"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T23:17:02.542105+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/94a9d480b60a797c.html"
     },
     {
       "titel": "Ask Family Link makes managing parental controls easier",
@@ -2634,6 +2634,67 @@
       "side": "artikel/68cb453f0cfefa66.html"
     },
     {
+      "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "resume": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most…",
+      "dato": "2026-11-28T17:45:40+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
+      "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
+      "rubrik": "Gemini laver en plakat, du selv kan redigere",
+      "resume_da": "Simon Willison bad Gemini 4 Neon om en plakat for kakapoens bevarelse. Resultatet kan ændres direkte, fordi modellen skrev grafikken som kode.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "En plakat skrevet som kode",
+          "tekst": "Gemini 4 Neon lavede en plakat i 1970’er-stil for et projekt, der skal bevare den truede kakapo. Modellen skrev den som SVG: et billedformat, hvor tekst og grafiske elementer er beskrevet i redigerbar kode.\n\nDet betyder, at man kan rette teksten direkte i filen eller åbne plakaten i et grafikprogram som Inkscape eller Adobe Illustrator og ændre elementerne visuelt."
+        },
+        {
+          "overskrift": "Willison måtte hjælpe med rettelser",
+          "tekst": "Simon Willison bad modellen undersøge emnet, før den lavede plakaten. Ifølge ham søgte Google-værktøjet AI Studio på nettet efter oplysningerne, og han har kontrolleret, at tallene på plakaten er korrekte.\n\nResultatet krævede flere forsøg. Willison bad blandt andet om et mere realistisk kakapo-ansigt og henviste til billedsøgning. Han påpegede også, at en tekst ikke passede i sit felt.\n\nAI Studio kunne ikke selv vise SVG-billedet, så modellen kunne ifølge Willison ikke opdage visuelle fejl uden hjælp."
+        },
+        {
+          "overskrift": "Redigerbarhed frem for flade billeder",
+          "tekst": "Almindelige billedmodeller leverer typisk et samlet billede af farvede billedpunkter. Man kan bede modellen ændre billedet, men kan normalt ikke selv flytte eller rette hvert enkelt element på samme måde som i en SVG-fil.\n\nWillison vurderer derfor, at kodebaserede billeder ofte er bedre til blandt andet diagrammer og plakater. Det er hans egen vurdering, ikke resultatet af en sammenlignende test. Han fremhæver stadig særlige billedmodeller til fotorealistiske billeder.\n\nHan tilføjer, at Ideogram 4.0 oplyser, at brugere kan styre placeringen af elementer gennem særlige instruktioner."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [],
+      "billedmotiv": "A 1970s-style kakapo conservation poster bearing the Google Gemini mark, a concave four-point spark in Google's blue, red, yellow and green gradient. The kakapo illustration and a solid caption panel lift separately from the poster, revealing their individually editable layers. Use thick, opaque shapes with crisp, clearly separated contours; the Gemini mark is prominent and front-facing.",
+      "billedmotiv_instruks": "a4364b485d730dd414fb",
+      "billede": "data/img/6ff827dfbacd7113.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Simon Willison vurderer, at nyere tekstmodeller kan skabe brugbare illustrationer med kode.",
+        "forbehold": "Uddraget indeholder ingen konkrete sammenlignende testresultater.",
+        "emne": "kodebaserede ai-illustrationer"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-29T22:52:46.009438+00:00"
+      },
+      "redaktoer_opgave_id": "72cb8858ff107c67",
+      "redaktoer_kilder": [],
+      "prio": 4,
+      "side": "artikel/a1b87781d5b1e213.html"
+    },
+    {
       "titel": "AI learns from us. How can we learn from AI?",
       "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
       "resume": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
@@ -2697,67 +2758,6 @@
         "status": "afvist_af_filter",
         "signatur": "8da6926051825955"
       }
-    },
-    {
-      "titel": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "resume": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most…",
-      "dato": "2026-11-28T17:45:40+00:00",
-      "kilde": "Simon Willison AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "eget_foerst_set": "2026-11-29T01:33:20.240747+00:00",
-      "rubrik": "Gemini laver en plakat, du selv kan redigere",
-      "resume_da": "Simon Willison bad Gemini 4 Neon om en plakat for kakapoens bevarelse. Resultatet kan ændres direkte, fordi modellen skrev grafikken som kode.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "En plakat skrevet som kode",
-          "tekst": "Gemini 4 Neon lavede en plakat i 1970’er-stil for et projekt, der skal bevare den truede kakapo. Modellen skrev den som SVG: et billedformat, hvor tekst og grafiske elementer er beskrevet i redigerbar kode.\n\nDet betyder, at man kan rette teksten direkte i filen eller åbne plakaten i et grafikprogram som Inkscape eller Adobe Illustrator og ændre elementerne visuelt."
-        },
-        {
-          "overskrift": "Willison måtte hjælpe med rettelser",
-          "tekst": "Simon Willison bad modellen undersøge emnet, før den lavede plakaten. Ifølge ham søgte Google-værktøjet AI Studio på nettet efter oplysningerne, og han har kontrolleret, at tallene på plakaten er korrekte.\n\nResultatet krævede flere forsøg. Willison bad blandt andet om et mere realistisk kakapo-ansigt og henviste til billedsøgning. Han påpegede også, at en tekst ikke passede i sit felt.\n\nAI Studio kunne ikke selv vise SVG-billedet, så modellen kunne ifølge Willison ikke opdage visuelle fejl uden hjælp."
-        },
-        {
-          "overskrift": "Redigerbarhed frem for flade billeder",
-          "tekst": "Almindelige billedmodeller leverer typisk et samlet billede af farvede billedpunkter. Man kan bede modellen ændre billedet, men kan normalt ikke selv flytte eller rette hvert enkelt element på samme måde som i en SVG-fil.\n\nWillison vurderer derfor, at kodebaserede billeder ofte er bedre til blandt andet diagrammer og plakater. Det er hans egen vurdering, ikke resultatet af en sammenlignende test. Han fremhæver stadig særlige billedmodeller til fotorealistiske billeder.\n\nHan tilføjer, at Ideogram 4.0 oplyser, at brugere kan styre placeringen af elementer gennem særlige instruktioner."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A 1970s-style kakapo conservation poster bearing the Google Gemini mark, a concave four-point spark in Google's blue, red, yellow and green gradient. The kakapo illustration and a solid caption panel lift separately from the poster, revealing their individually editable layers. Use thick, opaque shapes with crisp, clearly separated contours; the Gemini mark is prominent and front-facing.",
-      "billedmotiv_instruks": "a4364b485d730dd414fb",
-      "billede": "data/img/6ff827dfbacd7113.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Simon Willison vurderer, at nyere tekstmodeller kan skabe brugbare illustrationer med kode.",
-        "forbehold": "Uddraget indeholder ingen konkrete sammenlignende testresultater.",
-        "emne": "kodebaserede ai-illustrationer"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-29T22:52:46.009438+00:00"
-      },
-      "redaktoer_opgave_id": "72cb8858ff107c67",
-      "redaktoer_kilder": [],
-      "prio": 4,
-      "side": "artikel/a1b87781d5b1e213.html"
     },
     {
       "titel": "Lenny's Podcast: Coding is solved—now what do we do?",
@@ -4102,100 +4102,11 @@
       "historie_dato": "2026-11-09T00:00:00+00:00",
       "prio": 6,
       "side": "artikel/456a529aa2a3e101.html"
-    },
-    {
-      "titel": "Le Chonk brings the brains. Studio puts it to work.",
-      "link": "https://mistral.ai/news/build-with-studio/",
-      "resume": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
-      "dato": "2026-11-05T12:00:14+00:00",
-      "kilde": "Mistral AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-11-05T22:13:13.067417+00:00",
-      "eget_foerst_set": "2026-11-05T22:13:13.067417+00:00",
-      "rubrik": "Mistral Studio samler agenter og apps",
-      "resume_da": "Mistral AI udvider Mistral Studio med managed agents og apps, mens Mistral Large 4 skal gøre kodning, cybersikkerhed og dokumentanalyse klar til produktion.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Le Chonk skal kode og læse dokumenter",
-          "tekst": "Mistral AI har løftet Mistral Large 4 frem som en ny model til virksomheder. Modellen har tilnavnet Le Chonk og skal ifølge Mistral være stærk til kodning, defensiv cybersikkerhed og komplekse dokumenter og forretningsopgaver.\n\nDen beskrives som en åben model, som virksomheder kan bygge videre på. Præcis hvor meget bedre den er end tidligere modeller, oplyser kilden ikke."
-        },
-        {
-          "overskrift": "Agenter og apps får fælles infrastruktur",
-          "tekst": "Mistral Studio er platformen, hvor modellen sættes i arbejde. Den nye udvidelse tilføjer managed agents og apps — agenter og applikationer, som Studio hoster og kører — samt nye muligheder for workflows, virksomhedskontekst, overvågning og evalueringer.\n\nEn agent undersøger og handler, et workflow koordinerer trin og godkendelser, og en app giver medarbejderne adgang. Ifølge Mistral kan alle tre dele bygges på samme infrastruktur og knyttes til virksomhedens data via connectors og MCP-servere, som forbinder modellen med data og systemer."
-        },
-        {
-          "overskrift": "Én kommando sender koden i drift",
-          "tekst": "Udviklere kan bygge med Mistral Vibe eller en eksisterende coding agent, teste lokalt og udrulle til Studio med én kommando, skriver Mistral. Studio står for hosting og kørsel.\n\nAgenter kan få færdigheder, sandkasser til at køre kode og underagenter til at dele opgaver. Hooks lader udviklere indsætte egen logik undervejs, og et workflow kan genoptages efter afbrydelser."
-        },
-        {
-          "overskrift": "Mistral måler på timer og kunder",
-          "tekst": "Mistral oplyser tre interne eksempler. En agent til produktionsfejl følger teamets runbook, spørger om lov før følsomme handlinger og poster fund i Slack; det sparer ifølge Mistral hundredvis af timer om måneden.\n\nEn workflow til idéer og kundefeedback sparer produktteamet cirka 35 timer om ugen. En staffing-app anbefaler folk med begrundelse. ABANCA, BNP Paribas og flere konsulenthuse bruger allerede Studio i produktion."
-        },
-        {
-          "overskrift": "Data kan blive i eget miljø",
-          "tekst": "Studio kan køre i skyen, i virksomhedens egen VPC, on-premises eller i en blanding. Følsomme data og processer kan dermed holdes inden for virksomhedens eget perimeter, skriver Mistral.\n\nOpenTelemetry-spor viser modelkald, værktøjer og godkendelser trin for trin, og evalueringer kan teste ændringer mod egne datasæt før udrulning."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Cirka 35 timer om ugen",
-          "label": "Mistrals produktoperationsteam sparede tid på workflow til idé- og feedbacksortering"
-        },
-        {
-          "tal": "Hundredvis af timer om måneden",
-          "label": "Mistrals interne agent til undersøgelse af produktionsfejl"
-        },
-        {
-          "tal": "Millioner af sessioner om ugen",
-          "label": "Mistral Vibe-sessioner på den infrastruktur, som Studio-agenternes runtime bygger på"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Mistral Large 4 har tilnavnet Le Chonk.",
-        "Studio tilføjer managed agents og apps samt overvågning og evalueringer.",
-        "Workflows får hændelsestriggere fra virksomhedssystemer og en visuel graf.",
-        "BNP Paribas og Capgemini er blandt kunder og partnere."
-      ],
-      "betydning": "Mistral AI vil gøre det lettere at genbruge agenter, workflows og apps på tværs af virksomheden og flytte arbejdet fra infrastruktur til forretningsprocesser.",
-      "pointer": [
-        "Mistral Large 4 skal styrke kodning og dokumentanalyse",
-        "Studio samler agenter, workflows og apps",
-        "Kunder kan køre platformen i eget miljø"
-      ],
-      "billedmotiv": "A Mistral Studio container bearing Mistral AI's recognizable pixelated orange-to-red M mark holds two distinct solid blocks: an agent symbol and an app symbol, linked inside the same infrastructure. Their shared enclosure shows that Studio hosts and runs both. Make the mark prominent and front-facing; use thick, opaque forms with crisp, separate contours.",
-      "billedmotiv_instruks": "6ca9d5fc6e91ed64b132",
-      "billede": "data/img/e098f67075c9c56e.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 3,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Mistral introducerer Studio til at bygge og udrulle agenter og apps med Le Chonk som modelgrundlag.",
-        "forbehold": "Uden priser, adgangskrav eller oplysning om, hvorvidt Le Chonk selv er ny.",
-        "emne": "mistral studio"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-06T07:20:16.432152+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/95ed6192fa24990c.html"
     }
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-06T01:52:40.472731+00:00",
+    "beregnet": "2026-12-06T13:53:25.895143+00:00",
     "udvalgte": [
       "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
@@ -4256,9 +4167,8 @@
       "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "https://deepmind.google/blog/genie-4-is-now-available/",
       "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "https://mistral.ai/news/build-with-studio/"
+      "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     ],
-    "ai_vurderet": 56
+    "ai_vurderet": 55
   }
 }
