@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-06T22:54:41.795502+00:00",
- "artikler_i_alt": 55,
+ "opdateret": "2026-12-07T08:51:35.352137+00:00",
+ "artikler_i_alt": 50,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -76,35 +76,8 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 5,
-   "som_ekstra": 3,
+   "som_ekstra": 0,
    "seneste": [
-    {
-     "rubrik": "Googles Genie 4 ændrer verdener undervejs",
-     "dato": "",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-     "side": "",
-     "hvor": "under",
-     "under": "Genie 4 ændrer digitale verdener undervejs"
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Neon",
-     "dato": "",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
-    },
-    {
-     "rubrik": "Google åbner Gemini 4 Carbon for betalende",
-     "dato": "",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
-    },
     {
      "rubrik": "Ask Family Link justerer indstillinger via samtale",
      "dato": "2026-12-01T17:00:00",
@@ -151,12 +124,7 @@ window.KILDER_STATUS = {
      "under": ""
     }
    ],
-   "overlap": [
-    [
-     "Google DeepMind",
-     3
-    ]
-   ]
+   "overlap": []
   },
   {
    "navn": "xAI News",
@@ -208,27 +176,9 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 4,
-   "som_ekstra": 3,
+   "i_listen": 3,
+   "som_ekstra": 1,
    "seneste": [
-    {
-     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
-     "dato": "",
-     "foerst_set": "2026-11-19T13:47:54",
-     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
-    },
-    {
-     "rubrik": "Gemini 4 Carbon åbner for alle",
-     "dato": "",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
-    },
     {
      "rubrik": "Fable 5.2 fejlede på højeste ræsonnementsniveau",
      "dato": "",
@@ -264,22 +214,9 @@ window.KILDER_STATUS = {
      "side": "artikel/486f14229efa8f15.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Simon Willison: Claude Opus 5.5 forbedrede kedeligt spil",
-     "dato": "2026-11-24T23:02:07",
-     "foerst_set": "2026-11-25T03:43:33",
-     "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-     "side": "artikel/7caad847a5890e35.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
-    [
-     "Google DeepMind",
-     2
-    ],
     [
      "Anthropic News",
      1
@@ -296,7 +233,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 14,
+   "i_listen": 13,
    "som_ekstra": 3,
    "seneste": [
     {
@@ -461,7 +398,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 9,
-   "som_ekstra": 5,
+   "som_ekstra": 4,
    "seneste": [
     {
      "rubrik": "Valve aflyser Steam Next Fest i februar 2027",
@@ -489,15 +426,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Anthropic udskyder pre-training i mindst seks uger"
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
-     "dato": "",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
-     "side": "",
-     "hvor": "under",
-     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
     },
     {
      "rubrik": "Anthropic opgraderer Claude til svære tekniske opgaver",
@@ -597,10 +525,6 @@ window.KILDER_STATUS = {
     ],
     [
      "Ars Technica AI",
-     1
-    ],
-    [
-     "Google DeepMind",
      1
     ],
     [
@@ -826,10 +750,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 15,
-   "i_listen": 4,
+   "status": "fejl",
+   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "hentet": 0,
+   "i_listen": 1,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -840,49 +764,9 @@ window.KILDER_STATUS = {
      "side": "artikel/957ec146a54a1e6a.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Genie 4 ændrer digitale verdener undervejs",
-     "dato": "2026-11-18T18:13:42",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-     "side": "artikel/5d2eb708222dfe77.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
-     "dato": "2026-11-18T21:35:43",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "side": "artikel/88e5a492fec09122.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
-     "dato": "2026-11-10T16:03:47",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-     "side": "artikel/e38c92a7cefc59fe.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
-   "overlap": [
-    [
-     "Google Gemini",
-     3
-    ],
-    [
-     "Simon Willison AI",
-     2
-    ],
-    [
-     "The Verge AI",
-     1
-    ]
-   ]
+   "overlap": []
   },
   {
    "navn": "arXiv cs.AI",
