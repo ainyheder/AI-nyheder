@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-08T02:32:11.780117+00:00",
+ "opdateret": "2026-12-08T15:52:54.108315+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -249,20 +249,20 @@ window.LAESERTAL = {
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 23,
- "sidevisninger_i_alt": 24,
+ "besoeg_i_alt": 26,
+ "sidevisninger_i_alt": 27,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 23,
-   "visninger": 24
+   "besoeg": 26,
+   "visninger": 27
   }
  ],
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 23
+   "besoeg": 26
   }
  ],
  "ai_chats": [],
@@ -270,8 +270,8 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 23,
-    "visninger": 23
+    "besoeg": 26,
+    "visninger": 26
    },
    {
     "fra": "herfra selv",
@@ -435,8 +435,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-08",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 20,
+   "visninger": 20
   }
  ],
  "artikler": [],
