@@ -5,223 +5,6 @@
  "indledning": "Det samlede overblik er på vej. Her er historier fra perioden.",
  "historier": [
   {
-   "titel": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-   "resume": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-   "dato": "2026-11-30T15:59:45+00:00",
-   "kilde": "TechCrunch AI",
-   "kategori": "Politik & jura",
-   "foerst_set": "2026-12-01T03:00:49.196108+00:00",
-   "eget_foerst_set": "2026-12-01T03:00:49.196108+00:00",
-   "rubrik": "Anthropic udskyder pre-training i mindst seks uger",
-   "resume_da": "CEO Dario Amodei flytter over 100 ansatte til sikkerhedsarbejde og foreslår samtidig lovkrav om ventetid på 60-90 dage for nye modeller.",
-   "redaktion": {
-    "version": 3,
-    "metode": "ai",
-    "nyhed": 3,
-    "betydning": 3,
-    "brugbarhed": 1,
-    "dokumentation": 3,
-    "dansk": 0,
-    "type": "politik",
-    "ai_relevant": true,
-    "model_lancering": false,
-    "begrundelse": "Anthropic udskyder pretraining af sin næste model i seks uger midt i lovgivningsdebat.",
-    "forbehold": "Kritikere stiller spørgsmål ved motiverne; udkast til lov er lækket.",
-    "emne": "anthropic modeludskydelse"
-   },
-   "redaktion_instruks": "2aa979b64d83cf66",
-   "kat_ai": true,
-   "prio": 5,
-   "sektioner": [
-    {
-     "overskrift": "Træning skubbet til januar",
-     "tekst": "Anthropic har udskudt pre-training, den første store træningsfase, af sin næste AI-model med mindst seks uger, fra november til januar. Det skriver CEO Dario Amodei i et essay. Formålet er at forbedre sikkerheden omkring modellens vægte (de interne parametre) og kvaliteten af alignment – hvordan modellen opfører sig efter menneskelige værdier. Udskydelsen skyldes ikke konkrete sikkerhedshændelser, understreger han."
-    },
-    {
-     "overskrift": "100 ansatte flyttet til sikkerhed",
-     "tekst": "Mere end 100 tekniske medarbejdere, der arbejder med reinforcement learning, pretraining og inference (kørsel af modeller), flyttes til projekter om alignment, sikkerhed, overvågning og beskyttelsesforanstaltninger. Samtidig vil Anthropic finde og rette sårbarheder, oprette stærkt begrænsede computing-klynger til følsomme modeller, rense træningsdata og erstatte ekstern software med egen. Mindre intern forskning og udvikling er ikke sat på pause, og det kan indhente noget af forsinkelsen, skriver Amodei."
-    },
-    {
-     "overskrift": "Lovforslag møder kritik",
-     "tekst": "Amodei gentager sit forslag om at forbyde træning eller udrulning af modeller, der når visse kapacitetstærskler uden tilsvarende sikkerhedsforbedringer. Han vil have CAISSI (The Center for Advancing Innovation and Standards for Super Intelligence) til at overvåge blokeringerne og kræve risikovurderinger og obligatorisk test. Mod fuld rekursiv selvforbedring (RSI) foreslår han en venteperiode på 60-90 dage.\n\nAnthropic forpligter sig kun til at vente 14 dage som et eksperiment. Amodei erkender, at det er meget kortere end de 60+ dage, han foreslår, men siger, at selv en begrænset forsinkelse giver forskere mere tid til at studere nye modeller.\n\nAndrew Yoon fra CivAI kalder både 14 dage og 60-90 dage for 'too fast'. Charlie Bullock fra LawAI skriver, at Anthropics lobbyindsats passer med et selskab, der vil race mod RSI med minimal demokratisk kontrol. Anthropic har lobbyet imod bred håndhævelse før skade i Californiens SB 1047, som blev erstattet af den lettere SB 53. En talsperson siger, at holdningen til håndhævelse før skade har ændret sig over årene."
-    }
-   ],
-   "brief": "",
-   "figurer": [],
-   "noegletal": [
-    {
-     "tal": "mindst 6 uger",
-     "label": "Udskydelse af pretraining for næste model, fra november til januar"
-    },
-    {
-     "tal": "100+",
-     "label": "Tekniske ansatte flyttet til sikkerheds- og alignmentarbejde"
-    },
-    {
-     "tal": "60-90 dage",
-     "label": "Amodeis forslag til venteperiode i lovgivning"
-    },
-    {
-     "tal": "14 dage",
-     "label": "Anthropics egen venteperiode i et forsøg"
-    }
-   ],
-   "detaljer": [
-    "METR har målt, at Anthropics kapacitetsfremgang næsten blev fordoblet på et år, især ved brug af egen AI.",
-    "Anthropic har redigeret det meste af den evidens, METR anså for vigtig, med henvisning til kommerciel følsomhed.",
-    "Et lækket udkast til et lovforslag fra Anthropic søger begrænset regeringsindgriben og vil fjerne beføjelser fra alle undtagen Commerce Department."
-   ],
-   "betydning": "Udskydelsen viser, at Anthropic er villig til at bremse sin egen frontløberposition, men selskabet går kun en lille del af vejen mod de lovkrav, Amodei selv foreslår.",
-   "pointer": [
-    "Pretraining udskudt mindst seks uger",
-    "100+ ansatte flyttet til sikkerhed",
-    "Kritikere kalder 14 dage for hurtigt"
-   ],
-   "brief_instruks": "9b2bbb013b0d68e9",
-   "publicering": {
-    "status": "godkendt",
-    "kontrolleret": "2026-12-01T03:18:37.678237+00:00"
-   },
-   "historie_dato": "2026-11-30T15:10:04+00:00",
-   "andre": [
-    {
-     "kilde": "Ars Technica AI",
-     "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-     "rubrik": "Anthropic udskyder modeltræning til januar",
-     "resume_da": "Selskabet vil lukke sikkerhedshuller og indfører en 14-dages venteperiode mod AI-selvforbedring.",
-     "dato": "2026-11-30T17:22:08+00:00",
-     "foerst_set": "2026-12-01T03:00:49.196108+00:00"
-    },
-    {
-     "kilde": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-     "rubrik": "Anthropic udskyder næste pretræning i mindst seks uger",
-     "resume_da": "Dario Amodei vil have en fartgrænse for AI-udvikling og udskyder samtidig Anthropics næste pretræning i mindst seks uger for at styrke sikkerhed og alignment.",
-     "dato": "2026-11-30T10:10:04-05:00",
-     "foerst_set": "2026-12-01T03:00:49.196108+00:00"
-    }
-   ],
-   "billedmotiv": "A thick solid brake pad clamped hard onto a model-training rail, with a compact terracotta-orange many-rayed Claude asterisk emblem on the brake housing; behind it a solid calendar block with a long gap marker, and beside the rail a few solid tool shapes moved to a separate safety station.",
-   "billedmotiv_instruks": "36e5b41588078289c39c",
-   "billede": "data/img/0f88d929b2564f40.webp",
-   "side": "artikel/ca4c7e16ac51f546.html",
-   "overskrift": "Anthropic udskyder pre-training i mindst seks uger",
-   "tekst": "CEO Dario Amodei flytter over 100 ansatte til sikkerhedsarbejde og foreslår samtidig lovkrav om ventetid på 60-90 dage for nye modeller.",
-   "artikel_signatur": "d48afb5f04cdebd928f48b3c9c6bfaaab2b446d94802b8f5016134afce762eb0"
-  },
-  {
-   "titel": "Introducing Mistral Multimodal Embed",
-   "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-   "resume": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-   "dato": "2026-11-30T12:00:18+00:00",
-   "kilde": "Mistral AI",
-   "kategori": "Lanceringer",
-   "foerst_set": "2026-11-30T14:35:18.925143+00:00",
-   "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
-   "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
-   "resume_da": "Clipstral samler tre medietyper i ét fælles rum og udgives med åbne vægte – men kun med Mistrals egne benchmarktal.",
-   "brief": "",
-   "sektioner": [
-    {
-     "overskrift": "Tre medietyper bliver til tal",
-     "tekst": "Mistral har frigivet Mistral Multimodal Embed, internt kaldet Clipstral, som åbne vægte på Hugging Face under navnet mistral-multimodal-embed-1B. Modellen er en såkaldt embedding-model: den oversætter billeder, videoklip og tekst til talrækker, så de kan måles mod hinanden.\n\nAlt lander i ét fælles rum på 1.024 dimensioner. Et billede og den sætning, der beskriver det, placeres tæt sammen, og så bliver søgning et spørgsmål om at finde den nærmeste nabo. Vægte og kode er udgivet under Apache 2.0, så andre kan hente og køre modellen selv."
-    },
-    {
-     "overskrift": "Tre encodere i én pakke",
-     "tekst": "Bag tallet 1,24 mia. parametre sidder tre dele: en vision transformer på 409 mio. parametre til billeder, en spatio-temporal encoder på 50 mio. til video og en tekstencoder på 783 mio. Til sammen giver det 1.024-dimensionelle vektorer.\n\nModellen læser billeder og videoklip i deres oprindelige opløsning og billedforhold i stedet for at presse dem ned i en fast ramme. Tekstsiden tager imod vilkårligt lange passager og flere sprog."
-    },
-    {
-     "overskrift": "Søgning, sortering og oprydning",
-     "tekst": "Fordi alt deler rum, kan en søgning starte med en sætning, et billede eller et videoklip. Ifølge Mistral dækker samme mekanisme også nul-skuds-klassifikation, hvor modellen sorterer materiale i kategorier uden at være trænet på netop de kategorier.\n\nDen tredje anvendelse er oprydning i store samlinger: at finde dubletter eller par, hvor tekst og billede ikke passer sammen. Mistral fremhæver, at modellen er lille nok til hurtig inferens og fleksibel udrulning."
-    },
-    {
-     "overskrift": "Bedst blandt modeller under 4 mia.",
-     "tekst": "Mistral har sammenlignet Clipstral med 14 åbne encodere under én protokol: 37 benchmarks fordelt på billedsøgning, billedklassifikation, videosøgning og videoklassifikation, hvor hver model får lov at køre ved 224, 336, 672 og 1036 pixels og med tre input-transformationer.\n\nBlandt modeller op til 4 mia. parametre er Clipstral bedst til både billed- og videosøgning og nummer to i begge klassifikationskategorier – kun overgået af modeller, der er 1,7–2 gange større. Søgning måles som recall@1, altså hvor ofte det første resultat er det rigtige, mens klassifikation måles som top-1-nøjagtighed."
-    },
-    {
-     "overskrift": "Skrappere end de gamle encodere",
-     "tekst": "Mistral peger på, at eksisterende åbne encodere kun delvist klarer virkelige samlinger: nogle mister præcision ved høj opløsning, de fleste stopper teksten ved 32–77 tokens og håndterer kun engelsk, og mange understøtter slet ikke video.\n\nClipstral er bygget til at tage hele blandingen i én model. Det er værd at bemærke, at også den større Qwen3-VL-Embedding-8B er med i sammenligningen som reference og scorer højere på nogle opgaver."
-    },
-    {
-     "overskrift": "Tallene er Mistrals egne",
-     "tekst": "Alle benchmarkresultater stammer fra Mistrals eget setup og er ikke efterprøvet af uafhængige parter. Tallene viser, hvordan modellen klarer sig, når den får lov at vælge den bedste opløsning og transformation per datasæt – ikke hvordan den præsterer i en given kundes produktion.\n\nKilden siger heller intet om prisfastsættelse eller vilkår for en hosted API-tjeneste. Det, der er dokumenteret, er de åbne vægte, koden og den tekniske rapport."
-    }
-   ],
-   "noegletal": [
-    {
-     "tal": "1,24 mia.",
-     "label": "Parametre i alt, åben vægt under Apache 2.0"
-    },
-    {
-     "tal": "1.024",
-     "label": "Dimensioner i det fælles embedding-rum"
-    },
-    {
-     "tal": "80,2 %",
-     "label": "Mistrals middel-recall@1 for billedsøgning, modeller op til 4 mia."
-    },
-    {
-     "tal": "64,0 %",
-     "label": "Middel-recall@1 for videosøgning, samme protokol"
-    },
-    {
-     "tal": "37",
-     "label": "Benchmarks i evalueringen: 6 billedsøgning, 18 billedklassifikation, 5 videosøgning, 8 videoklassifikation"
-    }
-   ],
-   "figurer": [],
-   "detaljer": [
-    "Modellen kræver trust_remote_code=True og er testet med Python 3.13 og transformers 4.57 til 5.23",
-    "Kører på CPU i float32 og på NVIDIA-GPU i bfloat16 ifølge modelkortet",
-    "Repoet indeholder vægte, tokenizer, billedprocessor og al inferenskode samlet",
-    "Klassifikation er nul-skuds: kategorierne skal ikke være trænet ind i modellen"
-   ],
-   "betydning": "Én lille åben model kan gøre store, rodede mediearkiver søgbare på tværs af sprog og formater – hvis de lovede tal holder i andres hænder.",
-   "pointer": [
-    "Embedding: billeder, video og tekst bliver til sammenlignelige tal",
-    "Åbne vægte på Hugging Face under Apache 2.0",
-    "Bedst under 4 mia. parametre til søgning ifølge Mistral selv"
-   ],
-   "billedmotiv": "A large solid cube with Mistral's black angular M emblem on its front, beside a solid media card showing a mountain photo and a small film strip, and a solid text block; both slide into the cube and emerge as a neat row of identical short bars.",
-   "billedmotiv_instruks": "5139b44a0b5a23766042",
-   "billede": "data/img/8f595baed697b8b0.webp",
-   "kat_ai": true,
-   "redaktion": {
-    "version": 3,
-    "metode": "ai",
-    "nyhed": 4,
-    "betydning": 3,
-    "brugbarhed": 3,
-    "dokumentation": 3,
-    "dansk": 0,
-    "type": "lancering",
-    "ai_relevant": true,
-    "model_lancering": true,
-    "begrundelse": "Mistral udgiver Clipstral, en åben 1,2 mia.-parameter multimodal embeddingmodel.",
-    "forbehold": "Producentens påstande om hastighed og ydeevne er ikke uafhængigt testet.",
-    "emne": "mistral clipstral"
-   },
-   "redaktion_instruks": "2aa979b64d83cf66",
-   "brief_instruks": "9b2bbb013b0d68e9",
-   "publicering": {
-    "status": "godkendt",
-    "kontrolleret": "2026-11-30T14:39:31.901134+00:00"
-   },
-   "redaktoer_opgave_id": "d4a1e94e9b9b5f6d",
-   "redaktoer_kilder": [
-    {
-     "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
-     "kilde": "huggingface.co"
-    }
-   ],
-   "prio": 7,
-   "side": "artikel/8e448f26274dfefa.html",
-   "overskrift": "Mistral åbner søgemodel for billeder, video og tekst",
-   "tekst": "Clipstral samler tre medietyper i ét fælles rum og udgives med åbne vægte – men kun med Mistrals egne benchmarktal.",
-   "artikel_signatur": "af1d37c725e2a4d83a5e3782d8437e15452ae40aa23037b58525f1d711224c3d"
-  },
-  {
    "titel": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
    "resume": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
@@ -381,67 +164,93 @@
    "artikel_signatur": "84d7f37f08dba41924457f6972f891a839096a90f6a726f368809e85829ef5ed"
   },
   {
-   "titel": "Amazon launches AI office apps to challenge Microsoft and Google",
-   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-   "resume": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
-   "dato": "2026-11-30T13:14:30+00:00",
-   "kilde": "The Verge AI",
-   "kategori": "Lanceringer",
-   "foerst_set": "2026-11-30T14:35:18.925143+00:00",
-   "eget_foerst_set": "2026-11-30T14:35:18.925143+00:00",
-   "rubrik": "Amazon bygger kontorprogrammer til AI-agenter",
-   "resume_da": "Quick Docs, Sheets og Slides lader AI-agenter redigere filer med egen markør. Docs kan prøves i december, prisen starter ved 20 dollar pr. bruger.",
-   "brief": "",
+   "titel": "Huang defends China chip strategy, denies national security violations",
+   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "resume": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+   "dato": "2026-12-01T15:10:22+00:00",
+   "kilde": "TechCrunch AI",
+   "kategori": "Politik & jura",
+   "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+   "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+   "rubrik": "Huang forsvarer Nvidia-salg til Kina i kongres",
+   "resume_da": "Nvidia-chefen afviser spionage og videresalg af chips til Kina og advarer om, at stramme eksportregler kan styrke Huawei.",
+   "redaktion": {
+    "version": 3,
+    "metode": "ai",
+    "nyhed": 3,
+    "betydning": 4,
+    "brugbarhed": 2,
+    "dokumentation": 3,
+    "dansk": 0,
+    "type": "politik",
+    "ai_relevant": true,
+    "model_lancering": false,
+    "begrundelse": "Jensen Huang forsvarede salg af AI-chips til Kina og afviste brud på eksportregler i kongresvidneudsagn.",
+    "forbehold": "Kun kort gengivelse; konkrete regler og selskabsforhold er ikke uddybet.",
+    "emne": "nvidia kina eksportkontrol"
+   },
+   "redaktion_instruks": "2aa979b64d83cf66",
+   "kat_ai": true,
+   "prio": 6,
    "sektioner": [
     {
-     "overskrift": "Agenten får sin egen markør",
-     "tekst": "AWS præsenterede mandag Quick Docs, Quick Sheets og Quick Slides: et sæt kontorprogrammer til dokumenter, regneark og præsentationer, som Amazon selv kalder AI-native. Det nye er, at AI-agenter ikke bare skriver tekst på kommando.\n\nAgenten kan ifølge Amazon opdatere oplysninger i filen, svare på kommentarer, reagere på feedback og lave sporede ændringer, mens den viser sin egen markør, så medarbejderen kan følge med i, hvor den arbejder. Hver bruger kan desuden trække sin egen kontekst ind i filen, altså oplysninger om projekter, samtaler og tidligere beslutninger.\n\nDet er Amazons egne løfter. Hvor godt agenterne reelt håndterer opgaverne, kan først vurderes, når programmerne er tilgængelige."
+     "overskrift": "Huang gentager Kina-forsvar før høring",
+     "tekst": "Nvidia-topchef Jensen Huang gentog tirsdag sit syn på salg af AI-chips til Kina, få minutter før en lukket høring i Repræsentanternes Hus. I en fem sider lang skriftlig erklæring skrev han, at begrænset salg er den bedste måde at sikre amerikansk dominans i AI-infrastruktur."
     },
     {
-     "overskrift": "Import af Word og Excel",
-     "tekst": "Quick Docs åbner i preview i december, mens Quick Sheets og Quick Slides følger i januar 2027. Prisen for AWS Quick starter på 20 dollar pr. bruger pr. måned.\n\nBrugerne kan importere Microsoft Word-, Excel- og PowerPoint-filer og eksportere til de samme formater. Ifølge Amazons agentic-AI-chef, Swami Sivasubramanian, er firmaet dog ikke selv helt holdt op med at bruge Words, Excels og PowerPoints filformater.\n\nProgrammerne bliver tilgængelige online, og native versioner er planlagt til HP-enheder. The Verge har spurgt Amazon, om appsene bliver forbeholdt AWS-kunder, når de kommer ud af preview, men ikke fået svar."
+     "overskrift": "Huawei kan få beskyttet hjemmemarked",
+     "tekst": "Huang advarer mod at stramme grebet om amerikanske leverandører. Det kan ifølge ham give selskaber som Huawei et beskyttet hjemmemarked, hvor de kan bygge skala og udvikle teknologier og standarder, der konkurrerer med de amerikanske. Han skriver, at Kina så kan udvide sin indflydelse globalt."
     },
     {
-     "overskrift": "WorkDocs blev lukket i stilhed",
-     "tekst": "Det er ikke Amazons første forsøg på kontorprogrammer. Selskabet lukkede sin tidligere Word-alternativ, WorkDocs, som aldrig fik rigtig fodfæste.\n\nQuick blev oprindeligt lanceret som Amazon Quick Suite og fik senere integrationer til Word, Excel, PowerPoint og Outlook. Ifølge AWS' marketingchef, Julia White, er de nye apps bygget med hjælp fra AI-kodningsagenter, hvilket forkortede udviklingstiden betydeligt.\n\nKonkurrencen er skærpet: OpenAI introducerede Space og Pages i ChatGPT i september, og Anthropic har lanceret Docs og Slides til Claude."
+     "overskrift": "Nvidia afviser videresalg gennem Megaspeed",
+     "tekst": "Huang ventes at skulle svare på spørgsmål om sit forhold til Alice Huang, tidligere leder i Megaspeed, som amerikanske myndigheder mistænker for at spionere for Beijing. Han afviser at have givet hende følsomme oplysninger og siger, at han ikke anså hende for at være spion.\n\nHan afviser også, at Megaspeed efter hans bedste viden har videresendt begrænsede Nvidia-chips til Kina via Sydøstasien. Nvidia har tidligere på ugen indført nye kontroller, herunder sporingskrav."
+    },
+    {
+     "overskrift": "Ikke alle chipsalg er acceptable",
+     "tekst": "Huang har i årevis talt for lempeligere eksportkontrol og argumenteret for, at salg gør Kina afhængig af USA. I erklæringen indrømmede han dog, at ikke alle chipsalg bør tillades. Adgang til avanceret teknologi indebærer risici, og national sikkerhed skal sætte grænserne, skrev han. USA bør altid have adgang til de mest avancerede chips først."
     }
    ],
+   "brief": "",
+   "figurer": [],
    "noegletal": [
     {
-     "tal": "20 dollar pr. bruger pr. måned",
-     "label": "Laveste pris for AWS Quick ifølge TechCrunch"
-    }
-   ],
-   "figurer": [],
-   "andre": [
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-     "rubrik": "AWS lancerer Quick Docs, Quick Sheets, Quick Slides",
-     "resume_da": "De tre AI-native apps indgår i AWS Quick og skal understøtte mennesker og agenter, der arbejder sammen i skyen.",
-     "dato": "2026-11-30 13:47:50+00:00",
-     "foerst_set": "2026-11-30T14:35:18.925143+00:00"
+     "tal": "5 sider",
+     "label": "Huangs skriftlige erklæring til kongressen"
     }
    ],
    "detaljer": [
-    "Quick Docs i preview fra december, Quick Sheets og Quick Slides fra januar 2027",
-    "Agenterne kan efterlade kommentarer og lave sporede ændringer i filer",
-    "Native versioner af appsene er planlagt til HP-enheder",
-    "Amazon har ikke svaret på, om appsene bliver forbeholdt AWS-kunder"
+    "Nvidia siger at have overholdt alle gældende eksportkontrol- og nationale sikkerhedslove.",
+    "Huang afviser salg til kunder, som Nvidia troede ville videresende chips til Kina.",
+    "Ifølge kilden advarede Marco Rubio tidligere på året om Huangs forhold til Alice Huang."
    ],
-   "betydning": "Amazon går efter Microsoft 365 og Google Workspace med filer, hvor mennesker og AI-agenter arbejder side om side. Om agenterne kan leve op til løfterne, er uafklaret.",
+   "betydning": "Høringen kan få betydning for, hvor stramt USA vil kontrollere avancerede AI-chips, og for Nvidias adgang til det kinesiske marked.",
    "pointer": [
-    "Tre nye AWS-apps: Docs, Sheets og Slides",
-    "Agenter redigerer filer og viser egen markør",
-    "Preview fra december, pris fra 20 dollar"
+    "Huang forsvarer begrænset chipsalg til Kina.",
+    "Nvidia afviser videresalg via Megaspeed.",
+    "Nye sporingskrav skal kontrollere chips."
    ],
-   "billedmotiv": "A thick solid document sheet with Amazon's curved smile arrow in its corner, a large solid cursor arrow dragging a highlighted text block across the page and leaving a visible tracked-change stripe; a solid spreadsheet tile sits beside the sheet.",
-   "billedmotiv_instruks": "e47fa4513c5710a9ae0b",
-   "billedstatus": {
-    "status": "afvist_af_filter",
-    "signatur": "a93d502b5ed3035e"
+   "brief_instruks": "9b2bbb013b0d68e9",
+   "publicering": {
+    "status": "godkendt",
+    "kontrolleret": "2026-12-01T23:09:36.020669+00:00"
    },
-   "kat_ai": true,
+   "side": "artikel/c97acefcc458e418.html",
+   "billede": "data/img/bfe5d1c719358f5a.webp",
+   "overskrift": "Huang forsvarer Nvidia-salg til Kina i kongres",
+   "tekst": "Nvidia-chefen afviser spionage og videresalg af chips til Kina og advarer om, at stramme eksportregler kan styrke Huawei.",
+   "artikel_signatur": "7f847421fd97135e69acae1cb10435746ac0d5faf315f51767ee57ac55b144a6"
+  },
+  {
+   "titel": "Google expands its tools for publishers as search traffic dries up",
+   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "resume": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+   "dato": "2026-12-01T16:01:24+00:00",
+   "kilde": "TechCrunch AI",
+   "kategori": "Penge & marked",
+   "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+   "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+   "rubrik": "Google omdøber Preferred Sources til Favorites",
+   "resume_da": "Google samler favorit- og følgekilder i Search, Discover og News og giver udgivere nye kliktal fra AI-søgning.",
    "redaktion": {
     "version": 3,
     "metode": "ai",
@@ -450,42 +259,157 @@
     "brugbarhed": 3,
     "dokumentation": 3,
     "dansk": 0,
-    "type": "lancering",
+    "type": "forretning",
     "ai_relevant": true,
     "model_lancering": false,
-    "begrundelse": "Amazon AWS lancerer Quick Docs, Sheets og Slides til mennesker og agenter i skyen.",
-    "forbehold": "Ingen pris, adgang eller uafhængig test fremgår.",
-    "emne": "aws quick"
+    "begrundelse": "Google udvider Favorites og udgiverprofiler og giver mere detaljeret statistik for trafik fra AI Search.",
+    "forbehold": "Kun overordnet omtale; omfang og effekt for udgivere er ikke dokumenteret.",
+    "emne": "google udgivere ai search"
+   },
+   "redaktion_instruks": "2aa979b64d83cf66",
+   "kat_ai": true,
+   "prio": 6,
+   "sektioner": [
+    {
+     "overskrift": "Fra Preferred Sources til Favorites",
+     "tekst": "Google omdøber funktionen Preferred Sources til Favorites. Den samler de kilder, en bruger har valgt som foretrukne, med dem, brugeren følger i Google Discover.\n\nFremover vises de samme favoritter i Search, i AI-funktionerne AI Overviews og AI Mode, i Discover, Google News og Top Stories. Målet er ifølge Google en enklere og mere personlig oplevelse.\n\nGoogle oplyser, at brugen af funktionen er mere end syv gange større i år end sidste år, og at brugere er dobbelt så tilbøjelige til at klikke på en kilde, de selv har valgt."
+    },
+    {
+     "overskrift": "Udgivere ser stadig faldende trafik",
+     "tekst": "Udgivere har ikke fået samme udbytte. Axios rapporterede i juli, at Googles søgetrafik til udgivere var faldet 34 procent over et år. I oktober var tallet 40,2 procent.\n\nEn undersøgelse bag rapporten The Future of Publishing 2026 fandt, at 73 procent af udgiverne havde set Googles trafik falde det seneste år.\n\nGoogle har i sit seneste regnskab oplyst, at AI-søgning giver selskabet færre indtægter end traditionel søgning. Ifølge TechCrunch øger Google annoncetrykket for at løse problemet."
+    },
+    {
+     "overskrift": "Search Console viser klik fra AI-søgning",
+     "tekst": "Fra tirsdag kan udgivere se klik og klikrate fra Googles AI-funktioner i Search Console, herunder AI Overviews og AI Mode, sammen med visninger.\n\nSearch Console tilbyder også Query Groups, der viser de bredere emner, folk søger på, når en sides indhold optræder i AI-søgning. Udgivere kan desuden følge AI-visningsandele for grupperne og se, hvordan deres sociale og videoindhold klarer sig i AI-søgning."
+    }
+   ],
+   "brief": "",
+   "figurer": [],
+   "noegletal": [
+    {
+     "tal": "34 %",
+     "label": "Fald i Googles søgetrafik til udgivere over et år, ifølge Axios i juli 2026"
+    },
+    {
+     "tal": "40,2 %",
+     "label": "Samme fald i oktober 2026, ifølge Axios"
+    },
+    {
+     "tal": "73 %",
+     "label": "Udgivere i undersøgelsen The Future of Publishing 2026, der har set Googles trafik falde"
+    },
+    {
+     "tal": "Mere end 7 gange",
+     "label": "Googles opgørelse over væksten i brugen af Preferred Sources i 2026"
+    }
+   ],
+   "detaljer": [
+    "Preferred Sources blev lanceret i sommeren 2026.",
+    "Googles søgeprofiler, hvor udgivere kan vise deres arbejde, rulles nu ud globalt.",
+    "Google oplyser, at AI-søgning giver færre annonceindtægter end traditionel søgning."
+   ],
+   "betydning": "Udgivere får mere synlighed og nye kliktal, men de dokumenterede trafikfald fortsætter ifølge Axios.",
+   "pointer": [
+    "Favorites samler valgte og fulgte kilder",
+    "Search Console viser klik fra AI Overviews og AI Mode",
+    "Axios: Googles udgivertrafik faldt 40,2 % i oktober"
+   ],
+   "brief_instruks": "9b2bbb013b0d68e9",
+   "publicering": {
+    "status": "godkendt",
+    "kontrolleret": "2026-12-01T23:09:25.745113+00:00"
+   },
+   "side": "artikel/28063e7e8a4385a2.html",
+   "billedstatus": {
+    "status": "afvist_af_filter",
+    "signatur": "2ae3a602913bd7db"
+   },
+   "overskrift": "Google omdøber Preferred Sources til Favorites",
+   "tekst": "Google samler favorit- og følgekilder i Search, Discover og News og giver udgivere nye kliktal fra AI-søgning.",
+   "artikel_signatur": "2226d1c520e6d33b8e3ca76b51e3ec150b092defbfdaf33f1000ec1cc6662609"
+  },
+  {
+   "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "resume": "New algorithm is wildly impractical. Here's why it matters anyway.",
+   "dato": "2026-12-01T19:17:08+00:00",
+   "kilde": "Ars Technica AI",
+   "kategori": "Forskning",
+   "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+   "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+   "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
+   "resume_da": "Et AI-assisteret angreb på MLWE er teoretisk og ubrugeligt i praksis, men viser at sikkerhedsmarginen er tyndere end antaget.",
+   "brief": "",
+   "sektioner": [
+    {
+     "overskrift": "Et angreb der ikke kan bruges",
+     "tekst": "Da papiret blev offentliggjort, indeholdt det ikke den praktiske metode til at knække verdens nutidige kryptering, som opsigtsvækkende overskrifter havde lovet. Det beskriver i stedet et angreb på MLWE, module learning with errors, som er det matematiske grundlag for to af de nye post-kvante-standarder, ML-KEM og ML-DSA.\n\nAngrebet er så uhyrligt teoretisk, at det ikke udgør nogen trussel. Anvendt på ML-KEM-512, den svageste variant af ML-KEM, kræver algoritmen mellemliggende matematiske problemer med mere end 2^10.400 dimensioner – hvert dimension er en uafhængig koordinat i det rum, der analyseres. Til sammenligning anslås det observerbare univers at rumme omkring 10^80 atomer.\n\nIfølge forskerne bag papiret kræver et angreb på ML-KEM-512 over 2^1.000 kvanteoperationer. Det er stadig prisen for det mindste parametersæt, og den ligger langt over, hvad nogen reelt kan mønstre."
+    },
+    {
+     "overskrift": "Kvantetid giver alligevel grund til eftertanke",
+     "tekst": "MLWE blev hidtil regnet som et problem, der kun kan løses i eksponentiel tid: for hver bit man tilføjer til nøglen, tager et brute force-angreb dobbelt så lang tid. Papiret viser, at den fordobling på et tidspunkt flader ud, hvis angrebet kører på en kvantecomputer. Angrebet kan nemlig løse problemerne i det, der kaldes quasi-polynomial tid – hurtigere end eksponentiel tid, men langsommere end polynomial.\n\nDet er den teoretiske pointe. Sikkerheden i de strukturerede gitter-krypteringer, som ML-KEM og ML-DSA bygger på, hviler ikke længere på et problem, der i sig selv kræver eksponentiel skalering for en kvantecomputer.\n\nKrypteringseksperten Scott Aaronson skrev, at netop det vil presse kryptografer til at gentænke brugen af MLWE. Ustrukturerede gitre, som altid har været anset for sværere at angribe, er ikke berørt."
+    }
+   ],
+   "noegletal": [
+    {
+     "tal": "Over 2^1.000",
+     "label": "Kvanteoperationer krævet for et angreb på ML-KEM-512 ifølge forskerne"
+    },
+    {
+     "tal": "Mere end 2^10.400",
+     "label": "Dimensioner i de mellemliggende problemer for ML-KEM-512"
+    }
+   ],
+   "figurer": [],
+   "detaljer": [
+    "ML-KEM og ML-DSA holder ringgraden fast på 256 og øger sikkerheden ved at tilføje flere moduler.",
+    "Sophie Schmieg fra Google mener ikke, papiret burde have været gennem en mediestorm.",
+    "Eli Ben-Sasson: sikkerhedsmarginen på strukturerede gitre er blevet tyndere."
+   ],
+   "betydning": "Forvent at kryptografer nu ser kritisk på strukturerede gitre og MLWE, når standarder og sikkerhedsmarginer skal vurderes igen.",
+   "pointer": [
+    "Angrebet er teoretisk og ubrugeligt i praksis",
+    "AI fandt en svaghed i den algebraiske struktur",
+    "Ustrukturerede gitre er ikke ramt"
+   ],
+   "billede": "data/img/3e5404354b275270.webp",
+   "kat_ai": true,
+   "redaktion": {
+    "version": 3,
+    "metode": "ai",
+    "nyhed": 3,
+    "betydning": 3,
+    "brugbarhed": 2,
+    "dokumentation": 4,
+    "dansk": 0,
+    "type": "forskning",
+    "ai_relevant": true,
+    "model_lancering": false,
+    "begrundelse": "Ars Technica forklarer, hvad Anthropics nye krypteringsalgoritme reelt betyder, selv om den er stærkt upraktisk.",
+    "forbehold": "Praktisk anvendelighed er fortsat meget begrænset.",
+    "emne": "anthropic krypteringsforskning"
    },
    "redaktion_instruks": "2aa979b64d83cf66",
    "brief_instruks": "9b2bbb013b0d68e9",
    "publicering": {
     "status": "godkendt",
-    "kontrolleret": "2026-11-30T14:39:21.282877+00:00"
+    "kontrolleret": "2026-12-01T23:10:25.129936+00:00"
    },
-   "historie_dato": "2026-11-30T13:14:30+00:00",
-   "redaktoer_opgave_id": "373480736ab1aaae",
-   "redaktoer_kilder": [
-    {
-     "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-     "kilde": "TechCrunch AI"
-    }
-   ],
    "prio": 6,
-   "side": "artikel/11cdf4b9390b2e06.html",
-   "overskrift": "Amazon bygger kontorprogrammer til AI-agenter",
-   "tekst": "Quick Docs, Sheets og Slides lader AI-agenter redigere filer med egen markør. Docs kan prøves i december, prisen starter ved 20 dollar pr. bruger.",
-   "artikel_signatur": "6da0dab5ced89c6e4349959a6231834ec618e796595ccadcf3a446e71cb522a5"
+   "side": "artikel/acebe20627149f16.html",
+   "overskrift": "Anthropic-model fandt sprække i post-kvante-kryptering",
+   "tekst": "Et AI-assisteret angreb på MLWE er teoretisk og ubrugeligt i praksis, men viser at sikkerhedsmarginen er tyndere end antaget.",
+   "artikel_signatur": "07f5e67dd81fd82ba1851fd704292c2c30ea4938dcf716863a69ee8c4c82932d"
   }
  ],
  "overblik": [],
  "tendens": "",
- "dato": "2026-12-07T08:53:14.984313+00:00",
- "opdateret": "2026-12-07T08:53:14.984313+00:00",
- "periode_fra": "2026-11-29T23:00:00+00:00",
- "periode_til": "2026-12-06T23:00:00+00:00",
+ "dato": "2026-12-08T02:32:10.591736+00:00",
+ "opdateret": "2026-12-08T02:32:10.591736+00:00",
+ "periode_fra": "2026-11-30T23:00:00+00:00",
+ "periode_til": "2026-12-07T23:00:00+00:00",
  "stats": {
-  "historier": 31,
-  "kilder": 8
+  "historier": 17,
+  "kilder": 7
  }
 }
