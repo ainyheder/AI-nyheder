@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-08T15:51:25.650990+00:00",
- "artikler_i_alt": 35,
+ "opdateret": "2026-12-09T02:04:32.187881+00:00",
+ "artikler_i_alt": 14,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -75,7 +75,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 5,
+   "i_listen": 3,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -102,24 +102,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-11-24T19:41:33",
      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
      "side": "artikel/3cb7380077d7e092.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Gemini 4 Neon hjælper med interaktive 3D-projekter",
-     "dato": "2026-11-24T16:00:00",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-     "side": "artikel/ac87e6fa41861830.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Gemini 4 Hydrogen skaber klikbar møl",
-     "dato": "2026-11-23T18:00:00",
-     "foerst_set": "2026-11-24T04:56:53",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-     "side": "artikel/064c9f3c442599bb.html",
      "hvor": "forside",
      "under": ""
     }
@@ -176,7 +158,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 2,
+   "i_listen": 0,
    "som_ekstra": 1,
    "seneste": [
     {
@@ -187,24 +169,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
-    },
-    {
-     "rubrik": "Simon Willison: Erfarne udviklere er stadig nødvendige",
-     "dato": "2026-11-29T23:58:09",
-     "foerst_set": "2026-11-30T08:55:48",
-     "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-     "side": "artikel/bba992f866d18084.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Gemini laver en plakat, du selv kan redigere",
-     "dato": "2026-11-28T17:45:40",
-     "foerst_set": "2026-11-29T01:33:20",
-     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "side": "artikel/a1b87781d5b1e213.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -224,7 +188,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 5,
+   "i_listen": 0,
    "som_ekstra": 1,
    "seneste": [
     {
@@ -235,51 +199,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
-    },
-    {
-     "rubrik": "GPT-6.2 Astra snyder mindst i ny sikkerhedstest",
-     "dato": "2026-12-01T18:59:25",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-     "side": "artikel/756cb3c09786c933.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google omdøber Preferred Sources til Favorites",
-     "dato": "2026-12-01T16:01:24",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-     "side": "artikel/28063e7e8a4385a2.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Huang forsvarer Nvidia-salg til Kina i kongres",
-     "dato": "2026-12-01T15:10:22",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-     "side": "artikel/c97acefcc458e418.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Meta sælger Muse Charm til 299 dollar",
-     "dato": "2026-12-01T20:11:18",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-     "side": "artikel/1b420c75be6e664a.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "SpaceX vil slippe under forureningsgrænse i Texas",
-     "dato": "2026-12-01T20:16:23",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-     "side": "artikel/4fe9699e43536745.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -299,18 +218,9 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 6,
-   "som_ekstra": 2,
+   "i_listen": 0,
+   "som_ekstra": 1,
    "seneste": [
-    {
-     "rubrik": "Valve aflyser Steam Next Fest i februar 2027",
-     "dato": "",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-     "side": "",
-     "hvor": "under",
-     "under": "Valve aflyser Steam Next Fest i februar"
-    },
     {
      "rubrik": "Anthropic opgraderer Claude til svære tekniske opgaver",
      "dato": "",
@@ -319,67 +229,9 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
-    },
-    {
-     "rubrik": "Google afkobler AI-træning fra søgehistorik",
-     "dato": "2026-12-01T22:15:33",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-     "side": "artikel/d938a956305919b2.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Jensen Huang: Jeg troede ikke på spionanklage",
-     "dato": "2026-12-01T15:21:28",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-     "side": "artikel/911ea08fef65d739.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google vil gøre Search til personlig AI-agent",
-     "dato": "2026-12-01T20:45:10",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-     "side": "artikel/7c1ba4c115c883e1.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Muse Charm koster 299 dollar",
-     "dato": "2026-12-01T17:34:13",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-     "side": "artikel/94a9d480b60a797c.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Anthropic finder teoretisk svaghed i gitterkryptografi",
-     "dato": "2026-12-01T21:07:43",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-     "side": "artikel/2efc86aff7b26e2a.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Anthropic afkræfter rygter om brud på RSA-2048",
-     "dato": "2026-11-30T23:06:28",
-     "foerst_set": "2026-12-01T03:00:49",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-     "side": "artikel/b4efd43d1264070b.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
-    [
-     "Ars Technica AI",
-     1
-    ],
     [
      "Anthropic News",
      1
@@ -396,34 +248,10 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 2,
+   "i_listen": 0,
    "som_ekstra": 0,
-   "seneste": [
-    {
-     "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
-     "dato": "2026-12-01T19:17:08",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-     "side": "artikel/acebe20627149f16.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Valve aflyser Steam Next Fest i februar",
-     "dato": "2026-11-30T22:19:21",
-     "foerst_set": "2026-12-01T03:00:49",
-     "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-     "side": "artikel/b3f84be7b68d31ca.html",
-     "hvor": "forside",
-     "under": ""
-    }
-   ],
-   "overlap": [
-    [
-     "The Verge AI",
-     1
-    ]
-   ]
+   "seneste": [],
+   "overlap": []
   },
   {
    "navn": "MIT Tech Review AI",
@@ -435,37 +263,9 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 6,
-   "i_listen": 3,
+   "i_listen": 0,
    "som_ekstra": 0,
-   "seneste": [
-    {
-     "rubrik": "Anthropic finder hurtigere angreb på ML-KEM",
-     "dato": "2026-12-01T10:25:16",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-     "side": "artikel/3525699842eb4abc.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "CrowdStrike: AIDR skal spore AI-agenters handlinger",
-     "dato": "2026-12-01T13:00:00",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-     "side": "artikel/a2ed34448d008689.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "MIT-rapport: AI-agenter øger trafikken 450%",
-     "dato": "2026-12-01T12:00:00",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-     "side": "artikel/1dc831bda624a0c3.html",
-     "hvor": "forside",
-     "under": ""
-    }
-   ],
+   "seneste": [],
    "overlap": []
   },
   {
@@ -566,19 +366,9 @@ window.KILDER_STATUS = {
    "status": "fejl",
    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
    "hentet": 0,
-   "i_listen": 1,
+   "i_listen": 0,
    "som_ekstra": 0,
-   "seneste": [
-    {
-     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-     "dato": "2026-12-01T16:58:29",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "side": "artikel/957ec146a54a1e6a.html",
-     "hvor": "forside",
-     "under": ""
-    }
-   ],
+   "seneste": [],
    "overlap": []
   },
   {

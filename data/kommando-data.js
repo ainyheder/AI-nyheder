@@ -1,6 +1,6 @@
 window.KOMMANDO_DATA = {
  "version": 1,
- "genereret": "2026-12-08T15:52:59.437390+00:00",
+ "genereret": "2026-12-09T02:05:12.528120+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -200,115 +200,26 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-08T15:51:25.650990+00:00",
-  "antal": 35,
-  "med_billede": 25,
-  "paa_dansk": 35,
+  "opdateret": "2026-12-09T02:04:32.187881+00:00",
+  "antal": 14,
+  "med_billede": 10,
+  "paa_dansk": 14,
   "kategorier": {
-   "Forskning": 8,
-   "Samfund \u0026 etik": 3,
-   "Penge \u0026 marked": 5,
-   "Politik \u0026 jura": 3,
-   "Lanceringer": 4,
-   "Hverdags-AI": 12
+   "Penge \u0026 marked": 4,
+   "Lanceringer": 2,
+   "Hverdags-AI": 5,
+   "Forskning": 3
   },
   "kilder": {
-   "TechCrunch AI": 5,
-   "The Verge AI": 6,
-   "Ars Technica AI": 2,
    "OpenAI Blog": 8,
-   "Google DeepMind": 1,
    "Mistral AI": 1,
-   "Google Gemini": 5,
-   "MIT Tech Review AI": 3,
-   "Simon Willison AI": 2,
+   "Google Gemini": 3,
    "Hugging Face": 1,
    "Anthropic News": 1
   },
-  "udvalgte": [
-   {
-    "titel": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "rubrik": "GPT-6.2 Astra snyder mindst i ny sikkerhedstest",
-    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "side": "artikel/756cb3c09786c933.html",
-    "kategori": "Forskning",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-01T18:59:25+00:00",
-    "billede": "data/img/735eb8d782d01915.webp"
-   },
-   {
-    "titel": "Google will allow you to opt out of AI training without losing your search history",
-    "rubrik": "Google afkobler AI-træning fra søgehistorik",
-    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "side": "artikel/d938a956305919b2.html",
-    "kategori": "Samfund \u0026 etik",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-01T22:15:33+00:00",
-    "billede": ""
-   },
-   {
-    "titel": "OpenAI and AWS expand partnership at re:Invent",
-    "rubrik": "GPT-6 Cyber lander på Amazon Bedrock",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "side": "artikel/a9a14baf8353ca1b.html",
-    "kategori": "Penge \u0026 marked",
-    "kilde": "OpenAI Blog",
-    "dato": "2026-12-01T16:30:00+00:00",
-    "billede": ""
-   }
-  ],
+  "udvalgte": [],
   "seneste": [
    {
-    "titel": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "rubrik": "GPT-6.2 Astra snyder mindst i ny sikkerhedstest",
-    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "side": "artikel/756cb3c09786c933.html",
-    "kategori": "Forskning",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-01T18:59:25+00:00",
-    "billede": "data/img/735eb8d782d01915.webp"
-   },
-   {
-    "titel": "Google will allow you to opt out of AI training without losing your search history",
-    "rubrik": "Google afkobler AI-træning fra søgehistorik",
-    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "side": "artikel/d938a956305919b2.html",
-    "kategori": "Samfund \u0026 etik",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-01T22:15:33+00:00",
-    "billede": ""
-   },
-   {
-    "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-    "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
-    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "side": "artikel/acebe20627149f16.html",
-    "kategori": "Forskning",
-    "kilde": "Ars Technica AI",
-    "dato": "2026-12-01T19:17:08+00:00",
-    "billede": "data/img/3e5404354b275270.webp"
-   },
-   {
-    "titel": "Google expands its tools for publishers as search traffic dries up",
-    "rubrik": "Google omdøber Preferred Sources til Favorites",
-    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "side": "artikel/28063e7e8a4385a2.html",
-    "kategori": "Penge \u0026 marked",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-01T16:01:24+00:00",
-    "billede": ""
-   },
-   {
-    "titel": "Huang defends China chip strategy, denies national security violations",
-    "rubrik": "Huang forsvarer Nvidia-salg til Kina i kongres",
-    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "side": "artikel/c97acefcc458e418.html",
-    "kategori": "Politik \u0026 jura",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-01T15:10:22+00:00",
-    "billede": "data/img/bfe5d1c719358f5a.webp"
-   },
-   {
     "titel": "OpenAI and AWS expand partnership at re:Invent",
     "rubrik": "GPT-6 Cyber lander på Amazon Bedrock",
     "link": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -319,89 +230,131 @@ window.KOMMANDO_DATA = {
     "billede": ""
    },
    {
-    "titel": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-    "rubrik": "Jensen Huang: Jeg troede ikke på spionanklage",
-    "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-    "side": "artikel/911ea08fef65d739.html",
-    "kategori": "Politik \u0026 jura",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-01T15:21:28+00:00",
-    "billede": "data/img/ceb84d1b0ad82aad.webp"
-   },
-   {
-    "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "side": "artikel/957ec146a54a1e6a.html",
-    "kategori": "Forskning",
-    "kilde": "Google DeepMind",
-    "dato": "2026-12-01T16:58:29+00:00",
-    "billede": "data/img/891a5e3161bf6502.webp"
-   },
-   {
-    "titel": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-    "rubrik": "Google vil gøre Search til personlig AI-agent",
-    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "side": "artikel/7c1ba4c115c883e1.html",
+    "titel": "Ask Family Link makes managing parental controls easier",
+    "rubrik": "Ask Family Link justerer indstillinger via samtale",
+    "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+    "side": "artikel/7771ad27aa12752e.html",
     "kategori": "Hverdags-AI",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-01T20:45:10+00:00",
+    "kilde": "Google Gemini",
+    "dato": "2026-12-01T17:00:00+00:00",
     "billede": ""
    },
    {
-    "titel": "Meta’s Muse Charm is officially on sale",
-    "rubrik": "Meta sælger Muse Charm til 299 dollar",
-    "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "side": "artikel/1b420c75be6e664a.html",
+    "titel": "How agents are reshaping software engineering",
+    "rubrik": "Orchestrator skifter Gemini 4-modeller midt i opgaven",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "side": "artikel/7304733235c13a0d.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "Google Gemini",
+    "dato": "2026-11-30T17:00:00+00:00",
+    "billede": "data/img/63d3548a6e09be60.webp"
+   },
+   {
+    "titel": "Netomi unlocks the agentic web for the enterprise",
+    "rubrik": "Netomi lader OpenAI-modeller forme hele hjemmesiden",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "side": "artikel/918119b97d22407d.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "OpenAI Blog",
+    "dato": "2026-11-30T08:00:00+00:00",
+    "billede": "data/img/f1bbf9f1a781d234.webp"
+   },
+   {
+    "titel": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "rubrik": "Smart Biz iT fanger betalingsfejl med Alfred",
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "side": "artikel/421841b9f134c1a7.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "OpenAI Blog",
+    "dato": "2026-11-30T00:00:00+00:00",
+    "billede": "data/img/5f5a2012992d4ae0.webp"
+   },
+   {
+    "titel": "Introducing Mistral Multimodal Embed",
+    "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
+    "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "side": "artikel/8e448f26274dfefa.html",
     "kategori": "Lanceringer",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-01T20:11:18+00:00",
+    "kilde": "Mistral AI",
+    "dato": "2026-11-30T12:00:18+00:00",
+    "billede": "data/img/8f595baed697b8b0.webp"
+   },
+   {
+    "titel": "AutoFA: Towards Targeted AI Improvement",
+    "rubrik": "NVIDIA AutoFA finder gentagne fejlmønstre",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "side": "artikel/22d6234e35c9c5ff.html",
+    "kategori": "Forskning",
+    "kilde": "Hugging Face",
+    "dato": "2026-11-30T13:56:10+00:00",
     "billede": ""
    },
    {
-    "titel": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "rubrik": "SpaceX vil slippe under forureningsgrænse i Texas",
-    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "side": "artikel/4fe9699e43536745.html",
-    "kategori": "Politik \u0026 jura",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-01T20:16:23+00:00",
-    "billede": "data/img/195df36105f0e083.jpg"
+    "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "rubrik": "GPT-6.2 designer proteiner, der binder sig",
+    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "side": "artikel/2fb78c77ddc3c48b.html",
+    "kategori": "Forskning",
+    "kilde": "OpenAI Blog",
+    "dato": "2026-11-24T13:00:00+00:00",
+    "billede": ""
    },
    {
-    "titel": "Muse Charm launches this week, and it’s going on sale today",
-    "rubrik": "Muse Charm koster 299 dollar",
-    "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-    "side": "artikel/94a9d480b60a797c.html",
-    "kategori": "Lanceringer",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-01T17:34:13+00:00",
-    "billede": "data/img/95848b62ed663a55.webp"
+    "titel": "Clay helps sales teams win with Codex and ChatGPT",
+    "rubrik": "Clay tager salgsresearch ind i ChatGPT og Codex",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "side": "artikel/57c260d39b61c459.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "OpenAI Blog",
+    "dato": "2026-11-24T00:00:00+00:00",
+    "billede": "data/img/ec1ed2535e76d1d3.webp"
+   },
+   {
+    "titel": "Searching for distant planets with Astra",
+    "rubrik": "Codex og Astra finder mulige planeter",
+    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "side": "artikel/5b23d2436c25024d.html",
+    "kategori": "Forskning",
+    "kilde": "OpenAI Blog",
+    "dato": "2026-11-24T11:00:00+00:00",
+    "billede": "data/img/e1e5521bbbf8407e.webp"
+   },
+   {
+    "titel": "How Gemini is changing the game for Golden State's organization and fans.",
+    "rubrik": "Google Gemini skal møde Warriors-fans på storskærmen",
+    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "side": "artikel/3cb7380077d7e092.html",
+    "kategori": "Penge \u0026 marked",
+    "kilde": "Google Gemini",
+    "dato": "2026-11-24T16:00:00+00:00",
+    "billede": "data/img/23a21850c96b603e.webp"
+   },
+   {
+    "titel": "How iFood scales coding agents across 15,000 repositories",
+    "rubrik": "iFood lader GPT-5.6 Luna rette sårbar kode",
+    "link": "https://openai.com/business/customer-stories/ifood",
+    "side": "artikel/b13885c65c3dcbb9.html",
+    "kategori": "Penge \u0026 marked",
+    "kilde": "OpenAI Blog",
+    "dato": "2026-11-24T00:00:00+00:00",
+    "billede": "data/img/3782a2a0036dd830.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-08T15:51:25.650990+00:00",
+  "opdateret": "2026-12-09T02:04:32.187881+00:00",
   "status": "reserve",
   "model": "deepseek-flash",
-  "forklaring": "Redaktionsmødet fejlede: HTTPError",
+  "forklaring": "Udgavekontrol fejlede: HTTPError",
   "modelkald": 1,
   "kildehentninger": 0,
-  "regelbaseret_udvalg": [
-   "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-   "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
-  ],
-  "udgivet_udvalg": [
-   "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-   "https://openai.com/index/openai-aws-reinvent-2026"
-  ],
+  "regelbaseret_udvalg": [],
+  "udgivet_udvalg": [],
   "vaerktoejer": [],
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-08T15:51:25.242387+00:00",
+  "opdateret": "2026-12-09T02:04:31.786162+00:00",
   "daglig_model": "deepseek-flash",
   "udbyder": "deepseek",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -866,8 +819,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-08T15:51:25.650990+00:00",
-  "artikler_i_alt": 35,
+  "opdateret": "2026-12-09T02:04:32.187881+00:00",
+  "artikler_i_alt": 14,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -927,7 +880,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 12,
-    "i_listen": 5,
+    "i_listen": 3,
     "som_ekstra": 0,
     "seneste": [
      {
@@ -954,24 +907,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-11-24T19:41:33",
       "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "side": "artikel/3cb7380077d7e092.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Gemini 4 Neon hjælper med interaktive 3D-projekter",
-      "dato": "2026-11-24T16:00:00",
-      "foerst_set": "2026-11-24T19:41:33",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-      "side": "artikel/ac87e6fa41861830.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Gemini 4 Hydrogen skaber klikbar møl",
-      "dato": "2026-11-23T18:00:00",
-      "foerst_set": "2026-11-24T04:56:53",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-      "side": "artikel/064c9f3c442599bb.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1025,7 +960,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 2,
+    "i_listen": 0,
     "som_ekstra": 1,
     "seneste": [
      {
@@ -1036,24 +971,6 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
-     },
-     {
-      "rubrik": "Simon Willison: Erfarne udviklere er stadig nødvendige",
-      "dato": "2026-11-29T23:58:09",
-      "foerst_set": "2026-11-30T08:55:48",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "side": "artikel/bba992f866d18084.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Gemini laver en plakat, du selv kan redigere",
-      "dato": "2026-11-28T17:45:40",
-      "foerst_set": "2026-11-29T01:33:20",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "side": "artikel/a1b87781d5b1e213.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1067,7 +984,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 5,
+    "i_listen": 0,
     "som_ekstra": 1,
     "seneste": [
      {
@@ -1078,51 +995,6 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
-     },
-     {
-      "rubrik": "GPT-6.2 Astra snyder mindst i ny sikkerhedstest",
-      "dato": "2026-12-01T18:59:25",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "side": "artikel/756cb3c09786c933.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Google omdøber Preferred Sources til Favorites",
-      "dato": "2026-12-01T16:01:24",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "side": "artikel/28063e7e8a4385a2.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Huang forsvarer Nvidia-salg til Kina i kongres",
-      "dato": "2026-12-01T15:10:22",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "side": "artikel/c97acefcc458e418.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Meta sælger Muse Charm til 299 dollar",
-      "dato": "2026-12-01T20:11:18",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "side": "artikel/1b420c75be6e664a.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "SpaceX vil slippe under forureningsgrænse i Texas",
-      "dato": "2026-12-01T20:16:23",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "side": "artikel/4fe9699e43536745.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1136,18 +1008,9 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 6,
-    "som_ekstra": 2,
+    "i_listen": 0,
+    "som_ekstra": 1,
     "seneste": [
-     {
-      "rubrik": "Valve aflyser Steam Next Fest i februar 2027",
-      "dato": "",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "side": "",
-      "hvor": "under",
-      "under": "Valve aflyser Steam Next Fest i februar"
-     },
      {
       "rubrik": "Anthropic opgraderer Claude til svære tekniske opgaver",
       "dato": "",
@@ -1156,60 +1019,6 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude Fable 5.2 skal løse svære kodeopgaver"
-     },
-     {
-      "rubrik": "Google afkobler AI-træning fra søgehistorik",
-      "dato": "2026-12-01T22:15:33",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "side": "artikel/d938a956305919b2.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Jensen Huang: Jeg troede ikke på spionanklage",
-      "dato": "2026-12-01T15:21:28",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-      "side": "artikel/911ea08fef65d739.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Google vil gøre Search til personlig AI-agent",
-      "dato": "2026-12-01T20:45:10",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "side": "artikel/7c1ba4c115c883e1.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Muse Charm koster 299 dollar",
-      "dato": "2026-12-01T17:34:13",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "side": "artikel/94a9d480b60a797c.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Anthropic finder teoretisk svaghed i gitterkryptografi",
-      "dato": "2026-12-01T21:07:43",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "side": "artikel/2efc86aff7b26e2a.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Anthropic afkræfter rygter om brud på RSA-2048",
-      "dato": "2026-11-30T23:06:28",
-      "foerst_set": "2026-12-01T03:00:49",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "side": "artikel/b4efd43d1264070b.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1223,28 +1032,9 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 12,
-    "i_listen": 2,
+    "i_listen": 0,
     "som_ekstra": 0,
-    "seneste": [
-     {
-      "rubrik": "Anthropic-model fandt sprække i post-kvante-kryptering",
-      "dato": "2026-12-01T19:17:08",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "side": "artikel/acebe20627149f16.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Valve aflyser Steam Next Fest i februar",
-      "dato": "2026-11-30T22:19:21",
-      "foerst_set": "2026-12-01T03:00:49",
-      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "side": "artikel/b3f84be7b68d31ca.html",
-      "hvor": "forside",
-      "under": ""
-     }
-    ]
+    "seneste": []
    },
    {
     "navn": "MIT Tech Review AI",
@@ -1256,37 +1046,9 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 6,
-    "i_listen": 3,
+    "i_listen": 0,
     "som_ekstra": 0,
-    "seneste": [
-     {
-      "rubrik": "Anthropic finder hurtigere angreb på ML-KEM",
-      "dato": "2026-12-01T10:25:16",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "side": "artikel/3525699842eb4abc.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "CrowdStrike: AIDR skal spore AI-agenters handlinger",
-      "dato": "2026-12-01T13:00:00",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "side": "artikel/a2ed34448d008689.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "MIT-rapport: AI-agenter øger trafikken 450%",
-      "dato": "2026-12-01T12:00:00",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "side": "artikel/1dc831bda624a0c3.html",
-      "hvor": "forside",
-      "under": ""
-     }
-    ]
+    "seneste": []
    },
    {
     "navn": "OpenAI Blog",
@@ -1385,19 +1147,9 @@ window.KOMMANDO_DATA = {
     "status": "fejl",
     "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
     "hentet": 0,
-    "i_listen": 1,
+    "i_listen": 0,
     "som_ekstra": 0,
-    "seneste": [
-     {
-      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-      "dato": "2026-12-01T16:58:29",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "side": "artikel/957ec146a54a1e6a.html",
-      "hvor": "forside",
-      "under": ""
-     }
-    ]
+    "seneste": []
    },
    {
     "navn": "arXiv cs.AI",
@@ -1430,19 +1182,14 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-08T15:52:54.108315+00:00",
+  "opdateret": "2026-12-09T02:05:06.816608+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 26,
-  "sidevisninger_i_alt": 27,
+  "besoeg_i_alt": 27,
+  "sidevisninger_i_alt": 28,
   "ai_chat_besoeg": 0,
   "serie": [
-   {
-    "dato": "2026-11-09",
-    "besoeg": 10,
-    "visninger": 20
-   },
    {
     "dato": "2026-11-10",
     "besoeg": 0,
@@ -1587,20 +1334,25 @@ window.KOMMANDO_DATA = {
     "dato": "2026-12-08",
     "besoeg": 20,
     "visninger": 20
+   },
+   {
+    "dato": "2026-12-09",
+    "besoeg": 0,
+    "visninger": 0
    }
   ],
   "sider": [
    {
     "sti": "/",
-    "besoeg": 26,
-    "visninger": 27
+    "besoeg": 27,
+    "visninger": 28
    }
   ],
   "artikler": [],
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 26
+    "besoeg": 27
    }
   ],
   "laeste_temaer": []
