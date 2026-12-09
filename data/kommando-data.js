@@ -1,6 +1,6 @@
 window.KOMMANDO_DATA = {
  "version": 1,
- "genereret": "2026-12-09T02:05:12.528120+00:00",
+ "genereret": "2026-12-09T18:20:01.673656+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -200,21 +200,21 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-09T02:04:32.187881+00:00",
-  "antal": 14,
-  "med_billede": 10,
-  "paa_dansk": 14,
+  "opdateret": "2026-12-09T18:19:19.736852+00:00",
+  "antal": 15,
+  "med_billede": 11,
+  "paa_dansk": 15,
   "kategorier": {
-   "Penge \u0026 marked": 4,
-   "Lanceringer": 2,
-   "Hverdags-AI": 5,
-   "Forskning": 3
+   "Penge \u0026 marked": 3,
+   "Forskning": 3,
+   "Lanceringer": 5,
+   "Hverdags-AI": 4
   },
   "kilder": {
-   "OpenAI Blog": 8,
+   "OpenAI Blog": 7,
+   "Google DeepMind": 4,
    "Mistral AI": 1,
-   "Google Gemini": 3,
-   "Hugging Face": 1,
+   "Google Gemini": 2,
    "Anthropic News": 1
   },
   "udvalgte": [],
@@ -228,6 +228,16 @@ window.KOMMANDO_DATA = {
     "kilde": "OpenAI Blog",
     "dato": "2026-12-01T16:30:00+00:00",
     "billede": ""
+   },
+   {
+    "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "side": "artikel/957ec146a54a1e6a.html",
+    "kategori": "Forskning",
+    "kilde": "Google DeepMind",
+    "dato": "2026-12-01T16:58:29+00:00",
+    "billede": "data/img/891a5e3161bf6502.webp"
    },
    {
     "titel": "Ask Family Link makes managing parental controls easier",
@@ -280,16 +290,6 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/8f595baed697b8b0.webp"
    },
    {
-    "titel": "AutoFA: Towards Targeted AI Improvement",
-    "rubrik": "NVIDIA AutoFA finder gentagne fejlmønstre",
-    "link": "https://huggingface.co/blog/nvidia/autofa",
-    "side": "artikel/22d6234e35c9c5ff.html",
-    "kategori": "Forskning",
-    "kilde": "Hugging Face",
-    "dato": "2026-11-30T13:56:10+00:00",
-    "billede": ""
-   },
-   {
     "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "rubrik": "GPT-6.2 designer proteiner, der binder sig",
     "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -298,16 +298,6 @@ window.KOMMANDO_DATA = {
     "kilde": "OpenAI Blog",
     "dato": "2026-11-24T13:00:00+00:00",
     "billede": ""
-   },
-   {
-    "titel": "Clay helps sales teams win with Codex and ChatGPT",
-    "rubrik": "Clay tager salgsresearch ind i ChatGPT og Codex",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "side": "artikel/57c260d39b61c459.html",
-    "kategori": "Hverdags-AI",
-    "kilde": "OpenAI Blog",
-    "dato": "2026-11-24T00:00:00+00:00",
-    "billede": "data/img/ec1ed2535e76d1d3.webp"
    },
    {
     "titel": "Searching for distant planets with Astra",
@@ -320,16 +310,6 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/e1e5521bbbf8407e.webp"
    },
    {
-    "titel": "How Gemini is changing the game for Golden State's organization and fans.",
-    "rubrik": "Google Gemini skal møde Warriors-fans på storskærmen",
-    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "side": "artikel/3cb7380077d7e092.html",
-    "kategori": "Penge \u0026 marked",
-    "kilde": "Google Gemini",
-    "dato": "2026-11-24T16:00:00+00:00",
-    "billede": "data/img/23a21850c96b603e.webp"
-   },
-   {
     "titel": "How iFood scales coding agents across 15,000 repositories",
     "rubrik": "iFood lader GPT-5.6 Luna rette sårbar kode",
     "link": "https://openai.com/business/customer-stories/ifood",
@@ -338,11 +318,31 @@ window.KOMMANDO_DATA = {
     "kilde": "OpenAI Blog",
     "dato": "2026-11-24T00:00:00+00:00",
     "billede": "data/img/3782a2a0036dd830.webp"
+   },
+   {
+    "titel": "How Intentful uses dots to make more time for growth",
+    "rubrik": "Intentful bruger AI til tilbud på timer",
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "side": "artikel/6e7f073ccc2e7965.html",
+    "kategori": "Penge \u0026 marked",
+    "kilde": "OpenAI Blog",
+    "dato": "2026-11-24T00:00:00+00:00",
+    "billede": "data/img/961f11dbe800daa3.webp"
+   },
+   {
+    "titel": "Genie 4 is now available",
+    "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+    "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+    "side": "artikel/5d2eb708222dfe77.html",
+    "kategori": "Lanceringer",
+    "kilde": "Google DeepMind",
+    "dato": "2026-11-18T18:13:42+00:00",
+    "billede": "data/img/46a2ff35dc251e20.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-09T02:04:32.187881+00:00",
+  "opdateret": "2026-12-09T18:19:19.736852+00:00",
   "status": "reserve",
   "model": "deepseek-flash",
   "forklaring": "Udgavekontrol fejlede: HTTPError",
@@ -354,7 +354,7 @@ window.KOMMANDO_DATA = {
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-09T02:04:31.786162+00:00",
+  "opdateret": "2026-12-09T18:19:18.947630+00:00",
   "daglig_model": "deepseek-flash",
   "udbyder": "deepseek",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -819,8 +819,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-09T02:04:32.187881+00:00",
-  "artikler_i_alt": 14,
+  "opdateret": "2026-12-09T18:19:19.736852+00:00",
+  "artikler_i_alt": 15,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -880,9 +880,36 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 12,
-    "i_listen": 3,
-    "som_ekstra": 0,
+    "i_listen": 2,
+    "som_ekstra": 3,
     "seneste": [
+     {
+      "rubrik": "Googles Genie 4 ændrer verdener undervejs",
+      "dato": "",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+      "side": "",
+      "hvor": "under",
+      "under": "Genie 4 ændrer digitale verdener undervejs"
+     },
+     {
+      "rubrik": "Google lancerer Gemini 4 Neon",
+      "dato": "",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+     },
+     {
+      "rubrik": "Google åbner Gemini 4 Carbon for betalende",
+      "dato": "",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+     },
      {
       "rubrik": "Ask Family Link justerer indstillinger via samtale",
       "dato": "2026-12-01T17:00:00",
@@ -898,15 +925,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-01T03:00:49",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "side": "artikel/7304733235c13a0d.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Google Gemini skal møde Warriors-fans på storskærmen",
-      "dato": "2026-11-24T16:00:00",
-      "foerst_set": "2026-11-24T19:41:33",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "side": "artikel/3cb7380077d7e092.html",
       "hvor": "forside",
       "under": ""
      }
@@ -936,19 +954,9 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 12,
-    "i_listen": 1,
+    "i_listen": 0,
     "som_ekstra": 0,
-    "seneste": [
-     {
-      "rubrik": "NVIDIA AutoFA finder gentagne fejlmønstre",
-      "dato": "2026-11-30T13:56:10",
-      "foerst_set": "2026-11-30T14:35:18",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "side": "artikel/22d6234e35c9c5ff.html",
-      "hvor": "forside",
-      "under": ""
-     }
-    ]
+    "seneste": []
    },
    {
     "navn": "Simon Willison AI",
@@ -961,8 +969,26 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 0,
-    "som_ekstra": 1,
+    "som_ekstra": 3,
     "seneste": [
+     {
+      "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+      "dato": "",
+      "foerst_set": "2026-11-19T13:47:54",
+      "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+     },
+     {
+      "rubrik": "Gemini 4 Carbon åbner for alle",
+      "dato": "",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+      "side": "",
+      "hvor": "under",
+      "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+     },
      {
       "rubrik": "Fable 5.2 fejlede på højeste ræsonnementsniveau",
       "dato": "",
@@ -1009,8 +1035,17 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 0,
-    "som_ekstra": 1,
+    "som_ekstra": 2,
     "seneste": [
+     {
+      "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
+      "dato": "",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+      "side": "",
+      "hvor": "under",
+      "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+     },
      {
       "rubrik": "Anthropic opgraderer Claude til svære tekniske opgaver",
       "dato": "",
@@ -1060,7 +1095,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 25,
-    "i_listen": 8,
+    "i_listen": 7,
     "som_ekstra": 0,
     "seneste": [
      {
@@ -1100,15 +1135,6 @@ window.KOMMANDO_DATA = {
       "under": ""
      },
      {
-      "rubrik": "Clay tager salgsresearch ind i ChatGPT og Codex",
-      "dato": "2026-11-24T00:00:00",
-      "foerst_set": "2026-11-25T03:43:33",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "side": "artikel/57c260d39b61c459.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
       "rubrik": "Codex og Astra finder mulige planeter",
       "dato": "2026-11-24T11:00:00",
       "foerst_set": "2026-11-24T19:41:33",
@@ -1144,12 +1170,49 @@ window.KOMMANDO_DATA = {
     "kun_aktuel": false,
     "max": 15,
     "aktiv": true,
-    "status": "fejl",
-    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-    "hentet": 0,
-    "i_listen": 0,
+    "status": "ok",
+    "fejl": "",
+    "hentet": 15,
+    "i_listen": 4,
     "som_ekstra": 0,
-    "seneste": []
+    "seneste": [
+     {
+      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+      "dato": "2026-12-01T16:58:29",
+      "foerst_set": "2026-12-01T23:01:56",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "side": "artikel/957ec146a54a1e6a.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+      "dato": "2026-11-18T18:13:42",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "side": "artikel/5d2eb708222dfe77.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+      "dato": "2026-11-18T21:35:43",
+      "foerst_set": "2026-11-19T01:59:29",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "side": "artikel/88e5a492fec09122.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
+      "dato": "2026-11-10T16:03:47",
+      "foerst_set": "2026-11-10T21:56:03",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "side": "artikel/e38c92a7cefc59fe.html",
+      "hvor": "forside",
+      "under": ""
+     }
+    ]
    },
    {
     "navn": "arXiv cs.AI",
@@ -1182,12 +1245,12 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-09T02:05:06.816608+00:00",
+  "opdateret": "2026-12-09T18:19:55.704998+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 27,
-  "sidevisninger_i_alt": 28,
+  "besoeg_i_alt": 24,
+  "sidevisninger_i_alt": 25,
   "ai_chat_besoeg": 0,
   "serie": [
    {
@@ -1337,22 +1400,27 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-09",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 10
    }
   ],
   "sider": [
    {
     "sti": "/",
-    "besoeg": 27,
-    "visninger": 28
+    "besoeg": 24,
+    "visninger": 24
+   },
+   {
+    "sti": "/vaerktoejer.html",
+    "besoeg": 0,
+    "visninger": 1
    }
   ],
   "artikler": [],
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 27
+    "besoeg": 24
    }
   ],
   "laeste_temaer": []
