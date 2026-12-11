@@ -1,5 +1,5 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-10T09:00:42.471196+00:00",
+ "opdateret": "2026-12-11T06:06:50.760299+00:00",
  "artikler_i_alt": 7,
  "kilder": [
   {
@@ -52,20 +52,43 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 1,
-   "som_ekstra": 0,
+   "i_listen": 0,
+   "som_ekstra": 3,
    "seneste": [
     {
-     "rubrik": "Ask Family Link justerer indstillinger via samtale",
-     "dato": "2026-12-01T17:00:00",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
-     "side": "artikel/7771ad27aa12752e.html",
-     "hvor": "forside",
-     "under": ""
+     "rubrik": "Googles Genie 4 ændrer verdener undervejs",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+     "side": "",
+     "hvor": "under",
+     "under": "Genie 4 ændrer digitale verdener undervejs"
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    },
+    {
+     "rubrik": "Google åbner Gemini 4 Carbon for betalende",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
     }
    ],
-   "overlap": []
+   "overlap": [
+    [
+     "Google DeepMind",
+     3
+    ]
+   ]
   },
   {
    "navn": "xAI News",
@@ -108,9 +131,33 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 0,
-   "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "som_ekstra": 2,
+   "seneste": [
+    {
+     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+     "dato": "",
+     "foerst_set": "2026-11-19T13:47:54",
+     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    },
+    {
+     "rubrik": "Gemini 4 Carbon åbner for alle",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+    }
+   ],
+   "overlap": [
+    [
+     "Google DeepMind",
+     2
+    ]
+   ]
   },
   {
    "navn": "TechCrunch AI",
@@ -138,9 +185,24 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 0,
-   "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "som_ekstra": 1,
+   "seneste": [
+    {
+     "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
+     "dato": "",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+     "side": "",
+     "hvor": "under",
+     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
+    }
+   ],
+   "overlap": [
+    [
+     "Google DeepMind",
+     1
+    ]
+   ]
   },
   {
    "navn": "Ars Technica AI",
@@ -182,7 +244,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 5,
+   "i_listen": 2,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -202,33 +264,6 @@ window.KILDER_STATUS = {
      "side": "artikel/918119b97d22407d.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Smart Biz iT fanger betalingsfejl med Alfred",
-     "dato": "2026-11-30T00:00:00",
-     "foerst_set": "2026-12-01T03:00:49",
-     "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-     "side": "artikel/421841b9f134c1a7.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "GPT-6.2 designer proteiner, der binder sig",
-     "dato": "2026-11-24T13:00:00",
-     "foerst_set": "2026-11-25T03:43:33",
-     "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-     "side": "artikel/2fb78c77ddc3c48b.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Codex og Astra finder mulige planeter",
-     "dato": "2026-11-24T11:00:00",
-     "foerst_set": "2026-11-24T19:41:33",
-     "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-     "side": "artikel/5b23d2436c25024d.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": []
@@ -240,13 +275,63 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 4,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+     "dato": "2026-11-18T18:13:42",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+     "side": "artikel/5d2eb708222dfe77.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+     "dato": "2026-11-18T21:35:43",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+     "side": "artikel/88e5a492fec09122.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
+     "dato": "2026-11-10T16:03:47",
+     "foerst_set": "2026-11-10T21:56:03",
+     "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+     "side": "artikel/e38c92a7cefc59fe.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "Google Gemini",
+     3
+    ],
+    [
+     "Simon Willison AI",
+     2
+    ],
+    [
+     "The Verge AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",

@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-12-10T09:00:42.471196+00:00",
+  "opdateret": "2026-12-11T06:06:50.760299+00:00",
   "antal": 7,
   "artikler": [
     {
@@ -87,6 +87,69 @@
       },
       "prio": 6,
       "side": "artikel/a9a14baf8353ca1b.html"
+    },
+    {
+      "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "dato": "2026-12-01T16:58:29+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+      "resume_da": "Nye tilpasninger i Antigravity skal hjælpe forskere med at kuratere data og verificere citater med sporbarhed.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "To nye værktøjer i Antigravity",
+          "tekst": "Google DeepMind har introduceret to nye tilpasninger til Scientific Literature i Google Antigravity. Antigravity beskrives som en agentisk science workbench – en arbejdsplatform, hvor AI-agenter kan hjælpe forskere. Tilpasningerne er en del af et plugin med værktøjer og visninger til at læse papers og preprints. De er bygget omkring strenge krav til dataenes oprindelse og sporbarhed og skal gøre samarbejdet mellem forskere og agenter lettere."
+        },
+        {
+          "overskrift": "Paper Finder henter mere end abstract",
+          "tekst": "Paper Finder skal hente open-access-PDF'er, XML'er, figurer og supplements fra åbne arkiver. Det sker ifølge Google DeepMind med en automatiseret hentesekvens, der respekterer grænser for, hvor ofte en tjeneste må tilgås. Det adresserer et konkret problem: Almindelige sprogmodeller stopper ofte ved abstract, overser supplements som .xlsx- eller .cif-arkiver og taber rækker, når PDF-tabeller går over sideskift."
+        },
+        {
+          "overskrift": "Fra studier til struktureret datasæt",
+          "tekst": "Til datakuratering fremhæver Google DeepMind et eksempel med forskere, der analyserer kulstoflagring i skovplantager ud fra offentliggjorte feltstudier. Sammen med agenten designer forskeren et JSON-skema med præcise målinger, enheder, forsøgsbetingelser og koblinger til fælles begreber. Agenten henter derefter fuldtekster og supplements. Målet er at gøre kuratering med Gemini mere præcis, skalerbar og troværdig. Manuel kuratering kan nemlig tage hundredvis af ekspert timer, og eksemplet er en illustration fra Google DeepMind, ikke en rapporteret undersøgelse."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "De to nye tilpasninger er nu tilgængelige."
+      ],
+      "betydning": "Hvis værktøjerne lever op til løftet, kan forskere bruge færre timer på opslag og mere på analyser. Kilden dokumenterer ikke effekten i faktiske forskningsprojekter.",
+      "pointer": [
+        "To nye Literature-tilpasninger",
+        "Paper Finder henter PDF'er og supplements",
+        "Fokus på sporbarhed og kildeverifikation"
+      ],
+      "billede": "data/img/891a5e3161bf6502.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google DeepMind tilføjer Scientific Literature-funktioner, der kan omdanne artikler til datasæt og kontrollere citater.",
+        "forbehold": "Materialet er kort og siger ikke, hvor modne eller tilgængelige funktionerne er.",
+        "emne": "google antigravity forskningsdata"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T23:14:03.866723+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/957ec146a54a1e6a.html"
     },
     {
       "titel": "Introducing Mistral Multimodal Embed",
@@ -197,75 +260,6 @@
       "side": "artikel/8e448f26274dfefa.html"
     },
     {
-      "titel": "Ask Family Link makes managing parental controls easier",
-      "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
-      "resume": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
-      "dato": "2026-12-01T17:00:00+00:00",
-      "kilde": "Google Gemini",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Ask Family Link justerer indstillinger via samtale",
-      "resume_da": "Google lancerer Ask Family Link i USA: en Gemini-drevet assistent, der hjælper forældre med at justere indstillinger og forstå børns digitale vaner gennem samtale.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Forældre kan spørge sig til indstillinger",
-          "tekst": "I Family Link-appen kan forældre nu bede om hjælp i en samtale. Ask Family Link er en Gemini-drevet assistent, der ifølge Google kan justere indstillinger, forklare børns digitale vaner og give vejledning.\n\nAppen har i forvejen daglige grænser, tidsplaner for skærmfri tid og tilpassede sikkerhedsindstillinger for YouTube, Google Search, Google Play og andre Google-tjenester. Assistenten skal kombinere AI og vejledning og gøre det lettere for travle forældre at finde en balance."
-        },
-        {
-          "overskrift": "Skærmtidsdata træner ikke Gemini",
-          "tekst": "Google oplyser, at Ask Family Link har strenge privatlivsregler. Forældre kan se og slette chathistorik og ændre privatlivsindstillinger.\n\n**Børns skærmtidsdata og forældreindstillinger bruges ikke til at træne generative AI-modeller**, selv om assistenten er drevet af Gemini. Generative AI-modeller er AI-modeller, der kan skabe nyt indhold."
-        },
-        {
-          "overskrift": "Først i USA og på engelsk",
-          "tekst": "Lanceringen begynder i USA på engelsk. Google planlægger at udbrede Ask Family Link til flere markeder og sprog senere."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Family Link kan sætte daglige grænser og tidsplaner for skærmfri tid.",
-        "Indstillinger kan tilpasses YouTube, Google Search, Google Play og andre Google-tjenester.",
-        "Ask Family Link ligger i Family Link-appen og er drevet af Gemini.",
-        "Chathistorik kan ses og slettes, og privatlivsindstillinger kan ændres."
-      ],
-      "betydning": "Forældre kan få hjælp til at justere indstillinger og forstå børns digitale vaner via samtale i appen. Det kan lette opsætningen, men funktionen er foreløbig kun i USA på engelsk.",
-      "pointer": [
-        "Ask Family Link er en Gemini-assistent i Family Link.",
-        "Den starter i USA på engelsk.",
-        "Skærmtidsdata bruges ikke til AI-træning."
-      ],
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "f307df0fe82c8fe5"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google gør det muligt for forældre at styre Family Link og få skærmtidsvejledning ved at spørge.",
-        "forbehold": "Kun Googles korte beskrivelse; ingen uafhængig afprøvning.",
-        "emne": "family link"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:18:06.636046+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/7771ad27aa12752e.html"
-    },
-    {
       "titel": "Netomi unlocks the agentic web for the enterprise",
       "link": "https://openai.com/business/customer-stories/netomi-2026",
       "resume": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
@@ -335,219 +329,293 @@
       "side": "artikel/918119b97d22407d.html"
     },
     {
-      "titel": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "resume": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "dato": "2026-11-30T00:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-01T03:00:49.196108+00:00",
-      "eget_foerst_set": "2026-12-01T03:00:49.196108+00:00",
-      "rubrik": "Smart Biz iT fanger betalingsfejl med Alfred",
-      "resume_da": "Under forberedelsen af cybercoachen SecuriNav opdagede Smart Biz iTs dot Alfred en betalingsfejl, så en førstegangskunde ikke kunne betale.",
+      "titel": "Genie 4 is now available",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "resume": "",
+      "dato": "2026-11-18T18:13:42+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-19T01:59:29.336973+00:00",
+      "eget_foerst_set": "2026-11-19T01:59:29.336973+00:00",
+      "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+      "resume_da": "Google åbner den nye model for udvalgte Google AI Ultra-abonnenter. Brugere kan skrive sig til ændringer, mens de udforsker en verden i browseren.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Alfred fandt hul i betalingen",
-          "tekst": "Hos Smart Biz iT i Detroit bruger grundlægger Shawn Thornton en dot – et AI-værktøj, der koordinerer opgaver og følger op – som han kalder Alfred. Under forberedelsen af cybersecurity-produktet SecuriNav opdagede Alfred, at betalingsflowet antog, at kunden allerede havde en konto.\n\nDet betød, at en førstegangskunde ikke kunne komme hele vejen fra tilmelding til betaling. Fejlen blev fanget før lancering, så teamet kunne rette flowet, før nye kunder stødte på problemet."
+          "overskrift": "Skriv nyt vejr ind",
+          "tekst": "Med Genie 4 kan brugeren ændre en digital verden, mens den bliver udforsket. En besked kan for eksempel skifte vejret, tilføje en figur eller ændre handlingens retning.\n\nModellen skaber også lyd, som tilpasser sig scenen undervejs, fra baggrundslyde til dialog. Det er første gang, en Genie-model kombinerer billeder med den type lyd i realtid, oplyser Google DeepMind."
         },
         {
-          "overskrift": "Mennesket beholder beslutningerne",
-          "tekst": "Alfred erstatter ikke Thorntons vurdering. Han sætter stadig prioriteter og tager beslutninger, mens dot'en samler information og bringer tilbage, hvad der er klar til gennemsyn, eller hvad der kræver et menneskeligt tjek.\n\nI en intern sikkerhedsrevision åbnede Alfred en separat opgave og gav et klart resume af, hvad den kunne bekræfte, og hvad der stadig skulle undersøges af et menneske."
+          "overskrift": "En hjælper bygger verden gennem samtale",
+          "tekst": "Genie 4 er en del af Project Genie, Googles eksperimentelle værktøj til at skabe og udforske interaktive verdener i en browser. En ny hjælper, Project Genie agent, kan omsætte en samtale om brugerens idé til billeder og stemningstilpasset musik.\n\nBrugeren kan også inddrage Googles Gemini-modeller under udforskningen. De kan følge med i, hvad der sker på skærmen, foreslå næste skridt eller automatisk sætte begivenheder i gang."
         },
         {
-          "overskrift": "SecuriNav skal give ejerne plan",
-          "tekst": "Smart Biz iT hjælper små virksomheder med datasikkerhed og forberedelse til sikkerhedsreviews. De omsætter nu erfaringen til SecuriNav, en cybercoach der giver ejere en prioriteret sikkerhedsplan og hjælper dem med at tage et skridt ad gangen.\n\nIfølge Shawn Thornton har mange små virksomheder ikke et sikkerhedsteam at ringe til. SecuriNav skal hjælpe ejerne med at vælge, hvad de skal tage fat på først, og forklare det i et almindeligt sprog."
+          "overskrift": "Verdener kan deles og ændres",
+          "tekst": "Et nyt galleri samler verdener udvalgt af Google og kreationer fra brugerne. Her kan man udforske andres verdener, ændre deres struktur, musik eller regler og udgive sin egen version.\n\nBlandt eksemplerne er “Villa Giallo”, et mysterium i en gotisk herregård skabt med Will aka BLVCKL!GHT, og “The Life of Ants”, hvor man udforsker en myrekoloni. Sidstnævnte er lavet med filmskaberen Anand Gandhi."
         },
         {
-          "overskrift": "ChatGPT og dots deler arbejdet",
-          "tekst": "Smart Biz iT bruger ChatGPT til klientarbejde som sikkerhedsarkitektur, gennemgang af sikkerhedskontroller og fejlfinding. Før dots sprang Thornton mellem flere AI-chats og bar information fra samtale til samtale.\n\nNu sorterer Alfred indkommende forespørgsler, organiserer skemaet, holder styr på opfølgninger og koordinerer udviklingen af SecuriNav. Ifølge Thornton gjorde ChatGPT Business Premium og dots det lettere for det lille team at nå beta."
+          "overskrift": "Genie 3 er stadig et valg",
+          "tekst": "Genie 4 giver ifølge Google de mest naturtro billeder og den bedste gengivelse af fysik, mens Genie 3 fortsat kan vælges til længere forløb. Genie 3 kan også tage udgangspunkt i panoramabilleder, som dækker hele synsfeltet.\n\nGoogle peger samtidig på udfordringer med blandt andet forsinkelse i kamerabevægelser, præcision i lyd og evnen til at holde scener ensartede over længere tid. Video og lyd får et SynthID-vandmærke, og input og output sikkerhedstjekkes."
         }
       ],
       "noegletal": [],
       "figurer": [],
+      "andre": [
+        {
+          "kilde": "Google Gemini",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+          "rubrik": "Googles Genie 4 ændrer verdener undervejs",
+          "resume_da": "Med tekst kan brugere ændre vejret, tilføje personer og høre lyd i en digital verden, mens de udforsker den.",
+          "dato": "2026-11-18T18:00:00+00:00",
+          "foerst_set": "2026-11-19T01:59:29.336973+00:00"
+        }
+      ],
       "detaljer": [
-        "Smart Biz iT er baseret i Detroit.",
-        "Thornton håber senere at få dots til engineering, marketing og sikkerhedsarkitektur.",
-        "SecuriNav skal hjælpe ejere med at vælge første sikkerhedstiltag."
+        "Udvalgte Google AI Ultra-abonnenter får adgang; Google AI Pro-medlemmer kan skrive sig på venteliste."
       ],
-      "betydning": "For et lille team kan en dot fungere som samlet koordinator på tværs af klientarbejde og produktudvikling, men beslutningerne bliver stadig hos mennesket.",
-      "pointer": [
-        "Alfred opdagede betalingsfejl før lancering",
-        "Mennesket tager stadig beslutningerne",
-        "SecuriNav er en cybercoach til små virksomheder"
-      ],
-      "billede": "data/img/5f5a2012992d4ae0.webp",
+      "betydning": "Brugere med adgang kan nu ændre og dele verdener undervejs i stedet for alene at beskrive dem, før de bliver skabt.",
+      "pointer": [],
+      "billedmotiv": "A solid world frame bearing Google's recognisable four-colour G shows a landscape changing from sunshine to rain as a chunky speech bubble points into it, depicting Genie 4's ability to alter a world during exploration. Place the G prominently on the opaque frame, about one quarter of the scene's width. Use crisp, thick forms with clearly separated contours.",
+      "billedmotiv_instruks": "eae7e135e08621d969ab",
+      "billede": "data/img/46a2ff35dc251e20.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 1,
-        "dokumentation": 2,
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
         "dansk": 0,
-        "type": "forretning",
+        "type": "lancering",
         "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI-customerstory om Smart Biz iTs cyber coach 'dot'; ikke en ny model eller selvstændig nyhed.",
-        "forbehold": "Kun leverandørens korte casebeskrivelse.",
-        "emne": "smart biz it"
+        "model_lancering": true,
+        "begrundelse": "Google DeepMind meddeler, at den nye verdensmodel Genie 4 er tilgængelig.",
+        "forbehold": "Det medsendte materiale beskriver ikke modelens resultater eller begrænsninger.",
+        "emne": "genie 4"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-01T03:22:27.478083+00:00"
+        "kontrolleret": "2026-11-19T02:03:42.143157+00:00"
       },
-      "prio": 2,
-      "side": "artikel/421841b9f134c1a7.html"
+      "historie_dato": "2026-11-18T18:00:00+00:00",
+      "prio": 7,
+      "side": "artikel/5d2eb708222dfe77.html"
     },
     {
-      "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "resume": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "dato": "2026-11-24T13:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-25T03:43:33.973979+00:00",
-      "eget_foerst_set": "2026-11-25T03:43:33.973979+00:00",
-      "rubrik": "GPT-6.2 designer proteiner, der binder sig",
-      "resume_da": "Laboratorieforsøg viste tegn på binding til fem udvalgte proteiner. Specialiserede modeller hjalp dog med at gøre forslagene klar til test.",
+      "titel": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "resume": "",
+      "dato": "2026-11-18T21:35:43+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-19T01:59:29.336973+00:00",
+      "eget_foerst_set": "2026-11-19T01:59:29.336973+00:00",
+      "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+      "resume_da": "Den nye model kan arbejde med dokumenter, regneark og kode på tværs af flere trin. Google udruller den i blandt andet Gemini-appen.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Fra instruktion til proteinform",
-          "tekst": "GPT-6.2 har foreslået former til små proteiner, som i laboratorieforsøg viste tegn på at kunne binde sig til udvalgte mål. Resultatet kommer fra forskning udført af OpenAI sammen med forskningspartneren Onava.\n\nProteiner består af kæder af aminosyrer. Rækkefølgen af aminosyrerne er med til at bestemme, hvordan kæden folder sig, og formen har betydning for proteinets funktion.\n\nForskerne bad modellen designe små proteiner, der skulle sætte sig fast på bestemte steder på andre proteiner. GPT-6.2 skrev og brugte kode til at udforske mulige former uden at få en specialiseret biologimodel til at skabe selve designene."
+          "overskrift": "Neon kan lede parallelle underagenter",
+          "tekst": "Gemini 4 Neon kan samle oplysninger fra blandt andet regneark, PDF-filer, lyd og video og bruge dem til at løse opgaver. Ifølge Google er modellen også udviklet til længere arbejdsforløb, hvor den bruger flere værktøjer undervejs.\n\nI Google Antigravity, Googles udviklingsmiljø til arbejde med AI, kan Neon lede parallelle Hydrogen-underagenter. De arbejder med dele af en opgave under Neons ledelse. Google oplyser også, at modellen kan rette fejl og ændre kode på tværs af flere filer."
         },
         {
-          "overskrift": "Specialiserede modeller hjalp før laboratoriet",
-          "tekst": "Til laboratorieforsøget brugte forskerne en version af GPT-6.2, som endnu ikke var frigivet. Specialiserede modeller leverede derefter aminosyresekvenser til designene og hjalp med at vælge kandidater til test.\n\nFor hvert af de fem målproteiner viste mindst ét af de fremstillede proteiner tegn på binding. I andre forsøg designede GPT-6.2 nye aminosyresekvenser til eksisterende små proteiner og antistoffer. Mange af dem bevarede også evnen til at binde sig."
+          "overskrift": "Resultaterne afhænger af testmiljøet",
+          "tekst": "Neon placerer sig højt i flere test af blandt andet programmering og analyse. I programmeringstesten SWE-sweep opnåede modellen forskellige resultater afhængigt af det miljø, den blev testet i. Tallene viser derfor ikke alene, hvad selve modellen bidrager med.\n\nGoogle oplyser, at Neon havde selskabets hidtil laveste andel opdigtede oplysninger i en intern test i Google Antigravity. Kilden angiver ikke den konkrete andel, og resultatet er målt i Googles eget testmiljø."
         },
         {
-          "overskrift": "Fleksible instruktioner, men også svagheder",
-          "tekst": "Ifølge OpenAI kunne forskerne styre designene med almindelige instruktioner, blandt andet om hvor et protein skulle binde sig, og hvilken form det skulle have. De kunne skifte opgave ved at ændre instruktionen uden at træne modellen igen.\n\nI beregningsbaserede test klarede OpenAI's nyeste modeller sig på niveau med eller bedre end specialiserede modeller i de fleste opgaver. At forudsige en komplet proteinstruktur var dog fortsat en klar svaghed. Laboratorieforsøgene viser desuden binding, ikke at proteinerne er klar til en bestemt anvendelse."
+          "overskrift": "Betalende brugere får adgang først",
+          "tekst": "Google er i gang med at udrulle Neon i Gemini-appen til Pro- og Ultra-abonnenter. Modellen kommer også til Googles værktøjer for udviklere og virksomheder samt til betalende Pro- og Ultra-abonnenter i Google Antigravity.\n\nUdviklere betaler 3 dollar for hver million input-tokens og 15 dollar for hver million output-tokens. Tokens er de tekstdele, modellen behandler og producerer. Ifølge Google koster Neon med standardindstillingen for tænkning 32 procent mindre pr. opgave end Gemini 4 Carbon i tredjepartstest."
         }
       ],
-      "noegletal": [],
-      "figurer": [
+      "noegletal": [
         {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/4u7ogWwVXuqX5GRdnZxsLM/23d72378f6fea65debd91c914f32fb54/protein-workflows-intrinsic-desktop-light.png?w=3840&amp;q=90&amp;fm=webp",
-          "tekst": "Diagram comparing a language model coordinating specialized tools with a single model handling protein tasks directly.",
-          "kilde": "OpenAI Blog"
+          "tal": "12,8 % og 39,0 %",
+          "label": "Neons resultater i SWE-sweep med henholdsvis mini-SWE-testmiljøet og Google Antigravity"
         },
         {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/77JrLamL248By3sCY9fZqj/7537b78d13de9641b56233de8216a606/source_figure_1__3_.png?w=3840&amp;q=90&amp;fm=webp",
-          "tekst": "The model’s written reasoning and code show it drawing on math, physics, chemistry and biology to design a protein intended to attach to IL-7Rα. It…",
-          "kilde": "OpenAI Blog"
+          "tal": "61 point",
+          "label": "Neons score på Artificial Analysis Intelligence Index ved indstillingen xhigh; nummer tre samlet"
         }
       ],
-      "detaljer": [],
-      "betydning": "En model, der kan følge forskellige instruktioner om proteindesign, kan give forskere en mere fleksibel måde at udforske mulige proteinformer på.",
+      "figurer": [],
+      "andre": [
+        {
+          "kilde": "Google Gemini",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "rubrik": "Google lancerer Gemini 4 Neon",
+          "resume_da": "Den nye AI-model kan arbejde på tværs af kode, dokumenter og andre formater. Google ruller den ud til udviklere, virksomheder og betalende abonnenter.",
+          "dato": "2026-11-18T21:00:00+00:00",
+          "foerst_set": "2026-11-19T01:59:29.336973+00:00"
+        },
+        {
+          "kilde": "Simon Willison AI",
+          "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+          "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+          "resume_da": "Simon Willisons sammenligning af pelikanmotiver peger på et resultat mellem Hydrogen og Carbon. Men den aktuelle prisrækkefølge fortæller en anden historie.",
+          "dato": "2026-11-18T23:59:20+00:00",
+          "foerst_set": "2026-11-19T13:47:54.248644+00:00"
+        }
+      ],
+      "detaljer": [
+        "Google planlægger at udrulle Gemini 4 Neon for cyber til udvalgte sikkerhedsfolk gennem Fairwind Program."
+      ],
+      "betydning": "Neon giver betalende brugere og udviklere adgang til en model, der kan kombinere flere typer materiale og arbejde på opgaver over flere trin.",
       "pointer": [],
-      "billedmotiv": "A small, folded protein shape bearing the black OpenAI six-loop Blossom fits into a matching binding site on a larger protein. Their interlocking surfaces show the experimental binding reported for GPT-6.2’s designs. Make both protein forms solid and distinct, with the intact Blossom facing forward and occupying roughly a quarter of the composition’s width.",
-      "billedmotiv_instruks": "6ebacbd6d05d888d5c28",
+      "billedmotiv": "A Gemini 4 Neon hub bearing the concave four-point Gemini spark in Google's blue, red, yellow and green gradient directs two parallel branches into a combined document-and-spreadsheet bundle, showing a complex task split into coordinated parts. Place the spark prominently on the opaque hub, about one quarter of the scene's width. Use thick, crisp, clearly separated forms.",
+      "billedmotiv_instruks": "ed752b004279ad9ec4fd",
       "billedstatus": {
         "status": "afvist_af_filter",
-        "signatur": "6ded031a620037f4"
+        "signatur": "9453008498492cc4"
       },
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 3,
+        "nyhed": 4,
+        "betydning": 2,
+        "brugbarhed": 0,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google DeepMind præsenterer Gemini 4 Neon.",
+        "forbehold": "Kun overskriften er medsendt; evner, adgang og testresultater fremgår ikke.",
+        "emne": "gemini 4 neon"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-19T02:04:32.155299+00:00"
+      },
+      "historie_dato": "2026-11-18T21:00:00+00:00",
+      "prio": 5,
+      "side": "artikel/88e5a492fec09122.html"
+    },
+    {
+      "titel": "Gemini 4 Carbon is now available",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "resume": "",
+      "dato": "2026-11-10T16:03:47+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-10T21:56:03.050309+00:00",
+      "eget_foerst_set": "2026-11-10T21:56:03.050309+00:00",
+      "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
+      "resume_da": "Den nye AI-model kan arbejde med lange opgaver i flere trin. Samtidig afprøver Google en funktion, der lader flere modeller arbejde sammen.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Carbon tager fat på længere opgaver",
+          "tekst": "Gemini 4 Carbon er nu tilgængelig for betalende udviklere og virksomheder. Modellen kan ifølge Google bruges til blandt andet kompliceret programmering, fejlfinding og videnskabeligt arbejde, hvor en opgave kræver flere trin.\n\nGoogle beskriver Carbon som en model til de mest krævende opgaver. Den bruger flere tokens, små tekststykker, end Gemini 4 Argon for at undersøge muligheder og kontrollere resultater. Argon er ifølge Google stadig det oplagte valg til de fleste programmerings- og vidensopgaver."
+        },
+        {
+          "overskrift": "Flere modeller kan dele arbejdet",
+          "tekst": "Google viser også en prøveversion af funktionen /swarm i Antigravity, virksomhedens værktøj til udviklere. Den kan omdanne én instruktion til opgaver for et hold af AI-agenter, som arbejder parallelt og kan følges undervejs.\n\nHer kan Carbon få ansvar for eksempelvis at planlægge og kontrollere arbejdet, mens hurtigere modeller løser andre dele. Google viser blandt andet en 3D-udstilling om Eiffeltårnets byggeri, som et hold Carbon-agenter skabte ud fra historiske fotos og tekniske tegninger."
+        },
+        {
+          "overskrift": "Sikkerhedsfolk fik adgang først",
+          "tekst": "For to uger siden fik en gruppe cybersikkerhedseksperter adgang gennem Googles Fairwind-program. Ifølge Google kan Carbon hjælpe sikkerhedshold med at finde sårbarheder i software, undersøge, hvordan de kan udnyttes, og lave rettelser.\n\nGoogle oplyser, at modellen også er ved at blive rullet ud til abonnenter på Google AI Ultra i Antigravity, Gemini-appen og AI Mode i Google Search. Det er dermed ikke det samme som, at alle allerede har adgang."
+        },
+        {
+          "overskrift": "Test peger på lavere opgavepris",
+          "tekst": "Google fremhæver flere test af modellens evne til at løse arbejdsopgaver. I en ny test, som Google har udviklet sammen med analysevirksomheden Artificial Analysis, blev Carbon nummer to. Testen undersøger, hvordan modeller arbejder med filer, der blandt andet indeholder billeder, diagrammer og tabeller.\n\nResultaterne og prisforskellene er Googles oplysninger. De viser ikke i sig selv, hvordan modellen klarer alle opgaver i praksis."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "2 dollar pr. million input-tokens",
+          "label": "Introduktionspris for tekststykker sendt til modellen; samme pris som Gemini 4 Argon."
+        },
+        {
+          "tal": "10 dollar pr. million output-tokens",
+          "label": "Introduktionspris for tekststykker genereret af modellen; samme pris som Gemini 4 Argon."
+        },
+        {
+          "tal": "Over 2 gange lavere pris pr. opgave",
+          "label": "Ifølge Google sammenlignet med den næstbedste eksterne model i testene CursorBench 4.0, WANDR og AutomationBench, hvor Carbon blev nummer ét."
+        },
+        {
+          "tal": "Over 6 gange lavere gennemsnitspris pr. opgave",
+          "label": "Ifølge Google sammenlignet med den bedst præsterende model i testen Multimodal Knowledge Agent, hvor Carbon blev nummer to."
+        }
+      ],
+      "figurer": [],
+      "andre": [
+        {
+          "kilde": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+          "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
+          "resume_da": "Den nye model rulles ud til betalende udviklere og virksomheder. Google afprøver samtidig en funktion, der samler flere AI-agenter om én opgave.",
+          "dato": "2026-11-10T11:00:00-05:00",
+          "foerst_set": "2026-11-10T21:56:03.050309+00:00"
+        },
+        {
+          "kilde": "Google Gemini",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "rubrik": "Google åbner Gemini 4 Carbon for betalende",
+          "resume_da": "Den nye model er bygget til krævende opgaver over mange trin. I en forhåndsvisning kan udviklere sætte flere AI-agenter til at samarbejde.",
+          "dato": "2026-11-10T16:00:00+00:00",
+          "foerst_set": "2026-11-10T21:56:03.050309+00:00"
+        },
+        {
+          "kilde": "Simon Willison AI",
+          "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+          "rubrik": "Gemini 4 Carbon åbner for alle",
+          "resume_da": "Googles model kan nu bruges bredt efter først at være blevet tilbudt en mindre gruppe, der arbejder med cyberforsvar.",
+          "dato": "2026-11-10T20:09:44+00:00",
+          "foerst_set": "2026-11-10T21:56:03.050309+00:00"
+        }
+      ],
+      "detaljer": [],
+      "betydning": "Udviklere og virksomheder kan nu vælge Carbon til opgaver, der kræver længere forløb, men Googles egne oplysninger er ikke en garanti for resultaterne.",
+      "pointer": [],
+      "billedmotiv": "A solid Gemini-branded work tile advances a complex task through a connected sequence of distinct step-shaped blocks, with a coin at the entry point indicating paid access. On the tile, the Gemini mark is a large, front-facing concave four-point spark in Google’s blue, red, yellow and green gradient. Use thick, opaque forms with crisp, separated contours; the scene stands alone.",
+      "billedmotiv_instruks": "e87fea97ad7a023b7fd9",
+      "billede": "data/img/82af2c97b6cff130.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
         "betydning": 3,
         "brugbarhed": 2,
         "dokumentation": 3,
         "dansk": 0,
-        "type": "forskning",
+        "type": "lancering",
         "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI beskriver proteindesign med GPT-6-modeller og laboratorietest med tegn på binding til fem mål.",
-        "forbehold": "Uddraget beskriver ikke testmetode, begrænsninger eller uafhængig kontrol.",
-        "emne": "gpt-6 og proteindesign"
+        "model_lancering": true,
+        "begrundelse": "Google DeepMind meddeler, at Gemini 4 Carbon nu er tilgængelig.",
+        "forbehold": "Materialet indeholder ingen detaljer om adgang, egenskaber eller test.",
+        "emne": "gemini 4 carbon"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-11-25T03:46:46.787297+00:00"
+        "kontrolleret": "2026-11-10T21:59:33.293747+00:00"
       },
+      "historie_dato": "2026-11-10T16:00:00+00:00",
       "prio": 6,
-      "side": "artikel/2fb78c77ddc3c48b.html"
-    },
-    {
-      "titel": "Searching for distant planets with Astra",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "resume": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "dato": "2026-11-24T11:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Forskning",
-      "foerst_set": "2026-11-24T19:41:33.958103+00:00",
-      "eget_foerst_set": "2026-11-24T19:41:33.958103+00:00",
-      "rubrik": "Codex og Astra finder mulige planeter",
-      "resume_da": "To amatørastronomer har brugt AI til at lede i offentlige teleskopdata. Forskere skal nu undersøge nogle af signalerne nærmere.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Små fald i stjerners lys",
-          "tekst": "To amatørastronomer har hver for sig brugt AI til at finde tegn på mulige planeter uden for vores solsystem. Resultaterne er endnu ikke bekræftede planeter, men giver professionelle astronomer steder at lede videre.\n\nMetoden bygger på, at en planet kan skygge for en lille del af lyset, når den passerer foran sin stjerne set fra Jorden. Gentager faldet i lysstyrke sig med faste mellemrum, kan det være et spor efter en planet."
-        },
-        {
-          "overskrift": "Codex fandt to særlige signaler",
-          "tekst": "Kevin Bond, som er ingeniør hos OpenAI og amatørastronom, brugte kodeværktøjet Codex til at bygge et søgeprogram. Det gennemgik observationer af omkring 100.000 stjerner fra Kepler-teleskopet, skriver OpenAI.\n\nProgrammet udpegede over 200 signaler, herunder ti fra allerede bekræftede planeter. To andre signaler blev også fundet af en astronom fra SETI Institute i en uafhængig søgning.\n\nVed stjernen KIC 5689121 faldt lysstyrken cirka hver 13,8. dag. Hvis en planet står bag, tyder skyggen på, at den kan være omkring 2,4 gange så stor som Jorden i diameter."
-        },
-        {
-          "overskrift": "Astra hjalp med en bredere søgning",
-          "tekst": "Amatørastronomen Ethan Byrd brugte AI-modellen Astra til at gennemgå kendte søgemetoder og bygge et program til teleskopdata fra omkring 19 millioner stjerner. En første gennemgang gav 49 planetkandidater.\n\nByrd har sendt en af de stærkeste kandidater til forskere på NASA’s TESS-mission, hvor den afventer yderligere analyse. Søgningen er stadig i gang.\n\nEt fald i lysstyrken er ikke i sig selv bevis for en planet. To stjerner, der passerer foran hinanden, kan give et lignende signal, og ændringer i teleskopets temperatur kan påvirke målingerne. Bekræftelse kan kræve flere observationer og tage måneder eller år."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [],
-      "billedmotiv": "A star disc bearing the intact black six-loop OpenAI Blossom is partly crossed by a small dark planet-shaped disc, above a solid graph strip with two matching dips. The repeated dimming represents a possible planetary transit found through a Codex-built search, not a confirmed planet. Keep all forms thick, opaque and sharply separated, with the emblem facing forward.",
-      "billedmotiv_instruks": "d4b002598549b98f7216",
-      "billede": "data/img/e1e5521bbbf8407e.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "To amatørastronomer brugte Codex og Astra til at finde mulige exoplaneter i offentlige NASA-data.",
-        "forbehold": "Materialet dokumenterer ikke, at kandidaterne er bekræftede planeter.",
-        "emne": "astra og exoplaneter"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-11-24T19:46:18.514764+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/5b23d2436c25024d.html"
+      "side": "artikel/e38c92a7cefc59fe.html"
     }
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-10T09:00:42.471196+00:00",
+    "beregnet": "2026-12-11T06:06:50.760299+00:00",
     "udvalgte": [],
     "raekkefoelge": [
-      "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "https://openai.com/index/openai-aws-reinvent-2026",
       "https://mistral.ai/news/mistral-multimodal-embed/",
       "https://openai.com/business/customer-stories/netomi-2026",
-      "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "https://openai.com/index/searching-for-distant-planets-with-astra"
+      "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "https://deepmind.google/blog/genie-4-is-now-available/",
+      "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
     ],
     "ai_vurderet": 7
   }

@@ -1,10 +1,9 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-10T09:01:14.493624+00:00",
+ "opdateret": "2026-12-11T06:07:25.678163+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
   "datoer": [
-   "2026-11-11",
    "2026-11-12",
    "2026-11-13",
    "2026-11-14",
@@ -33,13 +32,13 @@ window.LAESERTAL = {
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "serier": [
    {
     "navn": "Hverdags-AI",
     "tal": [
-     8,
      5,
      4,
      1,
@@ -68,13 +67,13 @@ window.LAESERTAL = {
      0,
      0,
      0,
+     0,
      0
     ]
    },
    {
     "navn": "Penge & marked",
     "tal": [
-     6,
      5,
      2,
      1,
@@ -103,13 +102,13 @@ window.LAESERTAL = {
      0,
      0,
      0,
+     0,
      0
     ]
    },
    {
     "navn": "Samfund & etik",
     "tal": [
-     1,
      4,
      1,
      1,
@@ -138,13 +137,13 @@ window.LAESERTAL = {
      0,
      0,
      0,
+     0,
      0
     ]
    },
    {
     "navn": "Forskning",
     "tal": [
-     1,
      2,
      0,
      0,
@@ -165,6 +164,7 @@ window.LAESERTAL = {
      0,
      5,
      5,
+     0,
      0,
      0,
      0,
@@ -180,7 +180,6 @@ window.LAESERTAL = {
     "navn": "Politik & jura",
     "tal": [
      0,
-     0,
      1,
      0,
      1,
@@ -208,13 +207,13 @@ window.LAESERTAL = {
      0,
      0,
      0,
+     0,
      0
     ]
    },
    {
     "navn": "Lanceringer",
     "tal": [
-     2,
      3,
      1,
      0,
@@ -235,6 +234,7 @@ window.LAESERTAL = {
      0,
      2,
      2,
+     0,
      0,
      0,
      0,
@@ -267,7 +267,7 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 40
+   "besoeg": 23
   }
  ],
  "ai_chats": [],
@@ -275,11 +275,17 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 40,
-    "visninger": 40
+    "besoeg": 23,
+    "visninger": 23
    }
   ],
-  "/vaerktoejer.html": []
+  "/vaerktoejer.html": [
+   {
+    "fra": "herfra selv",
+    "besoeg": 0,
+    "visninger": 1
+   }
+  ]
  },
  "faste_uden_besoeg": [
   "/uge.html",
@@ -288,11 +294,6 @@ window.LAESERTAL = {
   "/cookies.html"
  ],
  "serie": [
-  {
-   "dato": "2026-11-11",
-   "besoeg": 10,
-   "visninger": 30
-  },
   {
    "dato": "2026-11-12",
    "besoeg": 10,
@@ -435,6 +436,11 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-10",
+   "besoeg": 0,
+   "visninger": 0
+  },
+  {
+   "dato": "2026-12-11",
    "besoeg": 0,
    "visninger": 0
   }
