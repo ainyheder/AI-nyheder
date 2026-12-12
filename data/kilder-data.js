@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-11T06:06:50.760299+00:00",
- "artikler_i_alt": 7,
+ "opdateret": "2026-12-12T01:52:28.267251+00:00",
+ "artikler_i_alt": 4,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -53,7 +53,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 0,
-   "som_ekstra": 3,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "Googles Genie 4 ændrer verdener undervejs",
@@ -72,21 +72,12 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
-    },
-    {
-     "rubrik": "Google åbner Gemini 4 Carbon for betalende",
-     "dato": "",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
     }
    ],
    "overlap": [
     [
      "Google DeepMind",
-     3
+     2
     ]
    ]
   },
@@ -131,7 +122,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 0,
-   "som_ekstra": 2,
+   "som_ekstra": 1,
    "seneste": [
     {
      "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
@@ -141,21 +132,12 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
-    },
-    {
-     "rubrik": "Gemini 4 Carbon åbner for alle",
-     "dato": "",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
     }
    ],
    "overlap": [
     [
      "Google DeepMind",
-     2
+     1
     ]
    ]
   },
@@ -185,24 +167,9 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 0,
-   "som_ekstra": 1,
-   "seneste": [
-    {
-     "rubrik": "Google lancerer Gemini 4 Carbon med agent-sværm",
-     "dato": "",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
-     "side": "",
-     "hvor": "under",
-     "under": "Google åbner Gemini 4 Carbon for betalende brugere"
-    }
-   ],
-   "overlap": [
-    [
-     "Google DeepMind",
-     1
-    ]
-   ]
+   "som_ekstra": 0,
+   "seneste": [],
+   "overlap": []
   },
   {
    "navn": "Ars Technica AI",
@@ -244,28 +211,9 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 2,
+   "i_listen": 0,
    "som_ekstra": 0,
-   "seneste": [
-    {
-     "rubrik": "GPT-6 Cyber lander på Amazon Bedrock",
-     "dato": "2026-12-01T16:30:00",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://openai.com/index/openai-aws-reinvent-2026",
-     "side": "artikel/a9a14baf8353ca1b.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Netomi lader OpenAI-modeller forme hele hjemmesiden",
-     "dato": "2026-11-30T08:00:00",
-     "foerst_set": "2026-12-01T03:00:49",
-     "link": "https://openai.com/business/customer-stories/netomi-2026",
-     "side": "artikel/918119b97d22407d.html",
-     "hvor": "forside",
-     "under": ""
-    }
-   ],
+   "seneste": [],
    "overlap": []
   },
   {
@@ -278,7 +226,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 15,
-   "i_listen": 4,
+   "i_listen": 3,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -307,28 +255,15 @@ window.KILDER_STATUS = {
      "side": "artikel/88e5a492fec09122.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Google åbner Gemini 4 Carbon for betalende brugere",
-     "dato": "2026-11-10T16:03:47",
-     "foerst_set": "2026-11-10T21:56:03",
-     "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-     "side": "artikel/e38c92a7cefc59fe.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "Google Gemini",
-     3
-    ],
-    [
-     "Simon Willison AI",
      2
     ],
     [
-     "The Verge AI",
+     "Simon Willison AI",
      1
     ]
    ]
