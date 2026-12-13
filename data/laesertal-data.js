@@ -1,10 +1,9 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-12T20:01:34.379616+00:00",
+ "opdateret": "2026-12-13T08:52:33.352255+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
   "datoer": [
-   "2026-11-13",
    "2026-11-14",
    "2026-11-15",
    "2026-11-16",
@@ -33,13 +32,13 @@ window.LAESERTAL = {
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "serier": [
    {
     "navn": "Hverdags-AI",
     "tal": [
-     4,
      1,
      1,
      11,
@@ -68,40 +67,6 @@ window.LAESERTAL = {
      0,
      0,
      0,
-     0
-    ]
-   },
-   {
-    "navn": "Penge & marked",
-    "tal": [
-     2,
-     1,
-     1,
-     6,
-     4,
-     10,
-     3,
-     2,
-     1,
-     0,
-     4,
-     7,
-     2,
-     1,
-     0,
-     2,
-     0,
-     1,
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      0,
      0
     ]
@@ -109,7 +74,6 @@ window.LAESERTAL = {
    {
     "navn": "Samfund & etik",
     "tal": [
-     1,
      1,
      0,
      6,
@@ -138,13 +102,48 @@ window.LAESERTAL = {
      0,
      0,
      0,
+     0,
+     0
+    ]
+   },
+   {
+    "navn": "Penge & marked",
+    "tal": [
+     1,
+     1,
+     6,
+     4,
+     10,
+     3,
+     2,
+     1,
+     0,
+     4,
+     7,
+     2,
+     1,
+     0,
+     2,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      0
     ]
    },
    {
     "navn": "Forskning",
     "tal": [
-     0,
      0,
      2,
      2,
@@ -163,6 +162,7 @@ window.LAESERTAL = {
      0,
      5,
      5,
+     0,
      0,
      0,
      0,
@@ -179,7 +179,6 @@ window.LAESERTAL = {
    {
     "navn": "Politik & jura",
     "tal": [
-     1,
      0,
      1,
      2,
@@ -208,13 +207,13 @@ window.LAESERTAL = {
      0,
      0,
      0,
+     0,
      0
     ]
    },
    {
     "navn": "Lanceringer",
     "tal": [
-     1,
      0,
      0,
      1,
@@ -243,20 +242,21 @@ window.LAESERTAL = {
      0,
      0,
      0,
+     0,
      0
     ]
    }
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 25,
- "sidevisninger_i_alt": 26,
+ "besoeg_i_alt": 26,
+ "sidevisninger_i_alt": 27,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 25,
-   "visninger": 25
+   "besoeg": 26,
+   "visninger": 26
   },
   {
    "sti": "/vaerktoejer.html",
@@ -267,7 +267,7 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 25
+   "besoeg": 26
   }
  ],
  "ai_chats": [],
@@ -275,8 +275,8 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 25,
-    "visninger": 25
+    "besoeg": 26,
+    "visninger": 26
    }
   ],
   "/vaerktoejer.html": [
@@ -294,11 +294,6 @@ window.LAESERTAL = {
   "/cookies.html"
  ],
  "serie": [
-  {
-   "dato": "2026-11-13",
-   "besoeg": 0,
-   "visninger": 0
-  },
   {
    "dato": "2026-11-14",
    "besoeg": 0,
@@ -441,8 +436,13 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-12",
-   "besoeg": 20,
-   "visninger": 20
+   "besoeg": 30,
+   "visninger": 30
+  },
+  {
+   "dato": "2026-12-13",
+   "besoeg": 10,
+   "visninger": 10
   }
  ],
  "artikler": [],
