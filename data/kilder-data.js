@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-14T03:58:18.272963+00:00",
- "artikler_i_alt": 1,
+ "opdateret": "2026-12-14T21:29:01.028891+00:00",
+ "artikler_i_alt": 4,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -53,9 +53,33 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 0,
-   "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "som_ekstra": 2,
+   "seneste": [
+    {
+     "rubrik": "Googles Genie 4 ændrer verdener undervejs",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+     "side": "",
+     "hvor": "under",
+     "under": "Genie 4 ændrer digitale verdener undervejs"
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    }
+   ],
+   "overlap": [
+    [
+     "Google DeepMind",
+     2
+    ]
+   ]
   },
   {
    "navn": "xAI News",
@@ -98,9 +122,24 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 0,
-   "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "som_ekstra": 1,
+   "seneste": [
+    {
+     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+     "dato": "",
+     "foerst_set": "2026-11-19T13:47:54",
+     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    }
+   ],
+   "overlap": [
+    [
+     "Google DeepMind",
+     1
+    ]
+   ]
   },
   {
    "navn": "TechCrunch AI",
@@ -184,13 +223,50 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Genie 4 ændrer digitale verdener undervejs",
+     "dato": "2026-11-18T18:13:42",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+     "side": "artikel/5d2eb708222dfe77.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+     "dato": "2026-11-18T21:35:43",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+     "side": "artikel/88e5a492fec09122.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "Google Gemini",
+     2
+    ],
+    [
+     "Simon Willison AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",

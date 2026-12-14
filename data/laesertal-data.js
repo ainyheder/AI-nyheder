@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-14T03:58:48.790055+00:00",
+ "opdateret": "2026-12-14T21:29:36.728372+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -249,14 +249,24 @@ window.LAESERTAL = {
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 29,
- "sidevisninger_i_alt": 30,
+ "besoeg_i_alt": 30,
+ "sidevisninger_i_alt": 31,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 29,
-   "visninger": 29
+   "besoeg": 28,
+   "visninger": 28
+  },
+  {
+   "sti": "/faq.html",
+   "besoeg": 1,
+   "visninger": 1
+  },
+  {
+   "sti": "/om.html",
+   "besoeg": 1,
+   "visninger": 1
   },
   {
    "sti": "/vaerktoejer.html",
@@ -267,7 +277,7 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 29
+   "besoeg": 30
   }
  ],
  "ai_chats": [],
@@ -275,8 +285,22 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 29,
-    "visninger": 29
+    "besoeg": 28,
+    "visninger": 28
+   }
+  ],
+  "/faq.html": [
+   {
+    "fra": "direkte",
+    "besoeg": 1,
+    "visninger": 1
+   }
+  ],
+  "/om.html": [
+   {
+    "fra": "direkte",
+    "besoeg": 1,
+    "visninger": 1
    }
   ],
   "/vaerktoejer.html": [
@@ -289,8 +313,6 @@ window.LAESERTAL = {
  },
  "faste_uden_besoeg": [
   "/uge.html",
-  "/faq.html",
-  "/om.html",
   "/cookies.html"
  ],
  "serie": [
