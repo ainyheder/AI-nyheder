@@ -229,6 +229,27 @@ async function run() {
     assert.equal(validate("hjerner", fixture().hjerner_fil), true);
   }));
 
+  await check("Sparetilstand gemmer loftet uden at ændre modeller eller instrukser", () => usingPanel(async p => {
+    const dir=fakeDirectory();await p.app.connectDirectory(dir.handle);
+    p.app.state.snapshot.meta_forbrug={maalinger:3,input:750,output:120};
+    p.app.navigate('models');
+    const before=clone(p.app.state.drafts.hjerner.hjerner);
+    assert.match(p.d.querySelector('.usage-panel').textContent,/870 tokens/);
+    assert.equal(p.d.querySelector('.model-details').open,false);
+    p.d.getElementById('save-tokens').click();
+    const limit=p.d.getElementById('article-limit');
+    assert.equal(limit.disabled,false);limit.value='4';
+    limit.dispatchEvent(new p.w.Event('change',{bubbles:true}));
+    assert.match(p.d.querySelector('.model-description').textContent,/12 kandidater/);
+    await p.app.saveChanges();
+    const saved=JSON.parse(dir.content[CONFIG_PATHS[1]]);
+    assert.equal(saved.sparetilstand,true);assert.equal(saved.artikelloft,4);
+    assert.deepEqual(saved.hjerner,before);
+    p.d.getElementById('save-tokens').click();
+    assert.equal(p.d.getElementById('article-limit').disabled,true);
+    assert.throws(()=>p.app.validateConfig('hjerner',{hjerner:{},artikelloft:500}));
+  }));
+
   await check("Bulk model changes every text card and preserves image settings and prompts", () => usingPanel(async p => {
     const dir=fakeDirectory();await p.app.connectDirectory(dir.handle);p.app.navigate('models');
     const steps=p.app.state.drafts.hjerner.hjerner;

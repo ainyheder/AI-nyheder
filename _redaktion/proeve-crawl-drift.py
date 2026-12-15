@@ -22,6 +22,32 @@ DRAFT = json.loads((ROOT / '_redaktion/fixtures/faerdig-artikel.json').read_text
 
 
 class DriftTests(unittest.TestCase):
+    def test_afvisning_genbruges_kun_ved_samme_grundlag(self):
+        a = artikel("Test")
+        with patch.object(c, "API_KEY", "test"), patch.object(c, "GENKOER_ALT", False), \
+             patch.object(c, "GENKOER_FILTER", ""), patch.object(c, "kald_ai_brief", return_value=DRAFT) as writer, \
+             patch.object(c, "redaktoer_tjek", return_value={"godkendt": False, "problemer": ["Kilde mangler"]}) as tjek:
+            for tekst in [KILDE, KILDE]:
+                c.dybe_briefs([a], kildetekster={a["link"]: tekst}, spar=True)
+            self.assertEqual(writer.call_count, 2)
+            self.assertFalse(c.udgivelse.klar(a))
+            tjek.return_value = {"godkendt": True, "problemer": []}
+            c.dybe_briefs([a], kildetekster={a["link"]: KILDE+" ny viden"}, spar=True)
+            self.assertEqual(writer.call_count, 3)
+            self.assertTrue(c.udgivelse.klar(a))
+            self.assertNotIn("afvist_grundlag", a)
+
+    def test_meta_maaler_kun_rapporterede_tokens(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Drift(tmp)
+            d.meta_forbrug(None)
+            d.meta_forbrug({"prompt_tokens": 3, "completion_tokens": -2})
+            d.meta_forbrug({"prompt_tokens": 3, "completion_tokens": 5, "hemmeligt": "x"})
+            d.meta_forbrug({"prompt_tokens": 7, "completion_tokens": 12})
+            d.rapport(True)
+            rapport = json.loads((Path(tmp)/"data/crawl-status.json").read_text())
+            self.assertEqual(rapport["meta_forbrug"], {"input": 10, "output": 17, "maalinger": 2})
+
     def test_fase_stopper_kald_og_reserverer_resten_af_koerslen(self):
         now = [0]
         with tempfile.TemporaryDirectory() as tmp:

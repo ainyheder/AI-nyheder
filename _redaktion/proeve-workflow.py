@@ -219,6 +219,72 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual(json.loads(fil.read_text())["punkter"], [])
             self.assertEqual(ai.call_count, 2)
 
+    def test_sparetilstand_bevarer_kildekontrol_uden_ekstra_resume_eller_moede(self):
+        nu = datetime.now(timezone.utc)
+        feed = {"navn": "Eksempelkilden", "url": "https://example.com/feed"}
+        rows = [artikel("Historie " + str(i), dato=nu-timedelta(minutes=i)) for i in range(50)]
+        for a in rows:
+            a.pop("rubrik")
+            a.pop("resume_da")
+        rows += [artikel("Reklame", titel="Last chance", dato=nu), artikel("Gammel", dato=nu-timedelta(days=3))]
+        def vurder(trin, system, bruger, budget):
+            self.assertEqual(trin, "kategori")
+            inputdata = json.loads(bruger)
+            self.assertIn(len(inputdata), (12, 4))
+            self.assertNotIn("dansk_resume", inputdata[0])
+            return json.dumps([{"id": a["id"], "kategori": "Lanceringer", "nyhed": 4,
+                "betydning": 4, "brugbarhed": 4, "dokumentation": 4, "dansk": 0, "type": "lancering",
+                "model_lancering": False, "ai_relevant": True, "begrundelse": "Dokumenteret nyhed fra en originalkilde"} for a in inputdata])
+        def skriv(a, *args, **kwargs):
+            return {**copy.deepcopy(DRAFT), "rubrik": a["titel"], "resume": a["titel"]}
+        with tempfile.TemporaryDirectory() as tmp, ExitStack() as stack:
+            root = Path(tmp)
+            (root/"data").mkdir()
+            (root/"_redaktion").mkdir()
+            (root/"_redaktion/hjerner.json").write_text('{"sparetilstand":true,"artikelloft":4}')
+            feeds = root/"feeds.json"
+            feeds.write_text(json.dumps({"feeds": [feed]}))
+            stack.enter_context(patch.dict(c.os.environ, {"OPSLAG_LIVE":"nej"}))
+            for key, value in {"ROOT": root, "OUTPUT_FIL": root/"data/articles.json", "FEEDS_FIL": feeds,
+                    "API_KEY": "test", "UDBYDER":"meta", "META_KEY":"test", "_hjerner_cache": {},
+                    "GENKOER_ALT":False, "GENKOER_FILTER":""}.items():
+                stack.enter_context(patch.object(c, key, value))
+            for name in ("skriv_hjerne_status", "_skriv_foerst_set_butik", "gem_redaktoer_status",
+                         "skriv_kilde_status", "lav_rss", "lav_ugens_overblik", "hent_laesertal",
+                         "tjek_statisk_sitemap", "skriv_kommando_data", "lav_artikelsider",
+                         "udfyld_billedmotiver", "lav_billeder"):
+                stack.enter_context(patch.object(c, name))
+            for name in ("kald_ai_batch", "forbered_redaktoer", "lav_dagens_brief", "del_paa_platforme"):
+                stack.enter_context(patch.object(c, name, side_effect=AssertionError(name)))
+            stack.enter_context(patch.object(c.urllib.request, "urlopen", side_effect=AssertionError("Netværk")))
+            stack.enter_context(patch.object(c, "_aktive_feeds", return_value=([feed], [])))
+            stack.enter_context(patch.object(c, "crawl_feed", side_effect=lambda f:(f, copy.deepcopy(rows), None)))
+            stack.enter_context(patch.object(c, "_laes_foerst_set_butik", return_value={}))
+            stack.enter_context(patch.object(c, "hent_artikeltekst", side_effect=lambda a:(a,KILDE,[])))
+            ai = stack.enter_context(patch.object(c, "hjerne_kald", side_effect=vurder))
+            writer = stack.enter_context(patch.object(c, "kald_ai_brief", side_effect=skriv))
+            review = stack.enter_context(patch.object(c, "redaktoer_tjek", return_value={"godkendt":True, "problemer":[]}))
+            c.main()
+            ai.assert_called_once()
+            self.assertEqual((writer.call_count, review.call_count), (4, 4))
+            data = json.loads(c.OUTPUT_FIL.read_text())
+            self.assertEqual(data["antal"],4)
+            self.assertTrue(all(c.udgivelse.klar(a) for a in data["artikler"]))
+            self.assertTrue(data["forside"]["udvalgte"])
+            self.assertEqual(len([a for a in c.udgivelse.laes(root/"_redaktion/udgivelsesdata.json")["kladder"] if a.get("redaktion")]),8)
+            # Otte af de tolv pladser er genbrug. Fire hidtil uvurderede
+            # kladder hentes fra køen og må være de eneste i det næste kald.
+            foerste = json.loads(ai.call_args.args[2])
+            self.assertEqual(len(foerste), 12)
+            ai.reset_mock()
+            c.main()
+            ai.assert_called_once()
+            anden = json.loads(ai.call_args.args[2])
+            self.assertEqual(len(anden), 4)
+            self.assertFalse({a["id"] for a in foerste} & {a["id"] for a in anden})
+            self.assertEqual((writer.call_count, review.call_count), (8, 8))
+            self.assertEqual(json.loads(c.OUTPUT_FIL.read_text())["antal"],8)
+
     def test_main_godkender_foer_billeder_og_bruger_samme_plan_til_overblik(self):
         a = {**self.a, "dato": datetime.now(timezone.utc), "sektioner": copy.deepcopy(DRAFT["sektioner"]), "publicering": {"status": "godkendt"}}
         feed = {"navn": "Test", "url": "https://example.com/feed"}

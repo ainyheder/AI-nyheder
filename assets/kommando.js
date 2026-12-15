@@ -16,7 +16,7 @@
     overview:['Overblik','REDAKTIONEN','Det vigtigste fra din seneste udgave.','grid'],
     editor:['AI-redaktør','DEN REDAKTIONELLE LINJE','Bestem, hvad der er værd at fortælle — og hvorfor.','spark'],
     sources:['Nyhedskilder','INPUT TIL REDAKTIONEN','Vælg, hvor historierne kommer fra.','signal'],
-    models:['Modeller & instrukser','DIT AI-HOLD','Giv hvert arbejdstrin den rette opgave.','cpu'],
+    models:['Modeller & instrukser','REDAKTIONEN','Vælg tekstmodel og styr forbruget pr. kørsel.','cpu'],
     images:['Billeder & stil','DEN VISUELLE RETNING','Giv historierne et fælles visuelt udtryk.','image'],
     readers:['Læserne','HVAD BLIVER LÆST?','Se, hvad læserne faktisk finder frem til.','chart'],
     operations:['Drift & arbejdsrum','FRA KLADDE TIL UDGIVELSE','Status, opdateringer og det videre arbejde.','layers']
@@ -55,6 +55,8 @@
       }
       if(!value.feeds.some(f=>f.aktiv!==false)) throw new Error('Behold mindst én aktiv kilde. Hele automatiseringen kan pauses i GitHub Actions.');
     } else if(key==='hjerner') {
+      if(value.sparetilstand!==undefined&&typeof value.sparetilstand!=='boolean') throw new Error('Ugyldig sparetilstand.');
+      if(value.artikelloft!==undefined&&![4,8,12,20,40].includes(value.artikelloft)) throw new Error('Ugyldigt artikelloft.');
       if(value.modeller!==undefined&&(!Array.isArray(value.modeller)||value.modeller.some(m=>typeof m!=='string'||!(allowedModel('omskriv',m)||allowedModel('billedgenerator',m))))) throw new Error('Ugyldig modelliste.');
       if(value.modelkatalog!==undefined&&(!plain(value.modelkatalog)||Object.entries(value.modelkatalog).some(([n,p])=>!['DeepSeek','Gemini','Xiaomi','OpenAI','Meta'].includes(n)||!plain(p)||!Array.isArray(p.modeller)||p.modeller.some(m=>typeof m!=='string'||!(allowedModel('omskriv',m)||allowedModel('billedgenerator',m)))))) throw new Error('Ugyldigt API-modelkatalog.');
       if(!plain(value.hjerner)) throw new Error('Dette er ikke en hjerner.json-fil.');
@@ -88,10 +90,10 @@
   }
   const stat = (label, value, note, name='grid') => `<article class="stat-card"><div class="stat-label">${esc(label)}<span class="stat-icon">${icon(name)}</span></div><strong class="stat-value${/[a-zæøå]/i.test(String(value))?' is-text':''}">${esc(value)}</strong><span class="stat-note">${esc(note)}</span></article>`;
   const panelHead = (title, sub='', action='') => `<div class="panel-head"><div><h2>${esc(title)}</h2>${sub?`<p>${esc(sub)}</p>`:''}</div>${action}</div>`;
-  function editorLabel() { const s=editorStatus().status; return s==='godkendt'?'AI-redaktør':s==='reserve'?'Reserve aktiv':s==='genbrugt'?'Tidligere udvalg':s?String(s):'Ikke målt'; }
+  function editorLabel() { const s=editorStatus().status; return s==='sparetilstand'?'Automatisk udvalg':s==='godkendt'?'AI-redaktør':s==='reserve'?'Reserve aktiv':s==='genbrugt'?'Tidligere udvalg':s?String(s):'Ikke målt'; }
   function statusRows() {
     const ed=editorStatus(), hs=brainStatus(), errors=sourceStatus().filter(k=>k.status==='fejl');
-    const entries=[['AI-redaktør',editorLabel(),ed.status==='godkendt'?'ok':'warn'],['Nyhedskilder',sourceStatus().length?(errors.length?errors.length+' med fejl':'Seneste hentning gennemført'):'Ingen måling',sourceStatus().length&&!errors.length?'ok':'warn'],['Tekstmodel',hs.udbyder==='ingen'?'Ingen tekstnøgle målt':modelLabel(hs.daglig_model)||'Ikke målt',hs.udbyder&&hs.udbyder!=='ingen'?'ok':'warn'],['Billedgenerator',hs.billedmodel&&hs.billedmodel!=='ingen'?hs.billedmodel:'Ingen aktiv model målt',hs.billedmodel&&hs.billedmodel!=='ingen'?'ok':'warn']];
+    const entries=[['AI-redaktør',editorLabel(),['godkendt','sparetilstand'].includes(ed.status)?'ok':'warn'],['Nyhedskilder',sourceStatus().length?(errors.length?errors.length+' med fejl':'Seneste hentning gennemført'):'Ingen måling',sourceStatus().length&&!errors.length?'ok':'warn'],['Tekstmodel',hs.udbyder==='ingen'?'Ingen tekstnøgle målt':modelLabel(hs.daglig_model)||'Ikke målt',hs.udbyder&&hs.udbyder!=='ingen'?'ok':'warn'],['Billedgenerator',hs.billedmodel&&hs.billedmodel!=='ingen'?hs.billedmodel:'Ingen aktiv model målt',hs.billedmodel&&hs.billedmodel!=='ingen'?'ok':'warn']];
     return entries.map(([name,label,type])=>`<div class="status-row"><span class="dot dot-${type}" aria-hidden="true"></span><div><strong>${esc(name)}</strong><small>${esc(label)}</small></div></div>`).join('');
   }
   function stories(items) {
@@ -109,7 +111,7 @@
   function editor() {
     const e=editorStatus(), calls=e.vaerktoejer||[];
     return `<div class="settings-grid"><section class="panel">${panelHead('Din redaktionelle linje','Det er denne tekst, forside-redaktøren arbejder efter.',badge('KAN REDIGERES','green'))}<div class="panel-body"><div class="field"><label for="editor-direction">Hvad skal redaktøren prioritere?</label><textarea class="prompt-editor" id="editor-direction" data-field="direction" rows="20" maxlength="10000"${state.drafts.retning===null?' disabled':''}>${esc(state.drafts.retning||'')}</textarea><small class="help"><span id="direction-count">${(state.drafts.retning||'').length}</span> / 10.000 tegn · Gemmes i opsaetning/redaktoer.md</small></div><div class="notice">Vær konkret om nyheder, du vil se mere og mindre af. Agenten vurderer stadig kilderne og samler omtaler af samme begivenhed.</div></div></section>
-    <div><section class="panel">${panelHead('Seneste redaktionsmøde',when(e.opdateret),badge(editorLabel(),e.status==='godkendt'?'green':'amber'))}<div class="panel-body"><p>${esc(e.forklaring||'Der er ikke noget redaktionsmøde i de tilgængelige data.')}</p><div class="split-summary"><div><strong>${fmt(e.modelkald)}</strong><span>modelkald</span></div><div><strong>${fmt(e.kildehentninger)}</strong><span>kilder læst</span></div></div><div class="status-row"><span class="stat-icon">${icon('cpu')}</span><div><strong>Redaktørens model</strong><small>${esc(modelLabel(e.model||brainStatus().daglig_model)||'Ikke målt')}</small></div></div><small class="help">Du kan ændre agentens præcise model under Modeller & instrukser → Vælg forsiden.</small></div></section>
+    <div><section class="panel">${panelHead('Seneste redaktionsmøde',when(e.opdateret),badge(editorLabel(),['godkendt','sparetilstand'].includes(e.status)?'green':'amber'))}<div class="panel-body"><p>${esc(e.forklaring||'Der er ikke noget redaktionsmøde i de tilgængelige data.')}</p><div class="split-summary"><div><strong>${fmt(e.modelkald)}</strong><span>modelkald</span></div><div><strong>${fmt(e.kildehentninger)}</strong><span>kilder læst</span></div></div><div class="status-row"><span class="stat-icon">${icon('cpu')}</span><div><strong>Redaktørens model</strong><small>${esc(modelLabel(e.model||brainStatus().daglig_model)||'Ikke målt')}</small></div></div><small class="help">Du kan ændre agentens præcise model under Modeller & instrukser → Vælg forsiden.</small></div></section>
     <section class="panel">${panelHead('Fra mødet',calls.length?'De seneste værktøjskald':'Ingen værktøjskald registreret')}<div class="panel-body">${calls.slice(-5).map(c=>`<div class="activity-row"><span class="dot ${c.fejl?'dot-warn':'dot-ok'}"></span><div><strong>${esc(c.vaerktoej==='laes_kilde'?'Læs kilde':c.vaerktoej==='find_kilder'?'Find kilder':c.vaerktoej)}</strong><p>${esc(c.fejl||'Gennemført')}</p></div></div>`).join('')}</div></section></div></div>`;
   }
   function sources() {
@@ -164,8 +166,61 @@
     </section>`;
   }
   function models() {
-    const h=brainStatus();
-    return `${modelSaveGuide()}<section class="panel"><div class="panel-body"><div class="inline-actions"><span class="badge badge-green">Manuel opdatering</span><button class="btn btn-primary" data-action="bulk-model"${!state.drafts.hjerner?' disabled':''}>Skift alle tekstmodeller</button><button class="btn btn-secondary" data-action="model-list">Administrér modelliste</button><a class="btn btn-secondary" href="https://github.com/ainyheder/AI-nyheder/actions/workflows/modeller.yml" target="_blank" rel="noopener" data-manual-model-update>Opdatér modelliste ↗</a></div><p><strong>Opdatér modelliste</strong> henter nye modelnavne. Tryk på knappen, og vælg “Run workflow” på GitHub for at hente modeller fra DeepSeek, Gemini, Xiaomi MiMo, Meta og OpenAI. Når kørslen er færdig, tryk Pull i GitHub Desktop og genindlæs indstillingerne. Opdateringen kører kun, når du selv starter den. Dine modelvalg og kladder bevares.</p><small class="help">${['DeepSeek','Gemini','Xiaomi','OpenAI','Meta'].map(n=>{const p=providerCatalog(n);return esc(n)+': '+(p.modeller?.length||0)+' modeller · '+esc(p.status||'Ikke hentet')+' · '+esc(when(p.opdateret));}).join(' · ')||'Modellisterne er endnu ikke hentet fra udbyderne.'}</small></div></section><div class="notice">“Valgt til næste kørsel” er din indstilling. “Senest rapporteret” er crawlerens status, ikke en garanti for, at alle kald lykkedes. Ved API-fejl kan crawleren bruge sin reserve.</div><div class="model-grid">${Object.entries(STEP_NAMES).map(([n,title])=>{const own=state.drafts.hjerner?.hjerner?.[n],s=h.hjerner?.[n]||{},m=own?.model||modelDefault(n);return `<button class="model-card" data-edit-model="${n}"${!state.drafts.hjerner?' disabled':''}><div class="model-card-top">${badge(m===FLUX_MODEL?'Cloudflare':m.startsWith('deepseek')?'DeepSeek':m.startsWith('mimo-')?'Xiaomi':m.startsWith('gpt-')?'OpenAI':m.startsWith('muse-')?'Meta':'Gemini', 'green')}${badge(own?.model?'Eget valg':'Standard')}</div><h2>${title}</h2><p>${esc(s.beskrivelse||(n==='forside_agent'?'Vælger og prioriterer historier på tværs af kilder.':'Tegner billeder ud fra motivbeskrivelsen.'))}</p><small>Valgt til næste kørsel</small><div class="model-card-foot"><div>${MODEL_NAMES[m]?`<strong>${esc(MODEL_NAMES[m])}</strong><br>`:''}<code>${esc(m||'Standard ikke rapporteret')}</code><br><small>Ræsonnement: ${esc(thinkingLabel(n,m))} · næste kørsel</small></div><span>Skift ↗</span></div><small>${'Senest rapporteret: '+esc(modelLabel(reportedModel(n))||'Ikke målt')}</small>${(m.startsWith('deepseek')&&h.deepseek_tilgaengelig===false||m.startsWith('gemini')&&h.gemini_tilgaengelig===false||m.startsWith('mimo-')&&h.xiaomi_tilgaengelig===false||m.startsWith('gpt-')&&h.openai_tilgaengelig===false)?'<p class="source-error">API-nøgle manglede ved seneste måling.</p>':''}</button>`;}).join('')}</div>`;
+    const config=state.drafts.hjerner, saving=config?.sparetilstand===true;
+    const limit=config?.artikelloft||8, disabled=config?'':' disabled';
+    const model=n=>config?.hjerner?.[n]?.model||modelDefault(n);
+    const label=m=>MODEL_NAMES[m]||m||'Intet valg';
+    const paused=['omskriv','forside_agent','dagens_overblik'];
+    const inactive=n=>['stram','navngiv'].includes(n)||(saving&&paused.includes(n));
+    const active=textSteps().filter(n=>!inactive(n)&&n!=='opslag');
+    const choices=new Set(active.map(model));
+    const current=choices.size===1?label(model('brief')):'Flere tekstmodeller';
+    const usage=state.snapshot.meta_forbrug;
+    const measured=usage?.maalinger>0&&Number.isFinite(usage.input)&&Number.isFinite(usage.output);
+    const card=name=>{
+      const m=model(name),last=reportedModel(name);
+      const provider=m===FLUX_MODEL?'cloudflare':m.startsWith('deepseek')?'deepseek':m.startsWith('mimo-')?'xiaomi':m.startsWith('gpt-')?'openai':m.startsWith('muse-')?'meta':'gemini';
+      const missing=brainStatus()[provider+'_tilgaengelig']===false;
+      const note=last&&last!==m?'Senest rapporteret · '+label(last):'';
+      return `<button class="model-line" data-edit-model="${name}"${disabled}>
+        <span>${esc(STEP_NAMES[name])}${missing?'<small class="source-error">Nøgle manglede ved seneste måling</small>':''}</span>
+        <span>${esc(label(m))}${note?`<small>${esc(note)}</small>`:''}</span>
+        <span>${esc(name==='billedgenerator'&&m===FLUX_MODEL?'':thinkingLabel(name,m))}</span><b aria-hidden="true">›</b></button>`;
+    };
+    const catalog=['Meta','DeepSeek','Gemini','Xiaomi','OpenAI'].map(n=>{
+      const p=providerCatalog(n);
+      return `<li><strong>${n}</strong> · ${esc(p.status||'Ikke hentet')} ${p.modeller?.length?' · '+fmt(p.modeller.length)+' modeller':''}</li>`;
+    });
+    return `<div class="model-home">
+      <section class="panel model-settings">
+        <div class="model-primary">
+          <div class="model-heading"><span class="model-icon">${icon('cpu')}</span><div><small>Tekstmodel</small><h2>${esc(current)}</h2></div></div>
+          <button class="btn btn-primary" data-action="bulk-model"${disabled}>Skift tekstmodel</button>
+        </div>
+        <div class="model-controls">
+          <label class="toggle-row"><span><strong>Sparetilstand</strong><small>${saving?'Rubrik, resumé og artikel skrives i ét kald.':'Alle redaktionelle trin er tilgængelige.'}</small></span><input id="save-tokens" type="checkbox" role="switch"${saving?' checked':''}${disabled}></label>
+          <label class="model-limit"><span>Artikler pr. kørsel</span><select id="article-limit"${!saving?' disabled':disabled}>${[4,8,12,20,40].map(n=>`<option value="${n}"${(saving?limit:40)===n?' selected':''}>Højst ${n}</option>`).join('')}</select></label>
+        </div>
+        <p class="model-description">${saving?`Op til ${limit*3} kandidater fra de seneste 48 timer. Forsiden vælges automatisk uden AI-redaktionsmøde. Hver artikel kontrolleres mod kilden.`:'AI-redaktøren vælger forsiden. Der kan skrives separate resuméer til op til 200 kandidater.'}</p>
+      </section>
+      <section class="panel usage-panel">
+        <div><h2>Forbrug hos Meta</h2><small>${measured?esc(when(usage.opdateret))+' · '+fmt(usage.maalinger)+' målte svar':'Intet målt forbrug tilgængeligt'}</small></div>
+        ${measured?`<div class="usage-count"><strong>${fmt(usage.input+usage.output)} tokens</strong><small>${fmt(usage.input)} ind · ${fmt(usage.output)} ud</small></div>`:''}
+      </section>
+      <details class="panel model-details"><summary>Modeller og instrukser pr. trin</summary>
+        <div class="model-lines">${active.map(card).join('')}${card('billedgenerator')}</div>
+        <details class="model-extra"><summary>Øvrige trin og gemte valg</summary>
+          <p>Her ligger også tidligere tekstværktøjer. I sparetilstand springes separate resuméer, redaktionsmødet, dagens overblik og kladder til sociale medier over.</p>
+          ${textSteps().filter(n=>!active.includes(n)).map(card).join('')}
+        </details>
+      </details>
+      <details class="panel model-details"><summary>Modelliste og API-adgang</summary>
+        <div class="panel-body"><p>Manuel opdatering · Vælg “Run workflow” på GitHub, og hent derefter ændringerne i GitHub Desktop.</p>
+          <div class="inline-actions"><a class="btn btn-secondary" href="https://github.com/ainyheder/AI-nyheder/actions/workflows/modeller.yml" target="_blank" rel="noopener" data-manual-model-update>Opdatér modelliste ↗</a><button class="btn btn-secondary" data-action="model-list"${disabled}>Tilføj modelnavne</button></div>
+          <ul>${catalog.join('')}</ul></div>
+      </details>
+      <details class="panel model-details"><summary>Sådan gemmer du ændringer</summary>${modelSaveGuide()}</details>
+    </div>`;
   }
   function images() {
     const h=brainStatus(),a=articleStatus(),p=state.drafts.hjerner?.hjerner?.motiv?.prompt || h.hjerner?.motiv?.standard_prompt || '';
@@ -266,6 +321,7 @@
     const model=form.elements.model.value==='manual'?form.elements.manualModel.value.trim():form.elements.model.value||modelDefault(form.dataset.step);
     const rule=reasoningRule(model),levels=rule.levels||[],select=$('step-thinking');
     select.innerHTML='<option value="">'+(rule.kind==='deepseek'?'Standard · '+esc(state.snapshot.deepseek_reasoning_default||'high'):'Modelstandard')+'</option>'+levels.map(v=>`<option value="${v}">${THINKING_LABELS[v]}</option>`).join('');
+    if(!saved && state.drafts.hjerner?.sparetilstand && rule.kind==='meta' && form.elements.model.value!==state.drafts.hjerner.hjerner[form.dataset.step]?.model) saved='low';
     const choice=saved.startsWith('budget:')?'budget':saved;
     select.value=levels.includes(choice)?choice:'';select.disabled=!levels.length;
     const budget=$('thinking-budget');budget.min=rule.minimum||1;budget.max=rule.maximum||32768;
@@ -317,6 +373,12 @@
     if(event.target.dataset.field==='image-prompt'&&state.drafts.hjerner) {const existing=state.drafts.hjerner.hjerner.motiv||{};setOverride('motiv',{model:existing.model,thinking:existing.thinking,prompt:event.target.value===brainStatus().hjerner?.motiv?.standard_prompt?'':event.target.value});}
   });
   document.addEventListener('change',event=>{
+    if(state.drafts.hjerner&&['save-tokens','article-limit'].includes(event.target.id)) {
+      const field=event.target.id;
+      if(field==='save-tokens') state.drafts.hjerner.sparetilstand=event.target.checked;
+      else state.drafts.hjerner.artikelloft=Number(event.target.value);
+      changed();render();$(field).focus({preventScroll:true});return;
+    }
     if(event.target.id==='step-model') {$('manual-model-field').hidden=event.target.value!=='manual';updateThinking();}
     if(event.target.id==='step-thinking') $('thinking-budget-field').hidden=event.target.value!=='budget';
     const index=event.target.dataset.sourceToggle;if(index!==undefined) {state.drafts.feeds.feeds[Number(index)].aktiv=event.target.checked;changed();renderNav();$('source-list').innerHTML=sourceRows();}

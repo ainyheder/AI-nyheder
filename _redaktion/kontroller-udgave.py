@@ -16,12 +16,14 @@ def kontroller(root):
     data = json.loads((root / "data/articles.json").read_text(encoding="utf-8"))
     artikler = data.get("artikler")
     nu = redaktion.dato({"dato": data.get("opdateret")})
-    if not nu or not isinstance(artikler, list) or data.get("antal") != len(artikler):
+    if not nu or not isinstance(artikler, list) or not artikler or data.get("antal") != len(artikler):
         raise ValueError("Nyhedslisten er tom, har forkert antal eller mangler et gyldigt tidspunkt")
     rapport = root / "data/crawl-status.json"
     if rapport.exists():
         kald = json.loads(rapport.read_text(encoding="utf-8")).get("modelkald", {})
         skrivning = [kald[trin] for trin in ("omskriv", "brief") if kald.get(trin, {}).get("antal")]
+        if not skrivning and kald.get("kategori", {}).get("antal"):
+            skrivning = [kald["kategori"]]
         if skrivning and all(t["antal"] == t["fejl"] for t in skrivning):
             raise ValueError("Alle AI-kald til resuméer og artikler fejlede. Beholder den seneste udgave.")
     links = [a.get("link") for a in artikler]

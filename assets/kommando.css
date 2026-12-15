@@ -629,3 +629,46 @@ td code { overflow-wrap: anywhere; }
   .panel-head { border-color: #aaa; }
   h1, h2, h3, .stat-value, .stat-label, .story-info h3 { color: black; }
 }
+
+/* Modellernes fælles valg ligger før de enkelte arbejdstrin. */
+.model-home { max-width: 1000px; margin-inline: auto; }
+.model-home .panel + .panel { margin-top: 12px; }
+.model-home small, .model-home p, .model-home li { color: var(--cc-muted); font-size: 13px; }
+.model-settings { padding: clamp(18px, 2.5vw, 30px); background: linear-gradient(118deg, #1a2531, #131b24 70%); }
+.model-primary, .model-heading, .model-controls, .model-limit, .usage-panel { display:flex; align-items:center; justify-content:space-between; gap:18px; }
+.model-heading { justify-content:flex-start; gap:14px; }
+.model-heading h2 { font-size:clamp(20px, 2vw, 26px); margin:0; }
+.model-icon { display:grid; place-items:center; width:48px; height:48px; flex:none; border-radius:14px; background:#273825; color:var(--cc-lime); }
+.model-icon svg { width:25px; height:25px; }
+.model-controls { margin:22px 0 14px; padding-top:20px; border-top:1px solid var(--cc-line); }
+.model-controls .toggle-row { flex:1; border:none; padding:0; min-height:0; }
+.model-limit { justify-content:space-between; border-left:1px solid var(--cc-line); padding-left:24px; margin-left:8px; font-size:13px; }
+.model-limit select { background:#111821; color:var(--cc-text); border:1px solid #485565; border-radius:9px; padding:9px 12px; }
+.model-home .model-description { margin:0; max-width:80ch; }
+.usage-panel { padding:20px clamp(18px, 2.5vw, 30px); }
+.usage-panel h2 { font-size:15px; margin:0; }
+.usage-count { text-align:right; }
+.usage-count strong { display:block; font-size:19px; color:var(--cc-lime); font-variant-numeric:tabular-nums; }
+.model-details summary { display:flex; align-items:center; justify-content:space-between; gap:12px; list-style:none; padding:17px clamp(18px, 2.5vw, 30px); cursor:pointer; font-weight:550; }
+.model-details summary::-webkit-details-marker { display:none; }
+.model-details summary::after { content:'+'; color:var(--cc-muted); font-size:20px; line-height:1; }
+.model-details[open] > summary::after, .model-extra[open] > summary::after { content:'−'; }
+.model-details summary:hover, .model-line:hover { background:#1b2533; }
+.model-details summary:focus-visible, .model-line:focus-visible { outline-offset:-3px; }
+.model-line { display:grid; grid-template-columns: 1.2fr 1fr .65fr 12px; width:100%; align-items:center; gap:14px; padding:13px clamp(18px, 2.5vw, 30px); border:0; border-top:1px solid var(--cc-line); background:none; text-align:left; font-size:13px; }
+.model-line span:nth-child(3), .model-extra summary { color:var(--cc-muted); }
+.model-line small { display:block; font-size:11px; }
+.model-line b { color:var(--cc-lime); font-size:19px; }
+.model-extra p { padding:0 24px; }
+@media(max-width: 1040px){
+  .model-controls { align-items:stretch; flex-direction:column; }
+  .model-limit { border:none; padding:0; margin:0; }
+}
+@media(max-width: 640px){
+  .model-primary, .usage-panel { align-items:stretch; flex-direction:column; gap:12px; }
+  .usage-count { text-align:left; }
+  .model-line { grid-template-columns:1fr auto; gap:3px 8px; }
+  .model-line span:first-child { grid-column:1 / -1; font-weight:600; }
+  .model-line span:nth-child(2) { color:var(--cc-muted); }
+  .model-line b { display:none; }
+}

@@ -227,7 +227,7 @@ def openai_kald(noegle, model, messages, tools, *, thinking=None, timeout=DEEPSE
     return reply
 
 
-def meta_kald(noegle, model, messages, tools, *, thinking=None, timeout=DEEPSEEK_TIMEOUT):
+def meta_kald(noegle, model, messages, tools, *, thinking=None, timeout=DEEPSEEK_TIMEOUT, forbrug=None):
     if not noegle:
         raise ValueError("META_API_KEY mangler")
     body = {"model": model, "messages": messages, "tools": tools,
@@ -237,7 +237,10 @@ def meta_kald(noegle, model, messages, tools, *, thinking=None, timeout=DEEPSEEK
     request = urllib.request.Request(META_URL, data=json.dumps(body).encode(),
               headers={"Authorization": f"Bearer {noegle}", "Content-Type": "application/json"})
     with urllib.request.urlopen(request, timeout=timeout) as response:
-        choice = json.loads(response.read(1_000_000))["choices"][0]
+        payload = json.loads(response.read(1_000_000))
+    if forbrug:
+        forbrug(payload.get("usage"))
+    choice = payload["choices"][0]
     if choice.get("finish_reason") not in ("tool_calls", "stop"):
         raise ValueError("Meta-agentens svar blev afbrudt")
     return choice["message"]

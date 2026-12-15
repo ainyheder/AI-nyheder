@@ -197,7 +197,11 @@ def skriv_kommando_data(root, *, offentlig=False):
             newsletter = {}
     kilder = laes("kilder", "data/kilder.json", {})
     laesertal = laes("laesertal", "data/laesertal.json", {})
+    drift = laes("drift", "data/crawl-status.json", {}) if (root / "data/crawl-status.json").exists() else {}
+    forbrug = _felter(drift.get("meta_forbrug"), ("input", "output", "maalinger"))
+    forbrug["opdateret"] = drift.get("opdateret")
     data = _offentligt({
+        "meta_forbrug": forbrug,
         "version": 1,
         "genereret": datetime.now(timezone.utc).isoformat(),
         "tilgaengelige": tilgaengelige,

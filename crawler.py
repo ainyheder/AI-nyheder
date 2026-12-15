@@ -1178,15 +1178,20 @@ def kald_meta_model(system, bruger_tekst, max_tokens, model, *, reasoning_effort
     if model_udbyder(model) != "meta":
         raise ValueError("Ugyldig Meta-tekstmodel")
     level = validate_thinking(model, thinking or reasoning_effort)
+    # Giv plads til interne ræsonnementstokens, men begræns lange afsporinger.
+    loft = max(2048, 2 * max_tokens) if level in ("minimal", "low") else max(16384, max_tokens)
     body = {"model": model, "messages": [
         {"role": "system", "content": system}, {"role": "user", "content": bruger_tekst}],
-        "max_completion_tokens": max(16384, max_tokens)}
+        "max_completion_tokens": loft}
     if level:
         body["reasoning_effort"] = level
     raw = hent_url(META_URL, data=json.dumps(body).encode(),
                    headers={"Authorization": f"Bearer {META_KEY}", "Content-Type": "application/json"},
                    timeout=DEEPSEEK_TIMEOUT)
-    choice = json.loads(raw)["choices"][0]
+    payload = json.loads(raw)
+    if _drift:
+        _drift.meta_forbrug(payload.get("usage"))
+    choice = payload["choices"][0]
     content = (choice.get("message") or {}).get("content")
     if choice.get("finish_reason") != "stop" or not isinstance(content, str) or not content.strip():
         raise ValueError("Meta returnerede ikke et fuldstændigt tekstsvar")
@@ -1494,7 +1499,7 @@ def instruks_signatur(*navne) -> str:
     return redaktoer_agent.ident(json.dumps(data, ensure_ascii=False, sort_keys=True))
 
 
-def dybe_briefs(artikler: list[dict], redaktionsopgaver=None, kildetekster=None) -> None:
+def dybe_briefs(artikler: list[dict], redaktionsopgaver=None, kildetekster=None, *, spar=False) -> None:
     """Giver de DYBDE_ANTAL højest prioriterede artikler et komplet dansk brief:
     henter kilden og kræver godkendelse, før et nyt udkast erstatter teksten."""
     graense = 250 if GENKOER_ALT or GENKOER_FILTER else DYBDE_ANTAL
@@ -1553,12 +1558,21 @@ def dybe_briefs(artikler: list[dict], redaktionsopgaver=None, kildetekster=None)
         rettet = 0
         foer = copy.deepcopy(a)
         opgave = opgaver.get(a["link"], "")
+        if spar:
+            # Et afvist udkast har allerede haft en rettelsesrunde. Prøv igen,
+            # når kilden, skriveinstruksen eller modelvalget ændrer sig.
+            modeller = [(hjerne_model(n) or daglig_model(), (_hjerner().get(n) or {}).get("thinking"))
+                        for n in ("brief", "redaktoer")]
+            grundlag = redaktoer_agent.ident(json.dumps([signatur, modeller, tekst, a["titel"], opgave]))
+            if a.get("afvist_grundlag") == grundlag:
+                return a, 0
         r = kald_ai_brief(a, tekst, billeder, redaktoer_noter=opgave)
         if r:
             _anvend_brief(a, r, billeder)
             # Redaktør-agenten læser med, FØR briefet udgives.
             dom = redaktoer_tjek(a, tekst)
             problemer = []
+            r2 = None
             if dom is not None and dom.get("problemer"):
                 problemer += [str(p) for p in dom["problemer"]]
             elif dom is not None and dom.get("godkendt") is not True:
@@ -1585,6 +1599,7 @@ def dybe_briefs(artikler: list[dict], redaktionsopgaver=None, kildetekster=None)
             if (dom and dom.get("godkendt") is True and dom.get("problemer") == []
                     and not _betydning_problemer(a.get("betydning", ""))
                     and not udgivelse.tekstproblemer(a)):
+                a.pop("afvist_grundlag", None)
                 a["brief_instruks"] = signatur
                 a["publicering"] = {"status": "godkendt", "kontrolleret": datetime.now(timezone.utc).isoformat()}
                 if opgave:
@@ -1592,6 +1607,8 @@ def dybe_briefs(artikler: list[dict], redaktionsopgaver=None, kildetekster=None)
             else:
                 a.clear()
                 a.update(foer)  # Gælder alle udkast, også uden en chefbestilt opgave.
+                if spar and dom is not None and r2 and not udgivelse.klar(a):
+                    a["afvist_grundlag"] = grundlag
                 if opgave:
                     a["redaktoer_afvist"] = True
                 print("   ↩️  Ingen godkendelse: beholder tidligere tekst eller kildens korte resumé")
@@ -1697,10 +1714,10 @@ KATEGORIER = ["Lanceringer", "Hverdags-AI", "Penge & marked",
 SYSTEM_KATEGORI = redaktion.PROMPT
 
 
-def klassificer(artikler: list[dict]) -> None:
+def klassificer(artikler: list[dict], *, udvalg=None) -> None:
     """Versionerede delvurderinger med stabile id'er og validering før caching."""
     signatur = instruks_signatur("kategori")
-    mangler = [a for a in artikler if redaktion.vurdering(a) is None
+    mangler = [a for a in (artikler if udvalg is None else udvalg) if redaktion.vurdering(a) is None
                or redaktion.vurdering(a).get("version") != redaktion.VERSION
                or a.get("redaktion_instruks") != signatur]
     if not API_KEY or not mangler:
@@ -1718,9 +1735,13 @@ def klassificer(artikler: list[dict]) -> None:
                   "tekst": a.get("resume", "")[:1400],
                   "dansk_resume": a.get("resume_da", "")[:500]}
                  for ident, a in opslag.items()]
+        if udvalg is not None:
+            for row in liste:
+                row["tekst"] = (row["tekst"] or row["dansk_resume"])[:600]
+                del row["dansk_resume"]
         try:
             svar = parse_json_svar(hjerne_kald("kategori", SYSTEM_KATEGORI,
-                                             json.dumps(liste, ensure_ascii=False), 5000))
+                                             json.dumps(liste, ensure_ascii=False, separators=(",", ":")), 5000))
             if not isinstance(svar, list):
                 continue
             # Et gentaget id er tvetydigt: afvis begge i stedet for at lade
@@ -2289,7 +2310,7 @@ def _gulv_paa_laante_tider(artikler: list[dict]) -> int:
     return rettet
 
 
-def saml_dublet_historier(artikler: list[dict], historik=None, brug_ai=True) -> list[dict]:
+def saml_dublet_historier(artikler: list[dict], historik=None, brug_ai=True, *, kompakt=False) -> list[dict]:
     """Finder nyheder som flere medier dækker, beholder den bedste udgave og
     gemmer de øvrige som ekstra kilder på historien ("andre")."""
     # 0) håndhæv tidligere samlinger: artikler der allerede er registreret som
@@ -2370,6 +2391,17 @@ def saml_dublet_historier(artikler: list[dict], historik=None, brug_ai=True) -> 
                  and redaktion.dato(a) and redaktion.dato(a) >= graense
                  and any(_samme_sag(a, b) for b in kandidater)]
     kandidater += sorted(relevante, key=redaktion.dato, reverse=True)[:40]
+    if kompakt:
+        # Send kun par, der kan bestå den samme lokale kontrol efter AI-svaret.
+        tidligere = {a["link"]: a.get("publicering") for a in historik or []}
+        relevante_links = set()
+        for a in kandidater:
+            if a["link"] in tidligere and tidligere[a["link"]] == a.get("publicering"):
+                continue
+            for b in kandidater:
+                if a is not b and _samme_sag(a, b):
+                    relevante_links.update((a["link"], b["link"]))
+        kandidater = [a for a in kandidater if a["link"] in relevante_links]
     if len(kandidater) < 2:
         return artikler
 
@@ -2386,7 +2418,7 @@ def saml_dublet_historier(artikler: list[dict], historik=None, brug_ai=True) -> 
         # Læs det færdige indhold, når det findes; sammenlign ikke kun rubrikker.
         indhold = ' '.join(s.get('tekst', '') for s in a.get('sektioner', []) if isinstance(s, dict))
         if indhold:
-            tekst += '\nArtikel: ' + indhold[:3000]
+            tekst += '\nArtikel: ' + indhold[:600 if kompakt else 3000]
         return tekst
 
     liste = "\n".join(_linje(i, a) for i, a in enumerate(kandidater))
@@ -3021,7 +3053,7 @@ def lav_billeder(artikler: list[dict], forside=None, nu=None) -> None:
         print(f"🧹 Slettede {slettet} billeder, ingen side peger på")
 
 
-def omskriv_nye(artikler: list[dict], cache: dict) -> None:
+def omskriv_nye(artikler: list[dict], cache: dict, *, kun_cache=False) -> None:
     """Sætter rubrik/resume_da på artiklerne - fra cache, seed-fil eller Claude."""
     for a in artikler:                       # 1) genbrug alt vi allerede har betalt for
         gammel = cache.get(a["link"])
@@ -3064,7 +3096,7 @@ def omskriv_nye(artikler: list[dict], cache: dict) -> None:
                 a["kat_ai"] = True
             if isinstance(gammel.get("redaktion"), dict):
                 a["redaktion"] = gammel["redaktion"]
-            for felt in ("redaktion_instruks", "brief_instruks", "publicering", "historie_dato"):
+            for felt in ("redaktion_instruks", "brief_instruks", "publicering", "historie_dato", "afvist_grundlag"):
                 if gammel.get(felt):
                     a[felt] = gammel[felt]
             if gammel.get("redaktoer_opgave_id"):
@@ -3090,6 +3122,8 @@ def omskriv_nye(artikler: list[dict], cache: dict) -> None:
         except (json.JSONDecodeError, KeyError):
             print("  ⚠️  opsaetning/seeds_da.json kunne ikke læses - springer over")
 
+    if kun_cache:
+        return  # Skribenten leverer både rubrik, indledning og artikel i ét svar.
     mangler = [a for a in artikler if not a.get("rubrik")]
     if not mangler:
         print("✍️  Alle artikler er allerede omskrevet (cache)")
@@ -6012,6 +6046,8 @@ def forbered_redaktoer(artikler, tidligere_forside, nu):
         with _drift.modelkald("forside_agent") if _drift else nullcontext():
             if _drift:
                 kwargs["timeout"] = _drift.tid()
+            if agent_provider == "meta" and _drift:
+                kwargs["forbrug"] = _drift.meta_forbrug
             if agent_provider == "openai":
                 kwargs["session"] = openai_session
             with _drift.transport("forside_agent", agent_model, kwargs.get("thinking")) if _drift else nullcontext():
@@ -6129,6 +6165,32 @@ def gem_redaktoer_status(context):
         print(f"🗞️  Redaktørens historik kunne ikke gemmes: {type(error).__name__}")
 
 
+def spareloft():
+    # En eksplicit genkørsel har sit eget udvalg og budget.
+    if GENKOER_ALT or GENKOER_FILTER:
+        return None
+    valg = redaktoer_agent.laes_json(ROOT / "_redaktion/hjerner.json", {})
+    if not isinstance(valg, dict) or valg.get("sparetilstand") is not True:
+        return None
+    antal = valg.get("artikelloft")
+    return antal if type(antal) is int and antal in (4, 8, 12, 20, 40) else 8
+
+
+def nye_kandidater(artikler, nu, loft):
+    # Bevar hele arkivet. Begræns kun det, der sendes til modellerne.
+    friske = [a for a in artikler if not a.get("kun_aktuel") and not udgivelse.klar(a)
+              and not redaktion.reklame(a) and redaktion.dato(a)
+              and -7200 <= (nu - redaktion.dato(a)).total_seconds() <= 48 * 3600]
+    kendte = [a for a in artikler if udgivelse.klar(a)]
+    links = {a["link"] for a in friske}
+    unikke = redaktion.unikke_historier(kendte + redaktion.prioriter(friske, nu))
+    relevante = {a["link"] for a in unikke if a["link"] in links}
+    prioritet = [a for a in friske if a["link"] in relevante]
+    prioritet = redaktion.prioriter(prioritet, nu)
+    prioritet.sort(key=lambda a: bool(a.get("afvist_grundlag")))
+    return prioritet[:3 * loft]
+
+
 def main() -> None:
     global _drift
     tidligere = _drift
@@ -6140,6 +6202,11 @@ def main() -> None:
     finally:
         try:
             _drift.rapport(ok)
+            if ok:
+                try:
+                    skriv_kommando_data(ROOT, offentlig=os.environ.get("GITHUB_ACTIONS") == "true")
+                except Exception as fejl:
+                    print(f"🧭 Kommandocentralens status sprang over ({type(fejl).__name__})")
         finally:
             _drift = tidligere
 
@@ -6243,8 +6310,8 @@ def _main() -> None:
             foerst_set_gammel[a["link"]] = a.get("foerst_set") or a.get("dato")
         if a.get("eget_foerst_set"):
             eget_gammel[a["link"]] = a["eget_foerst_set"]
-        if a.get("rubrik"):
-            cache[a["link"]] = {"rubrik": a["rubrik"],
+        if a.get("rubrik") or a.get("redaktion") or a.get("afvist_grundlag"):
+            cache[a["link"]] = {"rubrik": a.get("rubrik", ""),
                                 "resume_da": a.get("resume_da", ""),
                                 "brief": a.get("brief", ""),
                                 "sektioner": a.get("sektioner", []),
@@ -6270,7 +6337,7 @@ def _main() -> None:
                                 "prio": a.get("prio"),
                                 "redaktoer_opgave_id": a.get("redaktoer_opgave_id")}
             cache[a["link"]]["redaktoer_kilder"] = a.get("redaktoer_kilder")
-            for felt in ("redaktion_instruks", "brief_instruks", "publicering", "historie_dato"):
+            for felt in ("redaktion_instruks", "brief_instruks", "publicering", "historie_dato", "afvist_grundlag"):
                 cache[a["link"]][felt] = a.get(felt)
 
     # En vigtig historie må ikke forsvinde, fordi en kilde har et kort RSS-feed.
@@ -6297,21 +6364,41 @@ def _main() -> None:
         if "arxiv" in a.get("kilde", "").lower():
             a["kategori"] = "Forskning"
 
-    koer_trin("Danske resuméer", 6, omskriv_nye, unikke, cache)
-    gem_fremskridt(unikke)
-    koer_trin("Nyhedsvurdering", 6, klassificer, unikke)
+    loft = spareloft()
+    if loft:
+        omskriv_nye(unikke, cache, kun_cache=True)
+        unikke = saml_dublet_historier(unikke, udgivelsesdata['historik'], brug_ai=False)
+        udvalg = nye_kandidater(unikke, nu, loft)
+        print(f"Sparetilstand · {len(udvalg)} kandidater · højst {loft} artikler")
+        koer_trin("Nyhedsvurdering", 6, klassificer, unikke, udvalg=udvalg)
+    else:
+        koer_trin("Danske resuméer", 6, omskriv_nye, unikke, cache)
+        gem_fremskridt(unikke)
+        koer_trin("Nyhedsvurdering", 6, klassificer, unikke)
     for a in unikke:                         # arXiv-reglen igen EFTER klassificering
         if "arxiv" in a.get("kilde", "").lower():
             a["kategori"] = "Forskning"
-    unikke = saml_dublet_historier(unikke, udgivelsesdata['historik'], brug_ai=False)
+    if not loft:
+        unikke = saml_dublet_historier(unikke, udgivelsesdata['historik'], brug_ai=False)
     unikke = redaktion.prioriter(unikke, nu)
-    redaktionsmoede = koer_trin("Redaktionsmøde", 6, forbered_redaktoer, unikke, tidligere_forside, nu)
+    if loft:
+        redaktionsmoede = {"agent": None, "plan": None, "opgaver": {}, "tekster": {},
+            "forside": {}, "status": {"opdateret": nu.isoformat(), "status": "sparetilstand",
+            "modelkald": 0, "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation."}}
+    else:
+        redaktionsmoede = koer_trin("Redaktionsmøde", 6, forbered_redaktoer, unikke, tidligere_forside, nu)
     # Chefens skriveopgaver får plads i skrivebudgettet før pointlisten.
     opgaver = redaktionsmoede["opgaver"]
     unikke.sort(key=lambda a: a["link"] not in opgaver)
     _drift.beskyttede = redaktionsmoede.get("originaler", {})
+    skrivekoe = [a for a in unikke if not redaktion.reklame(a)]
+    if loft:
+        valgte = {a["link"] for a in udvalg}
+        skrivekoe = [a for a in skrivekoe if a["link"] in valgte and redaktion.grundscore(a) >= 32]
+        skrivekoe.sort(key=lambda a: bool(a.get("afvist_grundlag")))
+        skrivekoe = skrivekoe[:loft]
     koer_trin("Artikler og kildekontrol", 30, dybe_briefs,
-             [a for a in unikke if not redaktion.reklame(a)], opgaver, redaktionsmoede["tekster"])
+             skrivekoe, opgaver, redaktionsmoede["tekster"], **({"spar": True} if loft else {}))
     # Sprogændringer sker i det kildekontrollerede brief. Separate AI-kald må
     # ikke ændre en godkendt rubrik eller betydning bagefter.
     # Glem billeder, hvis fil ikke er der længere, FØR vi prøver at lave nye.
@@ -6356,11 +6443,11 @@ def _main() -> None:
     for a in unikke:
         a["dato"] = a["dato"].isoformat() if a["dato"] else None
 
-    valgt_forside = koer_trin("Udgavekontrol", 3, afslut_redaktoer, redaktionsmoede, unikke, nu)
+    valgt_forside = {} if loft else koer_trin("Udgavekontrol", 3, afslut_redaktoer, redaktionsmoede, unikke, nu)
     _drift.beskyttede = {}
     gem_fremskridt(unikke)
     # Sammenlign de færdige artikler og udgivelseshistorikken én gang.
-    unikke = koer_trin("Dubletkontrol", 4, saml_dublet_historier, unikke, udgivelsesdata['historik'])
+    unikke = koer_trin("Dubletkontrol", 4, saml_dublet_historier, unikke, udgivelsesdata['historik'], kompakt=bool(loft))
     unikke = udgivelse.gem(udgivelsesfil, unikke, udgivelsesdata['historik'], nu)
     # Ingen kladder må lække via reserveudvalget, RSS, ugeside eller deling.
     links = {a['link'] for a in unikke}
@@ -6398,15 +6485,13 @@ def _main() -> None:
     skriv_kilde_status(alle_feeds, kilde_resultat, unikke, nu)
     lav_rss([a for a in unikke if not redaktion.reklame(a)])
     koer_trin("Ugens overblik", 4, lav_ugens_overblik, unikke)
-    koer_trin("Dagens overblik", 2, lav_dagens_brief, unikke, valgt_forside)
-    koer_trin("Sociale opslag", 2, del_paa_platforme, udgavens_artikler(unikke, valgt_forside, nu=nu))  # tørkørsel indtil OPSLAG_LIVE=ja
+    if not loft:
+        koer_trin("Dagens overblik", 2, lav_dagens_brief, unikke, valgt_forside)
+    if not loft or os.environ.get("OPSLAG_LIVE", "").strip().lower() in ("ja", "true", "1"):
+        koer_trin("Sociale opslag", 2, del_paa_platforme, udgavens_artikler(unikke, valgt_forside, nu=nu))
     hent_laesertal()           # så gennemgangen kan se, hvad folk faktisk læser
     # Videoer, kurser og læserprompts er nedlagt; kun nyhedsudgaven produceres.
     tjek_statisk_sitemap()     # siger til, hvis en ny side er glemt i sitemap.xml
-    try:
-        skriv_kommando_data(ROOT, offentlig=os.environ.get("GITHUB_ACTIONS") == "true")
-    except Exception as fejl:
-        print(f"🧭 Kommandocentralens status sprang over ({type(fejl).__name__})")
 
 
 def opdater_forside_lokalt() -> None:

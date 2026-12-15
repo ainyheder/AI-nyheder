@@ -24,6 +24,7 @@ class Drift:
         self.trin = []
         self.kald = {}
         self.modelbrug = {}
+        self.meta = {"input": 0, "output": 0, "maalinger": 0}
         self.beskyttede = {}
         self.cache = self.root / '_redaktion/.crawl-cache/arbejde.json'
         self.billeder_foer = {p.name for p in (self.root / 'data/img').glob('*')}
@@ -89,6 +90,18 @@ class Drift:
                 tal['fejl'] += int(not ok)
                 tal['sekunder'] = round(tal['sekunder'] + self.clock() - start, 2)
 
+    def meta_forbrug(self, usage):
+        """Tæl kun forbrug, som udbyderen faktisk har rapporteret."""
+        if not isinstance(usage, dict):
+            return
+        ind, ud = usage.get("prompt_tokens"), usage.get("completion_tokens")
+        if not all(type(v) is int and v >= 0 for v in (ind, ud)):
+            return
+        with self.lock:
+            self.meta["input"] += ind
+            self.meta["output"] += ud
+            self.meta["maalinger"] += 1
+
     def laes(self, udgivet=None):
         try:
             data = json.loads(self.cache.read_text(encoding='utf-8'))
@@ -104,7 +117,7 @@ class Drift:
             if not isinstance(rows, list):
                 return []
             rows = [a for a in rows if isinstance(a, dict) and a.get('link')
-                    and a.get('rubrik') and not a.get('kun_aktuel')]
+                    and (a.get('rubrik') or a.get('redaktion')) and not a.get('kun_aktuel')]
             for a in rows:
                 navn = self.billednavn(a.get('billede'))
                 if navn:
@@ -121,7 +134,7 @@ class Drift:
         # Chefbestilte ændringer venter på udgavekontrollen. Andre artikler
         # har stadig deres egen kildekontrol; kladder er aldrig publicering.
         rows = [self.beskyttede.get(a['link'], a) for a in artikler
-                if a.get('link') and a.get('rubrik') and not a.get('kun_aktuel')]
+                if a.get('link') and (a.get('rubrik') or a.get('redaktion')) and not a.get('kun_aktuel')]
         for a in rows:
             navn = self.billednavn(a.get('billede'))
             if navn and navn not in self.billeder_foer:
@@ -152,5 +165,5 @@ class Drift:
             'opdateret': datetime.now(timezone.utc).isoformat(), 'faerdig': ok,
             'sekunder': round(self.clock() - self.start, 2),
             'ai_budget_minutter': 75, 'trin': self.trin, 'modelkald': self.kald,
-            'modelbrug': list(self.modelbrug.values()),
+            'modelbrug': list(self.modelbrug.values()), 'meta_forbrug': self.meta,
         })

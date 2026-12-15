@@ -55,11 +55,17 @@ Søgning, emnefiltre og **Nyeste først** viser én samlet liste og skjuler topf
 
 Alle eksisterende sider i `artikel/` bruger det fælles læsedesign i `assets/artikel.css`. Deres artikler, kilder, permanente adresser og canonical-links er bevaret. Det store antal ændrede arkivfiler skyldes tilføjelsen af fælles CSS, en tilbagegenvej og tastaturadgang.
 
+## Sparetilstand
+
+Under **Modeller & instrukser** er sparetilstand slået til med højst otte artikler pr. almindelig kørsel. Loftet kan ændres til 4, 8, 12, 20 eller 40. Der vurderes højst tre gange så mange kandidater fra de seneste 48 timer. Allerede godkendte tekster bevares. Skribenten leverer indledning og rubrik sammen med artiklen. Kildekontrol og en mulig rettelsesrunde er bevaret. Ved afvisning efter rettelse venter et nyt forsøg på ændret kilde, titel, instruks eller modelvalg.
+
+I sparetilstand vælger de eksisterende redaktionelle regler forsiden. AI-redaktionsmødet, separat dagsoversigt og kladder til sociale medier springes over. Ugens overblik fortsætter. Ved manuel genkørsel af arkivet eller et søgeord gælder det almindelige genkørselsbudget. Målingen i panelet viser input og output fra de Meta-svar, som indeholdt forbrugsdata i den seneste hentede rapport.
+
 ## Crawlerens tid og genoptagelse
 
 Artikler skrives og kildekontrolleres i op til tre samtidige spor. Gemini
 bruger ét spor af hensyn til fartgrænsen. Chefens opgaver og nye, ufærdige
-artikler kommer før genbehandling af færdige artikler. Grænsen på 40 artikler
+artikler kommer før genbehandling af færdige artikler. Grænsen på 40 artikler uden sparetilstand
 gælder arbejde, der mangler, så allerede færdige historier ikke optager pladser.
 Kravene til kildekontrol og færdige tekster er uændrede.
 
@@ -91,7 +97,7 @@ Seneste tekniske kontrol: [workflowgennemgang 6. november 2026](_redaktion/workf
 
 ## AI-model
 
-De aktive teksttrin og forsideredaktøren bruger **Meta Muse Ember 1.1** (`muse-ember-1.1`) med lavt ræsonnement. Billeder bruger fortsat FLUX.2 Klein 4B via Cloudflare. Nyhedsbrevene er slået fra.
+De aktive teksttrin og forsideredaktøren bruger **Meta Muse Ember 1.1** (`muse-ember-1.1`) med minimalt ræsonnement til vurdering, dubletter og billedmotiver og lavt niveau til skrivning og kontrol. Billeder bruger fortsat FLUX.2 Klein 4B via Cloudflare. Nyhedsbrevene er slået fra.
 
 GitHub Actions læser `META_API_KEY` fra repository secrets til nyhedskørslen og den manuelle modelopdatering. Nøglen til [Meta Model API](https://dev.meta.ai/docs/overview) skal kun ligge i GitHub. Under **Modeller & instrukser** i `Indstillinger.html` kan du vælge Muse til enkelte teksttrin eller til alle på én gang. Gem og push `_redaktion/hjerner.json` for at aktivere nye valg.
 
@@ -99,7 +105,7 @@ Modellen på hvert trin har forrang. GitHub bruger Meta som daglig udbyder, medm
 
 ## Sådan udvælges nyhederne
 
-`crawler.py` henter kilderne og får AI til at vurdere hver historie. Derefter holder **redaktøragenten** et redaktionsmøde med den valgte model. Den kan vælge hovedhistorier anderledes end den gamle pointliste. Den godkendte plan styrer forsiden, billedbudgettet, dagens overblik og kandidater til sociale opslag. `redaktion.py` er reserve og bruges fortsat til arkivets prioritering og ugens indhold.
+`crawler.py` henter kilderne og får AI til at vurdere hver historie. Uden sparetilstand holder **redaktøragenten** derefter et redaktionsmøde med den valgte model. Den kan vælge hovedhistorier anderledes end den gamle pointliste. Den godkendte plan styrer forsiden, billedbudgettet, dagens overblik og kandidater til sociale opslag. `redaktion.py` er reserve og bruges fortsat til arkivets prioritering og ugens indhold.
 
 Kildelisten har **12 aktive internationale kilder**: direkte modelnyheder, åbne modeller, praktiske tests og internationale medier. Den brede arXiv-strøm og Hacker News-søgningen er pauset. Dansk er formidlingssproget; Danmark eller EU giver ingen bonus i udvælgelsen. Se [kildegennemgangen](opsaetning/kildegennemgang.md) for adresser, begrundelser og adgangsbegrænsninger. `python3 opsaetning/proev-kilder.py` kontrollerer kilderne uden AI-kald, filændringer eller udsendelser. Husk også den nye `nyhedskilder.py` ved upload; den læser Anthropic og xAI direkte fra deres nyhedsoversigter.
 
@@ -178,7 +184,7 @@ Et fuldt crawl startes med `python3 crawler.py`. Det bruger de konfigurerede API
 
 Den eksisterende `.github/workflows/crawl.yml` bruges fortsat. Den kører ved push til `main`, manuelt og hver 4. time. Den kører først regressionstest, derefter crawleren og til sidst kontrol af de genererede filer før commit. Køen deles med modelkataloget; en igangværende kørsel bliver ikke længere afbrudt af nye pushes. En kørsel henter seneste `main`, når den starter. Tidsgrænsen er 50 minutter, eller tre timer ved manuel genkørsel. GitHub Pages serverer filerne fra repoet som hidtil; `CNAME` er bevaret.
 
-Secrets: `DEEPSEEK_API_KEY` eller `GEMINI_API_KEY` til teksten. FLUX kræver `CLOUDFLARE_ACCOUNT_ID` og `CLOUDFLARE_AI_TOKEN` eller et egnet `CLOUDFLARE_API_TOKEN`; Gemini-billeder kræver `GEMINI_API_KEY`. Eksisterende udbydervalg via `AI_UDBYDER` og individuelle instrukser i `_redaktion/hjerner.json` er bevaret. Ingen API-nøgler må lægges i kildekoden.
+Tekstmodellen anvender den valgte udbyders nøgle, som standard `META_API_KEY` i GitHub. FLUX kræver `CLOUDFLARE_ACCOUNT_ID` og `CLOUDFLARE_AI_TOKEN` eller et egnet `CLOUDFLARE_API_TOKEN`; Gemini-billeder kræver `GEMINI_API_KEY`. Eksisterende udbydervalg via `AI_UDBYDER` og individuelle instrukser i `_redaktion/hjerner.json` er bevaret. Ingen API-nøgler må lægges i kildekoden.
 
 Ved upload skal de nye filer også med: især **`redaktion.py`, `assets/nyheder.css`, `assets/nyheder.js` og `assets/artikel.css`**. Ombygningen er lavet i det eksisterende projekt; den kræver hverken ny hosting eller et nyt repository.
 
@@ -230,9 +236,7 @@ python3 opsaetning/opgrader-gamle-artikelsider.py --toerloeb
 ```
 
 ### Modelvalg og modellister
-Under **Modeller & instrukser** viser hvert af de 16 trin sit præcise model-ID,
-valget til næste kørsel og den senest rapporterede model. Forsideagenten kan
-vælge DeepSeek eller Xiaomi MiMo; billedgeneratoren kan vælge Gemini-billedmodeller.
+Under **Modeller & instrukser** kan du folde de enkelte trin ud og vælge model og instrukser. Forsideagenten understøtter DeepSeek, Meta, OpenAI og Xiaomi MiMo. Billedgeneratoren understøtter FLUX og Gemini.
 Vælg i menuen eller skriv et nyt API-ID. Manuelle modeller gemmes i feltet
 `modeller` i `_redaktion/hjerner.json`; de er ikke adgangskontrolleret.
 
@@ -342,7 +346,7 @@ I **Indstillinger → Modeller & instrukser** kan teksttrinene nu vælge
 `mimo-v2.6-flash`, `mimo-v2.6-pro` og `mimo-v2.6-pro-ultraspeed`.
 GitHub-workflows bruger den eksisterende secret `XIAOMI_API_KEY` til Xiaomis
 API. Modelliste-opdateringen henter også Xiaomi og filtrerer TTS/ASR fra.
-Forsideagenten kan vælge DeepSeek eller Xiaomi MiMo; billedgeneratoren bruger FLUX/Gemini.
+Forsideagenten kan vælge Meta, OpenAI, DeepSeek eller Xiaomi MiMo. Billedgeneratoren bruger FLUX/Gemini.
 Eksisterende aktive modelvalg ændres ikke.
 
 Modeldialogen har et **Ræsonnement · reasoning**-felt:
@@ -379,16 +383,16 @@ fejlsvar og gyldige/ugyldige niveauer uden livekald. DOM-testen
 `_redaktion/proeve-kommando.js` tester valg, modelskift, tokenbudget, gemning og nulstilling.
 
 
-Knappen **Skift alle tekstmodeller** under Modeller & instrukser ændrer model
+Knappen **Skift tekstmodel** under Modeller & instrukser ændrer model
 og ræsonnement for alle teksttrin i oversigten på én gang, inklusive
 redaktøragenten og motivbeskrivelsen. Fællesvalget viser
-DeepSeek og MiMo, som også understøttes af redaktøragenten. Alle instrukser
+Meta, OpenAI, DeepSeek og MiMo, som også understøttes af redaktøragenten. Alle instrukser
 og øvrige felter bevares; **Generér illustrationer** ændres ikke. Ændringerne
 lægges i kladden og gemmes med den almindelige Gem-knap.
 
 ### OpenAI som tekstmodel
 
-Under **Indstillinger → Modeller & instrukser** kan du også vælge OpenAI-modeller til teksttrinene og forsideagenten, enkeltvis eller med **Skift alle tekstmodeller**. Eksisterende valg ændres ikke. Modelmenuen indeholder et udvalg, og flere GPT-model-ID'er kan tilføjes manuelt eller hentes med **Opdatér modelliste**. Adgang afhænger af din OpenAI-konto og modellens understøttelse af tekst og værktøjskald. For GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol og GPT-6 Luna kan ræsonnement vælges pr. trin; standarden bruges, hvis der ikke vælges et niveau.
+Under **Indstillinger → Modeller & instrukser** kan du også vælge OpenAI-modeller til teksttrinene og forsideagenten, enkeltvis eller med **Skift tekstmodel**. Eksisterende valg ændres ikke. Modelmenuen indeholder et udvalg, og flere GPT-model-ID'er kan tilføjes manuelt eller hentes med **Opdatér modelliste**. Adgang afhænger af din OpenAI-konto og modellens understøttelse af tekst og værktøjskald. For GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol og GPT-6 Luna kan ræsonnement vælges pr. trin; standarden bruges, hvis der ikke vælges et niveau.
 
 Tilføj `OPENAI_API_KEY` som repository secret på GitHub. Modelopdateringen og crawleren får derefter adgang til nøglen. Ved lokal kørsel sættes samme miljøvariabel lokalt. Et valgt OpenAI-trin falder tilbage til den daglige model ved manglende nøgle eller API-fejl. Brug af OpenAI API kan medføre udgifter.
 
