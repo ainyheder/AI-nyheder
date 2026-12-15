@@ -160,6 +160,18 @@ Vurderinger gemmes i artiklens `redaktion`-felt med versionsnummer. Version 3 ti
 
 Normalt prioriteres de 40 vigtigste artikler til dyb behandling med redaktørens opgaver forrest. Et manglende billede giver et almindeligt tekstlayout og påvirker ikke historiens placering.
 
+## Læserfunktioner
+
+Overblikket **AI på 30 sekunder** genbruger de første tre udvalgte historiers
+resuméer. Nøgletallene i artiklerne tegnes i browseren. Ingen af delene
+kræver ekstra modelkald. **Gemte** bruger `gemteArtikler` i browserens
+localStorage til artiklernes overskrifter og lokale links.
+
+De fælles funktioner og mobilmenuen ligger i `assets/magasin.js` og
+`assets/magasin.css`. Logoerne i `assets/maerker` kommer fra
+[Lobe Icons](https://github.com/lobehub/lobe-icons) under
+[MIT-licensen](assets/maerker/LICENSE.txt). De vælges ud fra rubrikken.
+
 ## Se siden lokalt
 
 Fra projektmappen:

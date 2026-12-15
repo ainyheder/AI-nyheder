@@ -8,6 +8,7 @@ const {JSDOM,VirtualConsole}=require('jsdom');
 const repo=path.resolve(__dirname,'..');
 const api=require(path.join(repo,'assets/nyheder.js'));
 const html=fs.readFileSync(path.join(repo,'index.html'),'utf8');
+const magazine=fs.readFileSync(path.join(repo,'assets/magasin.js'),'utf8');
 const script=fs.readFileSync(path.join(repo,'assets/nyheder.js'),'utf8');
 const complete=JSON.parse(fs.readFileSync(path.join(repo,'_redaktion/fixtures/faerdig-artikel.json'),'utf8'));
 const completed = a => ({...a,sektioner:complete.sektioner,publicering:{status:'godkendt'}});
@@ -28,7 +29,7 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async()=>{}}});
   if(blockedStorage)Object.defineProperty(w,'localStorage',{get(){throw new Error('Storage blocked');}});
   else{w.localStorage.setItem('visninger',JSON.stringify(Object.fromEntries(real.artikler.map(a=>[a.link,20]))));w.localStorage.setItem('laeste','null');}
-  w.eval(script);await pause(25);return {dom,w,errors,close:()=>dom.window.close()};
+  w.eval(magazine);w.eval(script);await pause(25);return {dom,w,errors,close:()=>dom.window.close()};
 }
 (async()=>{
   // Samme rækkefølge i Python og JS, for alle de rigtige artikler.
@@ -51,6 +52,36 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   ok(sunoPage.w.document.querySelectorAll('.lead-story,.feature-story').length===1,'En fejlbehæftet agentplan kan ikke vise begge Suno-omtaler');
   sunoPage.close();
   const test=await mount();const {w}=test,d=w.document;
+  d.getElementById('kortFortalt').click();
+  ok(d.querySelectorAll('.mag-quick[open] .mag-brief-link').length===3,'Kort overblik med tre udvalgte historier');
+  d.querySelector('.mag-quick .mag-close').click();
+  d.getElementById('lysKnap').click();
+  ok(d.body.classList.contains('mag-still'),'Lyset kan sættes på pause');
+  d.getElementById('lysKnap').click();
+  ok(!d.body.classList.contains('mag-still'),'Lyset kan startes igen');
+  const sample={...real.artikler[0],rubrik:'Google præsenterer Gemini',side:'artikel/test.html',
+    noegletal:[{tal:'89,6 %',label:'Andel'},{tal:'87 % mod 48 %',label:'Sammenligning'}]};
+  const issue={artikler:[sample],opdateret:new Date(testNow).toISOString()};
+  const demo=await mount(issue),doc=demo.w.document;
+  ok(doc.querySelector('.lead-story .mag-logo')?.alt==='Google','Logo fra overskrift');
+  const bookmark=doc.querySelector('.lead-story .mag-save');
+  bookmark.click();
+  ok(JSON.parse(demo.w.localStorage.getItem('gemteArtikler'))[0].path==='/artikel/test.html','Bogmærket har et permanent link');
+  doc.querySelector('.mag-library').click();
+  ok(doc.querySelector('.mag-shelf[open] .mag-entry a').textContent===sample.rubrik,'Bogmærket vises i læselisten');
+  doc.querySelector('.mag-remove').click();
+  ok(bookmark.getAttribute('aria-pressed')==='false'&&doc.querySelector('.mag-empty'),'Fjernelse opdaterer kort og læseliste');
+  doc.querySelector('.mag-shelf .mag-close').click();
+  doc.getElementById('kortFortalt').click();
+  doc.querySelector('.mag-brief-link').click();
+  ok(doc.getElementById('laeser').open&&!doc.querySelector('.mag-quick').open,'Åbn en artikel fra overblikket');
+  ok(doc.querySelectorAll('.mag-ring').length===1&&doc.querySelector('.mag-ring').style.getPropertyValue('--share')==='89.6%','Kun et enkelt procenttal bliver til en ring');
+  ok(!demo.errors.length,'Ingen fejl i læserfunktionerne');demo.close();
+  const denied=await mount(issue,{blockedStorage:true});
+  const failedButton=denied.w.document.querySelector('.lead-story .mag-save');
+  failedButton.click();
+  ok(failedButton.getAttribute('aria-pressed')==='false'&&denied.w.document.querySelector('.mag-notice').textContent.includes('Kunne ikke gemme'),'Fejl ved lagring vises');
+  denied.close();
   ok(d.querySelectorAll('.lead-story').length===1,'Én hovedhistorie');
   ok(d.querySelectorAll('.feature-story').length===2,'To andre udvalgte historier');
   ok(d.querySelectorAll('.quick-item,.secondary-story').length===0,'De gentagne overblik er fjernet');

@@ -131,6 +131,12 @@ din egen enhed, og vi har ingen mulighed for at se det. Her er alt, hvad vi læg
       <td>Så læste historier kan markeres med “Læst”, og du kan se, hvad du mangler</td>
       <td>Indtil du sletter. De 800 nyeste beholdes, ældre ryddes selv</td>
     </tr>
+    <tr>
+      <td><code>gemteArtikler</code></td>
+      <td>Titel og link til de artikler, du selv gemmer</td>
+      <td>Så du kan finde historierne under “Gemte” i den samme browser</td>
+      <td>Indtil du fjerner artiklerne eller sletter browserens data</td>
+    </tr>
     <!-- Gamle visnings- og rotationsnøgler fjernes ved besøg. Sortering
          og emnefiltre gemmes ikke. Historik: `visning` og `sortering` udgik 31.07: forsiden har ikke længere de
          to valg, og gamle gemte værdier fjernes automatisk ved næste besøg.
@@ -231,7 +237,7 @@ til Datatilsynet, hvis du mener, vi behandler oplysninger forkert.</p>
 <script>
 (function () {
   // Alt hvad sitet kan have lagt i local storage. Vi rører intet andet.
-  var FASTE = ["laeste", "visninger", "baandVist", "visning", "sortering", "sidsteBesoeg"];
+  var FASTE = ["gemteArtikler", "laeste", "visninger", "baandVist", "visning", "sortering", "sidsteBesoeg"];
   var PRAEFIX = ["aikort", "aike"];
 
   function voresNoegler() {

@@ -317,6 +317,7 @@
     $("soegeKnap").classList.toggle("has-filters",browsing);
     $("soegeKnap").setAttribute("aria-label",browsing?"Søg og filtrér nyheder — filtre er aktive":"Søg og filtrér nyheder");
     $("nyhedsliste").innerHTML=list.length?list.slice(0,visible).map(newsCard).join(""):`<div class="empty-state"><h3>${browsing?"Ingen historier matcher":"Du har set alle historierne"}</h3><p>${browsing?"Prøv et andet søgeord, eller vælg alle emner.":"Der er ikke flere historier i denne udgave."}</p>${browsing?'<button data-reset>Vis alle nyheder</button>':""}</div>`;
+    window.AIMagasin?.cards();
     $("visFlere").hidden=list.length<=visible;
     $("visFlere").innerHTML=`Vis flere nyheder <span class="section-note">${Math.min(visible,list.length)} af ${list.length}</span><span aria-hidden="true">↓</span>`;
   }
@@ -348,6 +349,7 @@
     const body=articleBody(a);
     const local=safeUrl(a.side,true),sourceItems=sources(a),v=assessment(a);
     $("artikelIndhold").innerHTML=`<div class="category">${escapeHtml(a.kategori||"AI-nyt")}</div><h1 id="laeserTitel" tabindex="-1">${escapeHtml(title(a))}</h1>${meta(a)}<div class="reader-intro">${image(a,"reader-image",false)}<p class="reader-deck">${escapeHtml(summary(a))}</p></div><div class="reader-actions">${local?`<a class="permalink" href="${escapeHtml(local)}">Åbn artikelsiden ↗</a>`:""}<button class="share-button" id="delArtikel">Kopiér link ↗</button><span id="delStatus" role="status" class="reader-note"></span></div><div class="reader-body">${body}${a.betydning?`<aside class="reader-callout"><h2>Derfor er det interessant</h2><p>${bold(a.betydning)}</p></aside>`:""}${(a.figurer||[]).filter(f=>safeUrl(f.url)).map(f=>`<figure class="reader-figure"><img src="${escapeHtml(safeUrl(f.url))}" alt="${escapeHtml(f.tekst||"")}" loading="lazy"><figcaption>${escapeHtml(f.tekst||"")} · ${escapeHtml(f.kilde||a.kilde||"")}</figcaption></figure>`).join("")}${a.detaljer?.length?`<details class="reader-callout"><summary>Flere detaljer</summary><ul>${a.detaljer.map(d=>`<li>${bold(d)}</li>`).join("")}</ul></details>`:""}${v?.forbehold?`<aside class="reader-callout"><h2>Det ved vi endnu ikke</h2><p>${escapeHtml(v.forbehold)}</p></aside>`:""}</div><section class="reader-source"><h2 class="category">Læs originalkilderne</h2><div class="source-links">${sourceItems.map(s=>`<a href="${escapeHtml(safeUrl(s.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.kilde||source(s))} ↗</a>`).join("")}</div><p class="reader-note">Bearbejdet af AI med udgangspunkt i de viste kilder. Flere omtaler er ikke nødvendigvis uafhængige bekræftelser.</p></section>`;
+    window.AIMagasin?.reader($("artikelIndhold"),a);
     if(!fromHistory){history.pushState({aiArticle:a.link},"",`#a=${encodeURIComponent(a.link)}`);ownHistory=true;}
     document.title=`${title(a)} · AI-nyheder`;
     document.body.classList.add("reader-open");
@@ -406,7 +408,9 @@
         if(Date.now()-updated>36*HOUR){$("dataBesked").textContent="Nyhederne er ikke opdateret for nylig. Du læser den senest tilgængelige udgave; udgivelsesdatoen står ved hver historie.";$("dataBesked").hidden=false;}
       }else $("opdateret").textContent="Seneste tilgængelige udgave";
       if(!all.length){$("dataBesked").textContent="Der er ingen nyheder i den seneste udgave. Prøv igen lidt senere.";$("dataBesked").hidden=false;}
-      renderCategories();renderFeatured();renderList();resolveHash();
+      renderCategories();renderFeatured();renderList();
+      window.AIMagasin?.brief(selected);
+      resolveHash();
     }catch{
       $("udvalgte").innerHTML="";$("udvalgte").setAttribute("aria-busy","false");$("nyhedsliste").setAttribute("aria-busy","false");$("opdateret").textContent="Nyhederne kunne ikke hentes";
       $("nyhedsliste").innerHTML='<div class="empty-state"><h3>Vi kunne ikke hente nyhederne</h3><p>Tjek forbindelsen, og prøv igen om lidt.</p><button id="proevIgen">Prøv igen</button></div>';
@@ -457,5 +461,9 @@
   window.addEventListener("popstate",resolveHash);
   window.addEventListener("hashchange",resolveHash);
   if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+  if(location.hash==="#soeg"){
+    setSearchOpen(true);
+    history.replaceState(null,"",location.pathname+location.search);
+  }
   load();
 })(typeof globalThis!=="undefined"?globalThis:this);
