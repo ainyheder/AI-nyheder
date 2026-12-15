@@ -2,7 +2,7 @@
 # Automatisk crawl af AI-nyheder
 # ---------------------------------------------------------------------
 # Denne workflow kører på GitHubs servere (gratis) og:
-#   1. Kører crawler.py hver 4. time hele døgnet
+#   1. Kører crawler.py kl. 07, 15 og 23 dansk tid
 #   2. Committer den nye data/articles.json til main
 #   3. GitHub Pages serverer derefter automatisk den nye version
 #
@@ -15,16 +15,14 @@ name: Crawl AI-nyheder
 
 on:
   schedule:
-    # Hver 4. time hele døgnet, 37 minutter over timen (UTC).
-    - cron: "37 */4 * * *"
+    - cron: "0 7,15,23 * * *"
+      timezone: "Europe/Copenhagen"
   workflow_dispatch:         # gør det muligt at køre den manuelt
     inputs:
       genkoer_alt:
         description: "Genkoer: ja = hele arkivet, soegeord = kun matchende artikler, nej = kun nye"
         default: "nej"
         required: false
-  push:
-    branches: [main]         # kør også ved push, så siden altid har friske data
 
 permissions:
   contents: write            # workflow'en skal have lov at committe data-filen
@@ -32,7 +30,7 @@ permissions:
 
 concurrency:
   group: crawl
-  # Deles med modelkataloget. Et push må ikke afbryde et igangværende crawl.
+  # Deles med modelkataloget. Vent på en igangværende kørsel.
   cancel-in-progress: false
 
 jobs:
@@ -133,7 +131,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           AI_UDBYDER: ${{ vars.AI_UDBYDER || 'meta' }}
-          GENKOER_ALT: ${{ inputs.genkoer_alt || vars.GENKOER_ALT }}
+          GENKOER_ALT: ${{ inputs.genkoer_alt || 'nej' }}
         run: |
           rm -f data/crawl-status.json
           timeout --signal=TERM --kill-after=30s 95m python3 crawler.py

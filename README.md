@@ -57,7 +57,7 @@ Alle eksisterende sider i `artikel/` bruger det fælles læsedesign i `assets/ar
 
 ## Sparetilstand
 
-Under **Modeller & instrukser** er sparetilstand slået til med højst otte artikler pr. almindelig kørsel. Loftet kan ændres til 4, 8, 12, 20 eller 40. Der vurderes højst tre gange så mange kandidater fra de seneste 48 timer. Allerede godkendte tekster bevares. Skribenten leverer indledning og rubrik sammen med artiklen. Kildekontrol og en mulig rettelsesrunde er bevaret. Ved afvisning efter rettelse venter et nyt forsøg på ændret kilde, titel, instruks eller modelvalg.
+Under **Modeller & instrukser** er sparetilstand slået til med højst fem nye artikler pr. almindelig kørsel. Det giver op til 15 nye artikler i de tre planlagte kørsler pr. døgn. Loftet kan ændres til 4, 5, 8, 12, 20 eller 40. Der vurderes højst tre gange så mange kandidater fra de seneste 48 timer. Allerede godkendte tekster bevares. Skribenten leverer indledning og rubrik sammen med artiklen. Kildekontrol og en mulig rettelsesrunde er bevaret. Ved afvisning efter rettelse venter et nyt forsøg på ændret kilde, titel, instruks eller modelvalg.
 
 I sparetilstand vælger de eksisterende redaktionelle regler forsiden. AI-redaktionsmødet, separat dagsoversigt og kladder til sociale medier springes over. Ugens overblik fortsætter. Ved manuel genkørsel af arkivet eller et søgeord gælder det almindelige genkørselsbudget. Målingen i panelet viser input og output fra de Meta-svar, som indeholdt forbrugsdata i den seneste hentede rapport.
 
@@ -182,7 +182,9 @@ Et fuldt crawl startes med `python3 crawler.py`. Det bruger de konfigurerede API
 
 ## GitHub og automatisk opdatering
 
-Den eksisterende `.github/workflows/crawl.yml` bruges fortsat. Den kører ved push til `main`, manuelt og hver 4. time. Den kører først regressionstest, derefter crawleren og til sidst kontrol af de genererede filer før commit. Køen deles med modelkataloget; en igangværende kørsel bliver ikke længere afbrudt af nye pushes. En kørsel henter seneste `main`, når den starter. Tidsgrænsen er 50 minutter, eller tre timer ved manuel genkørsel. GitHub Pages serverer filerne fra repoet som hidtil; `CNAME` er bevaret.
+Nyhederne hentes kl. 07, 15 og 23 dansk tid. `.github/workflows/crawl.yml` følger `Europe/Copenhagen` året rundt. Push starter ingen nyhedsproduktion. Koden og indstillingerne fra `main` bruges ved næste kørsel. En ekstra kørsel kan startes manuelt i GitHub Actions. Kun en udtrykkelig manuel genkørsel med `ja` eller et søgeord kan omgå spareloftet, mens sparetilstand er slået til.
+
+Jobbet deler kø med modelkataloget. Det tester først koden, kører crawleren og kontrollerer filerne før commit. Jobbet har en tidsgrænse på 120 minutter eller 180 minutter ved manuel kørsel.
 
 Tekstmodellen anvender den valgte udbyders nøgle, som standard `META_API_KEY` i GitHub. FLUX kræver `CLOUDFLARE_ACCOUNT_ID` og `CLOUDFLARE_AI_TOKEN` eller et egnet `CLOUDFLARE_API_TOKEN`; Gemini-billeder kræver `GEMINI_API_KEY`. Eksisterende udbydervalg via `AI_UDBYDER` og individuelle instrukser i `_redaktion/hjerner.json` er bevaret. Ingen API-nøgler må lægges i kildekoden.
 

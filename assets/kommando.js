@@ -12,6 +12,8 @@
   const PATHS = {feeds:'opsaetning/feeds.json', hjerner:'_redaktion/hjerner.json', retning:'opsaetning/redaktoer.md'};
   const NAMES = {feeds:'Nyhedskilder', hjerner:'Modeller og instruktioner', retning:'Redaktionens retning'};
   const STEP_NAMES = {forside_agent:'Vælg forsiden · redaktøragent',billedgenerator:'Generér illustrationer',omskriv:'Rubrik og resumé',kategori:'Vurder nyhedsværdi',dublet:'Saml dubletter',brief:'Skriv hele artiklen',redaktoer:'Kontrollér artiklen',stram:'Stram teksten op',navngiv:'Forbedr gamle rubrikker',motiv:'Beskriv billedmotivet',dagens_overblik:'Dagens overblik',ugens_overblik:'Ugens overblik',opslag:'Skriv sociale opslag'};
+  const ARTICLE_LIMITS = [4,5,8,12,20,40];
+  const SCHEDULE = 'Kl. 07, 15 og 23 dansk tid';
   const VIEWS = {
     overview:['Overblik','REDAKTIONEN','Det vigtigste fra din seneste udgave.','grid'],
     editor:['AI-redaktør','DEN REDAKTIONELLE LINJE','Bestem, hvad der er værd at fortælle — og hvorfor.','spark'],
@@ -56,7 +58,7 @@
       if(!value.feeds.some(f=>f.aktiv!==false)) throw new Error('Behold mindst én aktiv kilde. Hele automatiseringen kan pauses i GitHub Actions.');
     } else if(key==='hjerner') {
       if(value.sparetilstand!==undefined&&typeof value.sparetilstand!=='boolean') throw new Error('Ugyldig sparetilstand.');
-      if(value.artikelloft!==undefined&&![4,8,12,20,40].includes(value.artikelloft)) throw new Error('Ugyldigt artikelloft.');
+      if(value.artikelloft!==undefined&&!ARTICLE_LIMITS.includes(value.artikelloft)) throw new Error('Ugyldigt artikelloft.');
       if(value.modeller!==undefined&&(!Array.isArray(value.modeller)||value.modeller.some(m=>typeof m!=='string'||!(allowedModel('omskriv',m)||allowedModel('billedgenerator',m))))) throw new Error('Ugyldig modelliste.');
       if(value.modelkatalog!==undefined&&(!plain(value.modelkatalog)||Object.entries(value.modelkatalog).some(([n,p])=>!['DeepSeek','Gemini','Xiaomi','OpenAI','Meta'].includes(n)||!plain(p)||!Array.isArray(p.modeller)||p.modeller.some(m=>typeof m!=='string'||!(allowedModel('omskriv',m)||allowedModel('billedgenerator',m)))))) throw new Error('Ugyldigt API-modelkatalog.');
       if(!plain(value.hjerner)) throw new Error('Dette er ikke en hjerner.json-fil.');
@@ -167,7 +169,7 @@
   }
   function models() {
     const config=state.drafts.hjerner, saving=config?.sparetilstand===true;
-    const limit=config?.artikelloft||8, disabled=config?'':' disabled';
+    const limit=config?.artikelloft||5, disabled=config?'':' disabled';
     const model=n=>config?.hjerner?.[n]?.model||modelDefault(n);
     const label=m=>MODEL_NAMES[m]||m||'Intet valg';
     const paused=['omskriv','forside_agent','dagens_overblik'];
@@ -199,9 +201,9 @@
         </div>
         <div class="model-controls">
           <label class="toggle-row"><span><strong>Sparetilstand</strong><small>${saving?'Rubrik, resumé og artikel skrives i ét kald.':'Alle redaktionelle trin er tilgængelige.'}</small></span><input id="save-tokens" type="checkbox" role="switch"${saving?' checked':''}${disabled}></label>
-          <label class="model-limit"><span>Artikler pr. kørsel</span><select id="article-limit"${!saving?' disabled':disabled}>${[4,8,12,20,40].map(n=>`<option value="${n}"${(saving?limit:40)===n?' selected':''}>Højst ${n}</option>`).join('')}</select></label>
+          <label class="model-limit"><span>Artikler pr. kørsel</span><select id="article-limit"${!saving?' disabled':disabled}>${ARTICLE_LIMITS.map(n=>`<option value="${n}"${(saving?limit:40)===n?' selected':''}>Højst ${n}</option>`).join('')}</select></label>
         </div>
-        <p class="model-description">${saving?`Op til ${limit*3} kandidater fra de seneste 48 timer. Forsiden vælges automatisk uden AI-redaktionsmøde. Hver artikel kontrolleres mod kilden.`:'AI-redaktøren vælger forsiden. Der kan skrives separate resuméer til op til 200 kandidater.'}</p>
+        <p class="model-description">${saving?`${SCHEDULE} · Højst ${limit*3} artikler pr. døgn med de tre planlagte kørsler. Op til ${limit*3} kandidater pr. kørsel fra de seneste 48 timer. Forsiden vælges automatisk uden AI-redaktionsmøde. Hver artikel kontrolleres mod kilden.`:'AI-redaktøren vælger forsiden. Der kan skrives separate resuméer til op til 200 kandidater.'}</p>
       </section>
       <section class="panel usage-panel">
         <div><h2>Forbrug hos Meta</h2><small>${measured?esc(when(usage.opdateret))+' · '+fmt(usage.maalinger)+' målte svar':'Intet målt forbrug tilgængeligt'}</small></div>
@@ -236,7 +238,7 @@
   }
   function operations() {
     const e=editorStatus(),errors=sourceStatus().filter(k=>k.status==='fejl');
-    return `<div class="settings-grid"><section class="panel">${panelHead('Sådan bliver dine ændringer udgivet','Tre trin fra beslutning til ny udgave.')}<div class="panel-body"><div class="activity-row"><span class="story-number">01</span><div><strong>Gem i projektmappen</strong><p>Tilslut AI NEWS med knappen til venstre. Gem ændringerne direkte i de eksisterende indstillingsfiler.</p></div></div><div class="activity-row"><span class="story-number">02</span><div><strong>Push med GitHub Desktop</strong><p>Gennemse ændringerne, lav et commit og push. Centralen hverken committer eller sender noget automatisk.</p></div></div><div class="activity-row"><span class="story-number">03</span><div><strong>Følg opdateringen</strong><p>Push starter den eksisterende crawler. Den kan også startes manuelt i GitHub Actions.</p><a class="btn btn-primary" href="https://github.com/ainyheder/AI-nyheder/actions/workflows/crawl.yml" target="_blank" rel="noopener">Åbn GitHub Actions ↗</a></div></div></div></section><section class="panel">${panelHead('Seneste drift','Dette er et øjebliksbillede, ikke en liveforbindelse.')}<div class="panel-body">${statusRows()}<div class="notice ${e.status==='reserve'||errors.length?'notice-warn':''}">${esc(e.forklaring||'Der er ingen yderligere status fra redaktionsmødet.')}</div><p class="help">Automatisk kørsel hver 4. time hele døgnet, 37 minutter over kl. 00, 04, 08, 12, 16 og 20 UTC, samt ved push. Den aktuelle kørsel og log findes i GitHub.</p></div></section></div><section class="panel">${panelHead('Det videre arbejde','Dine eksisterende redaktionsværktøjer er bevaret.')}<div class="quick-grid"><a class="quick-action" href="_redaktion/kontrolpanel.html" target="_blank" rel="noopener">${icon('layers')}<span><strong>Opgaver, ønsker & historik</strong><small>Åbn de avancerede redaktionsværktøjer.</small></span><b>↗</b></a><a class="quick-action" href="https://github.com/ainyheder/AI-nyheder/issues" target="_blank" rel="noopener">${icon('signal')}<span><strong>Forslag fra gennemgangen</strong><small>Se projektets issues på GitHub.</small></span><b>↗</b></a></div></section>`;
+    return `<div class="settings-grid"><section class="panel">${panelHead('Sådan bliver dine ændringer udgivet','Tre trin fra beslutning til ny udgave.')}<div class="panel-body"><div class="activity-row"><span class="story-number">01</span><div><strong>Gem i projektmappen</strong><p>Tilslut AI NEWS med knappen til venstre. Gem ændringerne direkte i de eksisterende indstillingsfiler.</p></div></div><div class="activity-row"><span class="story-number">02</span><div><strong>Push med GitHub Desktop</strong><p>Gennemse ændringerne, lav et commit og push. Centralen hverken committer eller sender noget automatisk.</p></div></div><div class="activity-row"><span class="story-number">03</span><div><strong>Følg opdateringen</strong><p>Ændringerne bruges ved næste planlagte kørsel. Du kan starte en ekstra kørsel manuelt i GitHub Actions.</p><a class="btn btn-primary" href="https://github.com/ainyheder/AI-nyheder/actions/workflows/crawl.yml" target="_blank" rel="noopener">Åbn GitHub Actions ↗</a></div></div></div></section><section class="panel">${panelHead('Seneste drift','Dette er et øjebliksbillede, ikke en liveforbindelse.')}<div class="panel-body">${statusRows()}<div class="notice ${e.status==='reserve'||errors.length?'notice-warn':''}">${esc(e.forklaring||'Der er ingen yderligere status fra redaktionsmødet.')}</div><p class="help">${SCHEDULE}. Et push starter ingen ekstra nyhedsproduktion. Se kørsler og log i GitHub.</p></div></section></div><section class="panel">${panelHead('Det videre arbejde','Dine eksisterende redaktionsværktøjer er bevaret.')}<div class="quick-grid"><a class="quick-action" href="_redaktion/kontrolpanel.html" target="_blank" rel="noopener">${icon('layers')}<span><strong>Opgaver, ønsker & historik</strong><small>Åbn de avancerede redaktionsværktøjer.</small></span><b>↗</b></a><a class="quick-action" href="https://github.com/ainyheder/AI-nyheder/issues" target="_blank" rel="noopener">${icon('signal')}<span><strong>Forslag fra gennemgangen</strong><small>Se projektets issues på GitHub.</small></span><b>↗</b></a></div></section>`;
   }
   const renderers={overview,editor,sources,models,images,readers,operations};
   function render() {

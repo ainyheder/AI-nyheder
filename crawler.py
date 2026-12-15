@@ -6173,7 +6173,7 @@ def spareloft():
     if not isinstance(valg, dict) or valg.get("sparetilstand") is not True:
         return None
     antal = valg.get("artikelloft")
-    return antal if type(antal) is int and antal in (4, 8, 12, 20, 40) else 8
+    return antal if type(antal) is int and antal in (4, 5, 8, 12, 20, 40) else 5
 
 
 def nye_kandidater(artikler, nu, loft):

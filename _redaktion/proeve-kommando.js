@@ -238,7 +238,9 @@ async function run() {
     assert.equal(p.d.querySelector('.model-details').open,false);
     p.d.getElementById('save-tokens').click();
     const limit=p.d.getElementById('article-limit');
-    assert.equal(limit.disabled,false);limit.value='4';
+    assert.equal(limit.disabled,false);assert.equal(limit.value,'5');
+    assert.match(p.d.querySelector('.model-description').textContent,/07, 15 og 23 dansk tid.*15 artikler/);
+    limit.value='4';
     limit.dispatchEvent(new p.w.Event('change',{bubbles:true}));
     assert.match(p.d.querySelector('.model-description').textContent,/12 kandidater/);
     await p.app.saveChanges();

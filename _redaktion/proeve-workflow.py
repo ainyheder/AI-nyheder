@@ -230,7 +230,7 @@ class WorkflowTests(unittest.TestCase):
         def vurder(trin, system, bruger, budget):
             self.assertEqual(trin, "kategori")
             inputdata = json.loads(bruger)
-            self.assertIn(len(inputdata), (12, 4))
+            self.assertIn(len(inputdata), (12, 3, 5))
             self.assertNotIn("dansk_resume", inputdata[0])
             return json.dumps([{"id": a["id"], "kategori": "Lanceringer", "nyhed": 4,
                 "betydning": 4, "brugbarhed": 4, "dokumentation": 4, "dansk": 0, "type": "lancering",
@@ -241,7 +241,7 @@ class WorkflowTests(unittest.TestCase):
             root = Path(tmp)
             (root/"data").mkdir()
             (root/"_redaktion").mkdir()
-            (root/"_redaktion/hjerner.json").write_text('{"sparetilstand":true,"artikelloft":4}')
+            (root/"_redaktion/hjerner.json").write_text('{"sparetilstand":true,"artikelloft":5}')
             feeds = root/"feeds.json"
             feeds.write_text(json.dumps({"feeds": [feed]}))
             stack.enter_context(patch.dict(c.os.environ, {"OPSLAG_LIVE":"nej"}))
@@ -265,25 +265,25 @@ class WorkflowTests(unittest.TestCase):
             writer = stack.enter_context(patch.object(c, "kald_ai_brief", side_effect=skriv))
             review = stack.enter_context(patch.object(c, "redaktoer_tjek", return_value={"godkendt":True, "problemer":[]}))
             c.main()
-            ai.assert_called_once()
-            self.assertEqual((writer.call_count, review.call_count), (4, 4))
+            self.assertEqual(ai.call_count, 2)
+            self.assertEqual((writer.call_count, review.call_count), (5, 5))
             data = json.loads(c.OUTPUT_FIL.read_text())
-            self.assertEqual(data["antal"],4)
+            self.assertEqual(data["antal"],5)
             self.assertTrue(all(c.udgivelse.klar(a) for a in data["artikler"]))
             self.assertTrue(data["forside"]["udvalgte"])
-            self.assertEqual(len([a for a in c.udgivelse.laes(root/"_redaktion/udgivelsesdata.json")["kladder"] if a.get("redaktion")]),8)
-            # Otte af de tolv pladser er genbrug. Fire hidtil uvurderede
+            self.assertEqual(len([a for a in c.udgivelse.laes(root/"_redaktion/udgivelsesdata.json")["kladder"] if a.get("redaktion")]),10)
+            # Ti af de femten pladser er genbrug. Fem hidtil uvurderede
             # kladder hentes fra køen og må være de eneste i det næste kald.
-            foerste = json.loads(ai.call_args.args[2])
-            self.assertEqual(len(foerste), 12)
+            foerste = [row for kald in ai.call_args_list for row in json.loads(kald.args[2])]
+            self.assertEqual(len(foerste), 15)
             ai.reset_mock()
             c.main()
             ai.assert_called_once()
             anden = json.loads(ai.call_args.args[2])
-            self.assertEqual(len(anden), 4)
+            self.assertEqual(len(anden), 5)
             self.assertFalse({a["id"] for a in foerste} & {a["id"] for a in anden})
-            self.assertEqual((writer.call_count, review.call_count), (8, 8))
-            self.assertEqual(json.loads(c.OUTPUT_FIL.read_text())["antal"],8)
+            self.assertEqual((writer.call_count, review.call_count), (10, 10))
+            self.assertEqual(json.loads(c.OUTPUT_FIL.read_text())["antal"],10)
 
     def test_main_godkender_foer_billeder_og_bruger_samme_plan_til_overblik(self):
         a = {**self.a, "dato": datetime.now(timezone.utc), "sektioner": copy.deepcopy(DRAFT["sektioner"]), "publicering": {"status": "godkendt"}}
