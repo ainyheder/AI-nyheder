@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-15T09:19:24.055477+00:00",
- "artikler_i_alt": 33,
+ "opdateret": "2026-12-15T09:44:56.853998+00:00",
+ "artikler_i_alt": 34,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -53,32 +53,23 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 2,
-   "som_ekstra": 2,
+   "som_ekstra": 0,
    "seneste": [
     {
-     "rubrik": "Googles Genie 4 ændrer verdener undervejs",
-     "dato": "",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-     "side": "",
-     "hvor": "under",
-     "under": "Genie 4 ændrer digitale verdener undervejs"
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Neon",
-     "dato": "",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
-    },
-    {
      "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
+     "dato": "",
+     "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "Gemini-agenten klarer hverdagsopgaver i baggrunden",
      "dato": "2026-12-14T17:00:00",
      "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-     "side": "artikel/65007ffd2c3938ee.html",
+     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "side": "artikel/d777991bab71f259.html",
      "hvor": "forside",
      "under": ""
     },
@@ -95,10 +86,6 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "The Verge AI",
-     2
-    ],
-    [
-     "Google DeepMind",
      2
     ],
     [
@@ -152,7 +139,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 1,
-   "som_ekstra": 2,
+   "som_ekstra": 1,
    "seneste": [
     {
      "rubrik": "GPT-6.3 Astra slår rivaler på Terminal-Bench",
@@ -162,15 +149,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-6.3 Astra ser bevægelse og hører lyd"
-    },
-    {
-     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
-     "dato": "",
-     "foerst_set": "2026-11-19T13:47:54",
-     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
     },
     {
      "rubrik": "GPT-6.3 Astra laver video med kode",
@@ -185,10 +163,6 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "OpenAI Blog",
-     1
-    ],
-    [
-     "Google DeepMind",
      1
     ]
    ]
@@ -213,7 +187,7 @@ window.KILDER_STATUS = {
      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
      "side": "",
      "hvor": "under",
-     "under": "ChatGPT styrer Mac 17 gange hurtigere"
+     "under": "OpenAI Skydive styrer Mac ved stemmen"
     },
     {
      "rubrik": "Gemini agent kan ringe og handle for dig",
@@ -222,7 +196,7 @@ window.KILDER_STATUS = {
      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
      "side": "",
      "hvor": "under",
-     "under": "Gemini Live kan nu arbejde videre efter opkald"
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
      "rubrik": "Apple udskyder Siri Recap og Live Rewind",
@@ -317,11 +291,15 @@ window.KILDER_STATUS = {
    ],
    "overlap": [
     [
-     "The Verge AI",
-     2
+     "OpenAI Blog",
+     1
     ],
     [
      "Google Gemini",
+     1
+    ],
+    [
+     "The Verge AI",
      1
     ]
    ]
@@ -337,8 +315,17 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 9,
-   "som_ekstra": 2,
+   "som_ekstra": 3,
    "seneste": [
+    {
+     "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
+     "dato": "",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "side": "",
+     "hvor": "under",
+     "under": "OpenAI Skydive styrer Mac ved stemmen"
+    },
     {
      "rubrik": "Gemini bliver agent i én samtale",
      "dato": "",
@@ -346,7 +333,7 @@ window.KILDER_STATUS = {
      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
      "side": "",
      "hvor": "under",
-     "under": "Gemini Live kan nu arbejde videre efter opkald"
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
      "rubrik": "Gemini Transcribe 1 omskriver otte timers lyd",
@@ -358,20 +345,20 @@ window.KILDER_STATUS = {
      "under": "Gemini Transcribe Live 1 klarer støjfyldte telefonsamtaler bedre"
     },
     {
-     "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
-     "dato": "2026-12-14T14:00:00",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-     "side": "artikel/4bd5e142542677ee.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "Meta ville købe millioner af bøger til AI-træning",
      "dato": "2026-12-14T10:27:04",
      "foerst_set": "2026-12-14T21:29:01",
      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
      "side": "artikel/2ec8b6a502e41630.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Siri AI handler nu i Messages og Mail",
+     "dato": "2026-12-14T13:32:19",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "side": "artikel/e133ed5ff50be538.html",
      "hvor": "forside",
      "under": ""
     },
@@ -441,12 +428,16 @@ window.KILDER_STATUS = {
    ],
    "overlap": [
     [
-     "TechCrunch AI",
+     "Google Gemini",
      2
     ],
     [
-     "Google Gemini",
-     2
+     "OpenAI Blog",
+     1
+    ],
+    [
+     "TechCrunch AI",
+     1
     ]
    ]
   },
@@ -464,13 +455,13 @@ window.KILDER_STATUS = {
    "som_ekstra": 1,
    "seneste": [
     {
-     "rubrik": "Gemini Agent rulles ud gratis i Gemini-appen",
+     "rubrik": "Google ruller gratis Gemini Agent ud i dag",
      "dato": "",
      "foerst_set": "2026-12-14T21:29:01",
      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
      "side": "",
      "hvor": "under",
-     "under": "Gemini Live kan nu arbejde videre efter opkald"
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
      "rubrik": "Google vil købe Spirits medarbejderdata til AI",
@@ -533,7 +524,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 5,
+   "i_listen": 9,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -564,6 +555,42 @@ window.KILDER_STATUS = {
      "under": ""
     },
     {
+     "rubrik": "Codex tester MIXI-spil og bygger robot-prototype",
+     "dato": "2026-12-14T00:00:00",
+     "foerst_set": "2026-12-15T09:19:24",
+     "link": "https://openai.com/business/customer-stories/mixi-codex",
+     "side": "artikel/cd69c02bcf747a9e.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "OpenAI Skydive styrer Mac ved stemmen",
+     "dato": "2026-12-14T18:00:00",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://openai.com/index/meet-skydive",
+     "side": "artikel/7f95edc1fb2b37c5.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "OpenAI laver juleværksted med NORAD",
+     "dato": "2026-12-14T20:00:00",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://openai.com/index/norad-tracks-santa-2026",
+     "side": "artikel/384a148c8c3442b9.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Med Codex tog Isabella animationen hele vejen",
+     "dato": "2026-12-14T00:00:00",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+     "side": "artikel/7acefc725aae4417.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "GPT-6.3 Astra ser bevægelse og hører lyd",
      "dato": "2026-12-11T19:00:00",
      "foerst_set": "2026-12-12T01:52:28",
@@ -586,6 +613,14 @@ window.KILDER_STATUS = {
     [
      "Simon Willison AI",
      1
+    ],
+    [
+     "The Verge AI",
+     1
+    ],
+    [
+     "TechCrunch AI",
+     1
     ]
    ]
   },
@@ -596,10 +631,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 15,
-   "i_listen": 4,
+   "status": "fejl",
+   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "hentet": 0,
+   "i_listen": 1,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -610,45 +645,9 @@ window.KILDER_STATUS = {
      "side": "artikel/d437024c60f89a44.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-     "dato": "2026-12-01T16:58:29",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "side": "artikel/957ec146a54a1e6a.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Genie 4 ændrer digitale verdener undervejs",
-     "dato": "2026-11-18T18:13:42",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-     "side": "artikel/5d2eb708222dfe77.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
-     "dato": "2026-11-18T21:35:43",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "side": "artikel/88e5a492fec09122.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
-   "overlap": [
-    [
-     "Google Gemini",
-     2
-    ],
-    [
-     "Simon Willison AI",
-     1
-    ]
-   ]
+   "overlap": []
   },
   {
    "navn": "arXiv cs.AI",

@@ -1,10 +1,10 @@
 {
- "rubrik": "Ugens modeller får ører, øjne og hænder",
- "indledning": "Ugen samles af modeller, der opfatter lyd og bevægelse direkte og udfører opgaver i baggrunden, mens kontrollen stadig følger med.",
+ "rubrik": "Fra svar til sansende og handlende AI-systemer",
+ "indledning": "Ugen samles af modeller, der ikke blot svarer på tekst, men følger lyd og skærm løbende og udfører opgaver i baggrunden – med nye spørgsmål om kontrol og dokumentation.",
  "historier": [
   {
-   "overskrift": "GPT-6.3 Astra ser bevægelse og hører lyd",
-   "tekst": "OpenAI lancerede GPT-6.3 Astra som ny flagskibsmodel med direkte forståelse af bevægelse og lyd i video, stærkere kodning og lavere pris per opgave end rivaler. Brugen i ChatGPT tredobles for Plus-, Pro- og Business-brugere, og API-hastigheden hæves med 25 procent.",
+   "overskrift": "GPT-6.3 Astra forstår lyd og bevægelse",
+   "tekst": "OpenAI lancerede GPT-6.3 Astra, som ifølge producenten scorer højere end Gemini 4 Neon og Claude Fable 5.2 på kodning i terminalen og koster en tiendedel per opgave for Fable. Modellen opfatter nu bevægelse og lyd direkte i video, bruger færre tokens og får tre gange så høj brugsgrænse i ChatGPT Plus, Pro og Business.",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
    "kategori": "Lanceringer",
    "billede": "",
@@ -25,8 +25,8 @@
    "artikel_signatur": "9a69ab7a752a1d7ff8e6dd09517016b6c40680b705c7e8a05ce016df8e8658f0"
   },
   {
-   "overskrift": "Gemini Transcribe Live 1 klarer støjfyldte telefonsamtaler bedre",
-   "tekst": "Google lancerede Gemini Transcribe Live 1 til løbende tale-til-tekst i støj og Gemini Transcribe 1 til optagelser på op til otte timer. Begge modeller understøtter op til 93 sprog, 1.000 tilpassede fagord og tidsstempler på hvert ord.",
+   "overskrift": "Gemini Transcribe lytter live og i lange optagelser",
+   "tekst": "Google lancerede Gemini Transcribe Live 1 til løbende tale-til-tekst i støjfyldte telefonsamtaler og Gemini Transcribe 1 til optagelser på op til otte timer. Begge understøtter op til 93 sprog og 1.000 tilpassede fagord. Live-modellen scorer 2,6 procent fejlord ved streaming, mens den ikke-streamende scorer 2,2 procent i Artificial Analysis.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "kategori": "Lanceringer",
    "billede": "",
@@ -47,13 +47,21 @@
    "artikel_signatur": "b39b9bf70a8da02edc03e3c63b5bb74d3916b98ff5203cfed80767ec14567d34"
   },
   {
-   "overskrift": "ChatGPT styrer Mac 17 gange hurtigere med Skydive",
-   "tekst": "OpenAI ruller Skydive ud i ChatGPTs macOS-app, så GPT-6.1 Terra kan se skærmen som live video, høre stemmen og styre programmer og browser. Opgaver, der før tog elleve minutter, klares nu på cirka to minutter, oplyser OpenAI, men kun på macOS i første omgang.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "overskrift": "Skydive styrer Mac-skærmen med stemmen",
+   "tekst": "OpenAI introducerede Skydive i ChatGPT til macOS, hvor modellen ser en løbende videostrøm af skrivebordet og styrer programmer med tale eller tekst. På OSWorld 2.1 tog opgaver cirka to minutter mod tidligere elleve, med nøjagtighed på niveau med GPT-6.1 Terra. Udrulningen starter til Pro-brugere uden for EU, Storbritannien og Schweiz.",
+   "link": "https://openai.com/index/meet-skydive",
    "kategori": "Lanceringer",
    "billede": "",
-   "dato": "2026-12-14T14:00:00-05:00",
+   "dato": "2026-12-14T18:00:00+00:00",
    "andre": [
+    {
+     "kilde": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
+     "resume_da": "OpenAIs nye Skydive lader ChatGPT se skærmen live, markere vigtige steder og udføre opgaver på cirka to minutter mod tidligere elleve minutter.",
+     "dato": "2026-12-14T14:00:00-05:00",
+     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+    },
     {
      "kilde": "TechCrunch AI",
      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
@@ -63,24 +71,32 @@
      "foerst_set": "2026-12-14T21:29:01.028891+00:00"
     }
    ],
-   "titel": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
-   "resume_da": "OpenAIs nye Skydive lader ChatGPT se skærmen live, markere vigtige steder og udføre opgaver på cirka to minutter mod tidligere elleve minutter.",
-   "artikel_signatur": "66dfe51fc7619399f4f20c08a15fb75573d1255f0b188d2b6fc499369265da5c"
+   "titel": "Meet Skydive",
+   "rubrik": "OpenAI Skydive styrer Mac ved stemmen",
+   "resume_da": "Skydive omsætter tale og tekst til handlinger på Mac-skærmen i realtid, med levende video, afbrydelser undervejs og målt hastighed langt over tidligere computerstyring.",
+   "artikel_signatur": "e9721000231e430359b2f18fb628b4107c8daa40c633c67dbbf211eb2ec1598b"
   },
   {
-   "overskrift": "Gemini Live kan nu arbejde videre efter opkald",
-   "tekst": "Gemini Live kan nu fortsætte opgaver i baggrunden på tværs af Gmail, Kalender, Drive, Docs og Sheets, også efter opkald eller låst telefon. Den skal bede om tilladelse før afsendelse og redigering, og funktionen rulles gratis ud på Android og iOS på over 70 sprog.",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "overskrift": "Gemini-agenten arbejder videre i baggrunden",
+   "tekst": "Google åbnede Gemini agent i USA, Canada, Australien og Sydkorea. Agenten arbejder på tværs af Gmail, Kalender, Drev, Fotos og nettet, kan ringe til virksomheder og fortsætte opgaver efter en Gemini Live-samtale, mens brugeren følger med i Activity. Afsendelse af beskeder og gennemførelse af køb kræver godkendelse.",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
    "kategori": "Lanceringer",
-   "billede": "",
+   "billede": "data/img/f0f1feb29c4c367d.webp",
    "dato": "2026-12-14T17:00:00+00:00",
    "andre": [
     {
+     "kilde": "Google Gemini",
+     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+     "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
+     "resume_da": "Gemini Live kan nu udføre opgaver på tværs af Google-apps i baggrunden, mens samtalen fortsætter, og melde sig, når arbejdet er færdigt.",
+     "dato": "2026-12-14T17:00:00+00:00",
+     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+    },
+    {
      "kilde": "Ars Technica AI",
      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-     "rubrik": "Gemini Agent rulles ud gratis i Gemini-appen",
-     "resume_da": "Den kan arbejde på tværs af Gmail, Drev og kalender og fortsætte opgaver i baggrunden efter din tilladelse.",
+     "rubrik": "Google ruller gratis Gemini Agent ud i dag",
+     "resume_da": "Assistenten kan udføre opgaver på tværs af apps med tekst og stemme og rulles ud i fire lande til både gratis og betalte konti.",
      "dato": "2026-12-14T17:00:04+00:00",
      "foerst_set": "2026-12-14T21:29:01.028891+00:00"
     },
@@ -101,14 +117,14 @@
      "foerst_set": "2026-12-14T21:29:01.028891+00:00"
     }
    ],
-   "titel": "The biggest upgrade to Gemini Live yet",
-   "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
-   "resume_da": "Gemini Live kan nu udføre opgaver på tværs af Google-apps i baggrunden, mens samtalen fortsætter, og melde sig, når arbejdet er færdigt.",
-   "artikel_signatur": "a2c1a7daeff0d39d7560e86edc60baf4029b13f9390f2c3474f4ab1ab2c4be2d"
+   "titel": "Meet the new Gemini agent, built to stay steps ahead",
+   "rubrik": "Gemini-agenten klarer hverdagsopgaver i baggrunden",
+   "resume_da": "Google åbner agenten i fire lande og lader den arbejde på tværs af Gmail, Kalender og nettet, mens brugeren følger med og godkender vigtige handlinger.",
+   "artikel_signatur": "6e1024e27232a21a09442f1b104194161123caea44ae1e23e6f974f917174134"
   },
   {
    "overskrift": "GPT-6 Cyber fandt 146 fejl i Firefox",
-   "tekst": "Mozilla lod GPT-6 Cyber arbejde selvstændigt med Firefox-koden i cirka tre uger med egne agenter og fuzzing-værktøjer. Systemet fandt 146 fejl, herunder 17 alvorlige sårbarheder, som Mozilla efterprøvede med ingeniører, før rettelserne kunne nå ud til brugerne.",
+   "tekst": "Mozilla lod GPT-6 Cyber arbejde selvstændigt med Firefox-koden i cirka tre uger. Systemet fandt 146 fejl, herunder 17 alvorlige sårbarheder, som Mozilla efterprøvede med egne værktøjer og ingeniører. Variant scanning, jagten på mønstre fra kendte fejl, fandt blandt andet 14 nye fejl i et forsøg med udgangspunkt i 198 tidligere mål.",
    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
    "kategori": "Samfund & etik",
    "billede": "",
@@ -118,42 +134,54 @@
    "rubrik": "GPT-6 Cyber fandt 146 fejl i Firefox",
    "resume_da": "På cirka tre uger afslørede systemet 17 alvorlige sårbarheder, som Mozilla efterprøvede med egne værktøjer og ingeniører, før rettelserne kunne nå ud.",
    "artikel_signatur": "3a3af8c2116acbb36217de5e895157d0792a15a3ec110112ab7eff7c240d5738"
+  },
+  {
+   "overskrift": "SynthID læser også C2PA-oplysninger",
+   "tekst": "Google udvidede SynthID Detector til også at læse C2PA-oplysninger, der beskriver, hvem der producerede en fil, hvilke værktøjer der blev brugt, og hvordan den blev ændret. Samtidig gøres Verify AI API generelt tilgængeligt til billeder, og HeyGen vil begynde at bruge SynthID til AI-video og avatarer.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "kategori": "Samfund & etik",
+   "billede": "",
+   "dato": "2026-12-11T23:13:05+00:00",
+   "andre": [],
+   "titel": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "rubrik": "Google SynthID Detector læser nu C2PA-oplysninger",
+   "resume_da": "Værktøjet viser nu apps og redigeringshistorik bag billeder og videoer, så AI-lavet eller AI-redigeret indhold bliver lettere at gennemskue.",
+   "artikel_signatur": "50ff1a60fbbe2ace5de584091c7d7099fbc12e77e78c6b73218c7b6d3b764c8a"
   }
  ],
  "overblik": [
   {
-   "tekst": "Ugens vigtigste forandring er, at modellerne rykker tættere på verden uden for teksten. GPT-6.3 Astra opfatter for første gang bevægelse og lyd direkte i video i stedet for kun udskrifter eller enkeltbilleder, så tonefald og baggrundslyde kan bruges.eksempelvis til at genskabe boldens vej i 3D fra ketcher-slag i en tennisvideo. Google går samme vej fra den anden side med Gemini Transcribe Live 1 og Gemini Transcribe 1, hvor live tale-til-tekst skal holde ordene korrekte gennem støj på en telefonlinje, mens den længere model kan behandle otte timers optagelser med tidsstempler og op til otte talere.",
+   "tekst": "Periodens vigtigste skift er fra modeller, der behandler enkelte beskeder, til systemer der følger verden løbende. OpenAI oplyser, at GPT-6.3 Astra nu opfatter bevægelse og lyd direkte i video, så tonefald og handling kan bruges sammen i stedet for kun en transskription eller enkeltbilleder. Google tager samme retning specialiseret: Gemini Transcribe Live 1 omsætter tale til tekst, mens samtalen foregår, også med baggrundsstøj, korte svar og op til 1.000 fagord. Forskellen er rækkevidde: Astra forbinder lyd, billeder, kodning og engineering i én flagskibsmodel, mens Googles modeller snævrer opgaven ind til tale, men gør den klar til kundeservice, møder og undertekster.",
    "links": [
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
    ]
   },
   {
-   "tekst": "Når modellerne kan se og høre situationen, bliver næste skridt at handle i den. Skydive lader ChatGPT følge skærmen som en direkte videostrøm, bearbejde stemmen og styre programmer og browser, mens Gemini Live fortsætter opgaver på tværs af Google-apps, også efter opkaldet er slut eller telefonen er låst. Forskellen er tempo og sted: OpenAI viser fremdriften med markeringer oven på skærmen og lover cirka to minutter mod elleve før, mens Google lader arbejdet køre parallelt, så samtalen kan fortsætte og ændre retning undervejs. Begge kræver tilladelse før indgribende ændringer som afsendelse eller sletning.",
+   "tekst": "Når modeller kan se og høre løbende, begynder de også at handle mere selvstændigt. Med Skydive følger ChatGPT hele skrivebordet som videostrøm og klikker, skriver og navigerer, mens brugeren kan afbryde eller gribe ind med musen; testtiden faldt til cirka to minutter per opgave mod elleve før. Gemini agent arbejder på tværs af Gmail, Kalender og nettet og kan fortsætte efter en samtale, men kræver godkendelse til beskeder og køb. Begge produkter viser samme greb: brugeren følger og kan overtage, men initiativet flyttes fra enkeltkommandoer til længere forløb.",
    "links": [
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    "https://openai.com/index/meet-skydive",
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
    ]
   },
   {
-   "tekst": "Samme evne til selvstændig handling kalder på kontrol. Hos Mozilla arbejdede GPT-6 Cyber i cirka tre uger med Firefox-koden, men hvert fund skulle bestå en fast kontrol, blive vurderet af en anden agent og til sidst godkendes af en browseringeniør, før en rettelse kunne sendes videre. Det ligner mønsteret i ugens øvrige lanceringer: Skydive skal spørge om lov før permanente sletninger, Gemini Live før e-mail og kalenderændringer, og Astra skal forklare sine løsninger bedre. Fællesnævneren er ikke, at modellerne bliver mere menneskelige, men at de får adgang til flere sanser og handlinger, mens mennesker beholder vetoretten.",
+   "tekst": "Netop fordi handlinger og indhold bliver sværere at skelne fra menneskeligt arbejde, fylder dokumentation og efterprøvning mere. Mozilla lod GPT-6 Cyber lede efter sårbarheder i Firefox, men krævede både automatisk kontrol, en anden agents vurdering og en ingeniørs godkendelse, før rettelser kunne nå ud. Parallelt udvider Google SynthID Detector med C2PA-oplysninger om oprindelse og redigeringshistorik, så AI-lavet eller AI-redigeret indhold kan spores ad to spor. Ugens udvikling er derfor dobbelt: modellerne bliver mere opmærksomme og handlekraftige, og israelske? Nej: og kravet om beviser for, hvad de har gjort, og hvor indhold kommer fra, vokser med evnerne.",
    "links": [
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
    ]
   }
  ],
- "tendens": "Skydive rulles foreløbig kun ud på macOS til Pro- og virksomhedsbrugere, mens brugere i EØS, Schweiz og Storbritannien er undtaget, og en Windows-version er planlagt. Om udrulningen udvides, er endnu uafklaret.",
+ "tendens": "",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "057a6048ccc59d23f35087f4a33d83948923fdfab00977e4b5c2a8bb0c411198",
- "dato": "2026-12-15T09:38:28.346465+00:00",
- "opdateret": "2026-12-15T09:38:28.346465+00:00",
+ "basis_signatur": "f0ea1a5e2eb651e87343f4863e658ec7fd92bcf907d7da73235801f24c62f3fe",
+ "dato": "2026-12-15T09:49:28.102505+00:00",
+ "opdateret": "2026-12-15T09:49:28.102505+00:00",
  "periode_fra": "2026-12-07T23:00:00+00:00",
  "periode_til": "2026-12-14T23:00:00+00:00",
  "stats": {
-  "historier": 27,
+  "historier": 31,
   "kilder": 8
  }
 }

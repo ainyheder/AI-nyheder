@@ -1,101 +1,12 @@
 {
-  "opdateret": "2026-12-15T09:19:24.055477+00:00",
-  "status": "reserve",
-  "model": "muse-ember-1.1",
-  "reasoning_effort": "low",
-  "regelbaseret_udvalg": [
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
-  ],
-  "input_fingerprint": "bee36019e9c20004",
-  "forklaring": "Den færdige udgave blev ikke godkendt mod kilderne",
-  "kontrolproblemer": [
-    "Fire anbefalinger (Oracle, Perplexity, Meta/Project Vellum og lægekloner) har tom kildeliste; deres konkrete tal og påstande om bl.a. 638 mia. dollar i RPO, 35 mia. dollars værdiansættelse, 20 mio. bøger og 87 % nøjagtighed kan derfor ikke kontrolleres mod læst materiale og bygger reelt kun på korte resumeer.",
-    "De tre hovedhistorier (Skydive, Gemini agent og Apple 27.3) er indbyrdes forskellige og i hovedtræk understøttet af kilderne, men udsendelsen kan ikke godkendes, før anbefalingerne enten dokumenteres med fulde kilder eller fjernes."
-  ],
-  "modelkald": 5,
-  "kildehentninger": 8,
-  "vaerktoejer": [
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "find_kilder",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "laes_kilde",
-      "fejl": null
-    },
-    {
-      "vaerktoej": "aflever_udgave",
-      "fejl": null
-    }
-  ],
-  "kildegrundlag": [
-    {
-      "link": "https://openai.com/index/meet-skydive",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "grundlag": "kildetekst"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "grundlag": "kildetekst"
-    }
-  ],
+  "opdateret": "2026-12-15T09:44:56.853998+00:00",
+  "status": "sparetilstand",
+  "modelkald": 0,
+  "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "udgivet_udvalg": [
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "https://openai.com/index/meet-skydive"
   ],
-  "afventer_artikler": 156
+  "afventer_artikler": 147
 }
