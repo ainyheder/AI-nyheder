@@ -1,0 +1,15 @@
+.listen{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:16px}
+.listen button{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  color:#d5ff5f;background:#d5ff5f0d;border:1px solid #d5ff5f47;border-radius:26px;
+  min-height:42px;padding:0 15px;cursor:pointer;font:550 .875rem/1.2 Inter,system-ui,sans-serif;letter-spacing:-.02em}
+.listen button[hidden]{display:none}
+.listen button:hover{background:#d5ff5f1a}
+.listen button.listen-stop{color:#e6e9ed;border-color:#ffffff30;background:#ffffff06}
+.listen svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.listen small{color:#e2dee7;font-size:.81rem}
+.listen small:empty{display:none}
+.mag-back{flex-wrap:wrap}
+.mag-back .listen{margin:0}
+.mag-back .mag-save{margin-left:auto}
+@media(max-width:580px){.mag-back .listen{flex-basis:100%}.mag-back{gap:12px}.mag-back .listen button{min-height:40px}}
+@media print{.listen{display:none}}

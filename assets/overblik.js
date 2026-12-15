@@ -132,7 +132,7 @@
     }catch{}
     return new Set();
   }
-  function init(stories,select){
+  function init(stories,select,personalize){
     const fresh=sinceLastVisit(stories);
     const lookup=new Map(stories.map(a=>[a,new Set(topics(a))]));
     const bar=make('div','discover');
@@ -148,14 +148,23 @@
     const prefs=panel('Mine interesser','preferences');
     const trends=panel('AI-trends','trends');
     const options=new Map(groups.flatMap(([,items])=>items.map(([id,label])=>[id,label])));
-    let saved=[];
+    let saved=[],priority=true;
     try{
       const ids=JSON.parse(localStorage.getItem('mineInteresser')||'[]');
       if(Array.isArray(ids))saved=ids.filter(id=>options.has(id));
+      priority=localStorage.getItem('personligForside')!=='fra';
     }catch{}
+    const matchesSaved=a=>saved.some(id=>lookup.get(a)?.has(id));
+    const apply=()=>personalize(priority&&saved.length?matchesSaved:null);
+    apply();
+    const priorityLabel=make('label','priority-setting');
+    const toggle=make('input','');
+    toggle.type='checkbox';
+    priorityLabel.append(toggle,'Vis mine interesser først på forsiden');
     const prefButton=control('Mine interesser',()=>{
       for(const b of prefs.content.querySelectorAll('button[data-topic]'))
         b.setAttribute('aria-pressed',String(saved.includes(b.dataset.topic)));
+      toggle.checked=priority;
       prefs.dialog.showModal();prefs.dialog.scrollTop=0;
     });
     prefButton.setAttribute('aria-haspopup','dialog');
@@ -164,7 +173,7 @@
     trendButton.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 18l7-7 4 4 9-10m-7 0h7v7"/></svg>');
     const count=()=>{prefButton.textContent='Mine interesser'+(saved.length?' · '+saved.length:'');};
     count();
-    prefs.content.append(make('p','','Vælg det, du vil følge. Dine valg gemmes kun i denne browser.'));
+    prefs.content.append(make('p','','Vælg det, du vil følge. Dine valg gemmes kun i denne browser.'),priorityLabel);
     trends.content.append(make('p','', 'Antal historier i denne udgave. Navne og produkter tælles én gang pr. overskrift. Vælg en række for at læse historierne.'));
     const matchesId=id=>a=>lookup.get(a)?.has(id);
     for(const [group,items] of groups){
@@ -192,15 +201,25 @@
     const actions=make('div','pref-actions');
     const reset=make('button','','Fravælg alle');
     reset.onclick=()=>prefs.content.querySelectorAll('[data-topic]').forEach(b=>b.setAttribute('aria-pressed','false'));
-    const show=make('button','','Vis nyheder');
-    show.onclick=()=>{
+    const show=make('button','','Gem og vis');
+    const only=make('button','','Kun valgte');
+    only.title='Gem og vis kun de valgte emner';
+    function save(filter){
       saved=[...prefs.content.querySelectorAll('[aria-pressed=true]')].map(b=>b.dataset.topic);
+      priority=toggle.checked;
       count();prefs.dialog.close();
-      try{localStorage.setItem('mineInteresser',JSON.stringify(saved));}
+      try{
+        localStorage.setItem('mineInteresser',JSON.stringify(saved));
+        localStorage.setItem('personligForside',priority?'til':'fra');
+      }
       catch{window.AIMagasin.notify('Valgene gælder kun, så længe siden er åben.');}
-      select(saved.length?'Mine interesser':'',saved.length?a=>saved.some(id=>lookup.get(a)?.has(id)):null);
-    };
-    actions.append(reset,show);prefs.content.append(actions);
+      apply();
+      if(filter&&saved.length)select('Mine interesser',matchesSaved);
+      else select('',null);
+    }
+    show.onclick=()=>save(false);
+    only.onclick=()=>save(true);
+    actions.append(reset,only,show);prefs.content.append(actions);
   }
   window.AIOverblik={init,artwork,illustrate,related,browse};
 })();

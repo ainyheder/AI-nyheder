@@ -23,6 +23,7 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   const dom=new JSDOM(html,{url:'https://ainyheder.com/'+hash,runScripts:'outside-only',pretendToBeVisual:true,virtualConsole:vc});
   const w=dom.window;
   w.Date.now=()=>now;
+  w.scrollTo=()=>{};
   w.HTMLElement.prototype.scrollIntoView=function(){};
   w.HTMLDialogElement.prototype.showModal=function(){this.open=true;};
   w.HTMLDialogElement.prototype.close=function(){this.open=false;};
@@ -55,6 +56,12 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   sunoPage.close();
   const test=await mount();const {w}=test,d=w.document;
   ok(!d.querySelector('.discover-new'),'Første besøg har ingen tidligere udgave');
+  const quickSearch=await mount();
+  const field=quickSearch.w.document.getElementById('soeg');
+  field.value='Claude & Gemini';
+  field.dispatchEvent(new quickSearch.w.Event('input'));
+  ok(quickSearch.w.document.getElementById('arkivLink').hash==='#query=Claude%20%26%20Gemini','Arkivlink opdateres før en forsinket søgning');
+  quickSearch.close();
   const paths=JSON.parse(w.localStorage.getItem('sidsteUdgave'));
   const returning=await mount(real,{previous:paths.slice(1)});
   const rd=returning.w.document;
@@ -62,9 +69,23 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   ok(rd.querySelectorAll('.news-row').length===1&&rd.querySelector('.news-row .story-link').pathname===paths[0],'Nyt siden sidst viser kun tilkomne historier');
   rd.querySelector('.discover [aria-haspopup]').click();
   rd.querySelector('[data-topic=robot]').click();
-  rd.querySelector('.pref-actions button:last-child').click();
+  rd.querySelector('.pref-actions button:nth-child(2)').click();
   ok(returning.w.localStorage.getItem('mineInteresser')==='["robot"]','Interesser gemmes lokalt');
   ok([...rd.querySelectorAll('.news-row h3')].every(h=>/robot|humanoid/i.test(h.textContent)),'Valgte emner filtrerer listen');
+  rd.querySelector('.discover [aria-haspopup]').click();
+  rd.querySelector('.pref-actions button:last-child').click();
+  if(real.artikler.some(a=>/robot|humanoid/i.test(a.rubrik))){
+    ok(/robot|humanoid/i.test(rd.querySelector('.lead-story h2').textContent),'Interesser står først på hele forsiden');
+    ok(rd.querySelector('.news-row'),'Andre emner er stadig synlige');
+  }
+  rd.querySelector('.discover [aria-haspopup]').click();
+  rd.querySelector('.priority-setting input').checked=false;
+  rd.querySelector('.pref-actions button:last-child').click();
+  ok(rd.querySelector('.lead-story h2').textContent===d.querySelector('.lead-story h2').textContent,'Prioriteringen kan slås fra');
+  ok(returning.w.localStorage.getItem('mineInteresser')==='["robot"]','Prioritering ændrer ikke valgte interesser');
+  rd.querySelector('.discover [aria-haspopup]').click();
+  rd.querySelector('.pref-actions button:first-child').click();
+  rd.querySelector('.pref-actions button:last-child').click();
   rd.querySelector('.discover button:last-child').click();
   const trend=rd.querySelector('.trend');
   trend.click();

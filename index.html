@@ -60,9 +60,11 @@
 <link rel="stylesheet" href="assets/forside.css?v=3">
 <link rel="stylesheet" href="/assets/magasin.css?v=1">
 <script src="/assets/magasin.js?v=2" defer></script>
-<link rel="stylesheet" href="/assets/overblik.css?v=1">
-<script src="/assets/overblik.js?v=1" defer></script>
-<script src="assets/nyheder.js?v=19" defer></script>
+<link rel="stylesheet" href="/assets/overblik.css?v=2">
+<script src="/assets/overblik.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/oplaesning.css?v=1">
+<script src="/assets/oplaesning.js?v=1" defer></script>
+<script src="assets/nyheder.js?v=20" defer></script>
 </head>
 <body class="news-home">
 <a class="skip-link" href="#hovedindhold">Spring til nyhederne</a>
@@ -83,6 +85,7 @@
       <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Søg i nyhederne</span><input type="search" id="soeg" placeholder="Søg efter emne, værktøj eller virksomhed" autocomplete="off" enterkeyhint="search"></label>
       <label class="sort-field"><span class="sr-only">Sortér nyheder</span><select id="sortering"><option value="anbefalet">Udvalgte + nyeste</option><option value="nyeste">Nyeste først</option></select></label>
     </div>
+    <a class="archive-link" id="arkivLink" href="/arkiv.html">Søg i hele nyhedsarkivet ↗</a>
     <div class="category-list" id="kategorier" aria-label="Filtrér efter emne"></div>
     <div class="filter-status"><span id="filterBeskrivelse">Nye modeller og væsentlige nyheder først</span><button id="nulstil" hidden>Nulstil filtre</button></div>
   </search>
@@ -122,7 +125,7 @@
     </aside>
   </div>
 </main>
-<footer class="site-footer wrap"><a class="brand" href="./" aria-label="AI-nyheder, forsiden"><img src="assets/ai-mark.svg" alt="" width="32" height="32"><span><span class="brand-accent">nyheder</span></span></a><p>Et skridt foran. På dansk.</p><nav aria-label="Bundnavigation"><a href="om.html">Om os</a><a href="cookies.html">Privatliv og lagring</a><a href="faq.html">Spørgsmål og svar</a><a href="feed.xml">RSS</a></nav><span>© 2026 AI-nyheder</span></footer>
+<footer class="site-footer wrap"><a class="brand" href="./" aria-label="AI-nyheder, forsiden"><img src="assets/ai-mark.svg" alt="" width="32" height="32"><span><span class="brand-accent">nyheder</span></span></a><p>Et skridt foran. På dansk.</p><nav aria-label="Bundnavigation"><a href="/arkiv.html">Nyhedsarkiv</a><a href="om.html">Om os</a><a href="cookies.html">Privatliv og lagring</a><a href="faq.html">Spørgsmål og svar</a><a href="feed.xml">RSS</a></nav><span>© 2026 AI-nyheder</span></footer>
 <dialog id="laeser" class="reader-dialog" aria-labelledby="laeserTitel"><div class="reader-toolbar"><span class="read-progress" aria-hidden="true"></span><a href="./" class="reader-brand" aria-label="AI-nyheder, forsiden"><img src="assets/ai-mark.svg" alt="" width="28" height="28">nyheder</a><button id="lukLaeser" class="close-reader" aria-label="Luk artiklen">Luk <span aria-hidden="true">×</span></button></div><article id="artikelIndhold" class="reader-content"></article></dialog>
 <div class="toast" id="besked" role="status" hidden></div>
 <noscript><div class="wrap notice">Aktivér JavaScript for at se nyhedsoverblikket. Du kan også læse <a href="uge.html">ugens overblik</a> eller følge vores <a href="feed.xml">RSS-feed</a>.</div></noscript>

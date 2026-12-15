@@ -1,0 +1,36 @@
+// Test arkiv og afspiller uden netværk, mikrofon eller et kald til en stemmetjeneste.
+const {JSDOM}=require('jsdom');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+const data=JSON.parse(read('data/arkiv.json'));
+const pages=[...read('sitemap-artikler.xml').matchAll(/artikel\/(\w+)\.html/g)].map(m=>m[1]);
+assert.deepEqual(data.map(a=>a.id).sort(),pages.sort());
+const {window:w}=new JSDOM(read('arkiv.html'),{url:'https://ainyheder.com/arkiv.html#query=Claude',runScripts:'outside-only'});
+let last,cancellations=0;
+w.SpeechSynthesisUtterance=class{ constructor(text){this.text=text;} };
+w.speechSynthesis={speak(u){ last=u; },cancel(){ cancellations++; },getVoices:()=>[{lang:'da-DK',localService:true}]};
+w.fetch=async url=>({ok:true,json:async()=>data,text:async()=>read(url.slice(1))});
+for(const f of ['magasin','oplaesning','arkiv'])w.eval(read('assets/'+f+'.js'));
+const $=s=>w.document.querySelector(s);
+const tick=()=>new Promise(resolve=>setImmediate(resolve));
+(async()=>{
+  await tick();
+  assert.equal($('#query').value,'Claude');
+  assert.match($('.hit').textContent,/Claude/i);
+  $('#clear').click();
+  assert.equal(w.document.querySelectorAll('.hit').length,20);
+  $('#more').click();assert.equal(w.document.querySelectorAll('.hit').length,40);
+  $('#month').value=data.at(-1).dato.slice(0,7);$('#month').dispatchEvent(new w.Event('change'));
+  const first=$('.hit');
+  first.querySelector('.listen-play').click();await tick();
+  assert.equal(last.lang,'da-DK');assert.equal(last.text,first.querySelector('h2').textContent);
+  const title=last;last.onend();assert.notEqual(last.text,title.text);
+  const resume=last;first.querySelector('.listen-play').click();
+  assert.equal(cancellations,1);resume.onend();assert.equal(last,resume);
+  first.querySelector('.listen-play').click();assert.equal(last.text,resume.text);
+  first.querySelector('.listen-stop').click();assert.equal(cancellations,2);
+  assert.equal(first.querySelector('.listen-play').textContent,'Lyt');
+  $('#query').value='xzzxx114477nobody';$('#query').dispatchEvent(new w.Event('input'));
+  assert.equal($('.hit'),null);assert.match($('#result').textContent,/Ingen historier/);
+  w.close();console.log('OK: Arkiv, sitemap, søgning, måned, flere resultater og afspilning.');
+})().catch(err=>{console.error(err);process.exitCode=1;});

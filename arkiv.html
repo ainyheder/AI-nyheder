@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nyhedsarkiv · AI-nyheder</title>
+<meta name="description" content="Find tidligere AI-nyheder på dansk. Søg på virksomhed, produkt eller emne, og afgræns til en bestemt måned.">
+<link rel="canonical" href="https://ainyheder.com/arkiv.html">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="/assets/ai-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/skrifter.css?v=2">
+<link rel="stylesheet" href="/assets/magasin.css?v=1">
+<link rel="stylesheet" href="/assets/oplaesning.css?v=1">
+<link rel="stylesheet" href="/assets/arkiv.css?v=1">
+<script src="/assets/magasin.js?v=2" defer></script>
+<script src="/assets/oplaesning.js?v=1" defer></script>
+<script src="/assets/arkiv.js?v=1" defer></script>
+</head>
+<body>
+<header><div class="masthead">
+  <a href="/" class="brand" aria-label="AI-nyheder, forsiden"><img src="/assets/ai-mark.svg" width="36" height="36" alt="">nyheder</a>
+  <div class="header-actions"><a href="/">← Nyheder</a></div>
+</div></header>
+<main>
+  <div class="archive-top"><h1>Nyhedsarkiv</h1><p id="interval"></p></div>
+  <form role="search">
+    <label class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+    <input id="query" type="search" aria-label="Søg i arkivet" placeholder="Søg i overskrifter og resuméer" maxlength="160" autocomplete="off"></label>
+    <select aria-label="Emne" id="category"><option value="">Alle emner</option></select>
+    <select aria-label="Måned" id="month"><option value="">Alle måneder</option></select>
+  </form>
+  <div class="summary"><p role="status" id="result">Henter artikler …</p><button id="clear" hidden>Nulstil</button></div>
+  <noscript>Slå JavaScript til for at søge i arkivet.</noscript>
+  <section id="hits" aria-label="Søgeresultater"></section>
+  <button id="more" hidden>Vis flere historier ↓</button>
+</main>
+<footer><a href="/">Dagens nyheder</a><a href="/om.html">Om os</a><a href="/cookies.html">Privatliv og lagring</a></footer>
+</body>
+</html>

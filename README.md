@@ -186,6 +186,28 @@ fælles emner, kategorier og virksomheder. På forsiden følger bladring et
 eventuelt filter. Direkte artikellinks bruger rækkefølgen i det offentlige
 nyhedsfeed.
 
+Når **Vis mine interesser først på forsiden** er valgt, står matchende
+historier først i deres oprindelige rækkefølge. De øvrige kan stadig læses.
+Slå valget fra for at få redaktionens rækkefølge tilbage. Indstillingen
+ligger som `personligForside` i den samme browser.
+
+## Arkiv, oplæsning og delingskort
+
+* `arkiv.html` søger i overskrifter og resuméer i `data/arkiv.json`. Crawleren
+  bygger registret ud fra de samme sider som artiklernes sitemap. Til lokal
+  genopbygning fra sitemappet køres `python3 _redaktion/arkiv.py`.
+* **Læs højt** bruger browserens talesyntese med dansk som sprog. En lokal
+  dansk stemme foretrækkes. Stemmer og tilgængelighed afhænger af enheden.
+  Arkivet henter den enkelte artikels tekst ved tryk på **Lyt**. Efter
+  pause fortsætter afspilleren fra starten af det aktuelle tekststykke.
+* `_redaktion/delingskort.py` laver delingskort på 1200 × 630 pixels til
+  aktuelle og kommende artikler. Filnavnet afhænger af indholdet. Bevar
+  tidligere kort, som permanente sider og delte links henviser til.
+  `_redaktion/inter-latin.ttf` er en ukomprimeret udgave af projektets
+  Inter-skrift under [SIL OFL](assets/fonts/OFL-Inter.txt).
+* Test med `node _redaktion/proeve-arkiv.js` (jsdom) og
+  `python3 _redaktion/proeve-delingskort.py` (Pillow).
+
 ## Se siden lokalt
 
 Fra projektmappen:

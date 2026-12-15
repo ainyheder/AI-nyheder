@@ -3515,7 +3515,7 @@ def _billedfil(a: dict) -> str:
         return ""
 
 
-def _artikel_side_html(a: dict) -> str:
+def _artikel_side_html(a: dict, delingskort="") -> str:
     rubrik = html.escape(str(a.get("rubrik") or a.get("titel") or ""))
     resume = html.escape(str(a.get("resume_da") or a.get("resume") or ""))
     slug = _artikel_slug(a["link"])
@@ -3528,6 +3528,14 @@ def _artikel_side_html(a: dict) -> str:
         if (ROOT / original).is_file():
             delingsfil = original
     billede = f"{SITE_URL}/{delingsfil}" if delingsfil else f"{SITE_URL}/assets/og.png"
+    grafisk_kort = ""
+    if delingskort:
+        billede = f"{SITE_URL}/{delingskort}"
+        grafisk_kort = f"""
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{rubrik}">
+<meta name="twitter:image" content="{billede}">"""
     haendelsesdato = redaktion.dato(a)
     dato_vis = haendelsesdato.strftime('%d.%m.%Y') if haendelsesdato else ''
     ordantal = sum(len(str(sek.get('tekst') or '').split()) for sek in a.get('sektioner', [])) + len(str(a.get('resume_da') or '').split())
@@ -3603,7 +3611,7 @@ def _artikel_side_html(a: dict) -> str:
         "publisher": {"@type": "Organization", "name": "AI-nyheder", "url": SITE_URL},
     }
     if billedfil:
-        ld["image"] = billede
+        ld["image"] = f"{SITE_URL}/{delingsfil}"
     if a.get("dato"):
         ld["datePublished"] = haendelsesdato.isoformat() if haendelsesdato else a["dato"]
         # Bevidst ikke dateModified: "foerst_set" er hvornår crawleren så
@@ -3630,7 +3638,7 @@ def _artikel_side_html(a: dict) -> str:
 <meta property="og:title" content="{rubrik}">
 <meta property="og:description" content="{resume}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{billede}">
+<meta property="og:image" content="{billede}">{grafisk_kort}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
@@ -3671,7 +3679,9 @@ footer a {{ color:var(--accent); }}
 <link rel="stylesheet" href="/assets/magasin.css?v=1">
 <script src="/assets/magasin.js?v=2" defer></script>
 <link rel="stylesheet" href="/assets/overblik.css?v=1">
-<script src="/assets/overblik.js?v=1" defer></script>
+<script src="/assets/overblik.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/oplaesning.css?v=1">
+<script src="/assets/oplaesning.js?v=1" defer></script>
 </head>
 <body>
 <a class="article-skip" href="#artikeltekst">Spring til artiklen</a>
@@ -3965,6 +3975,17 @@ def _side_har_indhold(h: str) -> bool:
     return "<h2>" in h or 'class="boks"' in h
 
 
+def _udgivelsesside(a, slug):
+    from _redaktion import delingskort
+    dato = redaktion.dato(a)
+    try:
+        kort = delingskort.lav(ROOT, a, slug, dato.strftime('%d.%m.%Y') if dato else '')
+    except (ImportError, OSError, ValueError) as fejl:
+        print(f"Delingskort {slug} bruger standardbillede ({type(fejl).__name__})")
+        kort = ""
+    return _artikel_side_html(a, kort)
+
+
 def lav_artikelsider(artikler: list[dict]) -> None:
     """Skriver en statisk HTML-side pr. dansk artikel (SEO) + eget sitemap.
     Gamle sider slettes ikke - de bliver stående som evigt indhold."""
@@ -3995,7 +4016,7 @@ def lav_artikelsider(artikler: list[dict]) -> None:
         if slug in dubletter:
             continue    # sammenlagt under en anden historie - lad siden stå
         sti = ARTIKEL_MAPPE / f"{slug}.html"
-        indhold = _artikel_side_html(a)
+        indhold = _udgivelsesside(a, slug)
         if not sti.exists() or sti.read_text(encoding="utf-8") != indhold:
             sti.write_text(indhold, encoding="utf-8")
             skrevet += 1
@@ -4026,6 +4047,8 @@ def lav_artikelsider(artikler: list[dict]) -> None:
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"{linjer}</urlset>\n", encoding="utf-8")
+    from _redaktion import arkiv
+    arkiv.skriv(ROOT, alle_sider)
     print(f"🔎 Artikelsider: {skrevet} skrevet/opdateret, {len(alle_sider)} i sitemap"
           + (f", {len(dubletter)} dubletter udeladt" if dubletter else "")
           + (f", {tomme} uden genfortælling udeladt" if tomme else ""))

@@ -132,8 +132,8 @@ din egen enhed, og vi har ingen mulighed for at se det. Her er alt, hvad vi læg
       <td>Indtil du sletter. De 800 nyeste beholdes, ældre ryddes selv</td>
     </tr>
     <tr>
-      <td><code>mineInteresser</code></td>
-      <td>De emner og virksomheder du vælger</td>
+      <td><code>mineInteresser</code> og <code>personligForside</code></td>
+      <td>Dine valgte emner og virksomheder, og om de vises først på forsiden</td>
       <td>Så du kan finde historier om dine interesser</td>
       <td>Indtil du ændrer valget eller sletter browserens data</td>
     </tr>
@@ -249,7 +249,7 @@ til Datatilsynet, hvis du mener, vi behandler oplysninger forkert.</p>
 <script>
 (function () {
   // Alt hvad sitet kan have lagt i local storage. Vi rører intet andet.
-  var FASTE = ["mineInteresser", "sidsteUdgave", "gemteArtikler", "laeste", "visninger", "baandVist", "visning", "sortering", "sidsteBesoeg"];
+  var FASTE = ["personligForside", "mineInteresser", "sidsteUdgave", "gemteArtikler", "laeste", "visninger", "baandVist", "visning", "sortering", "sidsteBesoeg"];
   var PRAEFIX = ["aikort", "aike"];
 
   function voresNoegler() {
