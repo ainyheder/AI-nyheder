@@ -91,13 +91,15 @@ Seneste tekniske kontrol: [workflowgennemgang 6. november 2026](_redaktion/workf
 
 ## AI-model
 
-Den daglige tekstmodel er **DeepSeek V4.1 Flash**, med API-navnet `deepseek-flash`. Alle arbejdstrin uden et særskilt modelvalg følger denne standard. Den valgte billedmodel er FLUX.2 Klein 4B via Cloudflare. Ændringer træder i kraft ved næste crawlerkørsel efter upload.
+De aktive teksttrin og forsideredaktøren bruger **Meta Muse Ember 1.1** (`muse-ember-1.1`) med lavt ræsonnement. Billeder bruger fortsat FLUX.2 Klein 4B via Cloudflare. Nyhedsbrevene er slået fra.
 
-Officielt modelnavn: https://www.deepseek.com/en/news/deepseek-v4-1-flash/
+GitHub Actions læser `META_API_KEY` fra repository secrets til nyhedskørslen og den manuelle modelopdatering. Nøglen til [Meta Model API](https://dev.meta.ai/docs/overview) skal kun ligge i GitHub. Under **Modeller & instrukser** i `Indstillinger.html` kan du vælge Muse til enkelte teksttrin eller til alle på én gang. Gem og push `_redaktion/hjerner.json` for at aktivere nye valg.
+
+Modellen på hvert trin har forrang. GitHub bruger Meta som daglig udbyder, medmindre variablen `AI_UDBYDER` er sat. Hvis alle kald til resuméer og artikler fejler, stopper udgivelseskontrollen før commit, og den tidligere udgave bliver liggende.
 
 ## Sådan udvælges nyhederne
 
-`crawler.py` henter kilderne og får AI til at vurdere hver historie. Derefter holder **redaktøragenten** et redaktionsmøde med DeepSeek V4.1 Flash. Den kan vælge hovedhistorier anderledes end den gamle pointliste. Den godkendte plan styrer forsiden, billedbudgettet, dagens overblik og kandidater til sociale opslag. `redaktion.py` er reserve og bruges fortsat til arkivets prioritering og ugens indhold.
+`crawler.py` henter kilderne og får AI til at vurdere hver historie. Derefter holder **redaktøragenten** et redaktionsmøde med den valgte model. Den kan vælge hovedhistorier anderledes end den gamle pointliste. Den godkendte plan styrer forsiden, billedbudgettet, dagens overblik og kandidater til sociale opslag. `redaktion.py` er reserve og bruges fortsat til arkivets prioritering og ugens indhold.
 
 Kildelisten har **12 aktive internationale kilder**: direkte modelnyheder, åbne modeller, praktiske tests og internationale medier. Den brede arXiv-strøm og Hacker News-søgningen er pauset. Dansk er formidlingssproget; Danmark eller EU giver ingen bonus i udvælgelsen. Se [kildegennemgangen](opsaetning/kildegennemgang.md) for adresser, begrundelser og adgangsbegrænsninger. `python3 opsaetning/proev-kilder.py` kontrollerer kilderne uden AI-kald, filændringer eller udsendelser. Husk også den nye `nyhedskilder.py` ved upload; den læser Anthropic og xAI direkte fra deres nyhedsoversigter.
 
@@ -112,7 +114,7 @@ Kildelisten har **12 aktive internationale kilder**: direkte modelnyheder, åbne
 
 `data/redaktoer-status.json` viser status, begrundelser, skriveopgaver, modelkald, kildehentninger og både agentens og pointlistens udvalg. Rå kildetekster og API-nøgler gemmes ikke i status eller hukommelse. De nye datafiler kommer automatisk med i den eksisterende GitHub-workflow.
 
-Agenten aktiveres ved næste crawl efter upload med den eksisterende `DEEPSEEK_API_KEY`. Nøglen bliver på GitHub. En lokal kørsel uden nøgle bruger reserven. Der er ikke foretaget et betalt modelkald i udviklingstesten; testene dokumenterer funktion og integration, ikke et målt kvalitetsløft fra modellen.
+Agenten bruger den nøgle, der hører til den valgte model. Nøglen bliver på GitHub. En lokal kørsel uden nøgle bruger reserven. Der er ikke foretaget et betalt modelkald i udviklingstesten; testene dokumenterer funktion og integration, ikke et målt kvalitetsløft fra modellen.
 
 En separat sammenligning kan køres uden at udgive, omskrive artikeldata eller sende noget:
 

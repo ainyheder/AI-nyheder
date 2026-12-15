@@ -20,7 +20,7 @@ class ReasoningTests(unittest.TestCase):
                 return json.dumps({'candidates':[{'finishReason':'STOP','content':{'parts':[{'text':'private thought','thought':True},{'text':'{}'}]}}]}).encode()
             return json.dumps({'choices':[{'finish_reason':'stop','message':{'content':'{}'}}]}).encode()
         self.ctx = [patch.object(c,'hent_url',fake),patch.object(c,'GEMINI_PAUSE_SEK',0),
-                    patch.object(c,'XIAOMI_KEY','X-TEST'),patch.object(c,'DEEPSEEK_KEY','D-TEST'),
+                    patch.object(c,'META_KEY','M-TEST'),patch.object(c,'XIAOMI_KEY','X-TEST'),patch.object(c,'DEEPSEEK_KEY','D-TEST'),
                     patch.object(c,'GEMINI_KEY','G-TEST'),patch.object(c,'_hjerner_cache',{}),
                     patch.object(c,'_doede_modeller',set()),patch.object(c,'_model_fejl',{})]
         for ctx in self.ctx: ctx.start()
@@ -41,6 +41,41 @@ class ReasoningTests(unittest.TestCase):
         _,body,_=self.call('deepseek-flash','low',step='nyhedsbrev',reasoning_effort='high')
         self.assertEqual(body['reasoning_effort'],'low')
         self.assertEqual(body['response_format'],{'type':'json_object'})
+
+    def test_meta_tekst_og_daglig_model(self):
+        for model in ['muse-ember-1.1','muse-spark-1.3','muse-wonder-1.0']:
+            url,body,headers=self.call(model,'low')
+            self.assertEqual(url,'https://api.meta.ai/v1/chat/completions')
+            self.assertEqual(headers['Authorization'],'Bearer M-TEST')
+            self.assertEqual(body['model'],model)
+            self.assertEqual(body['reasoning_effort'],'low')
+        with patch.object(c,'UDBYDER','meta'):
+            self.assertEqual(c.daglig_model(), 'muse-ember-1.1')
+            self.assertEqual(c.kald_ai('s','u',400,thinking='low'),'{}')
+            self.assertEqual(self.sent[-1][1]['model'],c.META_MODEL)
+            self.call(c.META_MODEL,'low')
+            self.assertEqual(self.sent[-1][1]['reasoning_effort'],'low')
+            with patch.object(c,'hent_url',side_effect=TimeoutError) as send:
+                with self.assertRaises(TimeoutError): c.hjerne_kald('brief','s','u',100)
+                send.assert_called_once()
+        with patch.object(c,'hent_url',return_value=json.dumps({'choices':[{'finish_reason':'length','message':{'content':'partial'}}]})):
+            with self.assertRaises(ValueError): c.kald_meta_model('s','u',100,c.META_MODEL)
+        with patch.object(c,'META_KEY',''):
+            with self.assertRaises(RuntimeError): c.kald_meta_model('s','u',100,c.META_MODEL)
+        self.assertEqual(c.model_udbyder('muse-image-1.0'),'')
+        self.assertEqual(c.model_udbyder('muse-spark-1.3-contributor'),'')
+
+    def test_meta_agent(self):
+        response = {'choices':[{'finish_reason':'tool_calls','message':{'tool_calls':[{'id':'one'}]}}]}
+        with patch.object(agent.urllib.request,'urlopen',return_value=io.BytesIO(json.dumps(response).encode())) as send:
+            result = agent.meta_kald('M-TEST',c.META_MODEL,[],agent.TOOLS,thinking='low')
+        req = send.call_args.args[0]
+        body = json.loads(req.data)
+        self.assertEqual(req.full_url,'https://api.meta.ai/v1/chat/completions')
+        self.assertEqual(req.get_header('Authorization'),'Bearer M-TEST')
+        self.assertEqual(body['tool_choice'],'auto')
+        self.assertEqual(body['reasoning_effort'],'low')
+        self.assertEqual(result['tool_calls'][0]['id'],'one')
 
     def test_xiaomi_routing_and_modes(self):
         for model in ['mimo-v2.6-flash','mimo-v2.6-pro','mimo-v2.6-pro-ultraspeed']:
@@ -67,7 +102,7 @@ class ReasoningTests(unittest.TestCase):
         self.assertEqual(gemini_thinking('gemini-3.1-flash-lite-image','high'),{'thinkingConfig':{'thinkingLevel':'high'}})
 
     def test_invalid_settings_rejected_before_network(self):
-        for model,setting in [('mimo-v2.6-pro','high'),('gemini-3.8-flash','minimal'),
+        for model,setting in [('muse-ember-1.1','none'),('mimo-v2.6-pro','high'),('gemini-3.8-flash','minimal'),
                               ('gemini-3.1-pro-preview','minimal'),('gemini-2.5-pro','disabled'),
                               ('gemini-2.5-flash-lite','budget:511'),('gemini-2.5-flash','budget:24577'),
                               ('gemini-new-unknown','high'),('deepseek-flash','medium')]:

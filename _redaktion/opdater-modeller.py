@@ -14,6 +14,8 @@ def hent(udbyder, key, request=urlopen):
     while True:
         if udbyder == 'DeepSeek':
             url, headers = 'https://api.deepseek.com/models', {'Authorization': 'Bearer ' + key}
+        elif udbyder == 'Meta':
+            url, headers = 'https://api.meta.ai/v1/models', {'Authorization': 'Bearer ' + key}
         elif udbyder == 'OpenAI':
             url, headers = 'https://api.openai.com/v1/models', {'Authorization': 'Bearer ' + key}
         elif udbyder == 'Xiaomi':
@@ -33,6 +35,8 @@ def hent(udbyder, key, request=urlopen):
                 and not any(part in name for part in ('audio', 'realtime', 'transcribe', 'tts', 'image', 'embedding'))
                 or udbyder == 'Xiaomi' and name.startswith('mimo-')
                 and not any(part in name.split('-') for part in ('tts', 'asr'))
+                or udbyder == 'Meta' and name.startswith(('muse-ember-', 'muse-spark-', 'muse-wonder-'))
+                and 'contributor' not in name and 'full' not in name
                 or udbyder == 'DeepSeek' and name.startswith('deepseek')
                 or udbyder == 'Gemini' and name.startswith('gemini')
                 and 'generateContent' in row.get('supportedGenerationMethods', [])
@@ -57,7 +61,7 @@ def main():
     except (OSError, ValueError):
         data = {'udbydere': {}}
     now = datetime.now(timezone.utc).isoformat()
-    for name, env in [('DeepSeek', 'DEEPSEEK_API_KEY'), ('Gemini', 'GEMINI_API_KEY'), ('Xiaomi', 'XIAOMI_API_KEY'), ('OpenAI', 'OPENAI_API_KEY')]:
+    for name, env in [('DeepSeek', 'DEEPSEEK_API_KEY'), ('Gemini', 'GEMINI_API_KEY'), ('Xiaomi', 'XIAOMI_API_KEY'), ('OpenAI', 'OPENAI_API_KEY'), ('Meta', 'META_API_KEY')]:
         previous = data['udbydere'].get(name, {})
         try:
             key = os.environ.get(env)

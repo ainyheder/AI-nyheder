@@ -114,6 +114,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           XIAOMI_API_KEY: ${{ secrets.XIAOMI_API_KEY }}
+          META_API_KEY: ${{ secrets.META_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
           # Sociale opslag. Uden OPSLAG_LIVE=ja skrives der KUN udkast i loggen.
@@ -131,7 +132,7 @@ jobs:
           # Den natlige gennemgang åbner et issue med sine forslag
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          AI_UDBYDER: ${{ vars.AI_UDBYDER }}
+          AI_UDBYDER: ${{ vars.AI_UDBYDER || 'meta' }}
           GENKOER_ALT: ${{ inputs.genkoer_alt || vars.GENKOER_ALT }}
         run: |
           rm -f data/crawl-status.json

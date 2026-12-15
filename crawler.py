@@ -19,7 +19,7 @@ import redaktion
 import udgivelse
 import modellanceringer
 from _redaktion.crawl_drift import Drift, TidOpbrugt
-from _redaktion.ai_indstillinger import DEEPSEEK_REASONING, DEEPSEEK_TIMEOUT, deepseek_parametre, validate_thinking, gemini_thinking
+from _redaktion.ai_indstillinger import META_MODEL, META_URL, DEEPSEEK_REASONING, DEEPSEEK_TIMEOUT, deepseek_parametre, validate_thinking, gemini_thinking
 import redaktoer_agent
 from kommandocentral import skriv_kommando_data
 from nyhedskilder import parse_nyhedsoversigt
@@ -72,7 +72,8 @@ MAX_PER_FEED = 25            # max artikler pr. feed
 MAX_DAGE_GAMMEL = 30         # smid artikler ældre end 30 dage væk
 TIMEOUT_SEK = 20
 
-# --- AI-omskrivning via DeepSeek, Gemini eller Xiaomi ---
+# --- Tekstmodeller ---
+META_KEY = os.environ.get("META_API_KEY", "").strip()
 OPENAI_KEY = os.environ.get("OPENAI_API_KEY", "").strip()
 OPENAI_MODEL = "gpt-6.1-sol"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -87,12 +88,15 @@ GEMINI_FALLBACK = "gemini-3.6-flash"       # bruges automatisk hvis Lite ikke sv
 DEEPSEEK_MODEL = "deepseek-flash"          # DeepSeek V4.1 Flash (officielt API-navn fra 10.09.2026)
 DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
 
-# Er begge nøgler sat, vinder AI_UDBYDER ("deepseek", "gemini" eller "xiaomi").
-# Ellers vælges i denne rækkefølge: DeepSeek → Gemini → Xiaomi.
-# (Gemini-nøglen bruges under alle omstændigheder til artikelbillederne.)
+# Eksplicit valg har forrang. Uden valg bruger vi første tilgængelige nøgle.
 UDBYDER = os.environ.get("AI_UDBYDER", "").strip().lower() \
-    or ("deepseek" if DEEPSEEK_KEY else "gemini" if GEMINI_KEY else "xiaomi" if XIAOMI_KEY else "openai" if OPENAI_KEY else "")
-API_KEY = {"gemini": GEMINI_KEY, "deepseek": DEEPSEEK_KEY, "xiaomi": XIAOMI_KEY, "openai": OPENAI_KEY}.get(UDBYDER, "")
+    or ("deepseek" if DEEPSEEK_KEY else "gemini" if GEMINI_KEY else "xiaomi" if XIAOMI_KEY else "openai" if OPENAI_KEY else "meta" if META_KEY else "")
+API_KEY = {"gemini": GEMINI_KEY, "deepseek": DEEPSEEK_KEY, "xiaomi": XIAOMI_KEY, "openai": OPENAI_KEY, "meta": META_KEY}.get(UDBYDER, "")
+
+def daglig_model():
+    return {"deepseek": DEEPSEEK_MODEL, "xiaomi": XIAOMI_MODEL,
+            "openai": OPENAI_MODEL, "meta": META_MODEL}.get(UDBYDER, GEMINI_MODEL)
+
 
 BATCH_STR = 10                   # artikler pr. API-kald (korte resuméer)
 MAX_OMSKRIV_PR_KOERSEL = 200     # loft over API-forbrug pr. kørsel
@@ -443,7 +447,7 @@ def hjerne_prompt(navn: str, standard: str) -> str:
 
 def special_model(navn, standard, prefix):
     model = hjerne_model(navn)
-    if navn == "forside_agent" and model and (model.startswith("mimo-") or model.startswith("gpt-")) and not any(part in model.split("-") for part in ("tts", "asr")):
+    if navn == "forside_agent" and model and (model.startswith(("mimo-", "gpt-")) or model_udbyder(model) == "meta") and not any(part in model.split("-") for part in ("tts", "asr")):
         return model
     if navn == "billedgenerator" and model == FLUX_MODEL:
         return model
@@ -478,6 +482,8 @@ def model_udbyder(model: str) -> str:
     Et ukendt navn giver "" og må aldrig gætte sig til en udbyder. Sender vi et
     navn til den forkerte adresse, får vi en HTTP-fejl, vi selv har lavet."""
     m = (model or "").strip().lower()
+    if re.fullmatch(r"muse-(ember|spark|wonder)-[0-9]+(?:[.][0-9]+)*", m):
+        return "meta"
     for praefiks, udbyder in MODEL_PRAEFIKS:
         if m.startswith(praefiks):
             return udbyder
@@ -486,7 +492,7 @@ def model_udbyder(model: str) -> str:
 
 def _udbyder_noegle(udbyder: str) -> str:
     """Nøglen der hører til en udbyder. Tom streng hvis den ikke er sat."""
-    return {"gemini": GEMINI_KEY, "deepseek": DEEPSEEK_KEY, "xiaomi": XIAOMI_KEY, "openai": OPENAI_KEY}.get(udbyder, "")
+    return {"gemini": GEMINI_KEY, "deepseek": DEEPSEEK_KEY, "xiaomi": XIAOMI_KEY, "openai": OPENAI_KEY, "meta": META_KEY}.get(udbyder, "")
 
 
 # Modeller, der har svigtet i DENNE kørsel, og hvor mange gange.
@@ -532,9 +538,13 @@ def _hjerne_kald(navn: str, standard_prompt: str, bruger: str,
     reasoning = {"reasoning_effort": reasoning_effort} if reasoning_effort else {}
     system = hjerne_prompt(navn, standard_prompt)
     model = hjerne_model(navn) or standard_model
-    effective_model = model or (DEEPSEEK_MODEL if UDBYDER == "deepseek" else XIAOMI_MODEL if UDBYDER == "xiaomi" else OPENAI_MODEL if UDBYDER == "openai" else GEMINI_MODEL)
+    effective_model = model or daglig_model()
     thinking = hjerne_thinking(navn, effective_model)
     selected = {"thinking": thinking} if thinking else {}
+    # Når Muse er både valgt og daglig model, ville et reservekald ramme
+    # samme model igen og miste det valgte ræsonnementsniveau.
+    if UDBYDER == "meta" and model == META_MODEL:
+        model = None
     if model:
         udbyder = model_udbyder(model)
         with _model_lock:
@@ -556,6 +566,8 @@ def _hjerne_kald(navn: str, standard_prompt: str, bruger: str,
                             if udbyder == "deepseek"
                             else kald_xiaomi_model(system, bruger, max_tokens, model, **reasoning, **selected)
                             if udbyder == "xiaomi"
+                            else kald_meta_model(system, bruger, max_tokens, model, **reasoning, **selected)
+                            if udbyder == "meta"
                             else kald_openai_model(system, bruger, max_tokens, model, **reasoning, **selected)
                             if udbyder == "openai"
                             else kald_gemini_model(system, bruger, max_tokens, model, **selected))
@@ -592,7 +604,7 @@ def _hjerne_kald(navn: str, standard_prompt: str, bruger: str,
                           f"({type(fejl).__name__}, {antal}/"
                           f"{MODEL_FEJL_GRAENSE}) - dette trin bruger "
                           f"den daglige model")
-    daglig = DEEPSEEK_MODEL if UDBYDER == "deepseek" else XIAOMI_MODEL if UDBYDER == "xiaomi" else OPENAI_MODEL if UDBYDER == "openai" else _gemini_model
+    daglig = _gemini_model if UDBYDER == "gemini" else daglig_model()
     with _drift.transport(navn, daglig, thinking if not model else None, reserve=bool(model)) if _drift else nullcontext() as identitet:
         try:
             return kald_ai(system, bruger, max_tokens, **reasoning, **(selected if not model else {}))
@@ -760,7 +772,7 @@ def skriv_hjerne_status() -> None:
 
 
 def _skriv_hjerne_status() -> None:
-    daglig = DEEPSEEK_MODEL if UDBYDER == "deepseek" else XIAOMI_MODEL if UDBYDER == "xiaomi" else OPENAI_MODEL if UDBYDER == "openai" else GEMINI_MODEL
+    daglig = daglig_model()
     std = _standard_prompts()
 
     def trin_udbyder(navn: str) -> str:
@@ -793,6 +805,7 @@ def _skriv_hjerne_status() -> None:
         "gemini_tilgaengelig": bool(GEMINI_KEY),
         "deepseek_tilgaengelig": bool(DEEPSEEK_KEY),
         "xiaomi_tilgaengelig": bool(XIAOMI_KEY),
+        "meta_tilgaengelig": bool(META_KEY),
         "openai_tilgaengelig": bool(OPENAI_KEY),
         "hjerner": {
             navn: {
@@ -1159,6 +1172,29 @@ def kald_deepseek_model(system: str, bruger_tekst: str, max_tokens: int,
     return deepseek_json_svar(svar, require_object=bool(reasoning_effort))
 
 
+def kald_meta_model(system, bruger_tekst, max_tokens, model, *, reasoning_effort=None, thinking=None):
+    if not META_KEY:
+        raise RuntimeError("META_API_KEY mangler")
+    if model_udbyder(model) != "meta":
+        raise ValueError("Ugyldig Meta-tekstmodel")
+    level = validate_thinking(model, thinking or reasoning_effort)
+    body = {"model": model, "messages": [
+        {"role": "system", "content": system}, {"role": "user", "content": bruger_tekst}],
+        "max_completion_tokens": max(16384, max_tokens)}
+    if level:
+        body["reasoning_effort"] = level
+    raw = hent_url(META_URL, data=json.dumps(body).encode(),
+                   headers={"Authorization": f"Bearer {META_KEY}", "Content-Type": "application/json"},
+                   timeout=DEEPSEEK_TIMEOUT)
+    choice = json.loads(raw)["choices"][0]
+    content = (choice.get("message") or {}).get("content")
+    if choice.get("finish_reason") != "stop" or not isinstance(content, str) or not content.strip():
+        raise ValueError("Meta returnerede ikke et fuldstændigt tekstsvar")
+    if reasoning_effort and not isinstance(json.loads(content), dict):
+        raise ValueError("Meta returnerede ikke et JSON-objekt")
+    return content
+
+
 def kald_openai_model(system: str, bruger_tekst: str, max_tokens: int,
                       model: str, *, reasoning_effort=None, thinking=None) -> str:
     if not OPENAI_KEY:
@@ -1213,8 +1249,9 @@ def kald_xiaomi_model(system: str, bruger_tekst: str, max_tokens: int,
 
 
 def kald_ai(system: str, bruger_tekst: str, max_tokens: int, *, reasoning_effort: str | None = None, thinking: str | None = None) -> str:
-    """Ét fælles AI-kald - taler med DeepSeek eller Gemini alt efter hvilken
-    nøgle der er sat. Returnerer modellens rå tekstsvar."""
+    """Hent et tekstsvar hos den daglige udbyder."""
+    if UDBYDER == "meta":
+        return kald_meta_model(system, bruger_tekst, max_tokens, META_MODEL, reasoning_effort=reasoning_effort, thinking=thinking)
     if UDBYDER == "openai":
         return kald_openai_model(system, bruger_tekst, max_tokens, OPENAI_MODEL, reasoning_effort=reasoning_effort, thinking=thinking)
     if UDBYDER == "xiaomi":
@@ -1492,7 +1529,7 @@ def dybe_briefs(artikler: list[dict], redaktionsopgaver=None, kildetekster=None)
         print("📰 Alle topartikler har allerede et brief (cache)")
         return
     if not API_KEY:
-        print("📰 Ingen AI-nøgle sat (DEEPSEEK_API_KEY/GEMINI_API_KEY/XIAOMI_API_KEY/OPENAI_API_KEY) - springer dybe briefs over")
+        print("📰 Ingen AI-nøgle sat (DEEPSEEK_API_KEY/GEMINI_API_KEY/XIAOMI_API_KEY/OPENAI_API_KEY/META_API_KEY) - springer dybe briefs over")
         return
 
     print(f"📰 Henter og genfortæller {len(kandidater)} artikler i fuld længde …")
@@ -3058,7 +3095,7 @@ def omskriv_nye(artikler: list[dict], cache: dict) -> None:
         print("✍️  Alle artikler er allerede omskrevet (cache)")
         return
     if not API_KEY:
-        print(f"✍️  Ingen AI-nøgle sat (DEEPSEEK_API_KEY/GEMINI_API_KEY/XIAOMI_API_KEY/OPENAI_API_KEY) - springer omskrivning over "
+        print(f"✍️  Ingen AI-nøgle sat (DEEPSEEK_API_KEY/GEMINI_API_KEY/XIAOMI_API_KEY/OPENAI_API_KEY/META_API_KEY) - springer omskrivning over "
               f"({len(mangler)} artikler vises på engelsk)")
         return
 
@@ -5968,8 +6005,8 @@ def forbered_redaktoer(artikler, tidligere_forside, nu):
     agent_model = special_model("forside_agent", DEEPSEEK_MODEL, "deepseek")
     agent_provider = model_udbyder(agent_model)
     agent_key = _udbyder_noegle(agent_provider)
-    agent_call = redaktoer_agent.openai_kald if agent_provider == "openai" else redaktoer_agent.xiaomi_kald if agent_provider == "xiaomi" else redaktoer_agent.deepseek_kald
-    transport = agent_call
+    transport = {"meta": redaktoer_agent.meta_kald, "openai": redaktoer_agent.openai_kald,
+                 "xiaomi": redaktoer_agent.xiaomi_kald, "deepseek": redaktoer_agent.deepseek_kald}[agent_provider]
     openai_session = {}
     def agent_call(*args, **kwargs):
         with _drift.modelkald("forside_agent") if _drift else nullcontext():
@@ -5980,7 +6017,7 @@ def forbered_redaktoer(artikler, tidligere_forside, nu):
             with _drift.transport("forside_agent", agent_model, kwargs.get("thinking")) if _drift else nullcontext():
                 return transport(*args, **kwargs)
     agent_thinking = hjerne_thinking("forside_agent", agent_model)
-    effective_thinking = agent_thinking or ("modelstandard" if agent_provider == "openai" else "enabled" if agent_provider == "xiaomi" else DEEPSEEK_REASONING)
+    effective_thinking = agent_thinking or ("modelstandard" if agent_provider in ("openai", "meta") else "enabled" if agent_provider == "xiaomi" else DEEPSEEK_REASONING)
     baseline = redaktion.forside(artikler, nu)
     result = {"agent": None, "plan": None, "opgaver": {}, "tekster": {}, "originaler": {},
               "forside": baseline, "status": {"opdateret": nu.isoformat(), "status": "reserve",
@@ -6110,12 +6147,16 @@ def main() -> None:
 def _main() -> None:
     # Skriv ALTID hvilken model der skriver teksten - så det kan ses i
     # Actions-loggen, uden at gætte ud fra hvilke nøgler der er sat.
+    if UDBYDER == "meta" and not META_KEY:
+        raise RuntimeError("Meta er valgt, men META_API_KEY mangler i GitHub Actions")
     if not API_KEY:
         print("🤖 Tekstmodel: INGEN (ingen API-nøgle) - artiklerne forbliver på engelsk")
     elif UDBYDER == "deepseek":
         print(f"🤖 Tekstmodel: DeepSeek · {DEEPSEEK_MODEL} (reasoning: {DEEPSEEK_REASONING})")
     elif UDBYDER == "xiaomi":
         print(f"🤖 Tekstmodel: Xiaomi · {XIAOMI_MODEL}")
+    elif UDBYDER == "meta":
+        print(f"🤖 Tekstmodel: Meta · {META_MODEL}")
     elif UDBYDER == "openai":
         print(f"🤖 Tekstmodel: OpenAI · {OPENAI_MODEL}")
     else:

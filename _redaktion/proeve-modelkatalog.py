@@ -15,6 +15,10 @@ def fake(req, timeout):
     return io.StringIO(json.dumps(responses.pop(0)))
 assert m.hent('Gemini','test-secret',fake)==['gemini-image','gemini-text']
 assert 'pageToken=two' in requests[1].full_url
+responses.append({'data': [{'id': name} for name in ('muse-ember-1.1', 'muse-image-1.0', 'muse-spark-1.3-contributor', 'muse-wonder-1.0')]})
+assert m.hent('Meta','test-secret',fake)==['muse-ember-1.1','muse-wonder-1.0']
+assert requests[-1].full_url == 'https://api.meta.ai/v1/models'
+assert requests[-1].get_header('Authorization') == 'Bearer test-secret'
 assert all('test-secret' not in r.full_url for r in requests)
 try:
     m.hent('DeepSeek','test',lambda *a,**k:io.StringIO('{"data":[]}'))

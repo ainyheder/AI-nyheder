@@ -243,6 +243,7 @@ async function run() {
     const choice=p.d.getElementById('step-model');
     assert(Array.from(choice.options).some(o=>o.value==='mimo-v2.6-pro'));
     assert(!Array.from(choice.options).some(o=>o.value.startsWith('gemini')));
+    assert(Array.from(choice.options).some(o=>o.value==='muse-ember-1.1' && o.textContent.includes('Meta')));
     choice.value='mimo-v2.6-pro';choice.dispatchEvent(new p.w.Event('change',{bubbles:true}));
     p.d.getElementById('step-thinking').value='enabled';
     form.dispatchEvent(new p.w.Event('submit',{bubbles:true,cancelable:true}));
@@ -275,6 +276,7 @@ async function run() {
     choose('deepseek-flash');assert.deepEqual(levels(),['','disabled','low','high','max']);
     choose('mimo-v2.6-pro');assert.deepEqual(levels(),['','disabled','enabled']);
     choose('gpt-6.1-terra');assert.deepEqual(levels(),['','none','low','medium','high','xhigh','max']);
+    choose('muse-ember-1.1');assert.deepEqual(levels(),['','minimal','low','medium','high','xhigh','max']);
     choose('gpt-6.1-sol');assert.deepEqual(levels(),['','low','medium','high','xhigh','max']);
     choose('mimo-v2.6-pro');
     p.d.getElementById('step-thinking').value='enabled';

@@ -1,4 +1,6 @@
-"""Fælles DeepSeek-politik for alle tekst- og værktøjskald."""
+"""Fælles indstillinger for alle tekst- og værktøjskald."""
+META_URL = "https://api.meta.ai/v1/chat/completions"
+META_MODEL = "muse-ember-1.1"
 DEEPSEEK_REASONING = "high"
 DEEPSEEK_TIMEOUT = 600
 

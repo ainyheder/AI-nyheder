@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 import redaktion
-from _redaktion.ai_indstillinger import DEEPSEEK_TIMEOUT, deepseek_parametre, validate_thinking
+from _redaktion.ai_indstillinger import META_URL, DEEPSEEK_TIMEOUT, deepseek_parametre, validate_thinking
 
 VERSION = 2
 MAX_KALD = 7
@@ -225,6 +225,22 @@ def openai_kald(noegle, model, messages, tools, *, thinking=None, timeout=DEEPSE
     # Agentens eget format tilføjer svaret før værktøjsresultaterne.
     session["messages"] = [*messages, {**reply, "tool_calls": calls}] if calls else [*messages, reply]
     return reply
+
+
+def meta_kald(noegle, model, messages, tools, *, thinking=None, timeout=DEEPSEEK_TIMEOUT):
+    if not noegle:
+        raise ValueError("META_API_KEY mangler")
+    body = {"model": model, "messages": messages, "tools": tools,
+            "tool_choice": "auto", "max_completion_tokens": 16384}
+    if thinking:
+        body["reasoning_effort"] = validate_thinking(model, thinking)
+    request = urllib.request.Request(META_URL, data=json.dumps(body).encode(),
+              headers={"Authorization": f"Bearer {noegle}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        choice = json.loads(response.read(1_000_000))["choices"][0]
+    if choice.get("finish_reason") not in ("tool_calls", "stop"):
+        raise ValueError("Meta-agentens svar blev afbrudt")
+    return choice["message"]
 
 
 def xiaomi_kald(noegle, model, messages, tools, *, thinking=None, timeout=DEEPSEEK_TIMEOUT):
@@ -461,7 +477,7 @@ class Redaktion:
             reply = self.kald(messages, aktive_tools)
             calls = reply.get("tool_calls") if isinstance(reply, dict) else None
             if not calls and isinstance(reply, dict) and isinstance(reply.get("content"), str) and reply["content"].strip():
-                # MiMo har kun auto-toolvalg. Bed om værktøjskald igen inden
+                # MiMo og Meta har kun auto-toolvalg. Bed om værktøjskald igen inden
                 # for det eksisterende rundeloft; prosa er aldrig en aflevering.
                 messages.append({k: reply[k] for k in ("content", "reasoning_content") if k in reply} | {"role": "assistant"})
                 messages.append({"role": "user", "content":

@@ -30,6 +30,16 @@ class WorkflowTests(unittest.TestCase):
         self.editor.laes(agent.ident(self.a["link"]))
         self.edition = self.editor.forside(plan(self.a), [self.a, self.b])
 
+    def test_ingen_udgivelse_naar_alle_skrivekald_fejler(self):
+        with tempfile.TemporaryDirectory() as folder:
+            data = Path(folder) / "data"
+            data.mkdir()
+            (data / "articles.json").write_text(json.dumps({"opdateret": NU.isoformat(), "antal": 1, "artikler": [self.a]}))
+            (data / "crawl-status.json").write_text(json.dumps({"modelkald": {
+                "omskriv": {"antal": 20, "fejl": 20}, "brief": {"antal": 40, "fejl": 40}}}))
+            with self.assertRaisesRegex(ValueError, "Alle AI-kald"):
+                kontroller(folder)
+
     def test_research_slutter_i_tide_til_at_reparere_aflevering(self):
         calls = []
         def svar(messages, tools):
