@@ -59,6 +59,18 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   ok(headlines.length===new Set(headlines).size,'Hver historie vises kun én gang på forsiden');
   ok(d.querySelectorAll('.news-row').length===12,'Første side er begrænset');
   ok(!test.errors.length,'Ingen scriptfejl: '+test.errors.join(', '));
+  const grid=d.querySelector('[data-layout="kort"]'), list=d.querySelector('[data-layout="liste"]');
+  list.click();
+  ok(d.getElementById('nyhedsliste').classList.contains('as-list')&&list.getAttribute('aria-pressed')==='true'&&grid.getAttribute('aria-pressed')==='false','Liste har sin egen markering');
+  ok(JSON.stringify(headlines)===JSON.stringify(visibleHeadlines(d)),'Visningsskift bevarer historier og rækkefølge');
+  grid.click();
+  ok(!d.getElementById('nyhedsliste').classList.contains('as-list')&&grid.getAttribute('aria-pressed')==='true','Kort kan vælges igen');
+  d.getElementById('visFiltre').click();
+  ok(d.activeElement.id==='soeg','Filtrér åbner søgningen');
+  d.getElementById('lukSoegning').click();
+  d.getElementById('menuKnap').click();
+  d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+  ok(!d.getElementById('navigation').classList.contains('is-open'),'Escape lukker mobilmenuen');
   ok(w.localStorage.getItem('visninger')===null,'Gammel skjult rotation ryddes');
   ok(!d.querySelector('#videoSektion'),'Videoer er fjernet fra forsiden');
   ok(d.querySelector('.tools-teaser a').getAttribute('href')==='vaerktoejer.html','Forsiden linker til den nye værktøjsguide');

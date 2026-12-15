@@ -6,7 +6,7 @@
 <title>AI-nyheder · Det vigtigste i AI, forklaret på dansk</title>
 <meta name="description" content="Dagens AI-nyheder omskrevet til kort, letlæst dansk — så alle kan følge med i udviklingen.">
 <link rel="canonical" href="https://ainyheder.com/">
-<meta name="theme-color" content="#0c0e12">
+<meta name="theme-color" content="#0a0b0e">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI-nyheder">
 <meta property="og:title" content="AI-nyheder · Dagens AI på letlæst dansk">
@@ -57,23 +57,22 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/fonts/skrifter.css?v=2">
-<link rel="stylesheet" href="assets/nyheder.css?v=19">
-<script src="assets/nyheder.js?v=15" defer></script>
+<link rel="stylesheet" href="assets/forside.css?v=1">
+<script src="assets/nyheder.js?v=16" defer></script>
 </head>
 <body class="news-home">
 <a class="skip-link" href="#hovedindhold">Spring til nyhederne</a>
 <header class="site-header">
   <div class="masthead wrap">
     <a class="brand" href="./" aria-label="AI-nyheder, forsiden"><img src="assets/ai-mark.svg" alt="" width="40" height="40"><span><span class="brand-accent">nyheder</span></span></a>
-    <span class="masthead-note">Et skridt foran.</span>
     <div class="header-actions"><a class="mobile-models" href="modeller.html" aria-label="Seneste modellanceringer">Modeller</a><a class="mobile-benchmarks" href="https://artificialanalysis.ai/" target="_blank" rel="noopener noreferrer" aria-label="Benchmarks hos Artificial Analysis (ny fane)">Benchmarks</a>
       <button class="search-toggle" id="soegeKnap" type="button" aria-label="Søg og filtrér nyheder" aria-expanded="false" aria-controls="soegePanel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
-      <button class="menu-button" id="menuKnap" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><span class="menu-label">Menu</span><span aria-hidden="true">☰</span></button>
+      <button class="menu-button" id="menuKnap" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
     </div>
-  </div>
-  <nav class="navigation wrap" id="navigation" aria-label="Hovednavigation">
-    <a href="./" aria-current="page">Nyheder</a><a class="nav-models" href="modeller.html">Modellanceringer</a><a href="uge.html">Ugens overblik</a><a href="vaerktoejer.html">Værktøjer</a><a class="nav-benchmarks" href="https://artificialanalysis.ai/" target="_blank" rel="noopener noreferrer" title="AI-benchmarks hos Artificial Analysis">Benchmarks<span class="sr-only"> (åbner i en ny fane)</span></a><a href="om.html" class="nav-about">Om AI-nyheder <span aria-hidden="true">↗</span></a>
+  <nav class="navigation" id="navigation" aria-label="Hovednavigation">
+    <a href="./" aria-current="page">Nyheder</a><a class="nav-models" href="modeller.html">Modellanceringer</a><a href="uge.html">Ugens overblik</a><a href="vaerktoejer.html">Værktøjer</a><a class="nav-benchmarks" href="https://artificialanalysis.ai/" target="_blank" rel="noopener noreferrer" title="AI-benchmarks hos Artificial Analysis">Benchmarks <span aria-hidden="true">↗</span><span class="sr-only"> (åbner i en ny fane)</span></a><a href="om.html" class="nav-about">Om os</a>
   </nav>
+  </div>
   <search class="search-panel wrap" id="soegePanel" aria-label="Søg og filtrér nyheder" hidden>
     <div class="search-panel-heading"><h2>Søg og filtrér</h2><button class="search-close" id="lukSoegning" type="button" aria-label="Luk søgning"><span aria-hidden="true">×</span></button></div>
     <div class="news-controls">
@@ -85,24 +84,38 @@
   </search>
 </header>
 <main class="wrap" id="hovedindhold" tabindex="-1">
-  <div class="edition"><span id="datoIdag"></span><span id="opdateret" role="status">Henter seneste udgave …</span></div>
-  <div class="page-heading"><div><p class="eyebrow">Nye modeller. Nye muligheder.</p><h1>AI lige nu<span class="brand-dot">_</span></h1></div><div class="heading-aside"><p>Forstå det nye.<br>Find ud af, hvad du kan med det.</p><a class="browse-link" href="#nyhederTitel">Udforsk nyhederne <span aria-hidden="true">↓</span></a></div></div>
+  <div class="edition">
+    <h1>AI lige nu</h1>
+    <span id="opdateret" role="status">Henter seneste udgave …</span>
+    <span id="datoIdag"></span>
+  </div>
   <p class="notice" id="dataBesked" role="status" hidden></p>
   <section id="udvalgte" aria-label="Udvalgte historier" aria-busy="true"><div class="loading-state">Vi henter nyhederne …</div></section>
   <div class="news-layout">
     <section class="news-section" aria-labelledby="nyhederTitel">
-      <div class="section-heading sr-only" id="nyhedsoverskrift"><h2 id="nyhederTitel" tabindex="-1">Nyheder</h2><span class="section-note" id="antalNyheder" role="status"></span></div>
+      <div class="section-heading" id="nyhedsoverskrift">
+        <h2 id="nyhederTitel" tabindex="-1">Flere nyheder</h2>
+        <span id="antalNyheder" role="status" class="sr-only"></span>
+        <div class="feed-controls">
+          <button type="button" id="visFiltre" aria-controls="soegePanel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>Filtrér</button>
+          <div class="view-switch" role="group" aria-label="Vis nyheder som">
+            <button type="button" data-layout="kort" aria-label="Kort" aria-pressed="true" title="Kort"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></button>
+            <button type="button" data-layout="liste" aria-label="Liste" aria-pressed="false" title="Liste"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <button id="rydFiltre" hidden>Vis alle nyheder ×</button>
       <div id="nyhedsliste" aria-busy="true"><div class="loading-state">Et øjeblik …</div></div>
       <button class="load-more" id="visFlere" hidden>Vis flere nyheder <span aria-hidden="true">↓</span></button>
     </section>
     <aside class="sidebar" aria-label="Mere fra AI-nyheder">
       <section class="tools-teaser"><p class="eyebrow">Værktøjsguiden</p><h2>Hvilken AI skal du vælge?</h2><p>Start med ChatGPT + Codex. Find derefter det værktøj, der passer til din opgave.</p><a href="vaerktoejer.html">Se vores 5 anbefalinger</a></section>
-      <section class="sidebar-section editorial-note"><p class="eyebrow">Bag udvælgelsen</p><h2>Hvad er værd at læse?</h2><p>Nye AI-modeller kommer først: Hvad er lanceret, hvad kan det, og hvem kan bruge det? Derefter følger andre væsentlige AI-nyheder.</p><p>Artiklerne er bearbejdet af AI. Originalkilderne følger altid med.</p><details><summary>Sådan vælges historierne</summary><p>En AI-redaktør ser nyhederne samlet, læser kilder og husker tidligere forsider. Den prioriterer nye modeller og væsentlige udviklinger, bestiller artikler og får den samlede udgave kontrolleret mod kilderne. Kan en udgave ikke godkendes, bruges et nyligt godkendt udvalg eller den almindelige prioritering. Reklameprægede opslag og svagt underbyggede rygter får ingen hovedplads.</p><p>Flere omtaler af samme historie samles, når de deler kildelink eller overskrift. Originalkilderne bevares. En illustration eller et kendt firmanavn giver ingen bonus.</p></details></section>
+      <section class="sidebar-section editorial-note"><p class="eyebrow">Bag udvælgelsen</p><h2>Hvad er værd at læse?</h2><p>Nye AI-modeller kommer først: Hvad er lanceret, hvad kan det, og hvem kan bruge det? Derefter følger andre væsentlige AI-nyheder.</p><p>Artiklerne er bearbejdet af AI. Originalkilderne følger altid med.</p><details><summary>Sådan vælges historierne</summary><p>Forsiden prioriterer nye modeller, aktualitet og variation. AI hjælper med at vurdere historierne og kontrollere artiklerne mod kilderne. Reklameprægede opslag og svagt underbyggede rygter får ingen hovedplads.</p><p>Flere omtaler af samme historie samles, når de deler kildelink eller overskrift. Originalkilderne bevares. En illustration eller et kendt firmanavn giver ingen bonus.</p></details></section>
     </aside>
   </div>
 </main>
 <footer class="site-footer wrap"><a class="brand" href="./" aria-label="AI-nyheder, forsiden"><img src="assets/ai-mark.svg" alt="" width="32" height="32"><span><span class="brand-accent">nyheder</span></span></a><p>Et skridt foran. På dansk.</p><nav aria-label="Bundnavigation"><a href="om.html">Om os</a><a href="cookies.html">Privatliv og lagring</a><a href="faq.html">Spørgsmål og svar</a><a href="feed.xml">RSS</a></nav><span>© 2026 AI-nyheder</span></footer>
-<dialog id="laeser" class="reader-dialog" aria-labelledby="laeserTitel"><div class="reader-toolbar"><a href="./" class="reader-brand" aria-label="AI-nyheder, forsiden"><img src="assets/ai-mark.svg" alt="" width="28" height="28">nyheder</a><button id="lukLaeser" class="close-reader" aria-label="Luk artiklen">Luk <span aria-hidden="true">×</span></button></div><article id="artikelIndhold" class="reader-content"></article></dialog>
+<dialog id="laeser" class="reader-dialog" aria-labelledby="laeserTitel"><div class="reader-toolbar"><span class="read-progress" aria-hidden="true"></span><a href="./" class="reader-brand" aria-label="AI-nyheder, forsiden"><img src="assets/ai-mark.svg" alt="" width="28" height="28">nyheder</a><button id="lukLaeser" class="close-reader" aria-label="Luk artiklen">Luk <span aria-hidden="true">×</span></button></div><article id="artikelIndhold" class="reader-content"></article></dialog>
 <div class="toast" id="besked" role="status" hidden></div>
 <noscript><div class="wrap notice">Aktivér JavaScript for at se nyhedsoverblikket. Du kan også læse <a href="uge.html">ugens overblik</a> eller følge vores <a href="feed.xml">RSS-feed</a>.</div></noscript>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"fda17dd7ade34a579f4ec6d615265fa6"}'></script>

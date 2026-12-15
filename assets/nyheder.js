@@ -217,6 +217,7 @@
     const hours=(Date.now()-ts)/HOUR;
     if(hours < -2) return formatDate(ts,{day:"numeric",month:"short",year:"numeric"});
     if(hours<1) return "Under en time siden";
+    if(hours<2) return "1 time siden";
     if(hours<24) return `${Math.floor(hours)} timer siden`;
     return formatDate(ts,{day:"numeric",month:"short",...(new Date(ts).getFullYear()!==new Date().getFullYear()?{year:"numeric"}:{})});
   }
@@ -250,7 +251,21 @@
     const box=$("udvalgte");box.setAttribute("aria-busy","false");
     if(!selected.length) { box.innerHTML="";return; }
     const [lead,...rest]=selected;
-    box.innerHTML=`<div class="lead-grid${rest.length?'':' single-story'}"><article class="lead-story">${cardTopline(lead,true)}<h2><a class="story-link" ${linkAttrs(lead)}>${escapeHtml(title(lead))}</a></h2><div class="story-excerpt">${image(lead,"story-thumbnail",false)}<p class="lead-summary">${escapeHtml(summary(lead))}</p></div></article>${rest.length?`<div class="feature-stack">${rest.map(a=>`<article class="feature-story">${cardTopline(a,true)}<h3><a class="story-link" ${linkAttrs(a)}>${escapeHtml(title(a))}</a></h3><div class="story-excerpt">${image(a,"story-thumbnail")}<p>${escapeHtml(summary(a))}</p></div></article>`).join("")}</div>`:""}</div>`;
+    const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
+    const side=rest.map(a=>`<article class="feature-story">
+      ${cardTopline(a,true)}
+      <h3><a class="story-link" ${linkAttrs(a)}>${escapeHtml(title(a))}</a></h3>
+      <span class="story-foot">${readingTime(a)} ${arrow}</span>
+    </article>`).join("");
+    box.innerHTML=`<div class="lead-grid${rest.length?'':' single-story'}">
+      <article class="lead-story">
+        ${cardTopline(lead,true)}
+        <h2><a class="story-link" ${linkAttrs(lead)}>${escapeHtml(title(lead))}</a></h2>
+        <p class="lead-summary">${escapeHtml(summary(lead))}</p>
+        <div class="story-foot"><span class="read-more">Læs artiklen ${arrow}</span>${readingTime(lead)}</div>
+      </article>
+      ${side?`<div class="feature-stack">${side}</div>`:""}
+    </div>`;
   }
   function renderCategories() {
     $("kategorier").innerHTML=Object.entries(categoryNames).map(([key,label])=>`<button type="button" data-category="${escapeHtml(key)}" aria-pressed="${key===category}">${label}</button>`).join("");
@@ -271,26 +286,27 @@
     if(order==="nyeste") list=[...list].sort((a,b)=>(timestamp(b)||0)-(timestamp(a)||0));
     return list;
   }
-  function mobileCardStyle(list, index) {
-    // Par kun nabohistorier uden billeder. Bevar læserækkefølgen og giv
-    // illustrationer hele bredden, også efter filtrering og "Vis flere".
-    const slot=index%6, start=slot===2?index-1:index;
-    if((slot===1||slot===2)&&list[start+1]&&
-       !safeUrl(list[start].billede,true)&&!safeUrl(list[start+1].billede,true))return " news-row--pair";
-    if(slot===0)return " news-row--accent"+(Math.floor(index/6)%2?" news-row--teal":"");
-    return " news-row--plain";
+  function newsCard(a) {
+    const tone=({"Hverdags-AI":"mint","Forskning":"mint","Politik & jura":"lilla","Samfund & etik":"lilla","Penge & marked":"rav"})[a.kategori]||"blaa";
+    return `<article class="news-row tone-${tone}">
+      <div class="story-art" aria-hidden="true">${image(a,"story-thumbnail")}</div>
+      <div class="news-row-content">${cardTopline(a)}
+        <h3><a class="story-link" ${linkAttrs(a)}>${escapeHtml(title(a))}</a></h3>
+        <p>${escapeHtml(summary(a))}</p>
+      </div>
+    </article>`;
   }
   function renderList() {
     const list=filtered();$("nyhedsliste").setAttribute("aria-busy","false");
     const browsing=browsingAll();$("udvalgte").hidden=browsing||!selected.length;
-    $("nyhederTitel").textContent=query.trim()?"Søgeresultater":(category!=="Alle"?categoryNames[category]:"Nyheder");
-    $("nyhedsoverskrift").classList.toggle("sr-only",!browsing);
+    $("nyhederTitel").textContent=query.trim()?"Søgeresultater":category!=="Alle"?categoryNames[category]:order==="nyeste"?"Seneste nyheder":selected.length?"Flere nyheder":"Nyheder";
+    $("rydFiltre").hidden=!browsing;
     $("antalNyheder").textContent=`${list.length} ${list.length===1?"historie":"historier"}`;
     $("filterBeskrivelse").textContent=query.trim()?`Søger efter “${query.trim()}”`:(order==="nyeste"?"Sorteret efter kildens udgivelsesdato":"Nye modeller og væsentlige nyheder først");
     $("nulstil").hidden=!browsing;
     $("soegeKnap").classList.toggle("has-filters",browsing);
     $("soegeKnap").setAttribute("aria-label",browsing?"Søg og filtrér nyheder — filtre er aktive":"Søg og filtrér nyheder");
-    $("nyhedsliste").innerHTML=list.length?list.slice(0,visible).map((a,i)=>`<article class="news-row${mobileCardStyle(list,i)}"><div class="news-row-content">${cardTopline(a)}<h3><a class="story-link" ${linkAttrs(a)}>${escapeHtml(title(a))}</a></h3><div class="story-excerpt">${image(a,"story-thumbnail")}<p>${escapeHtml(summary(a))}</p></div></div></article>`).join(""):`<div class="empty-state"><h3>${browsing?"Ingen historier matcher":"Du har set alle historierne"}</h3><p>${browsing?"Prøv et andet søgeord, eller vælg alle emner.":"Der er ikke flere historier i denne udgave."}</p>${browsing?'<button data-reset>Vis alle nyheder</button>':""}</div>`;
+    $("nyhedsliste").innerHTML=list.length?list.slice(0,visible).map(newsCard).join(""):`<div class="empty-state"><h3>${browsing?"Ingen historier matcher":"Du har set alle historierne"}</h3><p>${browsing?"Prøv et andet søgeord, eller vælg alle emner.":"Der er ikke flere historier i denne udgave."}</p>${browsing?'<button data-reset>Vis alle nyheder</button>':""}</div>`;
     $("visFlere").hidden=list.length<=visible;
     $("visFlere").innerHTML=`Vis flere nyheder <span class="section-note">${Math.min(visible,list.length)} af ${list.length}</span><span aria-hidden="true">↓</span>`;
   }
@@ -326,7 +342,7 @@
     document.title=`${title(a)} · AI-nyheder`;
     document.body.classList.add("reader-open");
     if(!$("laeser").open)$("laeser").showModal();
-    $("laeser").scrollTop=0;$("laeserTitel").focus({preventScroll:true});
+    $("laeser").style.removeProperty("--progress");$("laeser").scrollTop=0;$("laeserTitel").focus({preventScroll:true});
     $("delArtikel").addEventListener("click",async()=>{
       const url=local?new URL(local,location.href).href:`${location.origin}${location.pathname}#a=${encodeURIComponent(a.link)}`;
       try{await navigator.clipboard.writeText(url);$("delStatus").textContent="Linket er kopieret";}catch{$("delStatus").textContent=url;}
@@ -369,7 +385,10 @@
       articles=edition?edition.articles:frontOrder(all,selected.map(a=>a.link));
       const updated=Date.parse(data.opdateret);
       if(Number.isFinite(updated)){
-        $("opdateret").textContent=`Opdateret ${formatDate(updated,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}`;
+        const day={day:"numeric",month:"short"};
+        const today=formatDate(updated,day)===formatDate(new Date(),day) && Date.now()-updated<24*HOUR;
+        $("opdateret").textContent=`Opdateret ${today?"kl. ":formatDate(updated,day)+" "}${formatDate(updated,{hour:"2-digit",minute:"2-digit"})}`;
+        $("opdateret").classList.toggle("fresh", Date.now()-updated<8*HOUR);
         if(Date.now()-updated>36*HOUR){$("dataBesked").textContent="Nyhederne er ikke opdateret for nylig. Du læser den senest tilgængelige udgave; udgivelsesdatoen står ved hver historie.";$("dataBesked").hidden=false;}
       }else $("opdateret").textContent="Seneste tilgængelige udgave";
       if(!all.length){$("dataBesked").textContent="Der er ingen nyheder i den seneste udgave. Prøv igen lidt senere.";$("dataBesked").hidden=false;}
@@ -381,10 +400,24 @@
     }
   }
   $("datoIdag").textContent=formatDate(new Date(),{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  $("visFiltre").addEventListener("click",()=>{
+    setSearchOpen(true);
+    $("soegeKnap").scrollIntoView({block:"start",behavior:"instant"});
+  });
+  $("rydFiltre").addEventListener("click",()=>{resetFilters();$("nyhederTitel").focus();});
+  document.querySelectorAll("[data-layout]").forEach(button=>button.addEventListener("click",()=>{
+    $("nyhedsliste").classList.toggle("as-list",button.dataset.layout==="liste");
+    document.querySelectorAll("[data-layout]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+  }));
+  $("laeser").addEventListener("scroll",()=>{
+    const view=$("laeser");
+    view.style.setProperty("--progress",String(view.scrollTop/Math.max(1,view.scrollHeight-view.clientHeight)));
+  },{passive:true});
   $("menuKnap").addEventListener("click",()=>{const open=$("menuKnap").getAttribute("aria-expanded")!=="true";if(open)setSearchOpen(false);$("menuKnap").setAttribute("aria-expanded",String(open));$("navigation").classList.toggle("is-open",open);});
   $("soegeKnap").addEventListener("click",()=>setSearchOpen($("soegePanel").hidden));
   $("lukSoegning").addEventListener("click",()=>setSearchOpen(false,true));
   document.addEventListener("keydown",event=>{
+    if(event.key==="Escape"&&$("navigation").classList.contains("is-open")){$("menuKnap").click();$("menuKnap").focus();}
     if(event.key==="Escape"&&!$("soegePanel").hidden&&!$("laeser").open){event.preventDefault();setSearchOpen(false,true);}
   });
   $("kategorier").addEventListener("click",event=>{const button=event.target.closest("[data-category]");if(!button)return;category=button.dataset.category;visible=12;renderCategories();renderList();$("kategorier").querySelector(`[data-category="${category}"]`)?.focus({preventScroll:true});});
