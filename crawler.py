@@ -3669,7 +3669,9 @@ footer a {{ color:var(--accent); }}
 </style>
 <link rel="stylesheet" href="/assets/artikel.css?v=4">
 <link rel="stylesheet" href="/assets/magasin.css?v=1">
-<script src="/assets/magasin.js?v=1" defer></script>
+<script src="/assets/magasin.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/overblik.css?v=1">
+<script src="/assets/overblik.js?v=1" defer></script>
 </head>
 <body>
 <a class="article-skip" href="#artikeltekst">Spring til artiklen</a>

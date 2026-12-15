@@ -172,6 +172,20 @@ De fælles funktioner og mobilmenuen ligger i `assets/magasin.js` og
 [Lobe Icons](https://github.com/lobehub/lobe-icons) under
 [MIT-licensen](assets/maerker/LICENSE.txt). De vælges ud fra rubrikken.
 
+`assets/overblik.js` vælger grafik fra `assets/lys` til historier uden egen
+illustration ud fra rubrik og kategori. Billedkøen i crawleren bruger fortsat
+kun feltet `billede` til historiens egen illustration. Den forsøger højst
+otte gange pr. kørsel og springer tidligere filterafviste forslag over,
+så længe billedgrundlaget er uændret.
+
+**Nyt siden sidst** sammenligner links med den forrige forside i
+`sidsteUdgave`. **Mine interesser** bruger `mineInteresser` i localStorage.
+Begge felter slettes via siden om privatliv. **AI-trends** tæller
+overskrifter og kategorier i den aktuelle udgave. **Læs også** prioriterer
+fælles emner, kategorier og virksomheder. På forsiden følger bladring et
+eventuelt filter. Direkte artikellinks bruger rækkefølgen i det offentlige
+nyhedsfeed.
+
 ## Se siden lokalt
 
 Fra projektmappen:

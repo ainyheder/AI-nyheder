@@ -208,6 +208,7 @@
   const categoryNames={"Alle":"Alle emner","Modeller":"Modellanceringer","Lanceringer":"Produkter","Hverdags-AI":"I hverdagen","Samfund & etik":"Samfund","Penge & marked":"Forretning","Politik & jura":"Politik","Forskning":"Forskning"};
   let articles=[], catalog=[], selected=[], category="Alle", query="", order="anbefalet", visible=12;
   let lastFocus=null, readerArticle=null, ownHistory=false, toastTimer, searchTimer;
+  let discoverLabel="",discoverFilter=null;
   let read={};
   try { const stored=JSON.parse(localStorage.getItem("laeste")||"{}"); if(stored && !Array.isArray(stored) && typeof stored==="object") read=stored; } catch {}
   try { ["visninger","baandVist","visning","sortering"].forEach(k=>localStorage.removeItem(k)); } catch {}
@@ -271,13 +272,14 @@
     $("kategorier").innerHTML=Object.entries(categoryNames).map(([key,label])=>`<button type="button" data-category="${escapeHtml(key)}" aria-pressed="${key===category}">${label}</button>`).join("");
   }
   function normalize(value) { return String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("da"); }
-  function browsingAll(){return category!=="Alle"||query.trim()!==""||order!=="anbefalet";}
+  function browsingAll(){return !!discoverFilter||category!=="Alle"||query.trim()!==""||order!=="anbefalet";}
   function filtered() {
     const words=normalize(query).trim().split(/\s+/).filter(Boolean);
     let list=articles.filter(a=>!promotional(a) && (category==="Alle" || (category==="Modeller" ? modelLaunch(a) : a.kategori===category)));
     // Topfelt og liste har hver deres historier. Søgning og filtre dækker hele
     // arkivet; her skjules topfeltet i stedet for at skjule søgeresultater.
     if(!browsingAll()){const featured=new Set(selected.map(a=>a.link));list=list.filter(a=>!featured.has(a.link));}
+    if(discoverFilter)list=list.filter(discoverFilter);
     if(words.length) list=list.filter(a=>{
       const versions=[a,...sources(a).map(s=>catalog.find(item=>item.link===s.link)).filter(Boolean)];
       const text=normalize(versions.flatMap(item=>[title(item),summary(item),item.kilde,item.kategori,item.betydning,...(item.sektioner||[]).map(s=>s.tekst)]).join(" "));
@@ -286,20 +288,10 @@
     if(order==="nyeste") list=[...list].sort((a,b)=>(timestamp(b)||0)-(timestamp(a)||0));
     return list;
   }
-  // Tildel kun motiver til historier uden egen illustration. Filtrering og
-  // sortering skal ikke ændre billedet på en historie i den samme udgave.
-  const lights=["signal","lysring","solvind","spiral","planet","hvirvel"];
-  const cardLights=new WeakMap();
-  function lightArt(a) {
-    const src="assets/lys/"+cardLights.get(a);
-    return `<img class="story-light" alt="" loading="lazy" decoding="async" src="${src}.webp"
-      srcset="${src}.webp 896w, ${src}-1600.webp 1600w"
-      sizes="auto, (max-width:650px) calc(100vw - 32px), (max-width:960px) 46vw, (max-width:1500px) 30vw, 446px">`;
-  }
   function newsCard(a) {
     const tone=({"Hverdags-AI":"mint","Forskning":"mint","Politik & jura":"lilla","Samfund & etik":"lilla","Penge & marked":"rav"})[a.kategori]||"blaa";
     return `<article class="news-row tone-${tone}">
-      <div class="story-art" aria-hidden="true">${image(a,"story-thumbnail")||lightArt(a)}</div>
+      <div class="story-art" aria-hidden="true">${image(a,"story-thumbnail")||window.AIOverblik?.artwork(a,true).outerHTML||""}</div>
       <div class="news-row-content">${cardTopline(a)}
         <h3><a class="story-link" ${linkAttrs(a)}>${escapeHtml(title(a))}</a></h3>
         <p>${escapeHtml(summary(a))}</p>
@@ -309,10 +301,10 @@
   function renderList() {
     const list=filtered();$("nyhedsliste").setAttribute("aria-busy","false");
     const browsing=browsingAll();$("udvalgte").hidden=browsing||!selected.length;
-    $("nyhederTitel").textContent=query.trim()?"Søgeresultater":category!=="Alle"?categoryNames[category]:order==="nyeste"?"Seneste nyheder":selected.length?"Flere nyheder":"Nyheder";
+    $("nyhederTitel").textContent=discoverLabel||(query.trim()?"Søgeresultater":category!=="Alle"?categoryNames[category]:order==="nyeste"?"Seneste nyheder":selected.length?"Flere nyheder":"Nyheder");
     $("rydFiltre").hidden=!browsing;
     $("antalNyheder").textContent=`${list.length} ${list.length===1?"historie":"historier"}`;
-    $("filterBeskrivelse").textContent=query.trim()?`Søger efter “${query.trim()}”`:(order==="nyeste"?"Sorteret efter kildens udgivelsesdato":"Nye modeller og væsentlige nyheder først");
+    $("filterBeskrivelse").textContent=discoverLabel?("Udvalg · "+discoverLabel):query.trim()?`Søger efter “${query.trim()}”`:(order==="nyeste"?"Sorteret efter kildens udgivelsesdato":"Nye modeller og væsentlige nyheder først");
     $("nulstil").hidden=!browsing;
     $("soegeKnap").classList.toggle("has-filters",browsing);
     $("soegeKnap").setAttribute("aria-label",browsing?"Søg og filtrér nyheder — filtre er aktive":"Søg og filtrér nyheder");
@@ -321,7 +313,8 @@
     $("visFlere").hidden=list.length<=visible;
     $("visFlere").innerHTML=`Vis flere nyheder <span class="section-note">${Math.min(visible,list.length)} af ${list.length}</span><span aria-hidden="true">↓</span>`;
   }
-  function resetFilters(){category="Alle";query="";order="anbefalet";visible=12;$("soeg").value="";$("sortering").value=order;renderCategories();renderList();}
+  function resetFilters(label="",filter=null){
+    discoverLabel=label;discoverFilter=filter;category="Alle";query="";order="anbefalet";visible=12;$("soeg").value="";$("sortering").value=order;renderCategories();renderList();}
   function setSearchOpen(open,returnFocus=false){
     $("soegePanel").hidden=!open;
     $("soegeKnap").setAttribute("aria-expanded",String(open));
@@ -349,7 +342,20 @@
     const body=articleBody(a);
     const local=safeUrl(a.side,true),sourceItems=sources(a),v=assessment(a);
     $("artikelIndhold").innerHTML=`<div class="category">${escapeHtml(a.kategori||"AI-nyt")}</div><h1 id="laeserTitel" tabindex="-1">${escapeHtml(title(a))}</h1>${meta(a)}<div class="reader-intro">${image(a,"reader-image",false)}<p class="reader-deck">${escapeHtml(summary(a))}</p></div><div class="reader-actions">${local?`<a class="permalink" href="${escapeHtml(local)}">Åbn artikelsiden ↗</a>`:""}<button class="share-button" id="delArtikel">Kopiér link ↗</button><span id="delStatus" role="status" class="reader-note"></span></div><div class="reader-body">${body}${a.betydning?`<aside class="reader-callout"><h2>Derfor er det interessant</h2><p>${bold(a.betydning)}</p></aside>`:""}${(a.figurer||[]).filter(f=>safeUrl(f.url)).map(f=>`<figure class="reader-figure"><img src="${escapeHtml(safeUrl(f.url))}" alt="${escapeHtml(f.tekst||"")}" loading="lazy"><figcaption>${escapeHtml(f.tekst||"")} · ${escapeHtml(f.kilde||a.kilde||"")}</figcaption></figure>`).join("")}${a.detaljer?.length?`<details class="reader-callout"><summary>Flere detaljer</summary><ul>${a.detaljer.map(d=>`<li>${bold(d)}</li>`).join("")}</ul></details>`:""}${v?.forbehold?`<aside class="reader-callout"><h2>Det ved vi endnu ikke</h2><p>${escapeHtml(v.forbehold)}</p></aside>`:""}</div><section class="reader-source"><h2 class="category">Læs originalkilderne</h2><div class="source-links">${sourceItems.map(s=>`<a href="${escapeHtml(safeUrl(s.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.kilde||source(s))} ↗</a>`).join("")}</div><p class="reader-note">Bearbejdet af AI med udgangspunkt i de viste kilder. Flere omtaler er ikke nødvendigvis uafhængige bekræftelser.</p></section>`;
-    window.AIMagasin?.reader($("artikelIndhold"),a);
+    const area=$("artikelIndhold");
+    window.AIMagasin?.reader(area,a);
+    if(window.AIOverblik){
+      function moveTo(target){
+        history.replaceState(ownHistory?{aiArticle:target.link}:null,"","#a="+encodeURIComponent(target.link));
+        openArticle(target,true);
+      }
+      const stories=articles.filter(x=>!promotional(x)&&!x.kun_aktuel);
+      const subset=browsingAll()?filtered():stories;
+      const sequence=subset.includes(a)?subset:stories;
+      window.AIOverblik.illustrate(area,a);
+      window.AIOverblik.related(area,a,stories,moveTo);
+      window.AIOverblik.browse(area,a,sequence,moveTo);
+    }
     if(!fromHistory){history.pushState({aiArticle:a.link},"",`#a=${encodeURIComponent(a.link)}`);ownHistory=true;}
     document.title=`${title(a)} · AI-nyheder`;
     document.body.classList.add("reader-open");
@@ -395,10 +401,11 @@
       const edition=editorEdition(all,data.forside,data.opdateret);
       selected=edition?edition.selected:frontSelect(all);
       articles=edition?edition.articles:frontOrder(all,selected.map(a=>a.link));
-      const top=new Set(selected.map(a=>a.link));
-      const unillustrated=articles.filter(a=>!safeUrl(a.billede,true));
-      unillustrated.sort((a,b)=>Number(top.has(a.link))-Number(top.has(b.link)))
-        .forEach((a,i)=>cardLights.set(a,lights[i%lights.length]));
+      window.AIOverblik?.init(articles.filter(a=>!promotional(a)),(label,filter)=>{
+        resetFilters(label,filter);setSearchOpen(false);
+        $("nyhederTitel").focus({preventScroll:true});
+        (filter?$("hovedindhold"):$("nyhedsoverskrift")).scrollIntoView({block:"start"});
+      });
       const updated=Date.parse(data.opdateret);
       if(Number.isFinite(updated)){
         const day={day:"numeric",month:"short"};
@@ -438,15 +445,15 @@
     if(event.key==="Escape"&&$("navigation").classList.contains("is-open")){$("menuKnap").click();$("menuKnap").focus();}
     if(event.key==="Escape"&&!$("soegePanel").hidden&&!$("laeser").open){event.preventDefault();setSearchOpen(false,true);}
   });
-  $("kategorier").addEventListener("click",event=>{const button=event.target.closest("[data-category]");if(!button)return;category=button.dataset.category;visible=12;renderCategories();renderList();$("kategorier").querySelector(`[data-category="${category}"]`)?.focus({preventScroll:true});});
+  $("kategorier").addEventListener("click",event=>{const button=event.target.closest("[data-category]");if(!button)return;discoverLabel="";discoverFilter=null;category=button.dataset.category;visible=12;renderCategories();renderList();$("kategorier").querySelector(`[data-category="${category}"]`)?.focus({preventScroll:true});});
   $("sortering").addEventListener("change",event=>{order=event.target.value;visible=12;renderList();});
-  $("soeg").addEventListener("input",event=>{query=event.target.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{visible=12;renderList();},120);});
+  $("soeg").addEventListener("input",event=>{discoverLabel="";discoverFilter=null;query=event.target.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{visible=12;renderList();},120);});
   $("soeg").addEventListener("keydown",event=>{
     if(event.key!=="Enter"||event.isComposing)return;
     event.preventDefault();clearTimeout(searchTimer);visible=12;renderList();setSearchOpen(false);
     $("nyhederTitel").focus();
   });
-  $("nulstil").addEventListener("click",resetFilters);
+  $("nulstil").addEventListener("click",()=>resetFilters());
   $("visFlere").addEventListener("click",()=>{const previous=visible;visible+=12;renderList();const first=$("nyhedsliste").querySelectorAll(".news-row h3 a")[previous];first?.focus({preventScroll:true});});
   document.addEventListener("click",event=>{
     const reset=event.target.closest("[data-reset]");if(reset){resetFilters();return;}
@@ -454,7 +461,18 @@
     const a=articles.find(a=>a.link===link.dataset.article);if(!a||a.kun_aktuel)return;
     event.preventDefault();openArticle(a,false,link);
   });
-  document.addEventListener("error",event=>{if(event.target instanceof HTMLImageElement){const figure=event.target.closest("figure");if(figure)figure.remove();else event.target.remove();}},true);
+  document.addEventListener("error",event=>{
+    const img=event.target;
+    if(!(img instanceof HTMLImageElement))return;
+    const figure=img.closest("figure");
+    if(figure){figure.remove();return;}
+    if(img.classList.contains("story-thumbnail")&&window.AIOverblik){
+      const link=img.closest("article")?.querySelector(".story-link")?.dataset.article;
+      const story=articles.find(a=>a.link===link);
+      if(story){img.replaceWith(window.AIOverblik.artwork(story,true));return;}
+    }
+    img.remove();
+  },true);
   $("lukLaeser").addEventListener("click",closeArticle);
   $("laeser").addEventListener("cancel",event=>{event.preventDefault();closeArticle();});
   $("laeser").addEventListener("click",event=>{if(event.target===$("laeser")){const rect=$("laeser").getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)closeArticle();}});

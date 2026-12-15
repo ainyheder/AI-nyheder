@@ -8,6 +8,7 @@ const {JSDOM,VirtualConsole}=require('jsdom');
 const repo=path.resolve(__dirname,'..');
 const api=require(path.join(repo,'assets/nyheder.js'));
 const html=fs.readFileSync(path.join(repo,'index.html'),'utf8');
+const discover=fs.readFileSync(path.join(repo,'assets/overblik.js'),'utf8');
 const magazine=fs.readFileSync(path.join(repo,'assets/magasin.js'),'utf8');
 const script=fs.readFileSync(path.join(repo,'assets/nyheder.js'),'utf8');
 const complete=JSON.parse(fs.readFileSync(path.join(repo,'_redaktion/fixtures/faerdig-artikel.json'),'utf8'));
@@ -17,7 +18,7 @@ const testNow=Date.parse(real.opdateret)+3600000;
 let checks=0;
 function ok(value,message){assert.ok(value,message);checks++;}
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
-async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=testNow}={}){
+async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=testNow,previous}={}){
   const errors=[];const vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message));
   const dom=new JSDOM(html,{url:'https://ainyheder.com/'+hash,runScripts:'outside-only',pretendToBeVisual:true,virtualConsole:vc});
   const w=dom.window;
@@ -29,7 +30,8 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async()=>{}}});
   if(blockedStorage)Object.defineProperty(w,'localStorage',{get(){throw new Error('Storage blocked');}});
   else{w.localStorage.setItem('visninger',JSON.stringify(Object.fromEntries(real.artikler.map(a=>[a.link,20]))));w.localStorage.setItem('laeste','null');}
-  w.eval(magazine);w.eval(script);await pause(25);return {dom,w,errors,close:()=>dom.window.close()};
+  if(previous)w.localStorage.setItem('sidsteUdgave',JSON.stringify(previous));
+  w.eval(magazine);w.eval(discover);w.eval(script);await pause(25);return {dom,w,errors,close:()=>dom.window.close()};
 }
 (async()=>{
   // Samme rækkefølge i Python og JS, for alle de rigtige artikler.
@@ -52,6 +54,38 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   ok(sunoPage.w.document.querySelectorAll('.lead-story,.feature-story').length===1,'En fejlbehæftet agentplan kan ikke vise begge Suno-omtaler');
   sunoPage.close();
   const test=await mount();const {w}=test,d=w.document;
+  ok(!d.querySelector('.discover-new'),'Første besøg har ingen tidligere udgave');
+  const paths=JSON.parse(w.localStorage.getItem('sidsteUdgave'));
+  const returning=await mount(real,{previous:paths.slice(1)});
+  const rd=returning.w.document;
+  rd.querySelector('.discover-new').click();
+  ok(rd.querySelectorAll('.news-row').length===1&&rd.querySelector('.news-row .story-link').pathname===paths[0],'Nyt siden sidst viser kun tilkomne historier');
+  rd.querySelector('.discover [aria-haspopup]').click();
+  rd.querySelector('[data-topic=robot]').click();
+  rd.querySelector('.pref-actions button:last-child').click();
+  ok(returning.w.localStorage.getItem('mineInteresser')==='["robot"]','Interesser gemmes lokalt');
+  ok([...rd.querySelectorAll('.news-row h3')].every(h=>/robot|humanoid/i.test(h.textContent)),'Valgte emner filtrerer listen');
+  rd.querySelector('.discover button:last-child').click();
+  const trend=rd.querySelector('.trend');
+  trend.click();
+  ok(rd.querySelector('.news-row')&&rd.querySelector('#antalNyheder').textContent.split(' ')[0]===trend.querySelector('strong').textContent,'Optælling og filtrerede historier stemmer overens');
+  rd.querySelector('#rydFiltre').click();
+  rd.querySelector('.lead-story .story-link').click();
+  const area=rd.querySelector('#artikelIndhold'),initial=rd.querySelector('#laeserTitel').textContent;
+  ok(area.querySelector('.more-stories a')&&[...area.querySelectorAll('.more-stories a')].every(a=>a.pathname!==paths[0]),'Ingen anbefaling af samme artikel');
+  function drag(from,to,dy){
+    const contact=new returning.w.Event('touchstart',{bubbles:true});
+    contact.touches=[{clientX:from,clientY:100}];area.dispatchEvent(contact);
+    const release=new returning.w.Event('touchend',{bubbles:true});
+    release.changedTouches=[{clientX:to,clientY:100+dy}];area.dispatchEvent(release);
+  }
+  drag(680,250,560);drag(1022,500,0);
+  ok(rd.querySelector('#laeserTitel').textContent===initial,'Lodret rulning og skærmkant udløser ikke sideskift');
+  drag(680,250,12);
+  ok(rd.querySelector('#laeserTitel').textContent!==initial,'Vandret stryg åbner næste historie');
+  rd.querySelector('.story-pager button').click();
+  ok(rd.querySelector('#laeserTitel').textContent===initial&&returning.w.history.length===2,'Bladring bevarer en direkte vej tilbage');
+  ok(!returning.errors.length,'Ingen fejl under bladring og filtrering');returning.close();
   d.getElementById('kortFortalt').click();
   ok(d.querySelectorAll('.mag-quick[open] .mag-brief-link').length===3,'Kort overblik med tre udvalgte historier');
   d.querySelector('.mag-quick .mag-close').click();
@@ -260,6 +294,7 @@ async function mount(data=real,{hash='',blockedStorage=false,fail=false,now=test
   const unfinished=await mount({artikler:[{...real.artikler[0],sektioner:[]}],opdateret:new Date().toISOString()});
   ok(!unfinished.w.document.querySelector('a[data-article]'),'Et kort udkast må ikke være synligt på forsiden');ok(!unfinished.errors.length,'Ufærdig artikel filtreres uden scriptfejl');unfinished.close();
   const hostile=await mount({artikler:[hostileArticle],opdateret:new Date().toISOString()});hostile.w.document.querySelector('a[data-article]').click();
-  ok(!hostile.w.document.querySelector('#artikelIndhold img'),'Artikelfelter indsætter ikke HTML');ok(!hostile.errors.length,'Ufuldstændige felter håndteres');hostile.close();
+  const images=hostile.w.document.querySelectorAll('#artikelIndhold img');
+  ok(images.length===1&&images[0].matches('.topic-art[src^="/assets/lys/"]')&&!hostile.w.document.querySelector('#artikelIndhold [onerror]'),'Kun lokal grafik ved ugyldig billedsti, ingen HTML fra artikelfelter');ok(!hostile.errors.length,'Ufuldstændige felter håndteres');hostile.close();
   console.log(`OK: ${checks} kontroller. Rigtige data, sortering, filtre, læser, historik, lagring, fejl og sikre links.`);
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -256,6 +256,7 @@
     }
     metrics(area);
   }
+  window.AIMagasin={make,panel,brands,validPath,notify};
   if(home){
     const quick=panel('AI på 30 sekunder','mag-quick');
     const open=document.getElementById('kortFortalt');
@@ -270,7 +271,7 @@
     };
     motion.addEventListener('click',()=>{document.body.classList.toggle('mag-still');updateMotion();});
     updateMotion();
-    window.AIMagasin={cards,reader,brief(stories){
+    window.AIMagasin={...window.AIMagasin,cards,reader,brief(stories){
       quick.content.replaceChildren();
       open.hidden=!stories.length;
       motion.hidden=!stories.length;

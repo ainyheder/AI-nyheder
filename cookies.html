@@ -132,6 +132,18 @@ din egen enhed, og vi har ingen mulighed for at se det. Her er alt, hvad vi læg
       <td>Indtil du sletter. De 800 nyeste beholdes, ældre ryddes selv</td>
     </tr>
     <tr>
+      <td><code>mineInteresser</code></td>
+      <td>De emner og virksomheder du vælger</td>
+      <td>Så du kan finde historier om dine interesser</td>
+      <td>Indtil du ændrer valget eller sletter browserens data</td>
+    </tr>
+    <tr>
+      <td><code>sidsteUdgave</code></td>
+      <td>Artikellinks fra den seneste forside du har besøgt</td>
+      <td>Så du kan se, hvilke historier der er nye siden sidst</td>
+      <td>Erstattes ved næste besøg på forsiden</td>
+    </tr>
+    <tr>
       <td><code>gemteArtikler</code></td>
       <td>Titel og link til de artikler, du selv gemmer</td>
       <td>Så du kan finde historierne under “Gemte” i den samme browser</td>
@@ -229,7 +241,7 @@ det kan du gøre med afmeldingslinket i enhver mail fra os.</p>
 <a href="mailto:kontakt@ainyheder.com">kontakt@ainyheder.com</a>. Du kan altid klage
 til Datatilsynet, hvis du mener, vi behandler oplysninger forkert.</p>
 
-<div class="opdateret">Senest opdateret 25. juli 2026 · <a href="om.html">Om os og sådan arbejder vi</a></div>
+<div class="opdateret">Senest opdateret 15. december 2026 · <a href="om.html">Om os og sådan arbejder vi</a></div>
 </main>
 <footer>© 2026 AI-nyheder · <a href="./">Nyhederne</a> · <a href="om.html">Om os</a> ·
   <a href="faq.html">FAQ</a> · <a href="cookies.html">Cookies og lagring</a></footer>
@@ -237,7 +249,7 @@ til Datatilsynet, hvis du mener, vi behandler oplysninger forkert.</p>
 <script>
 (function () {
   // Alt hvad sitet kan have lagt i local storage. Vi rører intet andet.
-  var FASTE = ["gemteArtikler", "laeste", "visninger", "baandVist", "visning", "sortering", "sidsteBesoeg"];
+  var FASTE = ["mineInteresser", "sidsteUdgave", "gemteArtikler", "laeste", "visninger", "baandVist", "visning", "sortering", "sidsteBesoeg"];
   var PRAEFIX = ["aikort", "aike"];
 
   function voresNoegler() {
