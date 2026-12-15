@@ -571,24 +571,14 @@ button{background:none;padding:0}
 .view-switch button[aria-pressed=true]{background:#2b3034;color:var(--blue)}
 .feed-controls svg{width:18px;height:18px}
 #nyhedsliste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
-.news-row{--tone:#98c7ff;--wash:#253e5a;--light:#37d9ff;--edge:#4762ff;display:flex;flex-direction:column}
-.tone-mint{--tone:#77e9db;--wash:#145856;--light:#60ffd1;--edge:#13a1ff}
-.tone-lilla{--tone:#c1acff;--wash:#41305c;--light:#ff68e8;--edge:#9961ff}
-.tone-rav{--tone:#ffbc83;--wash:#624027;--light:#ffca68;--edge:#ff5e7d}
+.news-row{--tone:#98c7ff;--wash:#253e5a;display:flex;flex-direction:column}
+.tone-mint{--tone:#77e9db;--wash:#145856;}
+.tone-lilla{--tone:#c1acff;--wash:#41305c;}
+.tone-rav{--tone:#ffbc83;--wash:#624027;}
 .story-art{overflow:hidden;position:relative;isolation:isolate;aspect-ratio:2.18;
   background:radial-gradient(ellipse at 50% 70%,var(--wash),transparent 85%),#14161e}
-/* Tegn direkte i det synlige felt ved enhver pixeltæthed, også ved billedfejl. */
-.story-art:empty{
-  --drawing:url(baand.svg);
-  background:radial-gradient(ellipse at 56% 48%,var(--wash),transparent 74%),#10101b;
-}
-.news-row:nth-child(3n+1) .story-art:empty{--drawing:url(vifte.svg)}
-.news-row:nth-child(3n+2) .story-art:empty{--drawing:url(boelge.svg)}
-.story-art:empty:after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(112deg,var(--edge) 3%,var(--light) 31%,#fff 46%,var(--tone) 56%,var(--edge) 75%,var(--light));
-  mask:var(--drawing) center / cover no-repeat;
-}
+.story-light{width:100%;height:100%;object-fit:cover}
+.story-art:empty{background:url(lys/spiral.webp) center / cover no-repeat}
 .story-thumbnail{width:100%;height:100%;object-fit:contain;padding:12px;transition:transform .5s}
 .news-row-content{padding:clamp(20px,1.8vw,30px)}
 .news-row h3{font-size:clamp(1.38rem,1.8vw,1.85rem);line-height:1.17;margin:12px 0}

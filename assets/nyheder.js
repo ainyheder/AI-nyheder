@@ -286,10 +286,20 @@
     if(order==="nyeste") list=[...list].sort((a,b)=>(timestamp(b)||0)-(timestamp(a)||0));
     return list;
   }
+  // Tildel kun motiver til historier uden egen illustration. Filtrering og
+  // sortering skal ikke ændre billedet på en historie i den samme udgave.
+  const lights=["signal","lysring","solvind","spiral","planet","hvirvel"];
+  const cardLights=new WeakMap();
+  function lightArt(a) {
+    const src="assets/lys/"+cardLights.get(a);
+    return `<img class="story-light" alt="" loading="lazy" decoding="async" src="${src}.webp"
+      srcset="${src}.webp 896w, ${src}-1600.webp 1600w"
+      sizes="auto, (max-width:650px) calc(100vw - 32px), (max-width:960px) 46vw, (max-width:1500px) 30vw, 446px">`;
+  }
   function newsCard(a) {
     const tone=({"Hverdags-AI":"mint","Forskning":"mint","Politik & jura":"lilla","Samfund & etik":"lilla","Penge & marked":"rav"})[a.kategori]||"blaa";
     return `<article class="news-row tone-${tone}">
-      <div class="story-art" aria-hidden="true">${image(a,"story-thumbnail")}</div>
+      <div class="story-art" aria-hidden="true">${image(a,"story-thumbnail")||lightArt(a)}</div>
       <div class="news-row-content">${cardTopline(a)}
         <h3><a class="story-link" ${linkAttrs(a)}>${escapeHtml(title(a))}</a></h3>
         <p>${escapeHtml(summary(a))}</p>
@@ -383,6 +393,10 @@
       const edition=editorEdition(all,data.forside,data.opdateret);
       selected=edition?edition.selected:frontSelect(all);
       articles=edition?edition.articles:frontOrder(all,selected.map(a=>a.link));
+      const top=new Set(selected.map(a=>a.link));
+      const unillustrated=articles.filter(a=>!safeUrl(a.billede,true));
+      unillustrated.sort((a,b)=>Number(top.has(a.link))-Number(top.has(b.link)))
+        .forEach((a,i)=>cardLights.set(a,lights[i%lights.length]));
       const updated=Date.parse(data.opdateret);
       if(Number.isFinite(updated)){
         const day={day:"numeric",month:"short"};
