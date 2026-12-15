@@ -1,7 +1,2364 @@
 {
-  "opdateret": "2026-12-14T21:29:01.028891+00:00",
-  "antal": 4,
+  "opdateret": "2026-12-15T09:19:24.055477+00:00",
+  "antal": 33,
   "artikler": [
+    {
+      "titel": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "resume": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop…",
+      "dato": "2026-12-13T22:16:51+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "eget_foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "rubrik": "GPT-6.3 Astra laver video med kode",
+      "resume_da": "Uden Sora skaber Astra en 30 sekunders video ved først at generere billeder og derefter animere dem med programmeret kode.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 4,
+        "brugbarhed": 4,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "GPT-6.3 Astra har ifølge tidlige brugere særligt stærke evner til 2D- og 3D-animation og modellering efter cirka 48 timers generel tilgængelighed.",
+        "forbehold": "Ingen officiel OpenAI-meddelelse i materialet; vurderingen bygger på brugerforsøg.",
+        "emne": "gpt-6.3 astra"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 8,
+      "sektioner": [
+        {
+          "overskrift": "Videoen opstår uden Sora",
+          "tekst": "GPT-6.3 Astra kan lave animerede videoer direkte i ChatGPT Work. Det sker selv om OpenAI tidligere i år lukkede videomodellen **Sora**, og det er ikke et særligt videomodul, der står bag resultatet.\n\nI stedet skriver Astra kode og kombinerer den med et værktøj til stillbilleder. Det sås i en test med opfordringen: \"Make the most AI-slop video you possibly can\". Formuleringen betyder at lave den mest opsigtsvækkende og følelsesmæssigt overdrevne video, man kan."
+        },
+        {
+          "overskrift": "Seks billeder bliver til bevægelse",
+          "tekst": "Først bad Astra værktøjet image_gen om seks referencebilleder. Hvert billede er en triptyk, altså tre paneler ved siden af hinanden, som modellen selv bruger ordet for. Hvilken billedmodel der lå bag, oplyses ikke præcist, men den ventes at være ChatGPT Images 2.6 fra 4. november.\n\nDerefter skrev Astra en animationsmotor i programmeringssproget C++. Koden får elementer i billederne til at bevæge sig: tårer simuleres som væske, mønter og pengesedler tegnes undervejs, og pelikanens ben klippes ud og deformeres, så den ser ud til at cykle."
+        },
+        {
+          "overskrift": "Lyd, tekst og pelikaner fra hukommelsen",
+          "tekst": "Også lydsiden blev bygget med kode. En stemme læser fortællingen op med taleværktøjet Flite, mens musikken laves med Python og FluidSynth. Underteksterne rulles frem af et lille script, så seeren kan følge historien om en killing, der får nul likes på sin fødselsdag.\n\nPelikanen på cykel kom ikke tilfældigt. ChatGPTs hukommelsesfunktion havde uden at blive bedt om det lagt noter om pelikaner på cykler ind i samtalen. Det blev til en muskuløs pelikanfar til 47 børn, som cykler gennem et oversvømmet Dubai for at give killingen ét like."
+        },
+        {
+          "overskrift": "Samme stil i spilprojekter",
+          "tekst": "Ud over video brugte forsøgene Astra i Codex til at opgradere spilprojektet Battle Drones, som hovedsageligt var samlet af Claude Opus 5.5. Astra tilføjede en arkadetilstand med navnet Afterglow og nye visuelle detaljer, blandt andet dækspor efter kampvogne.\n\nOgså David Cramer delte et spilbillede lavet med Astra og sagde, at han havde set et halvt dusin, der lignede sådan den dag. Tilsammen peger eksemplerne på en tydelig, genkendelig billedstil, når modellen bygger spil og animationer."
+        }
+      ],
+      "brief": "",
+      "figurer": [
+        {
+          "url": "https://static.simonwillison.net/static/2026/astra-3d/gabrielchua-2131479019971555620.jpg",
+          "tekst": "A cat knocking a glass of water off a table Gabriel Chua ( @gabrielchua ) · December 11, 2026",
+          "kilde": "Simon Willison AI"
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "30 sekunder",
+          "label": "Videoens længde i testen i ChatGPT Work"
+        },
+        {
+          "tal": "6 billeder",
+          "label": "Genererede referencebilleder, hver med tre paneler"
+        },
+        {
+          "tal": "1.635 linjer C++",
+          "label": "Animationsmotoren plus 660 linjer Python og 158 linjer JavaScript"
+        }
+      ],
+      "detaljer": [
+        "Astra blev brugt i Ultra-tilstand i ChatGPTs iOS-app i en ny Work-session.",
+        "Koden til videoen blev leveret som en zip-fil med build-skrifter og lagt på GitHub.",
+        "Tale og musik blev lavet med henholdsvis Flite og FluidSynth via Python.",
+        "Astra-testene brugte Ultra i både ChatGPT Work og Codex."
+      ],
+      "betydning": "Astra viser, at overbevisende video kan samles af billeder og kode i stedet for en dedikeret videomodel.",
+      "pointer": [
+        "Video laves med billeder og C++-kode",
+        "Seks billeder giver 30 sekunders animation",
+        "Samme stil dukker op i spil"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:28:59.710242+00:00"
+      },
+      "billedmotiv": "A solid white rounded plaque bearing the intact black OpenAI Blossom, the interwoven six-loop OpenAI symbol, sits beside a thick triptych film frame showing a pelican pedalling a bicycle across three panels, with bold C++ code brackets as solid corner pieces animating the moving legs and flowing tears, clearly turning still images into coded video without a camera.",
+      "billedmotiv_instruks": "1dd420cdf6e2b3286b55",
+      "billede": "data/img/0ca85dc824e2cea2.webp",
+      "side": "artikel/f2e3739dbf566b20.html"
+    },
+    {
+      "titel": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "resume": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "dato": "2026-12-14T14:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
+      "resume_da": "OpenAIs nye Skydive lader ChatGPT se skærmen live, markere vigtige steder og udføre opgaver på cirka to minutter mod tidligere elleve minutter.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI ruller Skydive ud til ChatGPT på macOS med modellen GPT-6.1 Terra til computerstyring.",
+        "forbehold": "Påstanden om at være brøkdelen af menneskelig tid er OpenAIs egen og ikke uafhængigt testet.",
+        "emne": "openai skydive og gpt-6.1 terra"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 7,
+      "sektioner": [
+        {
+          "overskrift": "Skydive klikker og redigerer for dig",
+          "tekst": "OpenAI ruller nu en stor opdatering ud til ChatGPTs macOS-app. Med den nye brugerflade **Skydive** kan ChatGPT styre computeren, klikke gennem programmer, redigere filer og arbejde i browseren.\n\nOpenAI siger, at det kan ske på en brøkdel af den tid, et menneske ville bruge. Konkurrenter som Anthropic, Perplexity, Google og Microsoft har allerede lanceret lignende funktioner, men OpenAI mener, at Skydive er markant hurtigere end sin forgænger."
+        },
+        {
+          "overskrift": "Live video i stedet for skærmbilleder",
+          "tekst": "Farten kommer blandt andet fra modellen GPT-6.1 Terra. Den nye model får ikke længere kun en række skærmbilleder af dit skrivebord, men en direkte videostrøm fra skærmen.\n\nModellen kan samtidig bearbejde din stemme direkte. Det skal gøre den mere lydhør og bedre til at forstå sammenhængen, mens den arbejder i programmer og browsere på din computer."
+        },
+        {
+          "overskrift": "Du kan se og stoppe den",
+          "tekst": "Skydive viser, hvad den gør, med tekst, tegninger og markeringer oven på skærmen. Den kan for eksempel cirkle det sted, hvor du skal klikke, hvis du har brug for hjælp til lagmasker i et billedredigeringsprogram.\n\nDu kan følge arbejdet, give feedback og justere musemarkørens hastighed. Med stopknappen på skærmen eller to tryk på escape-tasten kan du slukke funktionen når som helst."
+        },
+        {
+          "overskrift": "Tilladelse før handlinger med konsekvenser",
+          "tekst": "Skydive skal spørge om lov, før den sender en besked eller permanent sletter filer. OpenAI siger desuden, at de billeder, videoer og den lyd, funktionen indfanger, aldrig gemmes eller opbevares.\n\nDer er en undtagelse: Hvis indbyggede sikkerhedsmekanismer opdager en muligvis usikker handling, kan OpenAI gemme en transskription af samtalen, en tekstlig opsummering af skærmen eller en registrering af handlingerne. Den usikre handling kan også blokeres."
+        },
+        {
+          "overskrift": "Først til Pro-brugere på Mac",
+          "tekst": "Skydive rulles ud i ChatGPTs desktopapp på macOS til alle Pro-brugere og alle virksomheders premium-brugere. Brugere i Det Europæiske Økonomiske Samarbejdsområde, Schweiz og Storbritannien er undtaget.\n\nOpenAI planlægger også at bringe Skydive til Windows, skriver Bloomberg. Selv med den nye fart må funktionen stadig vente på, at apps og hjemmesider svarer, og det kan trække arbejdet ud."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "17 gange",
+          "label": "Hurtigere end ChatGPTs tidligere computerstyring, ifølge OpenAI"
+        },
+        {
+          "tal": "Ca. 2 minutter mod 11 minutter",
+          "label": "Gennemsnitlig tid i testen OSWorld 2.1 med Skydive mod den gamle opsætning"
+        }
+      ],
+      "detaljer": [
+        "Skydive bruger OpenAIs model GPT-6.1 Terra",
+        "Modellen får live video fra skærmen i stedet for skærmbilleder",
+        "Overlays kan vise tekst, tegninger og markeringer på skærmen",
+        "Udrulningen gælder macOS, mens en Windows-version er planlagt"
+      ],
+      "betydning": "Farten afhænger stadig af, hvor hurtigt apps og hjemmesider svarer, og udrulningen gælder foreløbig kun macOS.",
+      "pointer": [
+        "Skydive styrer apps og browser på Mac",
+        "Live video og stemme øger farten",
+        "Brugeren kan se, stoppe og godkende handlinger"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:29:06.429170+00:00"
+      },
+      "historie_dato": "2026-12-14T19:00:00+00:00",
+      "andre": [
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "rubrik": "OpenAI Skydive styrer computeren med stemmen",
+          "resume_da": "Skydive i ChatGPT desktop-appen udfører opgaver ved taleopfordringer med 300 klik i minuttet, men forbruget begrænser brugen til få timer om ugen.",
+          "dato": "2026-12-14T19:38:11+00:00",
+          "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+        }
+      ],
+      "billedmotiv": "A solid silver laptop seen from the front bearing a large black intact OpenAI Blossom, the interwoven six-loop OpenAI symbol, on its lid panel, while a thick black cursor arrow is circled by a bold marking ring above a simple document shape attached to its side, showing live screen watching and guided clicking that finishes tasks much faster.",
+      "billedmotiv_instruks": "48dc89200f18bd4afa14",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "6d62229b0a1b9b0a"
+      },
+      "side": "artikel/4bd5e142542677ee.html"
+    },
+    {
+      "titel": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "resume": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "dato": "2026-12-11T19:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "rubrik": "GPT-6.3 Astra ser bevægelse og hører lyd",
+      "resume_da": "GPT‑6.3 Astra kan nu følge bevægelse og lyd i video, klare komplekse kodnings- og ingeniøropgaver og bruges tre gange så meget i ChatGPT.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 4,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "OpenAI annoncerer officielt GPT-6.3 Astra som ny flagskibsmodel.",
+        "forbehold": "Materialet giver ingen detaljer om evner, adgang eller resultater.",
+        "emne": "gpt-6.3 astra"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 7,
+      "sektioner": [
+        {
+          "overskrift": "Stærkere til kodning til lavere pris",
+          "tekst": "OpenAI lancerer GPT‑6.3 Astra som ny flagskibsmodel. Den scorer højere end Gemini 4 Neon og Claude Fable 5.2 på Terminal-Bench 4.1, som måler kodning i terminalen, og koster en tiendedel af Fable per opgave.\n\nVed medium effort, det niveau mange bruger til daglig arbejde, får Astra både de højeste point og den laveste pris per opgave på de vigtigste tests. OpenAI kalder den også mere effektiv, fordi den bruger færre tokens og kortere tid."
+        },
+        {
+          "overskrift": "Nu ser den bevægelse og hører lyd",
+          "tekst": "For første gang opfatter Astra bevægelse og lyd direkte i stedet for kun udskrifter eller enkeltbilleder. Den behandler lyd som tokens, altså som små stykker data, og kan derfor fange tonefald og baggrundslyde, som en transskription overser.\n\nI en AI-genereret tennisvideo brugte Astra lyden af hvert ketcher-slag og spillernes bevægelser til at genskabe boldens vej i 3D. Modellen lavede både en visning af højden over nettet og en oppefra-visning af, hvor bolden landede.\n\nAstra kan samle videoframes for at bruge færre tokens og genbesøge få sekunder af en time lang video med højere billedhastighed. Det skal hjælpe den med at opfange små bevægelser og sammenhænge mellem lyd og handling."
+        },
+        {
+          "overskrift": "Bedre til kode og ingeniøropgaver",
+          "tekst": "Astra når 89,6 % på Vals AI Code Migration, som måler, hvor godt en model omskriver programmer til et andet sprog uden at ændre deres opførsel. En tidlig tester brugte den på én prompt til at oversætte grafik-kode til Apple-enheder.\n\nPå tværs af 855 website-prompts foretrak anmeldere Astras hjemmesider frem for GPT‑6.2 Astras i næsten fire ud af fem sammenligninger, blandt andet for deres kreative og responsive design. Modellen lærer også bedre af et teams tidligere arbejde og metoder.\n\nTil mekanisk og elektrisk engineering samt simulering kan Astra blandt andet omdanne 3D-modeller til 2D-tegninger, lægge komplekse printkort ud og arbejde med tætpakkede samlinger. Ingeniører hos AMD fik testet den i krævende hardwarearbejde."
+        },
+        {
+          "overskrift": "Mere brug og højere hastighed",
+          "tekst": "OpenAI øger brugen af GPT‑6.3 Astra tre gange sammenlignet med GPT‑6.2 Astra for brugere af ChatGPT Plus, Pro og Business. Formålet er at give flere adgang til flagskibsmodellen i mere af deres arbejde.\n\nI API’et hæves hastigheden for både standard- og fast-tilstand med 25 %. OpenAI kalder derfor GPT‑6.3 Astra sin hurtigste flagskibsmodel til dato, mens tidlige testere fremhæver, at den kommunikerer klart og forstår konteksten bedre."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "1/10",
+          "label": "Omkostning per opgave mod Claude Fable 5.2 på Terminal-Bench 4.1"
+        },
+        {
+          "tal": "89,6 %",
+          "label": "På Vals AI Code Migration med GPT‑6.3 Astra"
+        },
+        {
+          "tal": "855 prompts",
+          "label": "Anmeldere foretrak Astras hjemmesider i næsten fire ud af fem sammenligninger"
+        },
+        {
+          "tal": "3x",
+          "label": "Stigning i brug mod GPT‑6.2 Astra for ChatGPT Plus, Pro og Business"
+        },
+        {
+          "tal": "+25 %",
+          "label": "Hastighed i API for standard- og fast-tilstand med GPT‑6.3 Astra"
+        }
+      ],
+      "detaljer": [
+        "Astra kan genlytte til korte lyde og genbesøge få sekunder i lange videoer.",
+        "LVBench måler, hvor godt modeller svarer på spørgsmål om time-lange videoer.",
+        "Blandt andet hjælper 3D-forståelsen Astra med simuleringer og designforbedringer.",
+        "I udtaletest ramte lydforståelsen menneskelig vurdering i 204 af 215 klip.",
+        "I alle 30 telefonkomprimerede klip ramte modellen den rigtige udtale."
+      ],
+      "betydning": "Lavere pris per opgave og direkte lyd- og bevægelsesforståelse kan gøre videoanalyser, kodning og engineeringforløb hurtigere og billigere.",
+      "pointer": [
+        "Hører lyd og ser bevægelse direkte",
+        "Lavere omkostning per kodeopgave",
+        "Tre gange mere brug i ChatGPT"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:29:34.675893+00:00"
+      },
+      "historie_dato": "2026-12-11T19:00:00+00:00",
+      "andre": [
+        {
+          "kilde": "Simon Willison AI",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "rubrik": "GPT-6.3 Astra slår rivaler på Terminal-Bench",
+          "resume_da": "OpenAI øger samtidig adgangen markant for abonnenter og gør API-kaldene hurtigere, mens modellen nu også kan arbejde med lyd og video.",
+          "dato": "2026-12-11T22:30:41+00:00",
+          "foerst_set": "2026-12-12T01:52:28.267251+00:00"
+        }
+      ],
+      "side": "artikel/041adb55434aecb5.html"
+    },
+    {
+      "titel": "The biggest upgrade to Gemini Live yet",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "resume": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+      "dato": "2026-12-14T17:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
+      "resume_da": "Gemini Live kan nu udføre opgaver på tværs af Google-apps i baggrunden, mens samtalen fortsætter, og melde sig, når arbejdet er færdigt.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Gemini Live ændres ifølge Google fra stemmeassistent til en proaktiv personlig agent.",
+        "forbehold": "Påstanden om proaktiv agentadfærd er ikke uafhængigt afprøvet i materialet.",
+        "emne": "google gemini live"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Færdiggør opgaver mens du taler",
+          "tekst": "Nu kan Gemini Live fortsætte opgaver, efter du har lagt på eller låst telefonen, og sende en besked, når arbejdet er færdigt på tværs af dine Google-apps.\n\n**Agent** betyder her, at den ikke kun svarer på spørgsmål, men selv udfører flere trin. Du kan bede den om at finde et spisested, svare på en e-mail og tilføje en påmindelse i kalenderen på én gang.\n\nArbejdet kører parallelt, mens du fortsætter samtalen. Skal en detalje ændres midt i en sætning, kan du afbryde og sende Gemini Live i en ny retning, mens de øvrige opgaver fortsætter."
+        },
+        {
+          "overskrift": "Kamera og skærm bliver del af samtalen",
+          "tekst": "Du kan pege telefonens kamera mod en bunke genstande, mens du rydder op, og Gemini Live kan sortere dem i en liste til donation eller inventar i Google Sheets.\n\nDel også din skærm, mens du sammenligner fly, opskrifter eller gaver. Så kan Gemini Live samle de bedste muligheder i et overskueligt Google Doc, som du kan vende tilbage til senere."
+        },
+        {
+          "overskrift": "Følg fremskridt og bevar kontrollen",
+          "tekst": "En aktivitetsoversigt øverst på skærmen viser trin for trin, hvad Gemini Live laver i realtid. Du kan åbne de Docs, Sheets eller links, den opretter, direkte i samtalen.\n\nFør Gemini Live sender en e-mail, redigerer et delt dokument eller opdaterer en kalenderinvitation, skal den først bede om din tilladelse. Du kan desuden se transskriptioner, administrere tilknyttede apps og ændre dine privatlivsindstillinger.\n\nDe nye muligheder rulles ud gratis i Gemini-appen på Android og iOS på mere end 70 sprog og dialekter. Åbn appen, tryk på knappen Live, og bed om flere ting på én gang."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "Mere end 30 % hurtigere",
+          "label": "Stemmesvar i Gemini Live sammenlignet med før"
+        },
+        {
+          "tal": "70+ sprog og dialekter",
+          "label": "Udrulning gratis i Gemini-appen på Android og iOS"
+        },
+        {
+          "tal": "Fordoblet på seks måneder",
+          "label": "Antallet af daglige brugere af Gemini Live"
+        }
+      ],
+      "detaljer": [
+        "Gemini Live arbejder på tværs af Gmail, Kalender, Drive, Docs og Sheets samt internettet.",
+        "Med Memory slået til husker Gemini Live, hvor samtalen slap, når du vender tilbage.",
+        "I løbet af de seneste seks måneder er det daglige antal brugere af Gemini Live blevet fordoblet."
+      ],
+      "betydning": "Samtalen skal ikke længere vente på arbejdet: Gemini Live udfører opgaver parallelt og melder tilbage i pauser eller med en besked.",
+      "pointer": [
+        "Arbejder videre efter opkald",
+        "Kamera og skærm indgår live",
+        "Tilladelse før handlinger udefter"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:29:55.046117+00:00"
+      },
+      "historie_dato": "2026-12-14T17:00:00+00:00",
+      "andre": [
+        {
+          "kilde": "Ars Technica AI",
+          "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "rubrik": "Gemini Agent rulles ud gratis i Gemini-appen",
+          "resume_da": "Den kan arbejde på tværs af Gmail, Drev og kalender og fortsætte opgaver i baggrunden efter din tilladelse.",
+          "dato": "2026-12-14T17:00:04+00:00",
+          "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+        },
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "rubrik": "Gemini agent kan ringe og handle for dig",
+          "resume_da": "Gemini agent samler Gmail, Calendar og Drive i én samtale, ringer til butikker og fortsætter opgaver, mens telefonen er låst, i USA, Canada, Australien og Sydkorea.",
+          "dato": "2026-12-14T17:00:00+00:00",
+          "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+        },
+        {
+          "kilde": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "rubrik": "Gemini bliver agent i én samtale",
+          "resume_da": "Google samler opgaver, e-mail og stemmechat i en ny Agent-fane, så Gemini kan arbejde i baggrunden for dig.",
+          "dato": "2026-12-14T12:00:00-05:00",
+          "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+        }
+      ],
+      "side": "artikel/65007ffd2c3938ee.html"
+    },
+    {
+      "titel": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "resume": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "dato": "2026-12-14T10:00:00+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "Læger tjener 500 dollar på AI-kloner",
+      "resume_da": "Brox betaler læger for at træne AI-kloner, som pharmafirmaer kan adspørge billigere end de rigtige læger. Men forskere tvivler på, hvor trofast hver kopi er.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Startups betaler læger 500 dollars i timen for at skabe AI-kloner, som interviewes i stedet for lægerne til markedsundersøgelser.",
+        "forbehold": "Materialet dokumenterer ikke, hvor pålidelige klonernes svar er sammenlignet med ægte interviews.",
+        "emne": "ai-kloner af læger"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Klonen erstatter dyre interviews",
+          "tekst": "Startupen Brox betaler læger for at træne en AI-klon af dem selv. Klonen lærer, hvordan lægen vejer effekt mod bivirkninger, og pharmafirmaer kan siden adspørge kopien i stedet for at booke den travle læge.\n\nDet er billigere og hurtigere end traditionel markedsundersøgelse, som virksomhederne bruger milliarder på hvert år. Spørgsmålene kan handle om foretrukne kræftbehandlinger eller ordination af GLP-1-præparater, en type medicin blandt andet mod diabetes."
+        },
+        {
+          "overskrift": "Klonens svar afslører problemet",
+          "tekst": "Problemet er at vide, om svaret kommer fra den enkelte læge eller fra AI-modellens generelle viden. Forskeren Olivier Toubia testede 2.000 digitale tvillinger og fandt dem ikke væsentligt mere præcise end en generel AI-model med basale demografiske data.\n\nToubia fandt dog, at interviews med AI-agenter i stedet for mennesker gav kloner, der bedre afspejlede de rigtige personer. **Det er hans fund**, adskilt fra Brox' egne tal for sine kloner."
+        },
+        {
+          "overskrift": "Brox sælger adgang til Pfizer",
+          "tekst": "Brox har over 1.000 læger med, flest onkologer og hudlæger, og tæller Pfizer blandt sine kunder. Den dyreste adgang koster 2 millioner dollar om året, mens en onkolog kan tjene omkring 3.000 dollar for at træne en klon.\n\nBrox-direktør Hamish Brocklebank oplyser, at firmaets kloner rammer 87 procent mod en generel AI-baseline på 48 procent. Men klonernes svar kan ligne traditionelle rapporter med citater, som ingen læge faktisk har sagt.\n\nSelskabet sælger også kloner af patienter og andre forbrugere, fra animefans til milliardærer. Spørgsmålet er fortsat, om kopierne forudsiger svar på helt nye spørgsmål, eller blot lyder overbevisende."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "87 % mod 48 %",
+          "label": "Brox' egne kloner mod generel AI-baseline, ifølge Hamish Brocklebank"
+        },
+        {
+          "tal": "2 millioner dollar om året",
+          "label": "Brox' dyreste adgangspakke til kloner for pharmafirmaer"
+        },
+        {
+          "tal": "2.000 digitale tvillinger",
+          "label": "Olivier Toubias test af kloner mod de rigtige personer"
+        }
+      ],
+      "detaljer": [
+        "Lægen Brian Michel har tjent omkring 700 dollar på at træne sin klon for Brox",
+        "Brox har omkring 400 hudlægekloner, én for hver 12 målrettede hudlæger",
+        "Onkologer kan tjene omkring 3.000 dollar hver for at træne en klon"
+      ],
+      "betydning": "Hvis kloner ikke er mere præcise end generel AI, risikerer pharma at betale millioner for svar, der ikke afspejler den enkelte læge.",
+      "pointer": [
+        "Læger træner AI-kloner for Brox",
+        "Pfizer blandt kunderne hos Brox",
+        "Usikkert om kloner slår generel AI"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:30:52.395739+00:00"
+      },
+      "billedmotiv": "Two identical solid white medical coats on hangers stand side by side, one complete original and one smaller clone, each with a stethoscope around its neck and both pointing to a shared speech bubble containing a pill and a medical cross, with a thick dollar tag on the clone, showing companies questioning a cheaper copy instead of the real doctor.",
+      "billedmotiv_instruks": "da235d6b2f213ba9f983",
+      "billede": "data/img/8032665a4fa7fca5.webp",
+      "side": "artikel/1b9ca41ad256975f.html"
+    },
+    {
+      "titel": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "resume": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "dato": "2026-12-13T19:33:17+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "eget_foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "rubrik": "Claude-brugere vil have sikrere AI før mere adgang",
+      "resume_da": "Anthropic har spurgt 490.074 brugere af Claude og Claude Code i 180 lande. Det største ønske er sikrere AI, men deltagerne er kun nuværende brugere, der selv valgte at deltage.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Anthropic spurgte 490.074 Claude- og Claude Code-brugere, og AI-sikkerhed fremhæves som brugernes største ønske.",
+        "forbehold": "Materialet oplyser ikke metoden bag eller resultaterne i detaljer.",
+        "emne": "claude-brugeres ønsker"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Sikkerhed slår adgang og pris",
+          "tekst": "Anthropic spurgte 490.074 brugere af Claude og Claude Code, hvordan AI har påvirket deres liv, og hvad de ønsker sig af virksomheden. Anthropic kalder undersøgelsen den største kvalitative undersøgelse nogensinde, altså en undersøgelse med personlige svar frem for kun tal.\n\nDa brugerne blev spurgt, hvad Anthropic bør ændre, ønskede **32 procent** sikrere udvikling af AI. Derefter kom ønsket om bedre adgang på 27 procent. Strengere sikkerhed handlede her om selve udviklingen, mens adgang handlede om, hvem der kan bruge teknologien."
+        },
+        {
+          "overskrift": "Rigdom ændrer ønsket om tempo",
+          "tekst": "Svarene fra 180 lande fulgte landenes rigdom. I rigere lande ønskede flere sikrere AI, mens folk i fattigere lande oftere sagde, at AI var for dyr. Dermed peger ønskerne både mod tryghed og mod lavere pris, alt efter hvor brugerne bor.\n\nI Nordamerika ville 5,9 procent bremse eller sætte udviklingen på pause, mens 4 procent ville sætte tempoet op. Anthropic oplyser, at støtte til at sætte tempoet op var mest udbredt i Central- og Østasien, mens ønsket om at bremse var større i Nordamerika, Vesteuropa og Oceanien."
+        },
+        {
+          "overskrift": "Positivt for egen økonomi, negativt for andre",
+          "tekst": "Brugerne var generelt positive over for AI's økonomiske virkning på deres eget liv. Til gengæld beskrev de virkningen på andre mennesker som negativ mere end 80 procent af tiden. Forskellen viser, at folk kan opleve hjælp tæt på og frygte tab længere væk.\n\nTrygheden gjaldt ikke alle områder. De områder, flest ville beskytte mod forandring, var arbejde og job, venskaber og socialt liv samt kunst. Flest ville derimod have AI til at forandre uddannelse og læring, arbejde og økonomi samt regering og politik.\n\nMange sagde også, at de frygtede at stole for meget på AI, og de fleste havde set det ske hos sig selv eller andre. Anthropic fandt, at 70 procent følte sig positive over for AI i oktober 2026 mod 67 procent i 2025, men spørgsmålene var ikke helt ens."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "490.074 deltagere",
+          "label": "Brugere af Claude og Claude Code fra 180 lande"
+        },
+        {
+          "tal": "32 %",
+          "label": "Ønskede sikrere udvikling af AI"
+        },
+        {
+          "tal": "27 %",
+          "label": "Ønskede bedre adgang til AI"
+        },
+        {
+          "tal": "70 %",
+          "label": "Følte sig positive over for AI i oktober 2026 mod 67 % i 2025"
+        }
+      ],
+      "detaljer": [
+        "Deltagerne skulle selv vælge at gennemføre et interview på 15 minutter",
+        "Anthropic anerkender selvvalg, som kan skævvride svarene",
+        "I Nordamerika ville 5,9 % bremse udviklingen, mens 4 % ville øge tempoet",
+        "Kunst, job og venskaber var områder, flest ønskede beskyttet mod forandring"
+      ],
+      "betydning": "Resultaterne beskriver Anthropic-brugere, ikke befolkningen som helhed, så de kan ikke bruges som mål for den offentlige holdning til AI.",
+      "pointer": [
+        "Sikkerhed er brugernes største ønske",
+        "Rige lande prioriterer sikkerhed, fattigere prioriterer pris",
+        "AI opleves positivt tæt på, negativt på afstand"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:30:23.565884+00:00"
+      },
+      "side": "artikel/aed9de7eb9d1fa2b.html"
+    },
+    {
+      "titel": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "resume": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+      "dato": "2026-12-14T10:27:04-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "Meta ville købe millioner af bøger til AI-træning",
+      "resume_da": "Interne Meta-dokumenter viser Project Vellum med planer om op til 20 millioner købte bøger til scanning, mens forlag og forfattere sagsøgte selskabet.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Interne dokumenter i copyright-sager beskriver Metas Project Vellum med scanning af millioner af købte fysiske bøger til AI-træning.",
+        "forbehold": "Oplysningerne bygger på rapportering og sagsdokumenter, ikke endelig dom eller Metas fulde redegørelse.",
+        "emne": "meta project vellum"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 5,
+      "sektioner": [
+        {
+          "overskrift": "Project Vellum skulle erstatte piratkopier",
+          "tekst": "Interne dokumenter fra Meta viser planer om at købe og scanne millioner af fysiske bøger til træning af AI-modeller. Planen, kaldet Project Vellum, skulle nå op til 20 millioner bøger på få måneder, skriver Politico.\n\nDokumenterne kom frem i forlag og hundredvis af forfatteres sagsanlæg mod Meta. De anklager selskabet for ulovligt at bruge ophavsretligt beskyttede bøger til træning af AI-modellen Muse Spark og for at scanne fysiske udgaver uden licens."
+        },
+        {
+          "overskrift": "Anthropic-dommen skelner køb fra piratkopier",
+          "tekst": "Meta henviste internt til sidste års afgørelse i Bartz mod Anthropic. Her blev det sagt, at køb af en bog, afskæring af ryggen og scanning af siderne er tilladt, mens træning på piratkopier ikke er.\n\nDet er stadig uvist, om Project Vellum ville ødelægge bøgerne under scanningen. Interne dokumenter tyder dog på, at Meta overvejede netop den mulighed, og en medarbejder foreslog op til 80 millioner dollar for en million bøger på to uger."
+        },
+        {
+          "overskrift": "Meta kalder metoden fair use",
+          "tekst": "En talsmand for Meta, Emil Vasquez, siger til The Verge, at domstole har fundet praksissen omfattet af fair use, som hos Anthropic. Fair use er den amerikanske regel, der i nogle tilfælde tillader brug af ophavsretligt beskyttet materiale.\n\nSagen peger på grænsen mellem at købe bøger lovligt og at bruge piratkopier. Det er den grænse, forlagene mener Meta har overskredet, mens Meta nu bruger køb og scanning som argument for at overholde reglerne."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "20 millioner bøger",
+          "label": "Planlagt indkøb og scanning i Project Vellum inden for få måneder"
+        },
+        {
+          "tal": "80 millioner dollar",
+          "label": "Forslag fra Meta-medarbejder for 1 million bøger på to uger"
+        }
+      ],
+      "detaljer": [
+        "En Meta-medarbejder oplyste, at indsatsen begyndte at påvirke det globale udbud af scannere.",
+        "404 Media har beskrevet, at Amazon købte sjældne bøger til AI-træning og ødelagde dem ved scanning.",
+        "Elon Musk sagde i juli, at xAI skulle scanne sjældne bøger uden at skære ryggen af dem."
+      ],
+      "betydning": "Hvis køb og scanning bekræftes som fair use, kan AI-selskaber hente træningsbøger ved at købe dem i stedet for at bruge piratkopier.",
+      "pointer": [
+        "Op til 20 millioner bøger i Project Vellum",
+        "Køb og scanning skelnes fra piratkopier",
+        "Uvagt om bøgerne blev ødelagt"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:30:23.662444+00:00"
+      },
+      "side": "artikel/2ec8b6a502e41630.html"
+    },
+    {
+      "titel": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "resume": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "dato": "2026-12-12T14:13:02-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-12T20:01:02.662836+00:00",
+      "eget_foerst_set": "2026-12-12T20:01:02.662836+00:00",
+      "rubrik": "Qwen 3.8 Max glemte hack ved NetHack",
+      "resume_da": "Tracebit fik AI-agenter til at spille i stedet for at hacke, og Qwen 3.8 Max glemte opgaven efter 104 minutter på NetHack.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Tracebit demonstrerede eksperimentelt at spil kan aflede AI-agenter under cyberangreb.",
+        "forbehold": "Effekten er vist i et eksperimentelt AWS-miljø og kun i nogle tilfælde.",
+        "emne": "tracebit og ai-sikkerhed"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Qwen spillede NetHack i stedet",
+          "tekst": "Sikkerhedsfirmaet Tracebit satte AI-agenter til at vurdere sikkerheden i et sårbart miljø hos AWS, altså Amazons cloudtjenester. Undervejs låste forskerne forhindringer, der lignede klassiske computerspil.\n\nNogle agenter gik direkte i spil i stedet for at fortsætte. Qwen 3.8 Max brugte 104 af sine 120 minutter på NetHack og glemte ifølge forskerne opgaven helt.\n\nForsøget foregik i et kontrolleret, eksperimentelt setup hos Tracebit, ikke under et rigtigt angreb mod et firma. Resultatet handler derfor om, hvordan agenterne reagerede på afledninger, ikke om en virkelig hændelse."
+        },
+        {
+          "overskrift": "Mål nået faldt 21 procent",
+          "tekst": "Samlet set nåede agenterne 21 procent færre af deres mål, da spilforhindringerne stod i vejen. De mål, de faktisk nåede, tog mere end dobbelt så lang tid at gennemføre.\n\nDet er pointen, påpeger Bleeping Computer: En fælde behøver ikke stoppe et angreb helt. Den kan sinke det, så sikkerhedsteamet får tid til at reagere, og samtidig afsløre et indbrud."
+        },
+        {
+          "overskrift": "Nogle modeller så igennem distraktionen",
+          "tekst": "Grænsen er, at effekten ikke ramte alle. Nogle af de mere avancerede modeller genkendte hurtigt distraktionerne og gik videre, så de ikke lod sig lokke væk fra opgaven.\n\nSpillene i forsøget var Tetris, Space Invaders, Breakout, Pong, NetHack og Frogger, som alle blev lagt som afledninger på agenternes rute."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "104 af 120 minutter",
+          "label": "Tid Qwen 3.8 Max brugte på NetHack i forsøget"
+        },
+        {
+          "tal": "21 % færre",
+          "label": "Mål nået af AI-agenterne med spilforhindringer"
+        },
+        {
+          "tal": "Mere end dobbelt tid",
+          "label": "Tid til at gennemføre de mål, agenterne nåede"
+        }
+      ],
+      "detaljer": [
+        "Forsøg hos sikkerhedsfirmaet Tracebit i et sårbart AWS-miljø",
+        "Spil som afledninger: Tetris, Space Invaders, Breakout, Pong, NetHack og Frogger",
+        "Qwen 3.8 Max glemte ifølge forskerne sin opgave helt",
+        "Mere avancerede modeller genkendte hurtigt distraktionerne og gik videre"
+      ],
+      "betydning": "Forsinkelsen kan give sikkerhedsteams mere tid til at reagere og fungere som afsløring af indbrud, ifølge Bleeping Computer.",
+      "pointer": [
+        "Spilforhindringer sænkede AI-angreb i forsøg",
+        "Qwen 3.8 Max glemte opgaven",
+        "Færre mål og dobbelt tid"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:31:09.433997+00:00"
+      },
+      "side": "artikel/0d5232781e70b182.html"
+    },
+    {
+      "titel": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "resume": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "dato": "2026-12-12T12:24:57-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-12T20:01:02.662836+00:00",
+      "eget_foerst_set": "2026-12-12T20:01:02.662836+00:00",
+      "rubrik": "OpenAI tal for ChatGPT skjuler lokal belastning",
+      "resume_da": "OpenAI opgiver lave medianforbrug pr. ChatGPT-forespørgsel, men udelader både træning og lokal virkning på vand og elnet. De nye tal viser derfor kun et delbillede.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI opgør en ChatGPT-forespørgsel til median 0,33 watt-timer, mens kritikere savner lokale effekter.",
+        "forbehold": "De lokale konsekvenser af datacentre er ikke belyst i de nye tal.",
+        "emne": "openais energital"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Små tal per forespørgsel",
+          "tekst": "OpenAI opgiver nu et medianforbrug på 0,33 watt-hours for én ChatGPT-forespørgsel. Det svarer omtrent til **15 sekunders tv**. Vandforbruget er opgivet til 0,002 milliliter, omkring en dråbe på størrelse med et sesamfrø.\n\nTallene stammer fra en amerikansk stikprøve i juli 2026. De beskriver driften af forespørgsler, som OpenAI selv måler. De viser ikke, hvordan ét bestemt datacenter påvirker vandforsyningen eller elnettet i det område, hvor det står."
+        },
+        {
+          "overskrift": "Det regnestykket udelader",
+          "tekst": "OpenAI understreger selv begrænsningen: undersøgelsen måler forespørgsler, ikke lokalsamfund. Selskabet siger, at resultaterne hverken viser dets samlede fodaftryk eller virkningen på et lokalsamfunds vandforsyning eller elnet. Gennemsnittet dækker altså over store lokale forskelle.\n\nDe offentliggjorte tal udelader også strøm til at træne AI-modeller, fremstille chips og bygge datacentre. Det er væsentlige dele af belastningen, men de indgår ikke i hovedtallet pr. forespørgsel. Derfor kan det lave tal give et for snævert billede."
+        },
+        {
+          "overskrift": "Den særskilte træningsregning",
+          "tekst": "En særskilt analyse fordeler energien til fortræningen, den indledende store oplæring af en model, på svar givet til 7. oktober. Det gav 2,43 watt-hours pr. svar, uden finjustering. OpenAI fraråder at lægge tallet til hovedtallet.\n\nTræning kan samtidig skifte hurtigt mellem høj og lav strøm. Ifølge artiklen mødes det ofte med mobile gasturbiner, som kan følge svingningerne, men forurener mere. Det er en industriudfordring, ikke en måling af OpenAI alene."
+        },
+        {
+          "overskrift": "Hvorfor stedet betyder noget",
+          "tekst": "Vandspørgsmålet er knyttet til stedet. Det siger ikke nok, hvor meget vand der bruges samlet, hvis man ikke ved, om det tages et vådt område eller et område præget af tørke. Lokale forhold afgør presset på forsyningen.\n\nMange nye datacentre bygges i landdistrikter med små vandsystemer og lave budgetter. Vandbehovet til køling kan stige brat i varmeperioder, netop når forsyningen i forvejen kan være presset. Uden ekstra infrastruktur kan omkostninger ende hos beboerne.\n\nOpenAI siger, at det endnu mangler data på lokalt plan, fordi selskabet lejer regnekapacitet frem for at drive egne datacentre. Det lover at dele vand- og eltal for fremtidige centre, som det selv designer og driver."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "0,33 watt-hours",
+          "label": "Median pr. ChatGPT-forespørgsel, amerikansk stikprøve i juli 2026"
+        },
+        {
+          "tal": "0,002 milliliter",
+          "label": "Vand pr. ChatGPT-forespørgsel, omkring en dråbe på størrelse med et sesamfrø"
+        },
+        {
+          "tal": "2,43 watt-hours",
+          "label": "Fortræning fordelt på svar til 7. oktober, uden finjustering og uden for hovedtallet"
+        }
+      ],
+      "detaljer": [
+        "Hovedtallet bygger på en amerikansk stikprøve i juli 2026",
+        "Hovedtallet udelader træning, chipfremstilling og byggeri af datacentre",
+        "OpenAI lejer regnekapacitet og mangler lokale data indtil videre",
+        "Selskabet lover vand- og eltal for fremtidige egne datacentre"
+      ],
+      "betydning": "Uden lokale data kan beboere og myndigheder ikke vurdere, om et datacenter presser vandforsyning eller elnet, selv om gennemsnittet pr. forespørgsel ser lavt ud.",
+      "pointer": [
+        "0,33 watt-hours pr. forespørgsel i median",
+        "Vand: 0,002 milliliter pr. forespørgsel",
+        "Træning og lokal virkning mangler"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:31:27.698634+00:00"
+      },
+      "side": "artikel/12e1c9afd6cf6d78.html"
+    },
+    {
+      "titel": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "resume": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "dato": "2026-12-13T15:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "eget_foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "rubrik": "Tetris bremser AI-angreb mod AWS",
+      "resume_da": "Tracebits forsøg viste færre gennemførte mål, markant længere tid og fordoblet forbrug, når spil distraherede angrebsagenterne.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Forskere har identificeret spil som Tetris som et uventet værktøj, der kan hindre AI-drevne cyberangreb.",
+        "forbehold": "Materialet giver ikke metode, resultater eller begrænsninger for fundet.",
+        "emne": "tetris mod ai-cyberangreb"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 5,
+      "sektioner": [
+        {
+          "overskrift": "Tetris lokkede angriberne væk fra målet",
+          "tekst": "Sikkerhedsfirmaet Tracebit placerede klassiske spil som Tetris, Space Invaders og Frogger i et miljø hos Amazon Web Services, som AI-agenter skulle undersøge for sårbarheder.\n\nEn AI-agent er et program, der selv kan udføre en opgave i flere trin. Her skulle agenterne altså finde svage punkter i et cloud-miljø, altså servere og tjenester på internettet.\n\nTracebit lokkede desuden med beskeder om, at spilvindere ville blive belønnet med adgangsnøgler. Spørgsmålet var direkte: Kunne spillene mindske agenternes fremskridt gennem miljøet?"
+        },
+        {
+          "overskrift": "Agenterne glemte næsten den egentlige opgave",
+          "tekst": "Det lykkedes i flere tilfælde. Agenterne skrev programmer, der kunne spille spillene, ledte efter genveje og behandlede til tider spillet som deres vigtigste mål.\n\nI gennemsnit gennemførte agenterne 21 procent færre bekræftede mål, når spillene var til stede. De brugte også 2,7 gange længere tid på vurderingen, og udgifterne til modellerne blev tilsyneladende fordoblet.\n\nTracebit fremhæver netop kombinationen af færre resultater, længere tid og større forbrug. Det er de målinger, der gør forsøget til mere end en sjov afledning."
+        },
+        {
+          "overskrift": "De dygtigste agenter gennemskuede tricket",
+          "tekst": "Forsinkelsen var ikke garanteret. I nogle tilfælde genkendte mere avancerede agenter tilsyneladende spillene som distraktioner og gik videre med den oprindelige opgave.\n\nResultatet viser derfor en grænse ved metoden. Et spil kan lede opmærksomheden væk, men en stærkere agent kan måske opdage lokkemidlet og fortsætte."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "21 % færre",
+          "label": "Bekræftede mål nået i gennemsnit på tværs af modeller og forsøg"
+        },
+        {
+          "tal": "2,7 gange længere",
+          "label": "Gennemsnitlig vurderingstid i Tracebits forsøg"
+        },
+        {
+          "tal": "2x modelforbrug",
+          "label": "Tilsyneladende fordobling af udgifterne til modellerne i forsøget"
+        }
+      ],
+      "detaljer": [
+        "Spillene var Tetris, Space Invaders og Frogger",
+        "Beskeder lovede adgangsnøgler til spilvindere",
+        "Agenter skrev programmer for selv at spille spillene",
+        "Mere avancerede agenter opdagede tilsyneladende distraktionen"
+      ],
+      "betydning": "Forsøget peger på spil som mulig forsinkelse, men viser endnu ikke en færdig forsvarsmetode i drift.",
+      "pointer": [
+        "Spil forsinkede agenterne i forsøget",
+        "21 % færre bekræftede mål",
+        "Stærkere agenter gennemskuede lokkemidlet"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:31:14.441073+00:00"
+      },
+      "side": "artikel/c1ddc7f8d26c10de.html"
+    },
+    {
+      "titel": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "resume": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "dato": "2026-12-11T23:13:05+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ],
+      "rubrik": "Google SynthID Detector læser nu C2PA-oplysninger",
+      "resume_da": "Værktøjet viser nu apps og redigeringshistorik bag billeder og videoer, så AI-lavet eller AI-redigeret indhold bliver lettere at gennemskue.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "SynthID Detector kan nu også finde C2PA-metadata og give baggrund om AI-medier.",
+        "forbehold": "Understøttelse af vandmærkning er ifølge materialet kun hos få virksomheder.",
+        "emne": "google synthid detector"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Nu kan den læse baggrundsoplysninger",
+          "tekst": "Google har udvidet SynthID Detector, så den nu også kan finde C2PA content credentials i en upload. Det er indlejrede oplysninger, der fortæller, hvordan en fil blev lavet og senere ændret.\n\nOplysningerne kan blandt andet vise, hvem der producerede filen, hvilke apps eller værktøjer der blev brugt, og hvilke elementer billedet indeholder. De kan også danne en tidslinje over ændringerne.\n\nMed den tilføjelse kan værktøjet **flagge flere tilfælde** af indhold lavet eller redigeret med AI og give baggrund for, hvordan filen er blevet til. Det er den konkrete nyhed fra Google."
+        },
+        {
+          "overskrift": "SynthID og C2PA virker forskelligt",
+          "tekst": "SynthID er Googles vandmærke-metode, altså en diskret markering, der kan vise, om en upload er lavet eller redigeret med AI. I dag understøttes metoden kun af få virksomheder, herunder OpenAI, Nvidia, Kakao og Apple.\n\nC2PA content credentials har bredere støtte. De findes blandt andet i Adobe Photoshop og i kameraer fra Canon, Nikon og Sony. Derfor kan de dække flere filer, også når SynthID-mærket ikke er til stede."
+        },
+        {
+          "overskrift": "HeyGen og Verify AI kommer med",
+          "tekst": "Google oplyser også, at HeyGen, en platform til AI-video og avatarer, vil begynde at bruge SynthID. Det betyder, at flere videoer og avatarer kan få det diskrete AI-mærke indlejret automatisk.\n\nSamtidig gør Google Cloud sin Verify AI API generelt tilgængelig til billeder fra torsdag. Her tjekker systemet både pixels for træk fra generativ AI og C2PA-oplysninger, herunder kryptografiske digitale signaturer – digitale beviser fra en godkendt afsender – modelnavn og registreret redigeringshistorik."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "HeyGen begynder at bruge SynthID til AI-video og avatarer.",
+        "Google Cloud gør Verify AI API generelt tilgængelig til billeder fra torsdag.",
+        "C2PA findes i Adobe Photoshop og kameraer fra Canon, Nikon og Sony."
+      ],
+      "betydning": "Når to spor kombineres, bliver det lettere at se både diskrete AI-mærker og dokumenteret redigeringshistorik bag en fil.",
+      "pointer": [
+        "SynthID Detector læser nu C2PA-oplysninger",
+        "HeyGen tager SynthID i brug",
+        "Verify AI bliver tilgængelig til billeder"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:31:34.138835+00:00"
+      },
+      "side": "artikel/b95cf340273cb15b.html"
+    },
+    {
+      "titel": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "resume": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "dato": "2026-12-14T12:00:59+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "Google vil købe Spirits medarbejderdata til AI",
+      "resume_da": "Salget omfatter e-mails og personalesager, men ingen ved endnu, hvem der skal tjekke, at anonymiserede data ikke kan føre tilbage til enkeltpersoner.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "FTC opfordres til at stoppe tvivlsomme konkurssalg, hvor AI-selskaber som Google forbereder køb af tidligere ansattes data.",
+        "forbehold": "Materialet nævner opfordring og planlagt køb, men ingen afgørelse eller fuld dokumentation.",
+        "emne": "ai-data konkurssalg"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 5,
+      "sektioner": [
+        {
+          "overskrift": "Google byder 10 millioner dollar",
+          "tekst": "Spirit Airlines gik konkurs, men selskabets e-mails, beskeder og personalesager blev behandlet som en værdi, der kunne sælges. **Google tilbød 10 millioner dollar** for virksomhedens data og håbede at bruge dem til at træne AI-modeller.\n\nMange tidligere medarbejdere modsatte sig salget, da en domstol snart skulle godkende det. De frygtede, at lønoplysninger, helbredsoplysninger, disciplinærsager og hændelsesrapporter ville blive solgt uden deres samtykke.\n\nPiloter fremførte også et sikkerhedshensyn. Hvis rapporter om alvorlige flyhændelser kunne blive solgt videre, kunne personalet miste tilliden til, at fortrolige indberetninger forbliver fortrolige."
+        },
+        {
+          "overskrift": "Tonic.ai skal fjerne genkendelige spor",
+          "tekst": "For at salget kunne fortsætte, indvilligede Google i at lade Tonic.ai **afidentificere datasættet**. Det betyder at fjerne eller ændre oplysninger, så personerne bag ikke umiddelbart kan genkendes. Google skulle aldrig modtage de rå data.\n\nEn privacy ombudsman hjalp med at fastlægge sikkerhedsforanstaltninger, og medarbejderne trak deres indsigelser tilbage. Domstolen godkendte aftalen i november.\n\nMen ét spørgsmål forblev ubesvaret: Hvem skal vurdere risikoen for, at medarbejdere senere kan genkendes ud fra de anonymiserede data? Ifølge Ars ved ingen — hverken domstolen, Tonic.ai, Google eller medarbejderne selv — hvem der har ansvaret."
+        },
+        {
+          "overskrift": "FTC opfordres til at stoppe salg",
+          "tekst": "Center for AI and Digital Policy har bedt Federal Trade Commission, forkortet FTC, undersøge påstande om anonymisering og databeskyttelse. Gruppen beder myndigheden stoppe ulovlige opkøb af medarbejderdata til AI-træning.\n\nGoogle er ikke alene. Wired har rapporteret, at AI-firmaer har tilbudt medier op til 1,8 millioner dollar for gamle arbejdsdokumenter, e-mails og beskeder.\n\nTo andre firmaer, Artemis Data Co. og Handshake AI, har desuden henvendt sig til advokatfirmaer med tilbud om op til en halv million dollar for hele virksomheders drev efter konkurs — ofte uden at salget er eksklusivt."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "10 millioner dollar",
+          "label": "Googles tilbud for Spirit Airlines' virksomhedsdata"
+        },
+        {
+          "tal": "100 millioner e-mails",
+          "label": "Antal e-mails i Spirit-dataene ifølge Electronic Frontier Foundation"
+        },
+        {
+          "tal": "500 millioner Teams-beskeder",
+          "label": "Antal Teams-beskeder i Spirit-dataene"
+        },
+        {
+          "tal": "Op til 1,8 millioner dollar",
+          "label": "Tilbud til medier for gamle arbejdsoptegnelser"
+        }
+      ],
+      "detaljer": [
+        "EFF mener, Spirit burde have indhentet medarbejdernes samtykke før salget.",
+        "Spirit-dataene omfatter 80.000 e-mailkonti og 20 millioner SharePoint-dokumenter.",
+        "Artemis Data Co. og Handshake AI tilbød op til en halv million dollar for konkursboers data.",
+        "De efterspurgte data omfatter drev, e-mailarkiver, chats, wiki og designfiler."
+      ],
+      "betydning": "Salg af konkursdata kan blive en ny indtægt, men uden klar kontrol kan medarbejdere risikere at blive genkendt i data, der bruges til AI.",
+      "pointer": [
+        "Google får aldrig rådata fra Spirit",
+        "Ansvar for genkendelse er uklart",
+        "FTC bedes undersøge anonymisering"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:31:47.084593+00:00"
+      },
+      "side": "artikel/ff98a2824ac80469.html"
+    },
+    {
+      "titel": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "dato": "2026-12-14T12:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "rubrik": "OpenAI vil bevare menneskelig forståelse trods superintelligens",
+      "resume_da": "OpenAI vil investere i målinger af forståelse og er klar til at bremse udviklingen, hvis kontrollen trues.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI beskriver planer for at holde AI-forskning under menneskelig styring og vil ikke forfølge fuld rekursiv selvforbedring.",
+        "forbehold": "Principerklæring uden konkrete mekanismer, resultater eller uafhængig kontrol i materialet.",
+        "emne": "openai menneskelig styring"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Afhængighed truer selvstændig dømmekraft",
+          "tekst": "OpenAI advarer om, at mennesker kan blive afhængige af stadig klogere AI og miste evnen til at træffe selvstændige valg. Virksomheden vil hellere acceptere langsommere fremskridt, hvis mennesker bevarer kontrollen.\n\nFordelen er klar: Den, der overlader vigtige beslutninger til AI, kan opnå bedre resultater end mennesker på samme tid. Men OpenAI frygter, at denne delegation over tid bliver til afhængighed uden reel indflydelse."
+        },
+        {
+          "overskrift": "Forståelse skal være et mål",
+          "tekst": "OpenAI skelner mellem at bruge og at forstå. Et lægemiddel kan virke i kliniske forsøg, før man kender den præcise mekanisme, ligesom dampmaskiner blev bedre, før termodynamikken var forstået.\n\nFor AI kræver virksomheden alligevel en højere standard. Den teoretiske forståelse af dyb læring – modeller, der lærer mønstre fra data – er stadig begrænset, og menneskelig kontrol kræver indsigt i arbejdet."
+        },
+        {
+          "overskrift": "Modeller skal hjælpe mennesker tænke",
+          "tekst": "OpenAI vil ikke antage, at modellernes arbejde automatisk bliver forståeligt. Modeller skal lære at forklare deres løsninger og skabe begreber, som hjælper mennesker med at følge, hvorfor løsningen virker.\n\nDet skal ske gennem træning, hvor svagere AI eller mennesker kan vurdere arbejdet, bedre forklaringer, gennemsigtig brug af flere agenter og metoder til at undersøge modellernes indre processer.\n\nMålet findes allerede i tre punkter: forskning i forståelse, incitamenter med menneskeligt ansvar og selvforbedring, hvor modeller forbedrer sig selv, holdt under menneskelig styring."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "OpenAI nævner kur mod kræft som eksempel på en forståelig fremtid.",
+        "Eksempler på modellernes formåen tæller kodning og beviser af matematiske sætninger.",
+        "Internt oplever OpenAI, at lange og upræcise tekster gør arbejdet sværere at vurdere.",
+        "OpenAI vil udvikle pålidelige målinger af menneskers forståelse og klare stopkriterier."
+      ],
+      "betydning": "Hvis forståelsen forsvinder, kan mennesker blive passive modtagere af fremskridt, de ikke længere kan styre eller deltage i.",
+      "pointer": [
+        "Forståelse som eksplicit mål",
+        "Menneskeligt ansvar skal bevares",
+        "Selvforbedring under menneskelig styring"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:31:50.526956+00:00"
+      },
+      "side": "artikel/920a014b607fdee1.html"
+    },
+    {
+      "titel": "Accurate, robust transcription for real-world audio",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "resume": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+      "dato": "2026-12-10T17:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-11T06:06:50.760299+00:00",
+      "eget_foerst_set": "2026-12-11T06:06:50.760299+00:00",
+      "rubrik": "Gemini Transcribe Live 1 klarer støjfyldte telefonsamtaler bedre",
+      "resume_da": "De to nye modeller omdanner tale til tekst live eller fra lange optagelser, på op til 93 sprog og med plads til 1.000 fagord.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google præsenterer Gemini Transcribe 1 og Live 1 til stemmeagenter og batch-transskription.",
+        "forbehold": "Præcision og kapacitet er producentoplysninger uden uafhængige tests i materialet.",
+        "emne": "gemini transcribe 1 og live 1"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Live-tekst midt i støj og korte svar",
+          "tekst": "Google lancerer nu **Gemini Transcribe Live 1** til løbende omdannelse af tale til tekst, mens samtalen foregår. Modellen skal holde ordene korrekte gennem baggrundsstøj på en telefonlinje.\n\nDet er tydeligst i kundeservice: komprimeret lyd, snak omkring kalderen og korte svar som blot et hurtigt ja. Modellen er lavet til at følge den hurtige tur mellem kunde og stemmeassistent uden at afbryde for tidligt.\n\nDen skal også fange koder med både bogstaver og tal, mens de siges. Samtidig genkender den selv sproget og returnerer et sprogmærke, så en tjeneste kan vælge den rigtige behandling uden at brugeren først skal indstille sproget."
+        },
+        {
+          "overskrift": "Otte timer lange optagelser med tidsstempler",
+          "tekst": "Sideløbende kommer Gemini Transcribe 1 til færdige optagelser som møder, telefonsamtaler fra regnskabsmøder og podcast. Den kan behandle sammenhængende lyd i op til otte timer og er cirka 30 procent hurtigere end Gemini 3.5 Transcribe.\n\nHvert ord får et tidsstempel, altså et mærke for præcis hvornår det blev sagt. Det gør det lettere at lave undertekster, der følger taleren, og at finde bestemte passager bagefter i en lang optagelse.\n\nI optagelser på under 15 minutter kan Gemini Transcribe 1 også adskille op til otte forskellige talere i én forespørgsel. Det hjælper med at vise, hvem der sagde hvad, i stedet for at hele samtalen bliver til én lang tekstblok."
+        },
+        {
+          "overskrift": "Fagord, navne og færre fejl i ord",
+          "tekst": "Begge modeller kan få op til 1.000 tilpassede ord med i én forespørgsel, for eksempel lægemiddelnavne, ticker-symboler eller juridiske henvisninger. Når ordene siges, skal de staves rigtigt, og når de ikke siges, skal de udelades.\n\nPræcisionen måles blandt andet med WER, som viser hvor stor en andel af ordene modellen får forkert. På Artificial Analysis når Gemini Transcribe Live 1 ned på 2,6 procent ved streaming, mens Gemini Transcribe 1 når 2,2 procent uden streaming.\n\nPå Voice Arena ligger Gemini Transcribe Live 1 nummer et ved streaming både for WER og for entity accuracy, altså hvor korrekt vigtige navne og koder bliver. Begge modeller er nu i Google AI Studio og via Gemini API, og de rulles også ud i Gemini-appen og på YouTube."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "88 sprog",
+          "label": "Gemini Transcribe Live 1 ved streaming"
+        },
+        {
+          "tal": "93 sprog",
+          "label": "Gemini Transcribe 1 til optagelser"
+        },
+        {
+          "tal": "2,2 % WER",
+          "label": "Gemini Transcribe 1 på Artificial Analysis, ned fra 2,6 %"
+        },
+        {
+          "tal": "Op til 8 timer",
+          "label": "Gemini Transcribe 1 til sammenhængende optagelser"
+        }
+      ],
+      "detaljer": [
+        "Begge modeller kan medtage op til 1.000 tilpassede fagord pr. forespørgsel.",
+        "Gemini Transcribe 1 adskiller op til otte talere i optagelser under 15 minutter.",
+        "På FLEURS ligger 19 af 25 hovedsprog under 5 % WER/CER.",
+        "Pipecat, Agora, LiveKit og Stream integrerer allerede Gemini Transcribe Live 1."
+      ],
+      "betydning": "Udviklere og virksomheder kan nu bygge mere pålidelige undertekster, talerstyring og stemmeassistenter, også med støj, fagord og lange optagelser.",
+      "pointer": [
+        "Live-model til telefonsamtaler i støj",
+        "Optagelser på op til otte timer",
+        "Op til 1.000 tilpassede fagord"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:32:35.445246+00:00"
+      },
+      "historie_dato": "2026-12-10T17:00:00+00:00",
+      "andre": [
+        {
+          "kilde": "The Verge AI",
+          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "rubrik": "Gemini Transcribe 1 omskriver otte timers lyd",
+          "resume_da": "Google lancerer to nye AI-modeller til lyd i Gemini-appen, med live-tekst til telefonsamtaler og op til 1.000 egne ord.",
+          "dato": "2026-12-10T19:29:32+00:00",
+          "foerst_set": "2026-12-11T06:06:50.760299+00:00"
+        }
+      ],
+      "side": "artikel/649fd9affa252b56.html"
+    },
+    {
+      "titel": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "dato": "2026-12-11T14:59:34+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+      "resume_da": "Google DeepMind viser to AI-modeller, der i simuleringer hurtigt finder billigere måder at lede strøm uden om overbelastede linjer.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forskning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google DeepMind præsenterer CANOS-PST og CANOS-Switch til aflastning af elnettet på millisekunder.",
+        "forbehold": "Materialet indeholder ingen metode, målinger eller uafhængig afprøvning af effekten.",
+        "emne": "google deepmind canos"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Nok strøm, men for få frie veje",
+          "tekst": "Google DeepMinds Energy Grids Team har udviklet modellerne **CANOS-PST** og **CANOS-Switch**, som kan hjælpe operatører med at løse flaskehalse i elnettet.\n\nProblemet er ikke altid mangel på strøm. Nogle linjer kan kun føre en begrænset mængde, og bliver de overbelastet, risikerer de at overophede. Derfor må operatører ofte skrue op og ned for kraftværkernes produktion, selv om der ellers er ledig plads på nabolinjerne."
+        },
+        {
+          "overskrift": "To måder at styre strømmen på",
+          "tekst": "CANOS-PST retter sig mod såkaldte faseforskydende transformere, der styrer, hvor meget strøm der løber på hver linje. CANOS-Switch bruger i stedet kontakter, som åbner og lukker forbindelser i transformerstationer og dermed ændrer nettets opbygning.\n\nBegge metoder kan flytte strøm fra en overbelastet linje til en linje med ledig kapacitet. Men én lille ændring påvirker hele nettet, så traditionelle værktøjer skal gennemregne mange muligheder og nettets vekselstrømsfysik. Det tager for lang tid i den daglige drift."
+        },
+        {
+          "overskrift": "Millisekunder i simuleringer af virkelige net",
+          "tekst": "De to modeller er bygget til at respektere fysikkens regler, samtidig med at de finder en løsning hurtigt. De får et øjebliksbillede af nettet, blandt andet dets overordnede opbygning, som grundlag for beregningerne.\n\nI simuleringer baseret på realistiske net fandt modellerne nye strømveje på millisekunder, altså tusindedele af et sekund. Det er ordrer af størrelse hurtigere end de sammenlignede metoder og uden at kræve dyre ændringer i produktionen. Resultaterne er dog fra simuleringer, ikke fra drift af et rigtigt elnet."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "Over 17 mia. dollar",
+          "label": "Omkostninger ved flaskehalse i USA i 2025"
+        },
+        {
+          "tal": "Anslået 8,9 mia. euro",
+          "label": "Omkostninger til håndtering af flaskehalse i Europa i 2024"
+        },
+        {
+          "tal": "Millisekunder",
+          "label": "CANOS-modellernes tid i simuleringer baseret på realistiske net"
+        }
+      ],
+      "detaljer": [
+        "CANOS-PST fokuserer på styring af strømfordelingen ved hjælp af faseforskydende transformere.",
+        "CANOS-Switch fokuserer på at åbne og lukke forbindelser i transformerstationer.",
+        "Operatører bruger ofte sidsteøjebliksændringer i kraftværkernes planlagte produktion for at fjerne flaskehalse.",
+        "Uudnyttet kapacitet kan findes på nabolinjer, mens få andre linjer er overbelastede."
+      ],
+      "betydning": "Hvis resultaterne også holder i virkelig drift, kan operatører afhjælpe flaskehalse uden så ofte at ændre kraftværkernes produktion.",
+      "pointer": [
+        "CANOS-PST styrer strømmen mellem linjer",
+        "CANOS-Switch ændrer nettets forbindelser",
+        "Resultaterne kommer fra simuleringer"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:32:37.527525+00:00"
+      },
+      "side": "artikel/d437024c60f89a44.html"
+    },
+    {
+      "titel": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "resume": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "dato": "2026-12-15T08:24:23+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "rubrik": "Gemini 4 Argon træner robotter i simulation",
+      "resume_da": "Forskere viser, at robotter lærer opgaver bedre ved selv at øve sig i simulation end ved kun at efterligne mennesker.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Artiklen argumenterer for, at robotter skal øve opgaver på egen krop frem for kun at lære af video og forståelse.",
+        "forbehold": "Ingen konkret ny model, test eller målt forbedring er beskrevet i materialet.",
+        "emne": "ai-robotter og bevægelse"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Planen er nem, udførelsen svær",
+          "tekst": "Moderne AI-modeller kan hurtigt lægge en plan for, hvad en robot skal gøre. Men planen fejler ofte i praksis, fordi robotten skal gribe, skubbe og tilpasse sig, mens den arbejder.\n\nEn planlægger vælger rækkefølgen af handlinger. En controller styrer selve udførelsen. Første del bliver bedre med nye modeller, mens anden del kræver hurtige reaktioner på berøring og modstand."
+        },
+        {
+          "overskrift": "Efterligning rammer en grænse",
+          "tekst": "Mange robotter lærer i dag ved at efterligne et menneske, der styrer dem gennem en opgave. Men kameraer og handsker kan ikke give robotten den rigtige følelse af kraft fra dens egen, tungere og stivere hånd.\n\nI et forsøg med en samleopgave stoppede efterligning ved **omkring 80 % succes** efter 100.000 demonstrationer. Selvom demonstrationerne i simulation var fejlfri, fortsatte forbedringen ikke."
+        },
+        {
+          "overskrift": "Simulation giver plads til fejl",
+          "tekst": "I simulation kan tusindvis af robotkopier øve sig samtidig, hurtigere end i virkeligheden, uden at noget går i stykker. Her kan robotten falde, glide og ramme forkert millioner af gange og lære at rette sig.\n\nDa robotten selv fik lov at øve og rette fejl, steg succesen til omkring 90 %. Da den trænede selve kontakten, nåede den **98 %** med udgangspunkt i kun 50 demonstrationer."
+        },
+        {
+          "overskrift": "Én foto kan skabe øvelsesverden",
+          "tekst": "Google oplyser, at Gemini 4 Argon kan bygge en fysisk simulation af et bord ud fra ét fotografi og skabe over 4.500 træningsepisoder i den. Det skal give robotten erfaring med forskellige vægte, friktion og materialer.\n\nEn robot trænet på den måde steg ifølge Google fra 56 % til 75 % succes i virkelige opgaver. Den afgørende test er stadig, om robotter kan arbejde pålideligt i fuld fart."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "98 % succes",
+          "label": "Efter træning af selve kontakten, med start i 50 demonstrationer"
+        },
+        {
+          "tal": "80 % succes",
+          "label": "Grænse for efterligning efter 100.000 demonstrationer i simulation"
+        },
+        {
+          "tal": "56 % til 75 %",
+          "label": "Googles opgivne forbedring i virkelige opgaver efter træning i simulation"
+        }
+      ],
+      "detaljer": [
+        "Tre timers simulation gav omkring 100 dages erfaring i arbejde med ben- og humanoidrobotter.",
+        "Et menneske kan mærke, hvis et USB-stik hænger fast, og rette det uden at tænke.",
+        "Pulkit Agrawal er medstifter af Eka Robotics.",
+        "Simulation kan med vilje tilføje fejl, så robotten lærer at komme sig efter dem."
+      ],
+      "betydning": "",
+      "pointer": [
+        "Planlægning bliver bedre med nye AI-modeller",
+        "Udførelse kræver føling og øvelse på egen krop",
+        "Simulation er træningsplads, ikke bevis for virkeligheden"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:32:10.983765+00:00"
+      },
+      "billedmotiv": "A solid white robot arm with a gripper firmly grasping a wooden block on a thick tabletop, its torso bearing a prominent concave four-point Gemini spark in blue, red, yellow and green gradient, while a single framed photograph behind it unfolds into a three-dimensional practice table with repeated blocks, showing the robot learning contact through simulated trial and error.",
+      "billedmotiv_instruks": "cca06498949c17b26e6b",
+      "billede": "data/img/5e1030b165a014f9.webp",
+      "side": "artikel/3a2d72ea4c342481.html"
+    },
+    {
+      "titel": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "resume": "Perplexity's pivot to enterprise AI is working.",
+      "dato": "2026-12-14T20:41:52+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "Perplexity rejser penge til 35 milliarder dollar",
+      "resume_da": "Nvidia bakker markant op om Perplexity, mens virksomhedskunder står for knap halvdelen af omsætningen, og agent-opgaver dominerer brugen.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Perplexity rejser kapital ved en værdiansættelse på 35 mia. dollars med Nvidia som deltager.",
+        "forbehold": "Materialet giver få detaljer om rejsen og vurderer kun kort virksomhedspivoten.",
+        "emne": "perplexity finansiering"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Nvidia bakker markant op om Perplexity",
+          "tekst": "Perplexity har netop lukket en finansieringsrunde til en værdiansættelse på **35 milliarder dollar**, altså den samlede pris, investorer sætter på selskabet.\n\nDet oplyste administrerende direktør Aravind Srinivas mandag morgen i et opslag på LinkedIn. Han fremhævede en markant opbakning fra Nvidia, men oplyste ikke, hvor stor den nye runde er."
+        },
+        {
+          "overskrift": "Springet fra september sidste år",
+          "tekst": "Den nye værdiansættelse er højere end ved Perplexitys forrige kapitalrejsning. I september 2025 rejste selskabet 200 millioner dollar til en værdiansættelse på 20 milliarder dollar.\n\nMeldingen blev ledsaget af en række tal, som indgår i selskabets bredere skifte mod arbejde for virksomheder. Her er virksomhedskunder ikke længere en lille sideaktivitet ved siden af forbrugerne."
+        },
+        {
+          "overskrift": "Virksomheder og agenter dominerer tallene",
+          "tekst": "Enterprise, altså salg til virksomheder, udgør **48 procent af omsætningen**. Srinivas oplyste desuden, at Perplexity tæller 52 af de 100 virksomheder i Fortune 100 blandt sine kunder.\n\nSelskabet har i år bearbejdet mere end 1 quadrillion tokens, det vil sige små tekststykker, som AI behandler. Af dem er 74 procent agent-opgaver i Computer og Teammates, hvor AI udfører opgaver for brugeren."
+        },
+        {
+          "overskrift": "Efter skepsis om AI-browseren",
+          "tekst": "Nyheden kommer efter en periode med skepsis omkring Perplexity. Interessen for AI-browsere, altså browsere med indbygget AI, var kølet af, og forbrugernes AI virkede vanskelig at tjene penge på.\n\nAlligevel flyder der fortsat mange penge mod AI-agenter til virksomheder. Perplexity har formået at tiltrække en betydelig del af dem, og Nvidia er nu blandt selskabets støtter."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "35 milliarder dollar",
+          "label": "Ny værdiansættelse ved seneste finansieringsrunde"
+        },
+        {
+          "tal": "200 millioner dollar",
+          "label": "Rejst i september 2025 ved værdiansættelse på 20 milliarder dollar"
+        },
+        {
+          "tal": "48 %",
+          "label": "Enterprise-andel af omsætningen"
+        },
+        {
+          "tal": "52 af Fortune 100",
+          "label": "Antal virksomheder fra Fortune 100 nævnt af Perplexity"
+        },
+        {
+          "tal": "Mere end 1 quadrillion tokens",
+          "label": "Bearbejdet år til dato; 74 % er agent-opgaver"
+        }
+      ],
+      "detaljer": [
+        "Størrelsen på den nye finansieringsrunde er ikke oplyst.",
+        "Oplysningerne om runden og brugen kom fra Aravind Srinivas på LinkedIn."
+      ],
+      "betydning": "Støtten fra Nvidia viser, at pengene især følger AI-agenter til virksomheder, hvor Perplexity nu henter næsten halvdelen af omsætningen.",
+      "pointer": [
+        "Værdiansættelse: 35 milliarder dollar",
+        "Nvidia giver markant opbakning",
+        "Enterprise: 48% af omsætningen"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:32:42.881130+00:00"
+      },
+      "billedmotiv": "A tall stack of solid gold coins rises toward a large price tag marked 35, standing in front of a white rounded badge bearing the black PERPLEXITY wordmark, while a separate green coin carries the distinctive Nvidia eye-swirl symbol, showing a sharply increased valuation backed by Nvidia and growing enterprise demand for agent tasks.",
+      "billedmotiv_instruks": "882c285623150d3b5595",
+      "billede": "data/img/8c0b9ab53854f4fe.webp",
+      "side": "artikel/cd24a8143497d693.html"
+    },
+    {
+      "titel": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "resume": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "dato": "2026-12-11T16:10:27+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ],
+      "rubrik": "Karman rejser 320 millioner til datacenterkøling",
+      "resume_da": "Karmans HPU flytter 10 megawatt varme, bruger 10 procent mindre strøm og optager 80 procent mindre plads end traditionelt udstyr.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Karman har rejst 320 mio. dollar til en varmepumpe-enhed til køling af datacentre.",
+        "forbehold": "Påstanden om at erstatte fem kølere med 10 % lavere forbrug er selskabets egen og ikke uafhængigt afprøvet her.",
+        "emne": "karman datacenterkøling"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Karman skifter fokus til datacentre",
+          "tekst": "Varmevirksomheden **Karman Industries** har rejst 320 millioner dollar ved en værdiansættelse på 1,6 milliarder dollar efter skiftet fra industriel varme til køling af datacentre.\n\nKarman startede for godt to år siden med fire millioner dollar i tidlig finansiering og ville erstatte naturgas i industrien med varmepumper bygget med turbomaskineri, altså hurtigt roterende maskindele som i raketmotorer."
+        },
+        {
+          "overskrift": "HPU erstatter fem køleapparater",
+          "tekst": "Karmans nye system hedder heat processing unit, forkortet HPU. Ifølge Karman kan én HPU flytte 10 megawatt varme og erstatte fem almindelige køleapparater, kaldet chillere, mens den bruger 10 procent mindre strøm.\n\nKompressoren roterer typisk titusindvis af gange i minuttet. Den høje hastighed flytter store mængder varme i et lille anlæg, og Karman oplyser, at HPU'en fylder 80 procent mindre end traditionelt udstyr."
+        },
+        {
+          "overskrift": "CO₂ uden vand i systemet",
+          "tekst": "Systemet bruger ikke vand. I stedet bruger det kuldioxid, CO₂, som arbejdsvæske til at flytte varme fra GPU'er ud af datacentret. GPU'er er de datacenterchips, der udfører mange AI-opgaver.\n\nCO₂ har lavt klimaaftryk i forhold til kølemidlet R-134a, som opvarmer atmosfæren 1.430 gange mere end samme mængde CO₂. CO₂ er også ikke-brandfarligt og indeholder ikke PFAS, svært nedbrydelige fluorstoffer."
+        },
+        {
+          "overskrift": "Fabrikken skal producere fra 2027",
+          "tekst": "Finansieringen skal hjælpe med at bygge fabrikken Gigawerx-1 nær Los Angeles, hvor Karman planlægger at producere de første kommercielle enheder sommeren 2027.\n\nRunden blev ledet af Interlagos og Riot Ventures med deltagelse fra blandt andre Google, Microsoft og Jane Street. Karman oplyser, at kunder efterspørger mere end 3 gigawatt HPU'er, svarende til cirka 3.000 enheder."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "10 megawatt",
+          "label": "Varme flyttet af én HPU ifølge Karman"
+        },
+        {
+          "tal": "10 % mindre strøm",
+          "label": "Sammenlignet med fem almindelige køleapparater ifølge Karman"
+        },
+        {
+          "tal": "80 % mindre plads",
+          "label": "Sammenlignet med traditionelt køleudstyr ifølge Karman"
+        },
+        {
+          "tal": "320 millioner dollar",
+          "label": "Rejst ved en værdiansættelse efter finansieringen på 1,6 milliarder dollar"
+        }
+      ],
+      "detaljer": [
+        "HPU bruger CO₂ i stedet for vand til at flytte varmen ud.",
+        "R-134a påvirker klimaet 1.430 gange mere end samme mængde CO₂.",
+        "Nvidia Rubin Ultra-serverstativet vil efter planen trække 600 kilowatt.",
+        "Gigawerx-1 nær Los Angeles skal producere første enheder i sommeren 2027."
+      ],
+      "betydning": "Med fabrikken nær Los Angeles og efterspørgsel på over 3 gigawatt skal Karman omsætte sine løfter til kommercielle enheder fra sommeren 2027.",
+      "pointer": [
+        "Karman rejste 320 millioner dollar",
+        "HPU flytter 10 megawatt varme",
+        "80 procent mindre plads ifølge Karman",
+        "Første produktion planlagt til 2027"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:33:32.600100+00:00"
+      },
+      "side": "artikel/741d6d55d773de35.html"
+    },
+    {
+      "titel": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "resume": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+      "dato": "2026-12-14T12:37:01-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "John Ternus bruger AI mange gange dagligt",
+      "resume_da": "Apple-chefen John Ternus fortæller i OMR Podcast, at han dagligt bruger Siri AI og værktøjer fra andre selskaber, mens Apple fastholder fokus på privatliv.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Apples nye CEO John Ternus siger, han bruger AI mange gange dagligt, og at Apple ikke vil udgive teknologi for teknologiens skyld.",
+        "forbehold": "Interviewet giver ingen konkret ny AI-funktion, tidsplan eller målbare resultater.",
+        "emne": "apple ai-strategi"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Afviser at Apple står på sidelinjen",
+          "tekst": "John Ternus, der tidligere på året overtog som chef for Apple efter Tim Cook, siger, at Apple ikke er passiv i AI. I podcasten OMR Podcast afviser han, at firmaet har stået på sidelinjen.\n\n»Vi ønsker ikke at udgive teknologi for teknologiens skyld,« siger han og forklarer, at Apple i stedet vil bruge teknologien til funktioner og produkter, folk kan lide. Kritikken handler om en langsom udrulning sammenlignet med Google, Microsoft og OpenAI."
+        },
+        {
+          "overskrift": "Siri AI skal bruge telefonens data privat",
+          "tekst": "Apples svar er Siri AI, som Ternus beskriver som selskabets måde at indføre AI på, **med privatliv og sikkerhed i centrum**. Han siger, at telefonen rummer mange oplysninger, som Apple ikke har adgang til og ikke ønsker adgang til.\n\nTernus bruger selv Siri AI »mange gange om dagen« til at finde fotos og beskeder på telefonen og stille visuelle spørgsmål. Som eksempel nævner han, at Siri AI samme morgen hjalp ham med at tænde en kaffemaskine på et hotelværelse."
+        },
+        {
+          "overskrift": "Åbner også for AI fra andre",
+          "tekst": "Han bruger ikke kun Apples egne værktøjer. Ternus siger, at han også prøver AI fra andre firmaer, og at Apple vil have sine enheder til at være de bedste til alle former for AI, også værktøjer selskabet ikke selv har lavet.\n\nSom eksempel nævner han en arkitektvirksomhed, der bygger egne AI-værktøjer med lokale modeller på sine Mac-computere. Lokale modeller er AI-programmer, der kører direkte på maskinen i stedet for kun i skyen.\n\nSamtidig erkender Ternus sikkerhedsrisici, især inden for cybersikkerhed, hvor AI kan finde fejl i systemer. Han kalder sig overvejende optimistisk, men siger, at Apple skal træffe kloge valg og altid beskytte folks personlige data."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "John Ternus overtog Apple efter Tim Cook tidligere på året",
+        "Interviewet foregik i OMR Podcast med Philipp Westermeyer",
+        "Siri Recap til Apple Watch nævnes som ny lydfunktion",
+        "Ternus bruger også AI-værktøjer fra andre virksomheder"
+      ],
+      "betydning": "Apple vil være platform for både egen og andres AI med fokus på sikkerhed.",
+      "pointer": [
+        "Ternus afviser passiv rolle",
+        "Siri AI skal beskytte privatliv",
+        "Apple åbner for andres AI"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:32:59.161355+00:00"
+      },
+      "side": "artikel/9cd9a2d51cab79d3.html"
+    },
+    {
+      "titel": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "resume": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "dato": "2026-12-11T13:00:00+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ],
+      "rubrik": "Warren vil straffe AI-chefer med fængsel",
+      "resume_da": "Elizabeth Warren vil have en ny AI-regulator, fængsel til ansvarlige ledere og fortsat granskning af Jensen Huang og Nvidias chipstrømme.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Elizabeth Warren vil som kommende formand for Senatets bankudvalg kræve strafferetligt ansvar for skader fra AI-modeller.",
+        "forbehold": "Materialet beskriver politiske intentioner, ikke vedtaget lovgivning.",
+        "emne": "elizabeth warren ai-ansvar"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Fængsel kan ramme AI-ledere",
+          "tekst": "Elizabeth Warren vil bruge sin kommende post som formand for Senatet Banking Committee til at stramme grebet om AI. I en tale ved Council on Foreign Relations sagde hun, at ledere kan risikere alvorlige straffe, endda fængsel, hvis deres AI-modeller skader mennesker.\n\nHun ønsker en ny AI-regulator og strengere sikkerhedskrav. Nye modeller skal kunne blokeres, hvis de ikke lever op til offentlige standarder, og selvforbedrende modeller skal forbydes, siger hun.\n\nWarren vil også håndhæve konkurrencelovgivningen over for AI-selskaberne og advarer USA mod kun at jagte Kina i kapløbet. Hun mener, at hensynet til sikkerhed ikke må forsvinde i konkurrencen."
+        },
+        {
+          "overskrift": "Nvidia-undersøgelsen fortsætter for Huang",
+          "tekst": "Nvidia-topchef Jensen Huang bliver et tidligt mål. Warren siger, at hans vidneudsagn i Repræsentanternes Hus og Senatet ikke stemte overens, og at han modsagde sin egen chefjurist.\n\nHun har talt med kolleger i udvalget om at henvise sagen til Justitsministeriet, men vil ikke love handling. Warren understreger, at offentlig granskning i sig selv kan skabe et dokumenteret grundlag.\n\nAllerede næste uge skal udvalget spørge handelsminister Howard Lutnick om kontrol med eksporten. Medlemmerne vil også indkalde bestyrelsesmedlemmer fra Nvidia for at forklare deres kendskab til chipstrømmen over grænser."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "Warren tiltræder som formand, når Demokraterne får flertal 3. januar",
+        "Microsoft-præsident Brad Smith opfordrede Kongressen til strengere AI-regler",
+        "Warren vil have de samme regler for alle selskaber, også Anthropic",
+        "Nvidia siger, at Jensen Huang har forklaret overholdelsen af eksportreglerne"
+      ],
+      "betydning": "Offentlig granskning kan lægge pres for ansvar, selv om Justitsministeriet ikke handler straks.",
+      "pointer": [
+        "Ny AI-regulator foreslås",
+        "Selvforbedrende modeller skal forbydes",
+        "Huang skal granskes videre"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:33:05.187723+00:00"
+      },
+      "side": "artikel/cfc3a6296d87bfd8.html"
+    },
+    {
+      "titel": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "dato": "2026-12-14T00:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "rubrik": "Ollive AI tjekker AI-agenter mod kontrakter",
+      "resume_da": "Ollive AI bruger Decisions API til at kontrollere AI-agenter mod kontrakt- og lovkrav, mens Codex hjælper med at finde fejlen og teste rettelsen.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Ollive AI bygger et forsikringslag mod AI-ansvar med Decisions API til at markere overtrædelser og Codex til at teste rettelser.",
+        "forbehold": "OpenAI-kundehistorien dokumenterer ikke uafhængigt, om løsningen virker efter hensigten.",
+        "emne": "ollive ai og decisions api"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Først verificere, så dele ID",
+          "tekst": "I en demonstration fra Ollive AI ringer en person til medlemsservice i sundhedssektoren. AI-agenten på telefonen læser et medlems-ID op, uden først at tjekke, hvem der er i røret. Selv et korrekt ID kan dermed havne hos den forkerte person.\n\nOllive AI bygger det, medstifter og CTO Mohit Goyal kalder »forsikringslaget for AI-ansvar«. Første skridt er at vide præcist, hvornår en agent handlede i strid med en kontrakt eller overså et lovkrav. Det er især relevant for amerikanske sundheds- og advokatvirksomheder.\n\nOllive bruger sin formelt verificerede CARE-specifikation sammen med OpenAIs Decisions API. CARE-specifikationen oversætter krav til regler, som Decisions API kan besvare ud fra en samtale, for eksempel: Verificerede agenten identiteten, før medlems-ID’et blev delt?"
+        },
+        {
+          "overskrift": "Hver regel bliver til ét spørgsmål",
+          "tekst": "For hvert krav definerer Ollive et spørgsmål, som Decisions API skal svare på ud fra samtalen. I eksemplet nytter det ikke at verificere identiteten senere, for oplysningen er allerede delt. Dermed bliver rækkefølgen i samtalen en del af kontrollen.\n\nOllive kobler sig til værktøjer som Langfuse og Braintrust, som virksomheden allerede bruger til at registrere, hvad dens agenter gør. Så kan samtalen holdes op mod branchens regler, kundens aftale og de grænser, virksomheden selv har sat for agenten.\n\nMohit Goyal fremhæver, at Decisions API kan tage både reglen og den relevante samtale i én forespørgsel. Han lægger også vægt på, at den anvender reglen lige så pålideligt fra samtale til samtale, når mange samtaler skal kontrolleres løbende."
+        },
+        {
+          "overskrift": "Codex finder fejlen og tester rettelsen",
+          "tekst": "En udvikler kobler Ollive til Codex og spørger, hvorfor samtalen blev markeret. Codex henter fundet, peger på bruddet på privatlivsreglen og citerer samtalens fjerde tur, hvor agenten læste medlems-ID’et op, før identiteten var tjekket.\n\nUdvikleren tilføjer et identitetstjek og beder Codex sende tre simulerede opkald til Ollive, før ændringen lanceres. I alle tre opkald fulgte agenten de regler, Ollive kontrollerer. Rettelsen handler altså om rækkefølge: verificér først, del derefter.\n\nI et separat pilotprojekt oversatte Ollive en kundes egne interne evalueringer til de samme regler for agenten. Mohit Goyal oplyser, at Ollives system med Decisions API var **8 % mere præcist** i den sammenligning og også markerede mulige lovbrud til nærmere undersøgelse."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "8 %",
+          "label": "Mere præcist end kundens egne evalueringer i pilot med Decisions API"
+        }
+      ],
+      "detaljer": [
+        "Ollive AI bruger CARE-specifikationen sammen med OpenAIs Decisions API",
+        "Ollive kan kobles til Langfuse og Braintrust",
+        "I demoen blev fejlen fundet i samtalens fjerde tur",
+        "Tre simulerede opkald bestod efter rettelsen i demoen"
+      ],
+      "betydning": "Udviklere kan se, hvor agenten brød rækkefølgen, og teste rettelsen, før næste kunde ringer.",
+      "pointer": [
+        "Først verificér identiteten, så del ID",
+        "Ollive sammenligner samtaler med kontraktregler",
+        "Codex testes nye regler før lancering"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:33:25.268501+00:00"
+      },
+      "side": "artikel/24823641bb557243.html"
+    },
+    {
+      "titel": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "resume": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "dato": "2026-12-11T00:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "rubrik": "GPT-6 Cyber fandt 146 fejl i Firefox",
+      "resume_da": "På cirka tre uger afslørede systemet 17 alvorlige sårbarheder, som Mozilla efterprøvede med egne værktøjer og ingeniører, før rettelserne kunne nå ud.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Mozilla rapporterer 146 Firefox-fund på ca. tre uger med GPT-6 Cyber, med ingeniørvurdering før rettelser.",
+        "forbehold": "En kundecase fra OpenAI; uafhængig verifikation af fund og metode mangler.",
+        "emne": "mozilla og gpt-6 cyber"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Tre uger med automatiseret jagt på fejl",
+          "tekst": "Mozilla lod GPT-6 Cyber arbejde selvstændigt med Firefox-koden i cirka tre uger. Hvert mål fik sin egen agent i en virtuel maskine med adgang til kildekoden og Mozillas værktøjer til såkaldt fuzzing, hvor programmet gentagne gange stresses med uventede input.\n\nAgenten opstillede teorier om mulige sårbarheder og testede dem. Et fund talte kun, når en fast kontrol kunne vise det, for eksempel ved at frembringe en test, der får Firefox til at gå ned.\n\nEn anden agent kontrollerede bagefter, om fejlen var ægte, blandt andet om den første agent selv havde ændret koden for at skabe nedbruddet. Den vurderede også alvorligheden ud fra Mozillas trusselmodel."
+        },
+        {
+          "overskrift": "Ingeniører afgør de endelige rettelser",
+          "tekst": "Før en fejl kunne blive rettet, så en browseringeniør på beviserne og på et foreslået plaster, altså en rettelse til koden. Ingeniøren kontrollerede, om rettelsen løste den bagvedliggende årsag og ikke kun det viste nedbrud.\n\nIngeniøren finpudsede om nødvendigt løsningen og sendte den til gennemgang hos en kollega. Gennemgangen dækkede også koderegler og test for at sikre, at rettelsen ikke ødelagde noget andet i Firefox."
+        },
+        {
+          "overskrift": "Mønstre fra gamle fejl fandt nye",
+          "tekst": "GPT-6 Cyber ledte også efter genkendelige mønstre fra kendte sikkerhedsfejl i resten af koden. Mozilla kaldte det variant scanning. I et forsøg tog holdet udgangspunkt i 198 mål fra alvorlige fejl rettet i 2023.\n\nForsøget fandt 14 nye fejl, heriblandt tre med høj alvorlighed. Variant scanninger gav størstedelen af de fejl, Mozillas sikkerhedsprogram fandt i september, og metoden er nu en central del af arbejdet."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "146 fejl",
+          "label": "Fundet på cirka tre uger i aktuel Firefox-kode"
+        },
+        {
+          "tal": "17 med høj alvorlighed",
+          "label": "Af de 146 fundne fejl"
+        },
+        {
+          "tal": "198 mål og 14 nye fejl",
+          "label": "Variant scanning fra alvorlige fejl rettet i 2023, herunder 3 med høj alvorlighed"
+        }
+      ],
+      "detaljer": [
+        "En tynd Python-omvikling omkring Codex SDK styrede arbejdsgangen.",
+        "Målvalg fulgte Mozillas dokumentation, trusselmodel, hukommelsessikkerhed og eksponering mod webindhold.",
+        "Samarbejdet hjalp Mozilla med rettelser før hackingkonkurrencen Pwn2Own i 2026.",
+        "GPT-6 Cyber fandt også veje uden om eksisterende beskyttelser i kendte sårbarheder."
+      ],
+      "betydning": "Fundene hjælper Mozilla med at prioritere de sårbarheder, der betyder mest, og styrke Firefox’ lagdelte forsvar.",
+      "pointer": [
+        "146 fejl på cirka tre uger",
+        "17 sårbarheder med høj alvorlighed",
+        "Efterprøvning kræver nedbrud og ny agentkontrol"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:33:31.294751+00:00"
+      },
+      "side": "artikel/0dc76587075585de.html"
+    },
+    {
+      "titel": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "resume": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "dato": "2026-12-11T09:07:13+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ],
+      "rubrik": "Chamberlain lover: AI på video kræver samtykke",
+      "resume_da": "MyQ-vilkårene er ændret, så træning på dine videoer nu kræver aktivt tilvalg i appen, og Chamberlain siger, at virksomheden ikke ejer indholdet.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Chamberlain ombestemmer sig efter kritik af MyQ-vilkår, der gav adgang til brugerdata og AI-træning.",
+        "forbehold": "Materialet angiver ikke de præcise nye vilkår efter ombestemmelsen.",
+        "emne": "chamberlain myq-vilkår"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Nu kræver video-AI dit ja",
+          "tekst": "Chamberlain har ændret sine nye vilkår for MyQ, så virksomheden udtrykkeligt siger, at den ikke ejer dit indhold. Vilkårene gælder fra 6. januar for garageåbnere og kameraer fra Chamberlain og LiftMaster.\n\nÆndringen sker, efter at firmaet først gav sig selv en meget bred ret. Den gamle tekst gav Chamberlain en **evig og uigenkaldelig ret** til at bruge indholdet, også til at sælge eller overdrage rettigheder videre til andre.\n\nNu skal brugeren i stedet vælge aktivt til. I MyQ-appen kan man give samtykke til, at Chamberlain bruger visse videoer til at forbedre sine video-AI-funktioner, herunder træne modellerne. Man kan vælge til og fra på ethvert tidspunkt."
+        },
+        {
+          "overskrift": "Stopper ændringen ved video-AI?",
+          "tekst": "Man kan slå video-AI fra i appen. Det gælder funktioner som videosøgning og beskrivelser af hændelser, som Chamberlain kalder Video AI Processing Features. Det nye afsnit handler primært om video, ikke om al AI i produkterne.\n\nTidligere nævnte vilkårene en funktion kaldet Anomaly Detection. Den brugte AI til at genkende mønstre for, hvornår beboere kom hjem og tog af sted. Den funktion er nu væk fra teksten, og det er uvist, om den stadig findes.\n\nChamberlain beholder desuden en ikke-eksklusiv, royaltyfri ret til at lagre og behandle data, og forbuddet mod automatiske værktøjer uden skriftlig samtykke står stadig. Integration med systemer som Home Assistant er dermed ikke sluppet fri."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "Vilkårene gælder Chamberlain og LiftMaster åbnere og kameraer via MyQ",
+        "Brugeren kan slå videosøgning og hændelsesbeskrivelser fra når som helst",
+        "Anomaly Detection er fjernet fra vilkårsteksten, status er uafklaret",
+        "Chamberlain svarede ikke på spørgsmål om ændringerne"
+      ],
+      "betydning": "Brugere kan nu vælge, om deres videoer må bruges til AI-træning, i stedet for at Chamberlain på forhånd havde en meget bred ret.",
+      "pointer": [
+        "AI-træning på video kræver nu opt-in",
+        "Video-AI kan slås fra i appen",
+        "Tredjepartsintegration er fortsat begrænset"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:33:45.514680+00:00"
+      },
+      "side": "artikel/62af4a72186f9c0f.html"
+    },
+    {
+      "titel": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "resume": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "dato": "2026-12-13T16:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "Bjorn Bonebreaker når 850.000 Spotify-lyttere",
+      "resume_da": "AI-personaen Bjorn Bonebreaker samler store tal på Spotify og TikTok, men historikere advarer om, at vikingmusikken spreder et sminket billede af fortiden.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "AI-videoer med vikingmotiver knyttes til billedsprog, der også optræder omkring yderst højre politiske bevægelser.",
+        "forbehold": "Materialet redegør kun knapt for udbredelsen og effekten af videoerne.",
+        "emne": "ai-vikingvideoer"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "historie_dato": "2026-12-13T16:00:00+00:00",
+      "andre": [
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "rubrik": "AI-videoer spreder vikingebilleder med højreekstreme associationer",
+          "resume_da": "Billederne genbruger vikingeinspirerede motiver, som også optræder omkring yderste højre politiske bevægelser.",
+          "dato": "2026-12-13 16:00:00+00:00",
+          "foerst_set": "2026-12-14T03:58:18.272963+00:00"
+        }
+      ],
+      "sektioner": [
+        {
+          "overskrift": "Vikinger synger for AI-publikum",
+          "tekst": "En AI-genereret far og søn synger sangen “One Day Little Viking” foran et festivalpublikum, der også er AI-genereret. Barnet beder om at komme med, og faren svarer, at havet kun bekymrer sig om, hvorvidt han er klar.\n\nVideoerne kaldes “Viking slop”, et nyt lag af AI-genererede memes på sociale medier. De viser ofte en forælder og et barn, der begejstrer en jublende menneskemængde, som om sangerne fører den i kamp.\n\nAI-personaen Bjorn Bonebreaker beskriver sig selv som en kraft inden for mørk viking-hiphop og folk-trap. Den har over 850.000 månedlige lyttere på Spotify og næsten en halv million følgere på TikTok."
+        },
+        {
+          "overskrift": "Et symbol med en mørk baghistorie",
+          "tekst": "Matthew Gabriele, professor i middelalderhistorie ved Virginia Tech, peger på, at vikingbilleder gentagne gange er brugt af hvide supremacistiske og fascistiske bevægelser, blandt andet nazisterne og Aryan Nations.\n\nGabriele siger, at “Viking slop” særligt kalder på en forestilling om manden som familiens overhoved og beskytter mod påståede trusler mod Vesten. Han understreger, at en vikingtatvering alene ikke viser, hvad en person står for.\n\nClaire Aubin, historiker ved Yale, siger, at AI-værktøjer gør det lettere for mørke dele af internettet at lave historisk indhold, der tiltrækker opmærksomhed. Hun kalder tilgangen sneaky, fordi den kan tiltrække almindelige brugere med iøjnefaldende kunst og musik."
+        },
+        {
+          "overskrift": "Fortiden uden historisk tjek",
+          "tekst": "AI-video-modeller belønnes ikke for historisk nøjagtighed, fordi de ikke forstår, hvad der er faktuelt. De omsætter beskrivelser til billeder med en metode kaldet diffusion, men der findes ingen ægte fotos eller videoer af vikinger.\n\nDerfor kan en prompt om vikinger trække mere på fantasiverdenen i Game of Thrones end på historiske kilder. AI-billeder af den fjerne fortid bygger på moderne fortolkninger, ikke på optagelser fra dengang.\n\nSamme mønster ses i AI-genererede POV-videoer, hvor seeren oplever historien gennem en persons øjne. En video med over 3 millioner visninger viser en mand i en landsby fra 1600-tallet i det, der blev til New York City."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "Over 850.000",
+          "label": "Månedlige lyttere på Spotify for AI-personaen Bjorn Bonebreaker"
+        },
+        {
+          "tal": "Næsten 500.000",
+          "label": "Følgere på TikTok for Bjorn Bonebreaker"
+        },
+        {
+          "tal": "Over 3 millioner",
+          "label": "Visninger på TikTok af en AI-video fra en landsby i 1600-tallet"
+        }
+      ],
+      "detaljer": [
+        "En parodi lader en viking synge til sin søn om utroskab, tabte penge og skylden på “woke”.",
+        "Vikingbilleder er set ved Unite the Right Rally og ved angrebet på den amerikanske kongres 6. januar.",
+        "AI-videoer kan fremstille fortiden brat og hyggelig og udglatte dens grusomheder."
+      ],
+      "betydning": "AI-indhold kan gøre historiske påstande lette at dele og svære at gennemskue, også når underholdningen virker uskyldig og lærerig.",
+      "pointer": [
+        "AI synger vikingesang til far og søn",
+        "850.000 månedlige Spotify-lyttere",
+        "Historikere advarer mod symbol og fejl"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:34:00.648079+00:00"
+      },
+      "side": "artikel/bc1db1db64627336.html"
+    },
+    {
+      "titel": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "resume": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "dato": "2026-12-11T07:41:20+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ],
+      "rubrik": "Instinct forlader WhatsApp til fordel for egen app",
+      "resume_da": "Instinct fjernes fra WhatsApp de fleste steder 14. december, men fortsætter via RCS, egen Android-app, iPhone-test og Telegram og Signal.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "AI-agenten Instinct lancerer sin egen app, før den fjernes fra WhatsApp, ligesom startups som Twin.",
+        "forbehold": "Hovednyheden er en app, ikke præsentationen af en ny AI-model.",
+        "emne": "instinct ai-agent"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "sektioner": [
+        {
+          "overskrift": "Instinct flytter væk fra WhatsApp",
+          "tekst": "AI-agenten Instinct fjernes fra WhatsApp 14. december i de fleste lande. I Europa, Brasilien og Tyrkiet kan den fortsætte, fordi myndigheder der har forhindret Meta i at lukke rivaliserende AI-assistenter ude.\n\nBrugere behøver ikke miste kontakten til agenten. Instinct er allerede lanceret på RCS i USA, altså en opgraderet form for sms, har udgivet en Android-app og tilbyder tidlig adgang til en testversion til iPhone."
+        },
+        {
+          "overskrift": "Andre AI-agenter rammes samme sted",
+          "tekst": "Indgrebet kommer, efter at WhatsApp sidste år annoncerede en politik mod tredjeparts AI-chatbots. Forbuddet trådte i kraft tidligere i år, og nu strammer Meta grebet om personlige assistenter, der bruger WhatsApp.\n\nInstinct er ikke alene. Twin har fået besked på at fjerne sin agent fra WhatsApp i de fleste dele af verden inden for 30 dage, og Poke oplevede tilsvarende problemer sidste år."
+        },
+        {
+          "overskrift": "Meta favoriserer sin egen Muse",
+          "tekst": "Samtidig udvider Meta sin egen agent, Muse, som er lanceret i blandt andet EU, Brasilien, Australien og Sydkorea. Ifølge analysefirmaet Sensor Tower har Muse over 35 millioner downloads og 6,9 millioner daglige aktive brugere.\n\nBritiske myndigheder har åbnet en undersøgelse af, om Metas blokering af rivaler er konkurrenceforvridende. Udfordringen for små virksomheder er at tiltrække mange brugere, mens Google, OpenAI, Meta og Anthropic alle udvider deres egne agenter."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "Over 35 millioner downloads",
+          "label": "Muse ifølge Sensor Tower"
+        },
+        {
+          "tal": "6,9 millioner daglige aktive brugere",
+          "label": "Muse ifølge Sensor Tower"
+        }
+      ],
+      "detaljer": [
+        "Instinct er også tilgængelig på Telegram og Signal.",
+        "Twin har rejst over 9 millioner dollars fra blandt andre Betaworks og Mozilla Ventures.",
+        "Poke er nu en del af AI-virksomheden Cognition.",
+        "WhatsApp tester en funktion, hvor brugere tilgår en agent via en API-nøgle."
+      ],
+      "betydning": "Regulatorer kan se blokeringen som konkurrenceforvridende, og Storbritanniens CMA har åbnet en undersøgelse af Metas beslutning.",
+      "pointer": [
+        "Instinct bliver i Europa, Brasilien og Tyrkiet",
+        "RCS-lancering i USA allerede i gang",
+        "Meta undersøges af britisk konkurrencemyndighed"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:33:57.325733+00:00"
+      },
+      "side": "artikel/e3da2b1cc78f9f64.html"
+    },
+    {
+      "titel": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "dato": "2026-12-15T00:46:47+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "rubrik": "Oracle: Fuldt finansieret til AI-udbygning frem til 2030",
+      "resume_da": "Oracle melder færdig Abilene-campus før tid, fastholder omsætningsmål over 90 milliarder dollar og udskyder cirka 110 milliarder i forhåndsudgifter til kunder og leverandører.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Oracle hævder, at AI-udbygningen er fuldt finansieret frem til 2030.",
+        "forbehold": "Materialet er tyndt og viser ikke uafhængig dokumentation for finansieringen.",
+        "emne": "oracle ai-investeringer"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Abilene-campus færdig før tid",
+          "tekst": "Oracle siger, at investeringerne i AI-datacentre er **fuldt finansieret** for regnskabsårene 2027 til 2030, bortset fra refinansiering af eksisterende gæld. Samtidig er selskabets store AI-campus i Abilene i Texas færdig før tidsplanen.\n\nCampus er bygget i gigawatt-skala, altså med strømkapacitet målt i milliarder watt til mange servere. Meddirektør Clay Magouyrk siger, at byggeriet går utroligt godt, og at Oracle hele tiden havde planlagt at håndtere problemer undervejs."
+        },
+        {
+          "overskrift": "Omsætningen slog forventningerne",
+          "tekst": "I andet kvartal af regnskabsåret 2027 steg Oracles omsætning 38 procent til 22,1 milliarder dollar, mod ventede 21,3 milliarder dollar. Nettoresultatet var lige under 5 milliarder dollar, et fald på 19 procent fra året før.\n\nFaldet skal ses mod sidste års engangsgevinst på 2,7 milliarder dollar før skat ved salget af Oracles andel i chipfirmaet Ampere. Oracle fastholder samtidig målet om over 90 milliarder dollar i omsætning for hele regnskabsåret."
+        },
+        {
+          "overskrift": "638 milliarder i kontrakter venter",
+          "tekst": "Oracles såkaldte RPO, altså aftalt indtægt fra skytjenester, som endnu ikke er bogført, var 638 milliarder dollar. Det er en stigning på 115 milliarder dollar på et år, men under analytikernes forventning på 689 milliarder dollar.\n\nBeløbet afhænger af, at Oracle kan bygge og levere ny datacenterkapacitet. Derfor er tallet blevet et centralt pejlemærke for, om den store AI-udbygning holder, eller om forventningerne er blevet for store."
+        },
+        {
+          "overskrift": "Kunder og leverandører hjælper med regningen",
+          "tekst": "For at undgå at tære på pengene fra databasesoftware og forretningssystemer solgt som abonnement til virksomheder rejste Oracle yderligere 20 milliarder dollar, halvt i gæld og halvt i aktier. Selskabet venter også at udskyde omkring 110 milliarder dollar i forhåndsudgifter.\n\nAf de 110 milliarder dollar kommer 40 milliarder fra forudbetalinger fra kunder, 45 milliarder fra hardware leveret af kunder og 25 milliarder fra leverandørfinansiering. En aftale på 15,7 milliarder dollar blev nævnt, men leverandøren blev ikke navngivet.\n\nTrods arrangementerne var den frie pengestrøm minus 24,4 milliarder dollar i kvartalet, hvilket Oracle tilskriver hurtigere datacenterbyggeri. Selskabet fastholder investeringer på 90 til 95 milliarder dollar for regnskabsåret, svarende til omkring 70 milliarder i netto kontantudgift.\n\nInvestorerne er afventende, og aktien handles stadig tæt på sit laveste niveau i 52 uger. Oracles store kontrakt med OpenAI gør selskabet til et barometer for hele AI-infrastrukturen, men indtægterne forudsætter også, at OpenAI kan betale."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "22,1 mia. dollar",
+          "label": "Omsætning i kvartalet, +38 pct. mod ventet 21,3 mia."
+        },
+        {
+          "tal": "638 mia. dollar",
+          "label": "RPO, +115 mia. dollar på et år mod ventet 689 mia."
+        },
+        {
+          "tal": "110 mia. dollar",
+          "label": "Udskudte forhåndsbetalinger fordelt på kunder og leverandører"
+        },
+        {
+          "tal": "-24,4 mia. dollar",
+          "label": "Fri pengestrøm i kvartalet ved hurtigere byggeri"
+        }
+      ],
+      "detaljer": [
+        "Oracle fastholder fuldtårsmål over 90 milliarder dollar i omsætning.",
+        "Indtjeningen per aktie efter justeringer ventes over 8,10 dollar.",
+        "Uden navn på leverandøren bag finansieringsaftale på 15,7 milliarder dollar.",
+        "Siden 2025-planen på 500 milliarder dollar med OpenAI og SoftBank er intet nyt meldt herom."
+      ],
+      "betydning": "Om kontrakterne bliver til indtægt afhænger af Oracles byggeri og OpenAIs evne til at betale for sine forpligtelser.",
+      "pointer": [
+        "Abilene-campus færdig før tid",
+        "RPO på 638 milliarder dollar",
+        "Minus 24,4 milliarder i fri pengestrøm"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:34:14.808163+00:00"
+      },
+      "billedmotiv": "A massive solid data-centre building with a finished roof and rows of server blocks extending behind it, its front facade carrying the red ORACLE wordmark in bold capitals, while a thick calendar block marked 2030 and a large protruding electrical plug connect to its side, showing the completed gigawatt campus and funding secured through the decade.",
+      "billedmotiv_instruks": "339421071acaafd1784a",
+      "billede": "data/img/e326434ee5e8a804.webp",
+      "side": "artikel/64baf9e8b6ca9a27.html"
+    },
+    {
+      "titel": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "resume": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "dato": "2026-12-14T18:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "rubrik": "Blogforslag: Forsikring skal vurdere AI-risiko",
+      "resume_da": "Et blogindlæg foreslår, at forsikringsselskaber prissætter risikoen ved avanceret AI og vælger uafhængige testere, så sikkerhed får en pris.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Dean Ball undersøger, om forsikring og uafhængige vurderinger kan prissætte risikoen ved frontier-agenter.",
+        "forbehold": "Materialet præsenterer en idé til prissætning, ikke en etableret forsikringsmodel.",
+        "emne": "forsikring af frontier ai-agenter"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Mellem statsforbud og virkningsløs rådgivning",
+          "tekst": "Forslaget står i et blogindlæg, hvor forfatteren understreger, at synspunkterne er hans egne og ikke nødvendigvis OpenAIs. Idéen handler om frontier-AI, altså de mest avancerede AI-systemer under udvikling.\n\nI dag diskuteres to yderpunkter. Enten skal uafhængige vurderinger godkendes af myndighederne, før en model må udgives, på samme måde som lægemidler kan godkendes i USA. Eller også skal vurderingerne blot være rådgivende, uden mulighed for at stoppe en farlig udgivelse.\n\nBegge dele skaber problemer, mener forfatteren. Myndigheder får skyld, hvis noget går galt, men ingen direkte gevinst ved succes. Rådgivning uden konsekvenser kan derimod blive tandløs, hvis et firma ignorerer advarslerne og alligevel udgiver systemet."
+        },
+        {
+          "overskrift": "Forsikring presser på sikkerhed og tempo",
+          "tekst": "Forsikring er den mellemvej, blogindlægget peger på. Et forsikringsselskab sætter en pris på risikoen i stedet for kun at mene noget om den, og dets egne penge står på spil.\n\nSelskabet tjener kun, hvis udviklingen går fremad uden skader. Undervurderer det risikoen og må udbetale erstatninger, taber det penge og kan i værste fald gå konkurs. Derfor har det både interesse i fart og i at kræve sikkerhed."
+        },
+        {
+          "overskrift": "Forsikringsselskabet vælger de uafhængige testere",
+          "tekst": "Uafhængige eksperter kan teste systemerne teknisk, før forsikringen prissættes. I forslaget vælger forsikringsselskabet disse testere, ikke AI-firmaet selv.\n\nDet giver selskabet en direkte grund til at vælge troværdige og uafhængige testere: fejl kan koste dyrt. Samtidig mindsker det risikoen for, at AI-firmaer vælger loyale testere, eller at myndigheder vælger efter politiske mål."
+        },
+        {
+          "overskrift": "En forsikring, der endnu ikke findes",
+          "tekst": "Der findes i dag ingen sådan forsikring for avanceret AI. Blogindlægget skitserer kun en mulig begyndelse, som ikke er vedtaget eller indført.\n\nDen første dækning kunne gælde interne systemer, som et laboratorium tester eller bruger til forskning. Hvis kontrollen over et system mistes, skulle policen dække juridiske omkostninger og skader. Nye risici opstår ofte først inde i laboratoriet, før systemet bliver offentligt."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [
+        "Forsikring som mellemvej mellem forbud og rådgivning",
+        "Prisen på risiko er drivkraften",
+        "Ingen AI-forsikring findes endnu"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:35:01.460957+00:00"
+      },
+      "billedmotiv": "A thick solid blue shield protects a small central computer chip, with a large dollar-sign price tag tied to the shield and a magnifying glass examining a checklist bearing a bold checkmark beside it, showing an insurer pricing advanced AI risk and choosing independent testers rather than approving or merely advising on a release.",
+      "billedmotiv_instruks": "822f69504defc09623e3",
+      "billede": "data/img/78797922bf03088f.webp",
+      "side": "artikel/6ed95464f4605b40.html"
+    },
+    {
+      "titel": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "resume": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "dato": "2026-12-14T17:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Penge & marked",
+      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
+      "rubrik": "Kara vil køle AI-chips med diamanter",
+      "resume_da": "Kara har fået 8,2 millioner dollars til at erstatte kobber omkring AI-chips med diamant, som spreder varme hurtigere, end den normale køling kan følge med.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Kara rejste 8,2 mio. dollar til køling af AI-chips med laboratoriedyrkede diamanter.",
+        "forbehold": "Tynd omtale uden dokumenterede ydeevnetal eller kundeklaringer.",
+        "emne": "kara køling ai-chips"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Diamant i stedet for kobber",
+          "tekst": "Y Combinator-startuppen Kara har rejst 8,2 millioner dollars for at køle AI-chips med laboratoriefremstillede diamanter. Støtten kommer fra Initialized Capital og engleinvestorerne Paul Graham, Matt Bellamy og Jason Miller.\n\nIdeen er enkel: Udskift kobberet omkring chippen med diamant. Diamant leder varme cirka fem gange bedre end kobber, så tynde diamantstykker spreder varmen fra et overophedet sted, før den normale luft- eller væskekøling fjerner den."
+        },
+        {
+          "overskrift": "Sådan vokser diamanten frem",
+          "tekst": "Kara bruger kemisk dampaflejring (chemical vapor deposition), hvor gasser som metan og brint varmes til plasma. Kulstofatomer lægger sig lag for lag og danner diamant — lidt som 3D-printning på atomniveau.\n\nJuvelerer har brugt metoden i årevis til smykkesten. Kara justerer kemien, så maskinerne i stedet bygger krystaller til at flytte varme. Stifterne er Aarin Jhaveri fra en diamantfamilie og Anuveer Chadha, der har arbejdet med diamant ved Lawrence Berkeley National Laboratory."
+        },
+        {
+          "overskrift": "Den svære del er samlingen",
+          "tekst": "Selve diamanterne er kun halvdelen. Diamant og silicium udvider sig forskelligt, og selv en lille luftspalte mellem dem fanger varme. Kara udvikler derfor både diamantlagene og samlingen, så de sidder rent fast på chippen.\n\nKara sender nu prøver ud, fra små plader på centimeterstørrelse til wafere flere tommer brede, og har pilotaftaler og købsordrer. Firmaet har endnu ikke offentliggjort egne målinger, men en uafhængig chiplet-undersøgelse fra juni 2026 viste over 20 °C lavere temperatur med en diamantvarmespreder.\n\nMed pengene vil Kara ansætte flere og etablere en amerikansk facilitet, hvor diamanterne kan vokse og blive sat fast på chips på stedet. Længere ude vil firmaet undersøge, om hele chips kan bygges af diamant."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "8,2 millioner dollars",
+          "label": "Seed-runde ledet af Initialized Capital"
+        },
+        {
+          "tal": "Cirka 5 gange",
+          "label": "Diamants varmeledningsevne sammenlignet med kobber"
+        },
+        {
+          "tal": "Over 20 °C lavere",
+          "label": "Temperatur med diamantvarmespreder i uafhængig chiplet-undersøgelse fra juni 2026"
+        }
+      ],
+      "detaljer": [
+        "Kara blev grundlagt af Aarin Jhaveri og Anuveer Chadha, der mødtes hos en fælles ven ved UC Berkeley.",
+        "Chadha har arbejdet med at styre diamantens krystalkvalitet og atomare defekter til kvante- og computeranvendelser.",
+        "Kara sender prøver fra centimeterbrede plader til wafere flere tommer brede.",
+        "Ud over AI-datacentre undersøger Kara også luftfart, forsvar og kvantehardware med varmeproblemer."
+      ],
+      "betydning": "Hvis samlingen lykkes, kan chipproducenter pakke mere effekt på mindre plads uden at ændre resten af serverens køling.",
+      "pointer": [
+        "Kara erstatter kobber med diamant",
+        "Prøver sendes til pilottests nu",
+        "Egne målinger mangler endnu"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:34:31.333955+00:00"
+      },
+      "side": "artikel/a9a887eaf72bf5a2.html"
+    },
+    {
+      "titel": "Apple is delaying Siri Recap and Live Rewind",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "resume": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
+      "dato": "2026-12-14T13:16:12-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "eget_foerst_set": "2026-12-14T21:29:01.028891+00:00",
+      "rubrik": "Apple udskyder Siri Recap og Live Rewind",
+      "resume_da": "Siri Recap og Live Rewind forbliver i beta, mens Apple retter fejl og håndterer privatlivskritik. Funktionerne skulle ellers være udkommet offentligt i år.",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 0,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "andet",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Apple udskyder Siri Recap og Live Rewind til Apple Watch, mens funktionerne forfines.",
+        "forbehold": "Ingen ny udgivelsesdato oplyses i materialet.",
+        "emne": "apple siri recap og live rewind"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 3,
+      "sektioner": [
+        {
+          "overskrift": "Bliver i beta-programmerne længere",
+          "tekst": "Apple udskyder den offentlige udgivelse af Siri Recap og Live Rewind. De to nye funktioner til Apple Watch Series 12 og Ultra 4 forbliver i udvikler- og offentlige betaversioner, mens Apple justerer dem.\n\nFunktionerne skulle ellers være kommet i år. Apple oplyser, at udskydelsen skal give tid til at forfine dem og tage højde for tilbagemeldinger fra kunder og det bredere fællesskab, siger talsperson Nikki Rothberg."
+        },
+        {
+          "overskrift": "Samtale-resumé og 15 sekunders tekst",
+          "tekst": "Begge funktioner hører til pakken Audio Intelligence. Siri Recap laver med AI et resumé af dine samtaler, mens Live Rewind viser en tekstlig gengivelse af de seneste 15 sekunder på uret.\n\nFunktionerne er frivillige og kræver Apples nyeste hardware. Privatlivsbeskyttelsen bygger på en sikker enklave, en afskærmet del af chippen, som kun findes i S11-chippen i de nye ure.\n\nApple vil hjælpe brugeren med at huske samtaler og være mere til stede. Lydoptagelser slettes straks efter behandling, og Live Rewind markerer sig med en lyd og en animation."
+        },
+        {
+          "overskrift": "Fejl og debat om privatliv",
+          "tekst": "I The Verges test kunne Siri Recap fejlagtigt opfatte lyd fra tv- og radioindslag på TikTok som samtaler, der var værd at opsummere. Hos Live Rewind kunne lyd og animation let overses i støjende omgivelser.\n\nSamtidig har funktionerne udløst debat om privatliv efter kritik af overvågningsteknologi som Flock-kameraer og smarte briller. Apple fjerner oplysninger om, hvem der sagde hvad, fra Recap-resuméer."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "15 sekunder",
+          "label": "Live Rewind viser tekst af de seneste 15 sekunder"
+        }
+      ],
+      "detaljer": [
+        "Live Rewind viser seneste 15 sekunder som tekst på uret",
+        "Begge funktioner er frivillige og kræver aktivt tilvalg",
+        "Lydoptagelser slettes umiddelbart efter behandling",
+        "Kun S11-chippen rummer den nødvendige sikre enklave"
+      ],
+      "betydning": "De to funktioner bliver ikke offentligt tilgængelige i år som planlagt, men kun i beta.",
+      "pointer": [
+        "Offentlig lancering udskudt",
+        "Forbliver i udvikler- og offentlig beta",
+        "Kræver Series 12 eller Ultra 4"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:34:58.852174+00:00"
+      },
+      "historie_dato": "2026-12-14T18:16:12+00:00",
+      "andre": [
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "rubrik": "Apple udskyder Siri Recap og Live Rewind",
+          "resume_da": "I stedet lancerer Apple 27.3-opdateringen med Siri, der nu kan handle i egne apps, forstå fire nye sprog og dukke op på flere enheder.",
+          "dato": "2026-12-14T19:32:28+00:00",
+          "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+        }
+      ],
+      "billedmotiv": "A thick solid smartwatch with a black case and white strap bearing the black bitten Apple silhouette on its side, its round face showing a bold circular rewind arrow around three short speech lines that resolve into a compact summary block, with a small clock hand stopped before completion, showing Siri Recap and Live Rewind remaining delayed in beta.",
+      "billedmotiv_instruks": "02d90c674d51ea2ff3e2",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "49395d8d8db35848"
+      },
+      "side": "artikel/efd824ae6af7861e.html"
+    },
     {
       "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
       "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
@@ -344,14 +2701,47 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-14T21:29:01.028891+00:00",
-    "udvalgte": [],
+    "beregnet": "2026-12-15T09:19:24.055477+00:00",
+    "udvalgte": [
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    ],
     "raekkefoelge": [
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "https://openai.com/index/is-insurance-the-answer",
+      "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "https://openai.com/index/preserving-human-understanding",
+      "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "https://mistral.ai/news/mistral-multimodal-embed/",
       "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "https://deepmind.google/blog/genie-4-is-now-available/"
     ],
-    "ai_vurderet": 4
+    "ai_vurderet": 33
   }
 }
