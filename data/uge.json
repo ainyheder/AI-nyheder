@@ -1,10 +1,10 @@
 {
- "rubrik": "Fra svar til sansende og handlende AI-systemer",
- "indledning": "Ugen samles af modeller, der ikke blot svarer på tekst, men følger lyd og skærm løbende og udfører opgaver i baggrunden – med nye spørgsmål om kontrol og dokumentation.",
+ "rubrik": "Fra tekst til handling: modellerne ser, dømmer og handler",
+ "indledning": "Ugen bød på nye modeller, der i stigende grad opfatter lyd og video, vurderer sandsynligheder og udfører opgaver på computeren – ikke kun genererer tekst.",
  "historier": [
   {
-   "overskrift": "GPT-6.3 Astra forstår lyd og bevægelse",
-   "tekst": "OpenAI lancerede GPT-6.3 Astra, som ifølge producenten scorer højere end Gemini 4 Neon og Claude Fable 5.2 på kodning i terminalen og koster en tiendedel per opgave for Fable. Modellen opfatter nu bevægelse og lyd direkte i video, bruger færre tokens og får tre gange så høj brugsgrænse i ChatGPT Plus, Pro og Business.",
+   "overskrift": "GPT-6.3 Astra ser bevægelse og hører lyd",
+   "tekst": "OpenAI lancerer GPT-6.3 Astra som ny flagskibsmodel, der for første gang opfatter bevægelse og lyd direkte i video i stedet for kun udskrifter eller enkeltbilleder. Modellen scorer højere end rivaler på kodningstest, ifølge OpenAI, og bruges tre gange så meget i ChatGPT.",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
    "kategori": "Lanceringer",
    "billede": "",
@@ -25,8 +25,8 @@
    "artikel_signatur": "9a69ab7a752a1d7ff8e6dd09517016b6c40680b705c7e8a05ce016df8e8658f0"
   },
   {
-   "overskrift": "Gemini Transcribe lytter live og i lange optagelser",
-   "tekst": "Google lancerede Gemini Transcribe Live 1 til løbende tale-til-tekst i støjfyldte telefonsamtaler og Gemini Transcribe 1 til optagelser på op til otte timer. Begge understøtter op til 93 sprog og 1.000 tilpassede fagord. Live-modellen scorer 2,6 procent fejlord ved streaming, mens den ikke-streamende scorer 2,2 procent i Artificial Analysis.",
+   "overskrift": "Gemini Transcribe klarer støj og fagord",
+   "tekst": "Google lancerer Gemini Transcribe Live 1 til løbende tale-til-tekst i telefonsamtaler med baggrundsstøj og Gemini Transcribe 1 til optagelser på op til otte timer. Begge modeller understøtter op til 93 sprog, tidsstempler og 1.000 tilpassede fagord, og de er nu tilgængelige via Gemini API.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "kategori": "Lanceringer",
    "billede": "",
@@ -47,8 +47,34 @@
    "artikel_signatur": "b39b9bf70a8da02edc03e3c63b5bb74d3916b98ff5203cfed80767ec14567d34"
   },
   {
-   "overskrift": "Skydive styrer Mac-skærmen med stemmen",
-   "tekst": "OpenAI introducerede Skydive i ChatGPT til macOS, hvor modellen ser en løbende videostrøm af skrivebordet og styrer programmer med tale eller tekst. På OSWorld 2.1 tog opgaver cirka to minutter mod tidligere elleve, med nøjagtighed på niveau med GPT-6.1 Terra. Udrulningen starter til Pro-brugere uden for EU, Storbritannien og Schweiz.",
+   "overskrift": "Nvidia lancerer åben beslutningsmodel",
+   "tekst": "Nvidia lancerer Nemotron 3.5 Decision, en åben beslutningsmodel med otte milliarder parametre, der kan eftertrænes på egne data og hentes frit fra Hugging Face. Modellen skal klare enkle, gentagelige valg hurtigt og billigt for AI-agenter og i tvivl sende opgaven videre til større model eller menneske.",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "kategori": "Lanceringer",
+   "billede": "data/img/c6d3bc34f15a8031.webp",
+   "dato": "2026-12-15T21:34:10+00:00",
+   "andre": [],
+   "titel": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "rubrik": "Nvidia lancerer Nemotron 3.5 Decision som åben beslutningsmodel",
+   "resume_da": "Åben beslutningsmodel med 8 milliarder parametre kan eftertrænes på egne data og videresende usikre valg til større model eller menneske.",
+   "artikel_signatur": "1f24439a216e787be7a084a551de0742c3795afb6430bafb697ec55bbeb09330"
+  },
+  {
+   "overskrift": "Gemini Decision 2 dømmer på millisekunder",
+   "tekst": "Google lancerer Gemini Decision 2, en beslutningsmodel der i én gennemgang bedømmer tekst, billeder, lyd, video og PDF mod hundredvis af faste ja/nej-, flervals- og rubrikspørgsmål. Modellen deler førstepladsen på Artificial Analysis Decision Index med 79 point og svarer på 120-170 millisekunder via API.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "kategori": "Lanceringer",
+   "billede": "data/img/4533f79f0fd6f283.webp",
+   "dato": "2026-12-15T21:00:00+00:00",
+   "andre": [],
+   "titel": "Gemini Decision 2: A frontier decision model",
+   "rubrik": "Gemini Decision 2 scorer 79 og svarer på millisekunder",
+   "resume_da": "Modellen bedømmer tekst, billeder, lyd, video og PDF mod mange faste spørgsmål på én gang, uden gebyr for outputtokens.",
+   "artikel_signatur": "ad12e0874a1652b85f493ebeed325c8bd60f8b37ffb402677e348251f445885b"
+  },
+  {
+   "overskrift": "Skydive styrer Mac med levende video",
+   "tekst": "OpenAI lancerer Skydive i ChatGPT til macOS, hvor modellen ser en løbende videostrøm af skrivebordet og handler på tale eller tekst i realtid. Brugeren kan gribe ind undervejs, og før følsomme handlinger som at sende beskeder eller slette filer kræves gennemgang. Funktionen rulles først ud til Pro-brugere uden for EU.",
    "link": "https://openai.com/index/meet-skydive",
    "kategori": "Lanceringer",
    "billede": "",
@@ -78,7 +104,7 @@
   },
   {
    "overskrift": "Gemini-agenten arbejder videre i baggrunden",
-   "tekst": "Google åbnede Gemini agent i USA, Canada, Australien og Sydkorea. Agenten arbejder på tværs af Gmail, Kalender, Drev, Fotos og nettet, kan ringe til virksomheder og fortsætte opgaver efter en Gemini Live-samtale, mens brugeren følger med i Activity. Afsendelse af beskeder og gennemførelse af køb kræver godkendelse.",
+   "tekst": "Google åbner Gemini agent i USA, Canada, Australien og Sydkorea, så den kan organisere kalenderen, udarbejde svar i Gmail, sammenligne priser og ringe til virksomheder. Arbejdet fortsætter i baggrunden i afskærmede virtuelle maskiner, mens brugeren følger med og godkender afsendelse af beskeder og køb.",
    "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
    "kategori": "Lanceringer",
    "billede": "data/img/f0f1feb29c4c367d.webp",
@@ -121,67 +147,41 @@
    "rubrik": "Gemini-agenten klarer hverdagsopgaver i baggrunden",
    "resume_da": "Google åbner agenten i fire lande og lader den arbejde på tværs af Gmail, Kalender og nettet, mens brugeren følger med og godkender vigtige handlinger.",
    "artikel_signatur": "6e1024e27232a21a09442f1b104194161123caea44ae1e23e6f974f917174134"
-  },
-  {
-   "overskrift": "GPT-6 Cyber fandt 146 fejl i Firefox",
-   "tekst": "Mozilla lod GPT-6 Cyber arbejde selvstændigt med Firefox-koden i cirka tre uger. Systemet fandt 146 fejl, herunder 17 alvorlige sårbarheder, som Mozilla efterprøvede med egne værktøjer og ingeniører. Variant scanning, jagten på mønstre fra kendte fejl, fandt blandt andet 14 nye fejl i et forsøg med udgangspunkt i 198 tidligere mål.",
-   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "kategori": "Samfund & etik",
-   "billede": "",
-   "dato": "2026-12-11T00:00:00+00:00",
-   "andre": [],
-   "titel": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "rubrik": "GPT-6 Cyber fandt 146 fejl i Firefox",
-   "resume_da": "På cirka tre uger afslørede systemet 17 alvorlige sårbarheder, som Mozilla efterprøvede med egne værktøjer og ingeniører, før rettelserne kunne nå ud.",
-   "artikel_signatur": "3a3af8c2116acbb36217de5e895157d0792a15a3ec110112ab7eff7c240d5738"
-  },
-  {
-   "overskrift": "SynthID læser også C2PA-oplysninger",
-   "tekst": "Google udvidede SynthID Detector til også at læse C2PA-oplysninger, der beskriver, hvem der producerede en fil, hvilke værktøjer der blev brugt, og hvordan den blev ændret. Samtidig gøres Verify AI API generelt tilgængeligt til billeder, og HeyGen vil begynde at bruge SynthID til AI-video og avatarer.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "kategori": "Samfund & etik",
-   "billede": "",
-   "dato": "2026-12-11T23:13:05+00:00",
-   "andre": [],
-   "titel": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "rubrik": "Google SynthID Detector læser nu C2PA-oplysninger",
-   "resume_da": "Værktøjet viser nu apps og redigeringshistorik bag billeder og videoer, så AI-lavet eller AI-redigeret indhold bliver lettere at gennemskue.",
-   "artikel_signatur": "50ff1a60fbbe2ace5de584091c7d7099fbc12e77e78c6b73218c7b6d3b764c8a"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens vigtigste skift er fra modeller, der behandler enkelte beskeder, til systemer der følger verden løbende. OpenAI oplyser, at GPT-6.3 Astra nu opfatter bevægelse og lyd direkte i video, så tonefald og handling kan bruges sammen i stedet for kun en transskription eller enkeltbilleder. Google tager samme retning specialiseret: Gemini Transcribe Live 1 omsætter tale til tekst, mens samtalen foregår, også med baggrundsstøj, korte svar og op til 1.000 fagord. Forskellen er rækkevidde: Astra forbinder lyd, billeder, kodning og engineering i én flagskibsmodel, mens Googles modeller snævrer opgaven ind til tale, men gør den klar til kundeservice, møder og undertekster.",
+   "tekst": "Periodens vigtigste forandring er, at modellerne rykker tættere på sansning og handling. GPT-6.3 Astra opfatter for første gang bevægelse og lyd direkte i video og kan genbesøge korte bidder af lange optagelser, mens Googles nye Transcribe-modeller omdanner tale til tekst under støjfyldte telefonsamtaler og i optagelser på op til otte timer. Begge lanceringer peger samme vej: lyd og billeder behandles som indhold i sig selv, ikke kun som tekstudskrifter, og det åbner for hurtigere arbejde med video, kodning og samtaler.",
    "links": [
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
    ]
   },
   {
-   "tekst": "Når modeller kan se og høre løbende, begynder de også at handle mere selvstændigt. Med Skydive følger ChatGPT hele skrivebordet som videostrøm og klikker, skriver og navigerer, mens brugeren kan afbryde eller gribe ind med musen; testtiden faldt til cirka to minutter per opgave mod elleve før. Gemini agent arbejder på tværs af Gmail, Kalender og nettet og kan fortsætte efter en samtale, men kræver godkendelse til beskeder og køb. Begge produkter viser samme greb: brugeren følger og kan overtage, men initiativet flyttes fra enkeltkommandoer til længere forløb.",
+   "tekst": "Samtidig blev kategorien beslutningsmodeller udvidet med to meget forskellige tilgange. Nvidia tilbyder en åben model på otte milliarder parametre, som udviklere kan hente frit og eftertræne på egne data, mens Google lancerer Gemini Decision 2, der bedømmer tekst, billeder, lyd, video og PDF mod hundredvis af faste spørgsmål i én gennemgang. Fælles for dem er, at de returnerer sandsynligheder i stedet for lange forklaringer, men Nvidia lægger vægt på åbenhed, mens Google fremhæver hastighed og en delt førsteplads på Decision Index.",
    "links": [
-    "https://openai.com/index/meet-skydive",
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
    ]
   },
   {
-   "tekst": "Netop fordi handlinger og indhold bliver sværere at skelne fra menneskeligt arbejde, fylder dokumentation og efterprøvning mere. Mozilla lod GPT-6 Cyber lede efter sårbarheder i Firefox, men krævede både automatisk kontrol, en anden agents vurdering og en ingeniørs godkendelse, før rettelser kunne nå ud. Parallelt udvider Google SynthID Detector med C2PA-oplysninger om oprindelse og redigeringshistorik, så AI-lavet eller AI-redigeret indhold kan spores ad to spor. Ugens udvikling er derfor dobbelt: modellerne bliver mere opmærksomme og handlekraftige, og israelske? Nej: og kravet om beviser for, hvad de har gjort, og hvor indhold kommer fra, vokser med evnerne.",
+   "tekst": "Når modellerne kan se skærmen og vurdere valg, bliver næste skridt at handle. OpenAI's Skydive ser en løbende videostrøm af Mac-skrivebordet og lader brugeren gribe ind, før følsomme handlinger kræver gennemgang. Google åbner samtidig Gemini agent, som arbejder videre i baggrunden på tværs af Gmail, Kalender og nettet, men kræver godkendelse til beskeder og køb. Begge viser, at agentarbejde nu foregår med synlig kontrol, ikke blind automatik.",
    "links": [
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    "https://openai.com/index/meet-skydive",
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
    ]
   }
  ],
  "tendens": "",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "f0ea1a5e2eb651e87343f4863e658ec7fd92bcf907d7da73235801f24c62f3fe",
- "dato": "2026-12-15T09:49:28.102505+00:00",
- "opdateret": "2026-12-15T09:49:28.102505+00:00",
- "periode_fra": "2026-12-07T23:00:00+00:00",
- "periode_til": "2026-12-14T23:00:00+00:00",
+ "basis_signatur": "5e960440d82b808ced373f385f4819ca428ce11a8ec88534f403998758bc2583",
+ "dato": "2026-12-16T06:57:45.062938+00:00",
+ "opdateret": "2026-12-16T06:57:45.062938+00:00",
+ "periode_fra": "2026-12-08T23:00:00+00:00",
+ "periode_til": "2026-12-15T23:00:00+00:00",
  "stats": {
-  "historier": 31,
+  "historier": 38,
   "kilder": 8
  }
 }
