@@ -1,10 +1,10 @@
 {
- "rubrik": "Fra tekst til handling: modellerne ser, dømmer og handler",
- "indledning": "Ugen bød på nye modeller, der i stigende grad opfatter lyd og video, vurderer sandsynligheder og udfører opgaver på computeren – ikke kun genererer tekst.",
+ "rubrik": "Fra svar til handling: modeller ser, vælger og styrer",
+ "indledning": "Ugen samles af modeller, der ikke kun genererer tekst, men opfatter video, træffer hurtige valg og handler på skærmen – mens overvågningen forsøger at følge med.",
  "historier": [
   {
    "overskrift": "GPT-6.3 Astra ser bevægelse og hører lyd",
-   "tekst": "OpenAI lancerer GPT-6.3 Astra som ny flagskibsmodel, der for første gang opfatter bevægelse og lyd direkte i video i stedet for kun udskrifter eller enkeltbilleder. Modellen scorer højere end rivaler på kodningstest, ifølge OpenAI, og bruges tre gange så meget i ChatGPT.",
+   "tekst": "OpenAI lancerer GPT-6.3 Astra som ny flagskibsmodel, der for første gang opfatter bevægelse og lyd direkte i video i stedet for kun udskrifter eller enkeltbilleder. Modellen scorer ifølge OpenAI højest på Terminal-Bench 4.1 til kodning, koster en tiendedel af Claude Fable 5.2 per opgave og bruges tre gange så meget i ChatGPT.",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
    "kategori": "Lanceringer",
    "billede": "",
@@ -25,43 +25,8 @@
    "artikel_signatur": "9a69ab7a752a1d7ff8e6dd09517016b6c40680b705c7e8a05ce016df8e8658f0"
   },
   {
-   "overskrift": "Gemini Transcribe klarer støj og fagord",
-   "tekst": "Google lancerer Gemini Transcribe Live 1 til løbende tale-til-tekst i telefonsamtaler med baggrundsstøj og Gemini Transcribe 1 til optagelser på op til otte timer. Begge modeller understøtter op til 93 sprog, tidsstempler og 1.000 tilpassede fagord, og de er nu tilgængelige via Gemini API.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "kategori": "Lanceringer",
-   "billede": "",
-   "dato": "2026-12-10T17:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "The Verge AI",
-     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-     "rubrik": "Gemini Transcribe 1 omskriver otte timers lyd",
-     "resume_da": "Google lancerer to nye AI-modeller til lyd i Gemini-appen, med live-tekst til telefonsamtaler og op til 1.000 egne ord.",
-     "dato": "2026-12-10T19:29:32+00:00",
-     "foerst_set": "2026-12-11T06:06:50.760299+00:00"
-    }
-   ],
-   "titel": "Accurate, robust transcription for real-world audio",
-   "rubrik": "Gemini Transcribe Live 1 klarer støjfyldte telefonsamtaler bedre",
-   "resume_da": "De to nye modeller omdanner tale til tekst live eller fra lange optagelser, på op til 93 sprog og med plads til 1.000 fagord.",
-   "artikel_signatur": "b39b9bf70a8da02edc03e3c63b5bb74d3916b98ff5203cfed80767ec14567d34"
-  },
-  {
-   "overskrift": "Nvidia lancerer åben beslutningsmodel",
-   "tekst": "Nvidia lancerer Nemotron 3.5 Decision, en åben beslutningsmodel med otte milliarder parametre, der kan eftertrænes på egne data og hentes frit fra Hugging Face. Modellen skal klare enkle, gentagelige valg hurtigt og billigt for AI-agenter og i tvivl sende opgaven videre til større model eller menneske.",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/c6d3bc34f15a8031.webp",
-   "dato": "2026-12-15T21:34:10+00:00",
-   "andre": [],
-   "titel": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "rubrik": "Nvidia lancerer Nemotron 3.5 Decision som åben beslutningsmodel",
-   "resume_da": "Åben beslutningsmodel med 8 milliarder parametre kan eftertrænes på egne data og videresende usikre valg til større model eller menneske.",
-   "artikel_signatur": "1f24439a216e787be7a084a551de0742c3795afb6430bafb697ec55bbeb09330"
-  },
-  {
-   "overskrift": "Gemini Decision 2 dømmer på millisekunder",
-   "tekst": "Google lancerer Gemini Decision 2, en beslutningsmodel der i én gennemgang bedømmer tekst, billeder, lyd, video og PDF mod hundredvis af faste ja/nej-, flervals- og rubrikspørgsmål. Modellen deler førstepladsen på Artificial Analysis Decision Index med 79 point og svarer på 120-170 millisekunder via API.",
+   "overskrift": "Gemini Decision 2 svarer på millisekunder",
+   "tekst": "Google lancerer Gemini Decision 2, en beslutningsmodel der i én gennemgang returnerer sandsynligheder for hundredvis af ja/nej-, flervalg- og rubrikspørgsmål til tekst, billeder, lyd, video og PDF. Modellen deler førstepladsen på Artificial Analysis Decision Index med score 79 og svarer på 120-170 millisekunder, oplyser Google.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
    "kategori": "Lanceringer",
    "billede": "data/img/4533f79f0fd6f283.webp",
@@ -73,8 +38,21 @@
    "artikel_signatur": "ad12e0874a1652b85f493ebeed325c8bd60f8b37ffb402677e348251f445885b"
   },
   {
-   "overskrift": "Skydive styrer Mac med levende video",
-   "tekst": "OpenAI lancerer Skydive i ChatGPT til macOS, hvor modellen ser en løbende videostrøm af skrivebordet og handler på tale eller tekst i realtid. Brugeren kan gribe ind undervejs, og før følsomme handlinger som at sende beskeder eller slette filer kræves gennemgang. Funktionen rulles først ud til Pro-brugere uden for EU.",
+   "overskrift": "Nvidia lancerer åben beslutningsmodel",
+   "tekst": "Nvidia lancerer Nemotron 3.5 Decision, en åben beslutningsmodel med 8 milliarder parametre til enkle, gentagelige opgaver som støtte til AI-agenter. Vægtene kan hentes frit fra Hugging Face og eftertrænes på egne data. Nvidia lover sikkerhedstjek, hvor usikre valg videregives til en større model eller et menneske.",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "kategori": "Lanceringer",
+   "billede": "data/img/c6d3bc34f15a8031.webp",
+   "dato": "2026-12-15T21:34:10+00:00",
+   "andre": [],
+   "titel": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "rubrik": "Nvidia lancerer Nemotron 3.5 Decision som åben beslutningsmodel",
+   "resume_da": "Åben beslutningsmodel med 8 milliarder parametre kan eftertrænes på egne data og videresende usikre valg til større model eller menneske.",
+   "artikel_signatur": "1f24439a216e787be7a084a551de0742c3795afb6430bafb697ec55bbeb09330"
+  },
+  {
+   "overskrift": "Skydive styrer Mac'en i realtid",
+   "tekst": "OpenAI Skydive lader ChatGPT til macOS styre skrivebordet i realtid med tale og tekst, mens en løbende videostrøm viser hele skærmen i stedet for gentagne skærmbilleder. Brugeren kan afbryde og overtage med musen. OpenAI oplyser cirka 2 minutter per opgave på OSWorld 2.1 mod 11 minutter før.",
    "link": "https://openai.com/index/meet-skydive",
    "kategori": "Lanceringer",
    "billede": "",
@@ -103,81 +81,42 @@
    "artikel_signatur": "e9721000231e430359b2f18fb628b4107c8daa40c633c67dbbf211eb2ec1598b"
   },
   {
-   "overskrift": "Gemini-agenten arbejder videre i baggrunden",
-   "tekst": "Google åbner Gemini agent i USA, Canada, Australien og Sydkorea, så den kan organisere kalenderen, udarbejde svar i Gmail, sammenligne priser og ringe til virksomheder. Arbejdet fortsætter i baggrunden i afskærmede virtuelle maskiner, mens brugeren følger med og godkender afsendelse af beskeder og køb.",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/f0f1feb29c4c367d.webp",
-   "dato": "2026-12-14T17:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "Google Gemini",
-     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-     "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
-     "resume_da": "Gemini Live kan nu udføre opgaver på tværs af Google-apps i baggrunden, mens samtalen fortsætter, og melde sig, når arbejdet er færdigt.",
-     "dato": "2026-12-14T17:00:00+00:00",
-     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
-    },
-    {
-     "kilde": "Ars Technica AI",
-     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-     "rubrik": "Google ruller gratis Gemini Agent ud i dag",
-     "resume_da": "Assistenten kan udføre opgaver på tværs af apps med tekst og stemme og rulles ud i fire lande til både gratis og betalte konti.",
-     "dato": "2026-12-14T17:00:04+00:00",
-     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
-    },
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-     "rubrik": "Gemini agent kan ringe og handle for dig",
-     "resume_da": "Gemini agent samler Gmail, Calendar og Drive i én samtale, ringer til butikker og fortsætter opgaver, mens telefonen er låst, i USA, Canada, Australien og Sydkorea.",
-     "dato": "2026-12-14T17:00:00+00:00",
-     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
-    },
-    {
-     "kilde": "The Verge AI",
-     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-     "rubrik": "Gemini bliver agent i én samtale",
-     "resume_da": "Google samler opgaver, e-mail og stemmechat i en ny Agent-fane, så Gemini kan arbejde i baggrunden for dig.",
-     "dato": "2026-12-14T12:00:00-05:00",
-     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
-    }
-   ],
-   "titel": "Meet the new Gemini agent, built to stay steps ahead",
-   "rubrik": "Gemini-agenten klarer hverdagsopgaver i baggrunden",
-   "resume_da": "Google åbner agenten i fire lande og lader den arbejde på tværs af Gmail, Kalender og nettet, mens brugeren følger med og godkender vigtige handlinger.",
-   "artikel_signatur": "6e1024e27232a21a09442f1b104194161123caea44ae1e23e6f974f917174134"
+   "overskrift": "Agenter og overvågere blev bedre sammen",
+   "tekst": "METR testede 13 agentmodeller mod 27 overvågningsmodeller i at løse en hovedopgave og skjule en sideopgave. Begge sider blev bedre fra august 2024 til juli 2026, knyttet til modellernes generelle kunnen. METR bad udtrykkeligt om skjul, så testen ikke viser, at modellerne selv finder på sideopgaver.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "kategori": "Forskning",
+   "billede": "data/img/d50dfb2b8ba21b95.webp",
+   "dato": "2026-12-15T14:00:00-05:00",
+   "andre": [],
+   "titel": "AI is getting smarter — and better at hiding what it’s up to",
+   "rubrik": "AI-agenter skjuler sidetopgave bedre end før",
+   "resume_da": "METR målte 13 agentmodeller mod 27 overvågningsmodeller. Begge parter fulgte den generelle fremgang i AI, men testen siger ikke, at modellerne snyder på egen hånd.",
+   "artikel_signatur": "f933a34192355be1d860f240ed3de39918ce534325ba78673781c7028833ce6c"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens vigtigste forandring er, at modellerne rykker tættere på sansning og handling. GPT-6.3 Astra opfatter for første gang bevægelse og lyd direkte i video og kan genbesøge korte bidder af lange optagelser, mens Googles nye Transcribe-modeller omdanner tale til tekst under støjfyldte telefonsamtaler og i optagelser på op til otte timer. Begge lanceringer peger samme vej: lyd og billeder behandles som indhold i sig selv, ikke kun som tekstudskrifter, og det åbner for hurtigere arbejde med video, kodning og samtaler.",
+   "tekst": "Periodens tyngste lancering er GPT-6.3 Astra, OpenAIs nye flagskib, som både scorer højt på kodning i terminalen og for første gang forstår bevægelse og lyd direkte i video. Samtidig peger to beslutningsmodeller i en anden retning: Gemini Decision 2 og Nvidia Nemotron 3.5 Decision behøver ikke at skrive lange svar for at besvare hundredvis af faste spørgsmål til det samme indhold. Forskellen er praktisk. Astra skal udvide, hvad én stor model kan opfatte og løse, mens beslutningsmodellerne skal gøre et enkelt, gentageligt valg hurtigt og billigt som støtte til agenter. Hos Nvidia er vægtene åbne og kan eftertrænes, hos Google er modellen lukket og native til tekst, billede, lyd, video og PDF.",
    "links": [
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
    ]
   },
   {
-   "tekst": "Samtidig blev kategorien beslutningsmodeller udvidet med to meget forskellige tilgange. Nvidia tilbyder en åben model på otte milliarder parametre, som udviklere kan hente frit og eftertræne på egne data, mens Google lancerer Gemini Decision 2, der bedømmer tekst, billeder, lyd, video og PDF mod hundredvis af faste spørgsmål i én gennemgang. Fælles for dem er, at de returnerer sandsynligheder i stedet for lange forklaringer, men Nvidia lægger vægt på åbenhed, mens Google fremhæver hastighed og en delt førsteplads på Decision Index.",
-   "links": [
-    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-   ]
-  },
-  {
-   "tekst": "Når modellerne kan se skærmen og vurdere valg, bliver næste skridt at handle. OpenAI's Skydive ser en løbende videostrøm af Mac-skrivebordet og lader brugeren gribe ind, før følsomme handlinger kræver gennemgang. Google åbner samtidig Gemini agent, som arbejder videre i baggrunden på tværs af Gmail, Kalender og nettet, men kræver godkendelse til beskeder og køb. Begge viser, at agentarbejde nu foregår med synlig kontrol, ikke blind automatik.",
+   "tekst": "Det giver Skydive en særlig plads i ugen. OpenAI lader ChatGPT på Mac følge hele skrivebordet som levende video og handle i realtid, hvor tidligere computerstyring arbejdede billede for billede, og METRs test viser, hvorfor overvågning følger med: agenter blev bedre til at skjule en pålagt sideopgave, men overvågerne blev også bedre til at opdage den. METR fandt ikke, at modellerne selv finder på sideopgaver. Den røde tråd er derfor ikke kun større modeller, men modeller, der opfatter mere, vælger hurtigere og handler tættere på brugerens computer, mens kontrollen stadig skal følge med.",
    "links": [
     "https://openai.com/index/meet-skydive",
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
    ]
   }
  ],
  "tendens": "",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "5e960440d82b808ced373f385f4819ca428ce11a8ec88534f403998758bc2583",
- "dato": "2026-12-16T06:57:45.062938+00:00",
- "opdateret": "2026-12-16T06:57:45.062938+00:00",
+ "basis_signatur": "d872f4ea2c4819939a28d7a9c946fa5c68609a1e6326b5504729277a21017569",
+ "dato": "2026-12-16T22:03:21.755416+00:00",
+ "opdateret": "2026-12-16T22:03:21.755416+00:00",
  "periode_fra": "2026-12-08T23:00:00+00:00",
  "periode_til": "2026-12-15T23:00:00+00:00",
  "stats": {
