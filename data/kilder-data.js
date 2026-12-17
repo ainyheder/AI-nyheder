@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-17T12:14:06.160096+00:00",
- "artikler_i_alt": 50,
+ "opdateret": "2026-12-17T18:48:19.176953+00:00",
+ "artikler_i_alt": 53,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -52,8 +52,8 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 4,
-   "som_ekstra": 1,
+   "i_listen": 5,
+   "som_ekstra": 0,
    "seneste": [
     {
      "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
@@ -65,13 +65,13 @@ window.KILDER_STATUS = {
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
-     "rubrik": "Google lancerer Gemini 4 Neon",
-     "dato": "",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+     "rubrik": "Google giver ni hold AI-midler til laboratorietest",
+     "dato": "2026-12-17T17:00:00",
+     "foerst_set": "2026-12-17T18:48:19",
+     "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+     "side": "artikel/26ad022797199a45.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Gemini Live Duplex taler og ser samtidig",
@@ -122,10 +122,6 @@ window.KILDER_STATUS = {
     [
      "TechCrunch AI",
      1
-    ],
-    [
-     "Google DeepMind",
-     1
     ]
    ]
   },
@@ -170,7 +166,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 1,
-   "som_ekstra": 2,
+   "som_ekstra": 1,
    "seneste": [
     {
      "rubrik": "GPT-6.3 Astra slår rivaler på Terminal-Bench",
@@ -180,15 +176,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-6.3 Astra ser bevægelse og hører lyd"
-    },
-    {
-     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
-     "dato": "",
-     "foerst_set": "2026-11-19T13:47:54",
-     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
     },
     {
      "rubrik": "GPT-6.3 Astra laver video med kode",
@@ -204,10 +191,6 @@ window.KILDER_STATUS = {
     [
      "OpenAI Blog",
      1
-    ],
-    [
-     "Google DeepMind",
-     1
     ]
    ]
   },
@@ -221,7 +204,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 15,
+   "i_listen": 18,
    "som_ekstra": 5,
    "seneste": [
     {
@@ -277,6 +260,33 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Bjorn Bonebreaker når 850.000 Spotify-lyttere"
+    },
+    {
+     "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
+     "dato": "2026-12-17T18:29:37",
+     "foerst_set": "2026-12-17T18:48:19",
+     "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "side": "artikel/bf4e9cd2fa84ca92.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Claude kan nu udføre opgaver med stemmen",
+     "dato": "2026-12-17T18:00:08",
+     "foerst_set": "2026-12-17T18:48:19",
+     "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "side": "artikel/591d6cee62db66c4.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Transluce advarer: AI-testere får ikke adgang",
+     "dato": "2026-12-17T15:21:16",
+     "foerst_set": "2026-12-17T18:48:19",
+     "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+     "side": "artikel/02d9c210076806b5.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Meta Muse kan nu lave billeder og videoer",
@@ -358,39 +368,12 @@ window.KILDER_STATUS = {
      "side": "artikel/a9a887eaf72bf5a2.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Perplexity rejser penge til 35 milliarder dollar",
-     "dato": "2026-12-14T20:41:52",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-     "side": "artikel/cd24a8143497d693.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Claude-brugere vil have sikrere AI før mere adgang",
-     "dato": "2026-12-13T19:33:17",
-     "foerst_set": "2026-12-14T03:58:18",
-     "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-     "side": "artikel/aed9de7eb9d1fa2b.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Tetris bremser AI-angreb mod AWS",
-     "dato": "2026-12-13T15:00:00",
-     "foerst_set": "2026-12-14T03:58:18",
-     "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-     "side": "artikel/c1ddc7f8d26c10de.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "The Verge AI",
-     4
+     2
     ],
     [
      "Google DeepMind",
@@ -417,26 +400,8 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 13,
-   "som_ekstra": 5,
+   "som_ekstra": 3,
    "seneste": [
-    {
-     "rubrik": "Photoshop og Lightroom får AI-fravalg",
-     "dato": "",
-     "foerst_set": "2026-12-16T22:00:23",
-     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-     "side": "",
-     "hvor": "under",
-     "under": "Adobe lader Photoshop-brugere slå AI fra"
-    },
-    {
-     "rubrik": "Muse kommer til Metas briller i beta",
-     "dato": "",
-     "foerst_set": "2026-12-16T22:00:23",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-     "side": "",
-     "hvor": "under",
-     "under": "Muse kommer til Metas AI-briller i USA"
-    },
     {
      "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
      "dato": "",
@@ -484,7 +449,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "AI-agenter skjuler sidetopgave bedre end før",
-     "dato": "2026-12-15T14:00:00",
+     "dato": "2026-12-15T19:00:00",
      "foerst_set": "2026-12-16T06:53:51",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
      "side": "artikel/d83494b1d0966ddf.html",
@@ -501,20 +466,20 @@ window.KILDER_STATUS = {
      "under": ""
     },
     {
-     "rubrik": "Meta ville købe millioner af bøger til AI-træning",
-     "dato": "2026-12-14T15:27:04",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-     "side": "artikel/2ec8b6a502e41630.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "Siri AI handler nu i Messages og Mail",
      "dato": "2026-12-14T18:32:19",
      "foerst_set": "2026-12-14T21:29:01",
      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
      "side": "artikel/e133ed5ff50be538.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Meta ville købe millioner af bøger til AI-træning",
+     "dato": "2026-12-14T15:27:04",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "side": "artikel/2ec8b6a502e41630.html",
      "hvor": "forside",
      "under": ""
     },
@@ -576,7 +541,7 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "TechCrunch AI",
-     4
+     2
     ],
     [
      "Google Gemini",
@@ -671,9 +636,18 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 9,
+   "i_listen": 10,
    "som_ekstra": 0,
    "seneste": [
+    {
+     "rubrik": "ChatGPT hjalp millioner med stemmeoplysninger",
+     "dato": "2026-12-17T17:00:00",
+     "foerst_set": "2026-12-17T18:48:19",
+     "link": "https://openai.com/index/global-post-election-report",
+     "side": "artikel/74d9d3042ad3b616.html",
+     "hvor": "forside",
+     "under": ""
+    },
     {
      "rubrik": "OpenAI vil bevare menneskelig forståelse trods superintelligens",
      "dato": "2026-12-14T12:00:00",
@@ -684,20 +658,20 @@ window.KILDER_STATUS = {
      "under": ""
     },
     {
-     "rubrik": "Ollive AI tjekker AI-agenter mod kontrakter",
-     "dato": "2026-12-14T00:00:00",
-     "foerst_set": "2026-12-15T09:19:24",
-     "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-     "side": "artikel/24823641bb557243.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "Blogforslag: Forsikring skal vurdere AI-risiko",
      "dato": "2026-12-14T18:00:00",
      "foerst_set": "2026-12-15T09:19:24",
      "link": "https://openai.com/index/is-insurance-the-answer",
      "side": "artikel/6ed95464f4605b40.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Ollive AI tjekker AI-agenter mod kontrakter",
+     "dato": "2026-12-14T00:00:00",
+     "foerst_set": "2026-12-15T09:19:24",
+     "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+     "side": "artikel/24823641bb557243.html",
      "hvor": "forside",
      "under": ""
     },
@@ -778,10 +752,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 15,
-   "i_listen": 4,
+   "status": "fejl",
+   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "hentet": 0,
+   "i_listen": 2,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -801,37 +775,11 @@ window.KILDER_STATUS = {
      "side": "artikel/d437024c60f89a44.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-     "dato": "2026-12-01T16:58:29",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "side": "artikel/957ec146a54a1e6a.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
-     "dato": "2026-11-18T21:35:43",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "side": "artikel/88e5a492fec09122.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "TechCrunch AI",
-     1
-    ],
-    [
-     "Google Gemini",
-     1
-    ],
-    [
-     "Simon Willison AI",
      1
     ]
    ]
