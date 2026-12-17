@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-17T02:11:55.073788+00:00",
+ "opdateret": "2026-12-17T12:18:59.115152+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -67,7 +67,7 @@ window.LAESERTAL = {
      0,
      5,
      0,
-     0,
+     1,
      0
     ]
    },
@@ -137,7 +137,7 @@ window.LAESERTAL = {
      0,
      4,
      1,
-     0,
+     1,
      0
     ]
    },
@@ -207,7 +207,7 @@ window.LAESERTAL = {
      1,
      5,
      4,
-     3,
+     4,
      1
     ]
    },
@@ -249,14 +249,14 @@ window.LAESERTAL = {
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 61,
- "sidevisninger_i_alt": 99,
+ "besoeg_i_alt": 60,
+ "sidevisninger_i_alt": 106,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 59,
-   "visninger": 93
+   "besoeg": 58,
+   "visninger": 100
   },
   {
    "sti": "/faq.html",
@@ -282,7 +282,7 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 60
+   "besoeg": 59
   },
   {
    "fra": "www.bing.com",
@@ -294,13 +294,13 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 58,
-    "visninger": 58
+    "besoeg": 57,
+    "visninger": 57
    },
    {
     "fra": "herfra selv",
     "besoeg": 0,
-    "visninger": 34
+    "visninger": 42
    },
    {
     "fra": "www.bing.com",

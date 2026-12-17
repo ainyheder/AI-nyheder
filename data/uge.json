@@ -1,10 +1,10 @@
 {
- "rubrik": "Specialmodeller og levende sanser rykker frem",
- "indledning": "Ugen samler større flagskibe, hurtige beslutningsmodeller og krav om uafhængig kontrol.",
+ "rubrik": "Modellerne bliver live, billige og handlingsparate",
+ "indledning": "Ugens store linjer handler om modeller, der ser og hører i realtid, træffer hurtige valg og handler på computeren – med kontrol som modvægt.",
  "historier": [
   {
    "overskrift": "GPT-6.3 Astra ser bevægelse og hører lyd",
-   "tekst": "OpenAI lancerede GPT-6.3 Astra som ny flagskibsmodel. Den kan følge bevægelse og lyd direkte i video, blandt andet tonefald og baggrundslyd, og klare komplekse kodnings- og ingeniøropgaver. OpenAI oplyser højere resultater end rivaler på Terminal-Bench 4.1, lavere pris per opgave og tre gange så meget brug i ChatGPT Plus, Pro og Business.",
+   "tekst": "OpenAI lancerer GPT-6.3 Astra som ny flagskibsmodel med direkte forståelse af bevægelse og lyd i video samt stærkere kodning og ingeniørarbejde. Modellen bruger ifølge OpenAI færre tokens og koster en tiendedel af Claude Fable 5.2 per opgave på Terminal-Bench 4.1, mens brugen i ChatGPT tredobles.",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
    "kategori": "Lanceringer",
    "billede": "data/img/a2c86d2d6279bb6e.webp",
@@ -25,34 +25,30 @@
    "artikel_signatur": "9a69ab7a752a1d7ff8e6dd09517016b6c40680b705c7e8a05ce016df8e8658f0"
   },
   {
-   "overskrift": "Googles Titanium er en dedikeret cybermodel",
-   "tekst": "Google lancerede Titanium, sin første særligt udviklede cybermodel til blandt andet at finde sikkerhedshuller og teste systemer mod angreb. Modellen er trænet til syv sikkerhedsopgaver og udgives i begrænset version til udvalgte partnere. Google oplyser, at fem forskere på 48 timer fandt over 100 hidtil ukendte sårbarheder i kritiske systemer.",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "overskrift": "Gemini Titanium finder over 100 zero-days",
+   "tekst": "Google DeepMind introducerer Gemini Titanium til cyberforsvar gennem det betroede Fairwind Beacon-program. I en tidlig test opdagede fem forskergrupper på 48 timer over 100 hidtil ukendte zero-days, altså ukendte sikkerhedsfejl, i kritiske systemer. Fundene går nu gennem ansvarlig offentliggørelse til ejerne.",
+   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "kategori": "Lanceringer",
-   "billede": "",
-   "dato": "2026-12-16T22:01:11+00:00",
-   "andre": [],
-   "titel": "Google launches Titanium, its first dedicated frontier cyber model",
-   "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-   "resume_da": "Fem forskere brugte modellen til at opdage over 100 hidtil ukendte fejl i kritiske systemer på 48 timer.",
-   "artikel_signatur": "04d9ae242fb6e3f7f89ef86d8f44536b0d07604a13f68efc7390f740f24a8fb1"
+   "billede": "data/img/1be95ee6027b7a73.webp",
+   "dato": "2026-12-16T16:00:35+00:00",
+   "andre": [
+    {
+     "kilde": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+     "resume_da": "Fem forskere brugte modellen til at opdage over 100 hidtil ukendte fejl i kritiske systemer på 48 timer.",
+     "dato": "2026-12-16T22:01:11+00:00",
+     "foerst_set": "2026-12-17T02:08:40.863606+00:00"
+    }
+   ],
+   "titel": "Advancing frontier cyber defense with Gemini Titanium",
+   "rubrik": "Gemini Titanium finder over 100 zero-days",
+   "resume_da": "Modellen til cyberforsvar testes af udvalgte partnere og fandt på 48 timer over 100 hidtil ukendte sårbarheder i kritiske systemer.",
+   "artikel_signatur": "1e7a344b5b348e1713685954eeda119537508437911bd09b177fe12765a7c6ad"
   },
   {
-   "overskrift": "Gemini Live Duplex taler og ser samtidig",
-   "tekst": "Google lancerede Gemini Live Duplex 1, en fuldduplexmodel til samtale i realtid. Den lytter, ser og taler på samme tid gennem parallelle spor af lyd, livevideo og egen tale, så brugeren kan afbryde undervejs og vise modellen noget, mens den svarer og opdaterer sine gæt løbende.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/f6da2f8a449ab97f.webp",
-   "dato": "2026-12-16T20:00:00+00:00",
-   "andre": [],
-   "titel": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "rubrik": "Gemini Live Duplex taler og ser samtidig",
-   "resume_da": "Google lancerer Gemini Live Duplex 1, som lytter, ser og taler på samme tid, så du kan afbryde undervejs uden kunstige pauser.",
-   "artikel_signatur": "84391aa69754f0d40cf16b214a05fdaeaa3de32824b5637d635214c03b2848a4"
-  },
-  {
-   "overskrift": "Nvidias åbne beslutningsmodel til agenter",
-   "tekst": "Nvidia lancerede Nemotron 3.5 Decision, en åben beslutningsmodel med 8 milliarder parametre til enkle, gentagelige agentopgaver. Vægtene kan hentes frit, modellen kan eftertrænes på egne data og hostes hos flere cloududbydere. Ved lav sandsynlighed kan et valg sendes videre til en større model eller et menneske, oplyser Nvidia.",
+   "overskrift": "Nvidia lancerer åben beslutningsmodel",
+   "tekst": "Nvidia lancerer Nemotron 3.5 Decision, en åben beslutningsmodel med 8 milliarder parametre til enkle, gentagelige valg for AI-agenter. Vægtene kan hentes fra Hugging Face og eftertrænes på egne data. Ved lav sandsynlighed kan opgaven videregives til en større model eller et menneske, oplyser Nvidia.",
    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
    "kategori": "Lanceringer",
    "billede": "data/img/c6d3bc34f15a8031.webp",
@@ -64,8 +60,8 @@
    "artikel_signatur": "1f24439a216e787be7a084a551de0742c3795afb6430bafb697ec55bbeb09330"
   },
   {
-   "overskrift": "Gemini Decision 2 scorer 79 på millisekunder",
-   "tekst": "Google lancerede Gemini Decision 2, en beslutningsmodel som giver sandsynligheder for hundredvis af faste spørgsmål til samme indhold på én gang. Den arbejder direkte med tekst, billeder, lyd, video og PDF på millisekunder. Google oplyser delt førsteplads ved score 79 og svartid på 120-170 millisekunder gennem API'en.",
+   "overskrift": "Gemini Decision 2 svarer på millisekunder",
+   "tekst": "Google lancerer Gemini Decision 2, som bedømmer tekst, billeder, lyd, video og PDF mod hundredvis af faste ja/nej-, flervals- og rubrikspørgsmål i én gennemgang. Modellen scorer 79 på Artificial Analysis Decision Index og svarer på 120-170 millisekunder, mens outputtokens koster 0 dollar, oplyser Google.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
    "kategori": "Lanceringer",
    "billede": "data/img/4533f79f0fd6f283.webp",
@@ -77,53 +73,82 @@
    "artikel_signatur": "ad12e0874a1652b85f493ebeed325c8bd60f8b37ffb402677e348251f445885b"
   },
   {
-   "overskrift": "Delstater kræver stop for højrisiko-AI",
-   "tekst": "Fire delstaters justitsministre sagsøgte førende AI-selskaber og kræver, at nye højrisikosystemer stoppes, indtil sikkerheden er uafhængigt verificeret. Søgsmålet bruger ældre ret om blandt andet forsømmelighed og usædvanligt farlige aktiviteter. Det kræver også selskabsbetalte sikkerhedsevaluatorer, rapportering af hændelser og adgang for uafhængige kontrollanter.",
-   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "kategori": "Politik & jura",
-   "billede": "data/img/fc68ab867f5d0b8b.webp",
-   "dato": "2026-12-16T20:48:54+00:00",
+   "overskrift": "Gemini Live Duplex taler og ser samtidig",
+   "tekst": "Google lancerer Gemini Live Duplex 1, en fuldduplexmodel der lytter, ser og taler samtidig i realtid. Den modtager lyd, livevideo og sin egen tale som parallelle spor, så brugeren kan afbryde undervejs uden kunstige pauser. Modellen kan reagere, mens en skitse tager form på kameraet.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "kategori": "Lanceringer",
+   "billede": "data/img/f6da2f8a449ab97f.webp",
+   "dato": "2026-12-16T20:00:00+00:00",
    "andre": [],
-   "titel": "State AGs say they don’t need new laws to rein in frontier AI",
-   "rubrik": "Delstater sagsøger OpenAI, Google og Meta",
-   "resume_da": "Fire delstaters justitsministre vil have domstol pålagt stop for nye højrisiko-systemer, indtil sikkerhed er uafhængigt verificeret, og selskaber skal afsætte regnekraft til sikkerhed.",
-   "artikel_signatur": "6eed24e113254e48746f7e259fd2b2834a3add266c6f0683bd9af6982cd848df"
+   "titel": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "rubrik": "Gemini Live Duplex taler og ser samtidig",
+   "resume_da": "Google lancerer Gemini Live Duplex 1, som lytter, ser og taler på samme tid, så du kan afbryde undervejs uden kunstige pauser.",
+   "artikel_signatur": "84391aa69754f0d40cf16b214a05fdaeaa3de32824b5637d635214c03b2848a4"
+  },
+  {
+   "overskrift": "OpenAI Skydive styrer Mac ved stemmen",
+   "tekst": "OpenAI lancerer Skydive til ChatGPT på macOS, hvor modellen styrer computeren ud fra tale eller tekst med løbende video af hele skrivebordet. På OSWorld 2.1 tog opgaver omkring 2 minutter mod 11 minutter før, oplyser OpenAI. Brugeren kan gribe ind, mens handlinger kører.",
+   "link": "https://openai.com/index/meet-skydive",
+   "kategori": "Lanceringer",
+   "billede": "",
+   "dato": "2026-12-14T18:00:00+00:00",
+   "andre": [
+    {
+     "kilde": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
+     "resume_da": "OpenAIs nye Skydive lader ChatGPT se skærmen live, markere vigtige steder og udføre opgaver på cirka to minutter mod tidligere elleve minutter.",
+     "dato": "2026-12-14T14:00:00-05:00",
+     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+    },
+    {
+     "kilde": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "rubrik": "OpenAI Skydive styrer computeren med stemmen",
+     "resume_da": "Skydive i ChatGPT desktop-appen udfører opgaver ved taleopfordringer med 300 klik i minuttet, men forbruget begrænser brugen til få timer om ugen.",
+     "dato": "2026-12-14T19:38:11+00:00",
+     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
+    }
+   ],
+   "titel": "Meet Skydive",
+   "rubrik": "OpenAI Skydive styrer Mac ved stemmen",
+   "resume_da": "Skydive omsætter tale og tekst til handlinger på Mac-skærmen i realtid, med levende video, afbrydelser undervejs og målt hastighed langt over tidligere computerstyring.",
+   "artikel_signatur": "e9721000231e430359b2f18fb628b4107c8daa40c633c67dbbf211eb2ec1598b"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens vigtigste forandring er, at de store modeller i stigende grad opfanger verden i realtid i stedet for at arbejde på færdige udskrifter. OpenAIs GPT-6.3 Astra behandler lyd som tokens og kan følge bevægelse i video, mens Googles Gemini Live Duplex 1 lytter, ser og taler parallelt. For brugeren betyder det en glidende overgang fra at beskrive noget bagefter til at vise og afbryde undervejs, som når en model opdaterer sit gæt, mens den anden part stadig er i gang. Forskellen er tempo og tilstedeværelse: Astra er et nyt flagskib til blandt andet kodning og ingeniørarbejde, mens Duplex er bygget til selve samtalen.",
+   "tekst": "Periodens vigtigste forandring er, at store modeller i stigende grad opfatter verden løbende frem for i færdige bidder. GPT-6.3 Astra behandler lyd og bevægelse direkte i video og kan genbesøge få sekunder af en lang optagelse, mens Gemini Live Duplex 1 lytter, ser og taler samtidig, så samtalen kan afbrydes uden de stive vendinger. Begge lanceringer peger mod arbejde, hvor timing og sammenhæng mellem lyd og handling betyder noget, men påstandene om effektivitet og point kommer fra producenterne og deres valgte tests.",
    "links": [
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
    ]
   },
   {
-   "tekst": "Samtidig bliver arbejdet delt op i specialmodeller, der skal være hurtige på afgrænsede opgaver. Google Titanium er trænet til sikkerhedsopgaver og udgives kun i begrænset version, mens beslutningsmodellerne fra Nvidia og Google ikke skriver lange svar, men returnerer sandsynligheder for faste spørgsmål. Nemotron 3.5 Decision kan eftertrænes på egne data og sende usikre valg videre, og Gemini Decision 2 kan stille hundredvis af spørgsmål til tekst, billeder, lyd, video og PDF i én gennemgang. Det åbner for billigere og hurtigere tjek i agentforløb, men hvor Titanium er lukket og begrænset, er Nvidias model åben og kan hostes flere steder.",
+   "tekst": "Samtidig dukkede beslutningsmodeller op som et særskilt spor ved siden af de store sprogmodeller. Nvidia Nemotron 3.5 Decision er åben, kan eftertrænes på egne data og sende usikre valg videre. Gemini Decision 2 er lukket i Googles API, men kan stille hundredvis af faste spørgsmål til samme indhold i én gennemgang. Forskellen er adgang og tilpasning; ligheden er at erstatte langsom tekstgenerering med direkte sandsynligheder, når opgaven er afgrænset.",
    "links": [
-    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
     "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
    ]
   },
   {
-   "tekst": "Netop forskellen mellem producenters egne tal og uafhængig efterprøvelse bliver stående tilbage. Flere af ugens hastigheds-, score- og fundpåstande tilskrives producenterne selv, og adgangen til Titanium er begrænset fra start. Delstaternes søgsmål mod førende AI-selskaber kræver derfor stop for nye højrisikosystemer, indtil sikkerheden er verificeret af uafhængige evaluatorer. Det afgør, om de nye evner først måles i produktannoncer og afgrænsede partnerforsøg, eller om de skal dokumenteres af kontrollanter med adgang til systemerne.",
+   "tekst": "Når modeller kan handle, bliver kontrol et praktisk spørgsmål frem for et princip. OpenAI Skydive styrer en Mac ud fra løbende skærmvideo og lover sikkerhedstjek undervejs, mens brugeren kan overtage med musen. Google går den modsatte vej med Gemini Titanium: adgangen er begrænset til betroede partnere, fordi en model til at finde, udnytte og rette fejl også er farlig i forkerte hænder. Ugens udvikling er derfor ikke kun hurtigere svar, men modeller, der ser live, vælger billigt og handler – med videregivelse, godkendelse og afskærmning som nye standarddele.",
    "links": [
-    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    "https://openai.com/index/meet-skydive",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
    ]
   }
  ],
- "tendens": "Det er endnu uafklaret, om påstandene om Titanium, Astra og beslutningsmodellerne bliver efterprøvet uafhængigt under samme vilkår som producenternes egne tests, og hvordan domstolene behandler kravet om uafhængig verificering før nye højrisikosystemer må lanceres.",
+ "tendens": "Gemini Titaniums fund går fortsat gennem ansvarlig offentliggørelse, så ejerne kan rette fejlene, før oplysningerne bruges af andre.",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "6ea3b1b8a67b60908a2c0024ac58bd778f991d8f578833cb72da08c7affa607e",
- "dato": "2026-12-17T02:11:40.676927+00:00",
- "opdateret": "2026-12-17T02:11:40.676927+00:00",
+ "basis_signatur": "087961e93305d5f3c8ae4b1c90683ec297ea57552138e0bc56b449f89fb65a3d",
+ "dato": "2026-12-17T12:18:48.306884+00:00",
+ "opdateret": "2026-12-17T12:18:48.306884+00:00",
  "periode_fra": "2026-12-09T23:00:00+00:00",
  "periode_til": "2026-12-16T23:00:00+00:00",
  "stats": {
-  "historier": 43,
+  "historier": 45,
   "kilder": 8
  }
 }

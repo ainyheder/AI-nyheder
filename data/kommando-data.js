@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 76112,
-  "output": 26756,
-  "maalinger": 16,
-  "opdateret": "2026-12-17T02:11:59.102869+00:00"
+  "input": 67661,
+  "output": 21419,
+  "maalinger": 14,
+  "opdateret": "2026-12-17T12:19:07.584623+00:00"
  },
  "version": 1,
- "genereret": "2026-12-17T02:11:59.106997+00:00",
+ "genereret": "2026-12-17T12:19:07.587864+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,40 +213,30 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-17T02:08:40.863606+00:00",
-  "antal": 48,
-  "med_billede": 29,
-  "paa_dansk": 48,
+  "opdateret": "2026-12-17T12:14:06.160096+00:00",
+  "antal": 50,
+  "med_billede": 36,
+  "paa_dansk": 50,
   "kategorier": {
    "Lanceringer": 17,
    "Forskning": 6,
+   "Hverdags-AI": 6,
    "Politik \u0026 jura": 6,
    "Samfund \u0026 etik": 8,
-   "Penge \u0026 marked": 6,
-   "Hverdags-AI": 5
+   "Penge \u0026 marked": 7
   },
   "kilder": {
-   "TechCrunch AI": 14,
    "Google Gemini": 4,
+   "Google DeepMind": 4,
+   "TechCrunch AI": 15,
    "The Verge AI": 13,
    "Simon Willison AI": 1,
    "OpenAI Blog": 9,
    "MIT Tech Review AI": 2,
    "Ars Technica AI": 1,
-   "Google DeepMind": 3,
    "Mistral AI": 1
   },
   "udvalgte": [
-   {
-    "titel": "Google launches Titanium, its first dedicated frontier cyber model",
-    "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "side": "artikel/a607d9f6450bbd21.html",
-    "kategori": "Lanceringer",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-16T22:01:11+00:00",
-    "billede": ""
-   },
    {
     "titel": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "rubrik": "Gemini Live Duplex taler og ser samtidig",
@@ -258,26 +248,36 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/f6da2f8a449ab97f.webp"
    },
    {
-    "titel": "Google’s Lyria 4 lays out a song’s structure before generating it",
-    "rubrik": "Google Lyria 4 skitserer sangen før lyd",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "side": "artikel/83fb83d1df814040.html",
+    "titel": "Advancing frontier cyber defense with Gemini Titanium",
+    "rubrik": "Gemini Titanium finder over 100 zero-days",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "side": "artikel/2b3a80b64ce1079c.html",
     "kategori": "Lanceringer",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-15T18:12:17+00:00",
-    "billede": "data/img/d86fbf1f64becb99.webp"
+    "kilde": "Google DeepMind",
+    "dato": "2026-12-16T16:00:35+00:00",
+    "billede": "data/img/1be95ee6027b7a73.webp"
+   },
+   {
+    "titel": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "rubrik": "Nvidia lancerer Nemotron 3.5 Decision som åben beslutningsmodel",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "side": "artikel/3d3d08916439f01a.html",
+    "kategori": "Lanceringer",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-15T21:34:10+00:00",
+    "billede": "data/img/c6d3bc34f15a8031.webp"
    }
   ],
   "seneste": [
    {
-    "titel": "Google launches Titanium, its first dedicated frontier cyber model",
-    "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "side": "artikel/a607d9f6450bbd21.html",
+    "titel": "Advancing frontier cyber defense with Gemini Titanium",
+    "rubrik": "Gemini Titanium finder over 100 zero-days",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "side": "artikel/2b3a80b64ce1079c.html",
     "kategori": "Lanceringer",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-16T22:01:11+00:00",
-    "billede": ""
+    "kilde": "Google DeepMind",
+    "dato": "2026-12-16T16:00:35+00:00",
+    "billede": "data/img/1be95ee6027b7a73.webp"
    },
    {
     "titel": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -310,6 +310,16 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/f6da2f8a449ab97f.webp"
    },
    {
+    "titel": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "rubrik": "Adobe lader Photoshop-brugere slå AI fra",
+    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "side": "artikel/e6e5333c2bf5fb57.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-16T14:00:00+00:00",
+    "billede": "data/img/2e4bf82bf681a0b1.webp"
+   },
+   {
     "titel": "State AGs say they don’t need new laws to rein in frontier AI",
     "rubrik": "Delstater sagsøger OpenAI, Google og Meta",
     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
@@ -340,6 +350,16 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/6c1553ae856ce6a3.webp"
    },
    {
+    "titel": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "rubrik": "Cyera rejser milliarder til agentkontrol",
+    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "side": "artikel/e864e91271be7b2d.html",
+    "kategori": "Penge \u0026 marked",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-16T19:13:34+00:00",
+    "billede": "data/img/ae8730c86b4f0a5c.webp"
+   },
+   {
     "titel": "Nvidia is latest to challenge Jev with its first open weight decision model",
     "rubrik": "Nvidia lancerer Nemotron 3.5 Decision som åben beslutningsmodel",
     "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
@@ -368,45 +388,25 @@ window.KOMMANDO_DATA = {
     "kilde": "The Verge AI",
     "dato": "2026-12-15T18:12:17+00:00",
     "billede": "data/img/d86fbf1f64becb99.webp"
-   },
-   {
-    "titel": "AI is getting smarter — and better at hiding what it’s up to",
-    "rubrik": "AI-agenter skjuler sidetopgave bedre end før",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "side": "artikel/d83494b1d0966ddf.html",
-    "kategori": "Forskning",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-15T14:00:00-05:00",
-    "billede": "data/img/d50dfb2b8ba21b95.webp"
-   },
-   {
-    "titel": "Gemini’s computer use is now free on Mac",
-    "rubrik": "Gemini kan nu styre Mac gratis",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "side": "artikel/738af882bb5a1db1.html",
-    "kategori": "Lanceringer",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-15T16:45:14-05:00",
-    "billede": "data/img/cb192f03e70f0677.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-17T02:08:40.863606+00:00",
+  "opdateret": "2026-12-17T12:14:06.160096+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
   "regelbaseret_udvalg": [],
   "udgivet_udvalg": [
-   "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
   ],
   "vaerktoejer": [],
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-17T02:08:40.520111+00:00",
+  "opdateret": "2026-12-17T12:14:05.788483+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -933,8 +933,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-17T02:08:40.863606+00:00",
-  "artikler_i_alt": 48,
+  "opdateret": "2026-12-17T12:14:06.160096+00:00",
+  "artikler_i_alt": 50,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1123,9 +1123,18 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 14,
-    "som_ekstra": 4,
+    "i_listen": 15,
+    "som_ekstra": 5,
     "seneste": [
+     {
+      "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+      "dato": "",
+      "foerst_set": "2026-12-17T02:08:40",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "side": "",
+      "hvor": "under",
+      "under": "Gemini Titanium finder over 100 zero-days"
+     },
      {
       "rubrik": "Google lader skoler slå AI fra i Search",
       "dato": "",
@@ -1172,15 +1181,6 @@ window.KOMMANDO_DATA = {
       "under": "Bjorn Bonebreaker når 850.000 Spotify-lyttere"
      },
      {
-      "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-      "dato": "2026-12-16T22:01:11",
-      "foerst_set": "2026-12-17T02:08:40",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "side": "artikel/a607d9f6450bbd21.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
       "rubrik": "Meta Muse kan nu lave billeder og videoer",
       "dato": "2026-12-17T01:09:22",
       "foerst_set": "2026-12-17T02:08:40",
@@ -1195,6 +1195,15 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-17T02:08:40",
       "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "side": "artikel/ced3bc7080bfe395.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Adobe lader Photoshop-brugere slå AI fra",
+      "dato": "2026-12-16T14:00:00",
+      "foerst_set": "2026-12-16T22:00:23",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "side": "artikel/e6e5333c2bf5fb57.html",
       "hvor": "forside",
       "under": ""
      },
@@ -1217,20 +1226,11 @@ window.KOMMANDO_DATA = {
       "under": ""
      },
      {
-      "rubrik": "Nvidia lancerer Nemotron 3.5 Decision som åben beslutningsmodel",
-      "dato": "2026-12-15T21:34:10",
-      "foerst_set": "2026-12-16T06:53:51",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "side": "artikel/3d3d08916439f01a.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Oracle: Fuldt finansieret til AI-udbygning frem til 2030",
-      "dato": "2026-12-15T00:46:47",
-      "foerst_set": "2026-12-15T09:19:24",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "side": "artikel/64baf9e8b6ca9a27.html",
+      "rubrik": "Cyera rejser milliarder til agentkontrol",
+      "dato": "2026-12-16T19:13:34",
+      "foerst_set": "2026-12-16T22:00:23",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "side": "artikel/e864e91271be7b2d.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1247,8 +1247,26 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 13,
-    "som_ekstra": 3,
+    "som_ekstra": 5,
     "seneste": [
+     {
+      "rubrik": "Photoshop og Lightroom får AI-fravalg",
+      "dato": "",
+      "foerst_set": "2026-12-16T22:00:23",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "side": "",
+      "hvor": "under",
+      "under": "Adobe lader Photoshop-brugere slå AI fra"
+     },
+     {
+      "rubrik": "Muse kommer til Metas briller i beta",
+      "dato": "",
+      "foerst_set": "2026-12-16T22:00:23",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "side": "",
+      "hvor": "under",
+      "under": "Muse kommer til Metas AI-briller i USA"
+     },
      {
       "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
       "dato": "",
@@ -1336,24 +1354,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-14T21:29:01",
       "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
       "side": "artikel/9cd9a2d51cab79d3.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Apple udskyder Siri Recap og Live Rewind",
-      "dato": "2026-12-14T18:16:12",
-      "foerst_set": "2026-12-14T21:29:01",
-      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "side": "artikel/efd824ae6af7861e.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Qwen 3.8 Max glemte hack ved NetHack",
-      "dato": "2026-12-12T19:13:02",
-      "foerst_set": "2026-12-12T20:01:02",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "side": "artikel/0d5232781e70b182.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1531,9 +1531,18 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 15,
-    "i_listen": 3,
+    "i_listen": 4,
     "som_ekstra": 0,
     "seneste": [
+     {
+      "rubrik": "Gemini Titanium finder over 100 zero-days",
+      "dato": "2026-12-16T16:00:35",
+      "foerst_set": "2026-12-17T02:08:40",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "side": "artikel/2b3a80b64ce1079c.html",
+      "hvor": "forside",
+      "under": ""
+     },
      {
       "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
       "dato": "2026-12-11T14:59:34",
@@ -1594,12 +1603,12 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-17T02:11:55.073788+00:00",
+  "opdateret": "2026-12-17T12:18:59.115152+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 61,
-  "sidevisninger_i_alt": 99,
+  "besoeg_i_alt": 60,
+  "sidevisninger_i_alt": 106,
   "ai_chat_besoeg": 0,
   "serie": [
    {
@@ -1756,8 +1765,8 @@ window.KOMMANDO_DATA = {
   "sider": [
    {
     "sti": "/",
-    "besoeg": 59,
-    "visninger": 93
+    "besoeg": 58,
+    "visninger": 100
    },
    {
     "sti": "/faq.html",
@@ -1784,7 +1793,7 @@ window.KOMMANDO_DATA = {
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 60
+    "besoeg": 59
    },
    {
     "fra": "www.bing.com",
