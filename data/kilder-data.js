@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-18T11:53:07.141960+00:00",
- "artikler_i_alt": 61,
+ "opdateret": "2026-12-18T18:35:07.726398+00:00",
+ "artikler_i_alt": 64,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -52,7 +52,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 4,
+   "i_listen": 5,
    "som_ekstra": 1,
    "seneste": [
     {
@@ -72,6 +72,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
+    },
+    {
+     "rubrik": "Gemini Helium koder hurtigere til lavere pris",
+     "dato": "2026-12-18T16:00:00",
+     "foerst_set": "2026-12-18T18:35:07",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "side": "artikel/9b8d1f972dddee29.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Google giver ni hold AI-midler til laboratorietest",
@@ -222,8 +231,17 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 23,
-   "som_ekstra": 5,
+   "som_ekstra": 6,
    "seneste": [
+    {
+     "rubrik": "ChatGPT får live video med GPT-Live-1.2",
+     "dato": "",
+     "foerst_set": "2026-12-18T18:35:07",
+     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "side": "",
+     "hvor": "under",
+     "under": "GPT-Live-1.2 kan nu se, mens den taler"
+    },
     {
      "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
      "dato": "",
@@ -393,11 +411,11 @@ window.KILDER_STATUS = {
      3
     ],
     [
-     "Google DeepMind",
-     1
+     "OpenAI Blog",
+     2
     ],
     [
-     "OpenAI Blog",
+     "Google DeepMind",
      1
     ],
     [
@@ -580,7 +598,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 2,
+   "i_listen": 3,
    "som_ekstra": 1,
    "seneste": [
     {
@@ -591,6 +609,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "Claude foreslår opdagelser – forskere tester dem",
+     "dato": "2026-12-18T17:00:22",
+     "foerst_set": "2026-12-18T18:35:07",
+     "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "side": "artikel/4519756e6941e898.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Russiske hververe misbrugte Claude, ChatGPT og Meta-apps",
@@ -662,9 +689,18 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 10,
+   "i_listen": 11,
    "som_ekstra": 0,
    "seneste": [
+    {
+     "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
+     "dato": "2026-12-18T08:00:00",
+     "foerst_set": "2026-12-18T18:35:07",
+     "link": "https://openai.com/index/introducing-gpt-live-1-2",
+     "side": "artikel/e451cf9264914a20.html",
+     "hvor": "forside",
+     "under": ""
+    },
     {
      "rubrik": "ChatGPT hjalp millioner med stemmeoplysninger",
      "dato": "2026-12-17T17:00:00",
@@ -758,11 +794,11 @@ window.KILDER_STATUS = {
    ],
    "overlap": [
     [
-     "The Verge AI",
-     1
+     "TechCrunch AI",
+     2
     ],
     [
-     "TechCrunch AI",
+     "The Verge AI",
      1
     ],
     [

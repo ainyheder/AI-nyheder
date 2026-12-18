@@ -1,16 +1,235 @@
 {
-  "opdateret": "2026-12-18T11:53:07.141960+00:00",
-  "antal": 61,
+  "opdateret": "2026-12-18T18:35:07.726398+00:00",
+  "antal": 64,
   "artikler": [
+    {
+      "titel": "Introducing Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "resume": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "dato": "2026-12-18T16:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "eget_foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google introducerer officielt Gemini Helium til højvolumen-opgaver og parallelle subagenter.",
+        "forbehold": "Officielle påstande om bedste intelligens, hastighed og effektivitet er ikke uafhængigt efterprøvet.",
+        "emne": "gemini helium"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 7,
+      "rubrik": "Gemini Helium koder hurtigere til lavere pris",
+      "resume_da": "Google lancerer Gemini Helium til kode og lange arbejdsgange. Modellen matcher større modeller på flere tests, bruger færre tekststykker undervejs og koster mindre pr. opgave.",
+      "sektioner": [
+        {
+          "overskrift": "Ny model til mange opgaver ad gangen",
+          "tekst": "Google har lanceret **Gemini Helium**, en ny model til opgaver, som skal udføres igen og igen i stort antal. Den skal gennemføre både kodearbejde og opgaver med flere trin hurtigere og billigere end forgængeren Gemini Hydrogen.\n\nModellen skriver og svarer ved hjælp af tokens, altså små tekststykker. Ved normal tænkeniveau matcher Helium Hydrogens højeste intelligensresultat, men bruger over 40 procent færre tokens i svaret."
+        },
+        {
+          "overskrift": "Stærkere resultater i virksomhedstest og kodning",
+          "tekst": "I Zapier AutomationBench v1.5, som måler arbejde med flere trin i virksomheder, får Helium 52,0 procent. Det placerer den foran enkelte større topmodeller, oplyser Google.\n\nPå Artificial Analysis Intelligence Index v5.1 når Helium 55 ved højeste, såkaldte xhigh, tænkeniveau. Gemini Hydrogen fik 50 på samme mål, mens kun større topmodeller lå over Helium.\n\nI Googles egne live kodetests faldt den anslåede pris med 20 til 30 procent ved medium tænkeniveau. Ved xhigh gennemførte Helium kodetrinnene op til dobbelt så hurtigt som Hydrogen."
+        },
+        {
+          "overskrift": "Opgaver ender før, og rettelser holder længere",
+          "tekst": "På Agent Arena Index scorede Helium 1.284 mod Hydrogens 1.265. Helium brugte 43 procent mindre median tid pr. opgave og kostede 17 procent mindre pr. opgave.\n\nMedianprisen var 1,25 dollar pr. opgave mod 2,42 dollar for større konkurrentmodeller i testen. Helium var samtidig den næsthurtigste model på listen.\n\nI kodetests afbrød eller vendte udviklere 40 procent færre af modellens ændringer. Google beskriver det som mere præcise rettelser, men tallene kommer fra virksomhedens egne interne tests."
+        },
+        {
+          "overskrift": "Klar i API, app og søgning",
+          "tekst": "Helium ruller ud i Gemini API, hvor udviklere bygger funktioner ind i egne programmer, samt i Google AI Studio og Google Antigravity. Den kommer også til Gemini til virksomheder, Gemini-appen og AI Mode i Google Search for brugere med Google AI Pro og Ultra.\n\nPrisen er 1,50 dollar pr. million tokens ind og 7,50 dollar pr. million tokens ud. Modellen har et såkaldt kontekstvindue på 1 million tokens, altså plads til meget lang indtastet tekst ad gangen.\n\nGoogle siger også, at Helium yder stærkt inden for cybersikkerhed, biologi og videnskab, på linje med større modeller som Gemini Argon. Derfor bygger den videre på Googles sikkerhedsforanstaltninger, fordi samme evner kan misbruges."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "1,25 dollar",
+          "label": "Medianpris pr. opgave på Agent Arena Index mod 2,42 dollar for større konkurrentmodeller"
+        },
+        {
+          "tal": "55 mod 50",
+          "label": "Artificial Analysis Intelligence Index v5.1 ved xhigh for Helium mod Gemini Hydrogen"
+        },
+        {
+          "tal": "52,0 %",
+          "label": "Score på Zapier AutomationBench v1.5 for flertrinsarbejde i virksomheder"
+        },
+        {
+          "tal": "Over 40 % færre",
+          "label": "Output-token ved normal tænkning, mens Helium matcher Hydrogens højeste intelligensresultat"
+        }
+      ],
+      "detaljer": [
+        "Helium koster 1,50 dollar pr. million ind-token og 7,50 dollar pr. million ud-token.",
+        "Kontekstvinduet er på 1 million tokens.",
+        "Ved xhigh var kodetrinnene op til dobbelt så hurtige som hos Gemini Hydrogen i interne tests.",
+        "Udviklere afbrød eller vendte 40 procent færre ændringer fra Helium i interne kodetests.",
+        "Google genindfører et minimalt tænkeniveau via API til opgaver, hvor svartid er afgørende."
+      ],
+      "betydning": "Helium er rettet mod gentagne kode- og virksomhedsopgaver, hvor lavere pris og kortere ventetid kan gøre det muligt at bruge AI langt oftere.",
+      "pointer": [
+        "Kode og flertrinsopgaver",
+        "Færre tokens og lavere pris",
+        "Klar i API og app"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-18T18:35:26.371656+00:00"
+      },
+      "billedmotiv": "A solid opaque code window with the concave four-point Gemini spark in Google's blue, red, yellow and green gradient on its front, showing three short bold code lines completing into a checkmark while a small shrinking stack of token blocks and a lower price tag sit beside it, conveying faster coding with fewer tokens and lower cost.",
+      "billedmotiv_instruks": "55fa8643148f5d55f0d0",
+      "billede": "data/img/baecf3d2835e9039.webp",
+      "side": "artikel/9b8d1f972dddee29.html"
+    },
+    {
+      "titel": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "resume": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "dato": "2026-12-18T08:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "eget_foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "OpenAI introducerer GPT-Live-1.2 med full-duplex video til ChatGPT og API'en.",
+        "forbehold": "Realtidsevnen er beskrevet af producenten uden uafhængig afprøvning i materialet.",
+        "emne": "gpt-live-1.2"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 7,
+      "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
+      "resume_da": "OpenAIs nye stemmemodel følger live kamera og skærm, mens den lytter og svarer. Den erstatter standardstemmen for betalende brugere i ChatGPT.",
+      "sektioner": [
+        {
+          "overskrift": "Ser, lytter og taler på samme tid",
+          "tekst": "ChatGPT kan nu se gennem dit kamera, mens du taler med den. **GPT-Live-1.2** hører din stemme, ser billederne og svarer i samme samtale, i stedet for at vente på, at du sender et foto bagefter.\n\nOrdforklaring: Teknikken kaldes full-duplex, hvilket betyder, at modellen kan lytte, tale og se på samme tid. Den vurderer løbende, hvornår den selv skal sige noget, og hvornår den skal holde pause.\n\nKameraet er kun tændt, når du selv slår live video til. Du kan også dele et billede af din telefon for at tale om det, der vises på skærmen."
+        },
+        {
+          "overskrift": "Følger med, mens du arbejder",
+          "tekst": "Du kan pege kameraet mod møbler, du samler, en plante, et varselsskilt eller vejskilte på en rejse. Modellen kan give vejledning trin for trin, rette dig undervejs og oversætte skrevet tekst i realtid.\n\nDet samme gælder skærmdeling, hvor du for eksempel udfylder en bilforsikringsformular eller undersøger en ny app. Modellen følger med i, hvad den ser, og kan komme med rettelser, mens du stadig er i gang."
+        },
+        {
+          "overskrift": "Bedre stemmeforståelse og flere sprog",
+          "tekst": "GPT-Live-1.2 er ifølge OpenAI bedre til at forstå, hvor detaljeret et svar skal være, og hvornår den skal blande sig. Den kan også skelne mellem talere i støj og følge med i, hvem der sagde hvad.\n\nDen er nu standardstemme for Plus-, Pro-, Business- og Enterprise-brugere i ChatGPT, mens GPT-Live-1.2 Quip er standard for Free- og Go-brugere. Live video og skærmdeling udrulles på iOS og Android."
+        },
+        {
+          "overskrift": "Også åbnet for udviklere",
+          "tekst": "Udviklere kan nu bruge GPT-Live-1.2 i OpenAI API, som er OpenAIs værktøj til at bygge egne AI-tjenester. Her kan en stemmeagent for eksempel guide en kunde til at tilslutte kabler til en ny router.\n\nAppen Be My Eyes, som hjælper blinde og svagtseende, har testet modellen. Formålet er at give vejledning om omgivelserne og støtte i hverdagsopgaver, mens brugeren bevæger sig rundt."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "4 ud af 5",
+          "label": "Videotests, hvor GPT-Live-1.2 scorede højere end eller lig med alle andre modeller; tal er procent"
+        },
+        {
+          "tal": "4 ud af 5",
+          "label": "Stemmetests, hvor GPT-Live-1.2 scorede højere end alle andre målte modeller; tal er procent"
+        },
+        {
+          "tal": "41 stemmer",
+          "label": "Unikke stemmer på tværs af 11 sprog i ChatGPT efter lancering af 15 nye"
+        }
+      ],
+      "detaljer": [
+        "GPT-Live-1.2 Quip er standardstemme for Free- og Go-brugere og har bedre styr på instruktioner end GPT-Live-1.1.",
+        "API får 10 nye stemmer og når op på i alt 40 stemmer at vælge imellem.",
+        "Udviklere kan styre svartempoet med den nye parameter speech_eagerness i API.",
+        "GPT-Live-1.2 driver også stemme i Codex og opkald med your dot."
+      ],
+      "betydning": "Be My Eyes tester modellen til at give blinde og svagtseende realtidsvejledning om omgivelser og hverdagsopgaver.",
+      "pointer": [
+        "Live video på iOS og Android",
+        "Ny standardstemme for betalende brugere",
+        "Nu også i OpenAI API"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-18T18:35:28.457157+00:00"
+      },
+      "historie_dato": "2026-12-18T08:00:00+00:00",
+      "andre": [
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "rubrik": "ChatGPT får live video med GPT-Live-1.2",
+          "resume_da": "Du kan vise ChatGPT dine omgivelser eller dele telefonens skærm og få svar under en stemmesamtale.",
+          "dato": "2026-12-18T16:00:00+00:00",
+          "foerst_set": "2026-12-18T18:35:07.726398+00:00"
+        }
+      ],
+      "billedmotiv": "A solid smartphone bearing the intact interwoven six-loop OpenAI Blossom symbol in black on a white front panel, its camera lens facing a potted plant while two opposing speech bubbles emerge simultaneously, showing GPT-Live-1.2 seeing, listening and speaking in real time during a live conversation.",
+      "billedmotiv_instruks": "1b36fb3429b3d192ed56",
+      "billede": "data/img/75cac6dd410dfaba.webp",
+      "side": "artikel/e451cf9264914a20.html"
+    },
     {
       "titel": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "resume": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "resume": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "dato": "2026-12-18T01:32:25+00:00",
       "kilde": "TechCrunch AI",
       "kategori": "Lanceringer",
       "foerst_set": "2026-12-18T11:53:07.141960+00:00",
       "eget_foerst_set": "2026-12-18T11:53:07.141960+00:00",
+      "rubrik": "Thinking Machines lader Inkling Interaction tale undervejs",
+      "resume_da": "Folk i USA kan nu gratis prøve Inkling Interaction på nettet: modellen lytter, taler, ser og deler skærm og kan overdrage svære opgaver undervejs.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Lytter og taler på samme tid",
+          "tekst": "Thinking Machines Lab har åbnet en begrænset prøveversion af Inkling Interaction, en model til tale, video og skærmdeling. Den kan høre og tale samtidig og blive på linjen hele samtalen.\n\nModellen afgør ud fra sammenhængen, om den skal afbryde eller tie stille. Den kan også sende sværere opgaver videre til baggrundsagenter, mens samtalen fortsætter, oplyser virksomheden.\n\nI virksomhedens videoer afbryder en tutor fra Brilliant høfligt en elev under en matematikopgave, så eleven selv når frem til svaret. Et talt oplæg bliver samtidig til diagram, 3D-model og hjemmeside."
+        },
+        {
+          "overskrift": "Prøveversion med klare grænser",
+          "tekst": "I USA kan alle gratis prøve den i en webdemo. Udviklere, der vil bygge produkter på modellen, skal først på venteliste; virksomheden siger, at adgangen åbnes for alle i de kommende måneder.\n\nPå virksomhedens eget indeks for tale-til-tale slår modellen Googles Gemini 4 Live knebent, 86,9 mod 86,6, men den er langsommere til at begynde at tale: cirka 0,55 sekund mod 0,41 sekund.\n\nModellen venter ofte, til brugeren holder pause, før den går i gang med fx at slå noget op. I demoen ser den kun video en gang i sekundet og kan derfor overse hurtige bevægelser.\n\nVirksomheden havde i maj lovet en begrænset prøveversion inden for få måneder og større modeller inden årets udgang. Den nye model er større med cirka 410 milliarder parametre – justerbare tal i modellens beregninger – mod 276 milliarder i maj."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "86,9 mod 86,6",
+          "label": "Tale-til-tale-indeks: Inkling Interaction mod Googles Gemini 4 Live, virksomhedens eget mål"
+        },
+        {
+          "tal": "0,55 sek. mod 0,41 sek.",
+          "label": "Tid til at begynde at tale: Inkling Interaction mod Gemini 4 Live, virksomhedens eget mål"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Demoen giver hver person op til seks minutter ad gangen og op til 15 forsøg om dagen."
+      ],
+      "betydning": "Adgangen afgør næste skridt: almindelige brugere i USA kan prøve demoen nu, mens udviklere må vente på ventelisten.",
+      "pointer": [],
+      "billedmotiv": "Two solid overlapping speech bubbles meet at a central microphone, one bubble entering while the other responds, showing simultaneous listening and speaking and a polite interruption mid-conversation. A third smaller solid bubble branches away from the pair, representing a difficult task handed to a background agent while the live conversation continues uninterrupted.",
+      "billedmotiv_instruks": "03109d57b4dfaf993c02",
+      "billede": "data/img/4094f54c30b5d3e1.webp",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -27,45 +246,12 @@
         "emne": "thinking machines realtidsmodel"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "rubrik": "Thinking Machines lader Inkling Interaction tale undervejs",
-      "resume_da": "Folk i USA kan nu gratis prøve Inkling Interaction på nettet: modellen lytter, taler, ser og deler skærm og kan overdrage svære opgaver undervejs.",
-      "sektioner": [
-        {
-          "overskrift": "Lytter og taler på samme tid",
-          "tekst": "Thinking Machines Lab har åbnet en begrænset prøveversion af Inkling Interaction, en model til tale, video og skærmdeling. Den kan høre og tale samtidig og blive på linjen hele samtalen.\n\nModellen afgør ud fra sammenhængen, om den skal afbryde eller tie stille. Den kan også sende sværere opgaver videre til baggrundsagenter, mens samtalen fortsætter, oplyser virksomheden.\n\nI virksomhedens videoer afbryder en tutor fra Brilliant høfligt en elev under en matematikopgave, så eleven selv når frem til svaret. Et talt oplæg bliver samtidig til diagram, 3D-model og hjemmeside."
-        },
-        {
-          "overskrift": "Prøveversion med klare grænser",
-          "tekst": "I USA kan alle gratis prøve den i en webdemo. Udviklere, der vil bygge produkter på modellen, skal først på venteliste; virksomheden siger, at adgangen åbnes for alle i de kommende måneder.\n\nPå virksomhedens eget indeks for tale-til-tale slår modellen Googles Gemini 4 Live knebent, 86,9 mod 86,6, men den er langsommere til at begynde at tale: cirka 0,55 sekund mod 0,41 sekund.\n\nModellen venter ofte, til brugeren holder pause, før den går i gang med fx at slå noget op. I demoen ser den kun video en gang i sekundet og kan derfor overse hurtige bevægelser.\n\nVirksomheden havde i maj lovet en begrænset prøveversion inden for få måneder og større modeller inden årets udgang. Den nye model er større med cirka 410 milliarder parametre – justerbare tal i modellens beregninger – mod 276 milliarder i maj."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "86,9 mod 86,6",
-          "label": "Tale-til-tale-indeks: Inkling Interaction mod Googles Gemini 4 Live, virksomhedens eget mål"
-        },
-        {
-          "tal": "0,55 sek. mod 0,41 sek.",
-          "label": "Tid til at begynde at tale: Inkling Interaction mod Gemini 4 Live, virksomhedens eget mål"
-        }
-      ],
-      "detaljer": [
-        "Demoen giver hver person op til seks minutter ad gangen og op til 15 forsøg om dagen."
-      ],
-      "betydning": "Adgangen afgør næste skridt: almindelige brugere i USA kan prøve demoen nu, mens udviklere må vente på ventelisten.",
-      "pointer": [],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-18T11:53:26.192414+00:00"
       },
-      "billedmotiv": "Two solid overlapping speech bubbles meet at a central microphone, one bubble entering while the other responds, showing simultaneous listening and speaking and a polite interruption mid-conversation. A third smaller solid bubble branches away from the pair, representing a difficult task handed to a background agent while the live conversation continues uninterrupted.",
-      "billedmotiv_instruks": "03109d57b4dfaf993c02",
-      "billede": "data/img/4094f54c30b5d3e1.webp",
+      "prio": 6,
       "side": "artikel/aa114080021af83d.html"
     },
     {
@@ -642,6 +828,74 @@
       "side": "artikel/d83494b1d0966ddf.html"
     },
     {
+      "titel": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "resume": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "dato": "2026-12-18T17:00:22+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "eget_foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forretning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Anthropic tilbyder op til 100 mio. dollar til at afprøve biologiske hypoteser genereret af Claude.",
+        "forbehold": "Resultaterne af hypoteserne er ikke dokumenteret i materialet.",
+        "emne": "anthropic og biologi"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "rubrik": "Claude foreslår opdagelser – forskere tester dem",
+      "resume_da": "Anthropic udgiver hundredvis af biologiske idéer fra Claude og tilbyder op til 100 millioner dollars til eksterne laboratorier, som afprøver dem i virkelige forsøg.",
+      "sektioner": [
+        {
+          "overskrift": "Claude har gennemgået DNA-data",
+          "tekst": "Anthropic har lagt et åbent katalog frem med hundredvis af mulige biologiske opdagelser, som Claude og selskabets egne biologer har foreslået. Eksterne forskere inviteres nu til at afprøve idéerne i laboratorier.\n\nClaude er Anthropic AI-model. Selskabets biologer lod Claude-agenter – altså AI-programmer, der arbejder selvstændigt med opgaver – lede efter mønstre i offentligt tilgængelige genomdata, data om levende organismers arvemasse.\n\nEn af metoderne hedder genome gazing, hvor Claude får op til 64.000 bogstaver rå DNA fra offentlige databaser og skal finde interessante mønstre uden specialistsoftware. Menneskelige forskere gennemgik og udvalgte derefter de mest lovende forslag."
+        },
+        {
+          "overskrift": "Et katalog af ubekræftede idéer",
+          "tekst": "Forslagene spænder over bakterier, arkæer, virus, svampe, planter og dyr. De omfatter blandt andet et muligvis overset gen, som kan være aktivt i den menneskelige hjerne, en mulig ny familie af lugtreceptorer hos hajer og tegn på usædvanlige antistoffer hos flodheste.\n\nHver post i kataloget beskriver et påstået fund, den tilgrundliggende evidens, hvorfor det kan være vigtigt, og hvordan forskere kan undersøge det videre. Ideen skal dog bekræftes i et rigtigt laboratorium, og nogle vil vise sig forkerte."
+        },
+        {
+          "overskrift": "Fire idéer har foreløbig støtte",
+          "tekst": "Anthropic egne forskere er begyndt at teste nogle af forslagene og siger, at de har foreløbig evidens for fire af dem, herunder en ny familie af programmerbare genredigeringsværktøjer og et DNA-skærende enzym i koraller.\n\nHvert accepteret projekt får først 120.000 dollars kontant plus Claude-kreditter for 100.000 dollars. Forskeren Stephen Fried fra Johns Hopkins University har valgt idéer om proteinfoldning, som hans laboratorium ellers ikke umiddelbart ville have arbejdet med.\n\nAndre forskere er mere skeptiske. Seth Shipman advarer om, at arbejdet kan styrke fortællingen om Claude som drivkraften bag biologiske opdagelser, og kun få eksterne forskere har adgang til de interne modeller bag kataloget."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "Anthropics molekylærbiologiske team frembragte titusindvis af kandiderende opdagelser på to måneder.",
+        "Anthropic har indrettet et vådlaboratorium og opbygget sit eget molekylærbiologiteam.",
+        "Selskabets administrerende direktør har en doktorgrad i biofysik.",
+        "Eksterne forskere kan få yderligere støtte, hvis de deler fremskridt offentligt inden for seks måneder."
+      ],
+      "betydning": "Eksterne laboratorier kan få finansiering til at afprøve Claude-idéer, som ellers ikke lå i deres oprindelige planer.",
+      "pointer": [
+        "Claude foreslår biologiske idéer",
+        "Forskere tester dem i laboratorier",
+        "Fire forslag har foreløbig støtte"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-18T18:35:51.397823+00:00"
+      },
+      "billedmotiv": "A solid DNA double helix with Claude's distinctive warm terracotta-orange many-rayed asterisk starburst emblem on an opaque card beside it, a thought-like idea card moving toward a laboratory test tube, showing Claude proposing biological discoveries from DNA patterns for external researchers to test in real experiments.",
+      "billedmotiv_instruks": "b4c2e3b31f5b57ef4aab",
+      "billede": "data/img/1014da0847e75866.webp",
+      "side": "artikel/4519756e6941e898.html"
+    },
+    {
       "titel": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "resume": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
@@ -726,6 +980,82 @@
       "billedmotiv_instruks": "9039818f0be6c816f88c",
       "billede": "data/img/2e4bf82bf681a0b1.webp",
       "side": "artikel/e6e5333c2bf5fb57.html"
+    },
+    {
+      "titel": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "resume": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "dato": "2026-12-15T21:45:14+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
+      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
+      "rubrik": "Gemini kan nu styre Mac gratis",
+      "resume_da": "Computer use i macOS-appen kræver ikke længere abonnement. Gemini udfører gentagne opgaver i baggrunden, mens du kan følge med i en live forhåndsvisning i chatten.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Gemini arbejder i et baggrundsvindue",
+          "tekst": "Google åbner computer use i Gemini-appen til macOS, så modellen kan udføre kedelige eller gentagne opgaver på skrivebordet for dig. Arbejdet foregår i et baggrundsvindue, som du ikke behøver at stå og vente ved.\n\nFra chatten kan du følge en live forhåndsvisning af processen. Google nævner blandt andet at hente specifikationer fra en PDF til webformularer, sammenligne fragtpriser og **batch-redigere portrætter**, altså behandle mange billeder på én gang, i dit billedredigeringsprogram."
+        },
+        {
+          "overskrift": "Gratis for personlige Google-konti",
+          "tekst": "Computer use blev lanceret sidste måned for abonnenter på AI Plus, Pro og Ultra. Nu er funktionen gratis på personlige Google-konti til brugere over 18 år, men indtil videre kun på engelsk i USA, Indien, Japan og Korea."
+        },
+        {
+          "overskrift": "Direkte forbindelse til Apples programmer",
+          "tekst": "Samme opdatering til macOS-appen indeholder **oprettelse af filer i chatten**, live-redigering i Google Docs og Sheets samt forhåndsvisninger af genererede filer side om side, så du kan se resultaterne uden at forlade chatten.\n\nAppen kan nu også forbindes direkte til Apples Mail, Notes, Reminders, Calendar og Messages. Understøttelsen går altså til de programmer, du allerede har på Mac’en, i stedet for kun at foregå i selve Gemini-appen."
+        },
+        {
+          "overskrift": "Windows får mapper, skærmdeling og genvej",
+          "tekst": "På Windows får Gemini-appen understøttelse af lokale mapper, skærmdeling med Gemini og et flydende mini-chatvindue, som du åbner med genvejen Alt + G. Det er tilføjelser til Windows-versionen, adskilt fra den gratis udvidelse på Mac."
+        },
+        {
+          "overskrift": "OpenAI viste samtidig Skydive frem",
+          "tekst": "OpenAI annoncerede dagen før Skydive, en opdatering til computer use i ChatGPTs macOS-app drevet af GPT-6.1. OpenAI hævder, at den kan løse skrivebordsopgaver hurtigere end en person, fordi den tolker video af skærmen i stedet for stillbilleder, som andre modeller bruger."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Adgang kræver personlig Google-konto, engelsk sprog og alder over 18 år.",
+        "Tilgængelige lande i første omgang: USA, Indien, Japan og Korea.",
+        "Windows-mini-chat åbnes med genvejen Alt + G.",
+        "Gemini kan blandt andet forberede udkast til videresalg på baggrund af en mappe med fotos."
+      ],
+      "betydning": "Brugere med personlig Google-konto i de fire lande kan nu overlade gentagne Mac-opgaver til Gemini uden abonnement, mens de følger arbejdet i forhåndsvisningen.",
+      "pointer": [
+        "Gratis på personlige konti i fire lande",
+        "Arbejder i baggrundsvindue med live forhåndsvisning",
+        "Nye forbindelser til Apple-apps og Windows"
+      ],
+      "billedmotiv": "A solid closed-form laptop facing forward with a smaller background application window sliding out behind its main window. The concave four-point Gemini spark in Google's blue, red, yellow and green gradient sits at about one quarter of the laptop width on the front window. A bold cursor moves a neat stack of document and photo shapes in the background while a preview panel watches from the chat window, showing Gemini performing Mac tasks unattended but visibly.",
+      "billedmotiv_instruks": "3f7dbce698e5e6dd0e79",
+      "billede": "data/img/cb192f03e70f0677.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 4,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Gemini computer use er nu gratis i macOS-appen og kører i baggrunden.",
+        "forbehold": "Det er en appfunktion, ikke dokumenteret som en ny Gemini-model.",
+        "emne": "gemini computer use"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-16T06:54:45.102130+00:00"
+      },
+      "prio": 6,
+      "side": "artikel/738af882bb5a1db1.html"
     },
     {
       "titel": "Claude will now let you trigger tasks and write emails by voice",
@@ -820,80 +1150,89 @@
       ]
     },
     {
-      "titel": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "resume": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-      "dato": "2026-12-15T21:45:14+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "rubrik": "Gemini kan nu styre Mac gratis",
-      "resume_da": "Computer use i macOS-appen kræver ikke længere abonnement. Gemini udfører gentagne opgaver i baggrunden, mens du kan følge med i en live forhåndsvisning i chatten.",
+      "titel": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "resume": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "dato": "2026-12-16T20:48:54+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-16T22:00:23.776397+00:00",
+      "eget_foerst_set": "2026-12-16T22:00:23.776397+00:00",
+      "rubrik": "Delstater sagsøger OpenAI, Google og Meta",
+      "resume_da": "Fire delstaters justitsministre vil have domstol pålagt stop for nye højrisiko-systemer, indtil sikkerhed er uafhængigt verificeret, og selskaber skal afsætte regnekraft til sikkerhed.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Gemini arbejder i et baggrundsvindue",
-          "tekst": "Google åbner computer use i Gemini-appen til macOS, så modellen kan udføre kedelige eller gentagne opgaver på skrivebordet for dig. Arbejdet foregår i et baggrundsvindue, som du ikke behøver at stå og vente ved.\n\nFra chatten kan du følge en live forhåndsvisning af processen. Google nævner blandt andet at hente specifikationer fra en PDF til webformularer, sammenligne fragtpriser og **batch-redigere portrætter**, altså behandle mange billeder på én gang, i dit billedredigeringsprogram."
+          "overskrift": "Gamle love skal bremse nye modeller",
+          "tekst": "En gruppe af delstaters justitsministre har onsdag sagsøgt Alphabet, Anthropic, Google, OpenAI, Meta og SpaceX samt Alibaba, DeepSeek, Moonshot AI og Z.ai. De mener, **frontier AI** – de mest avancerede AI-modeller – skal stoppes, før sikkerheden er uafhængigt verificeret.\n\nSøgsmålet bygger ikke på nye AI-love. Det trækker på gammel ret om offentlig gene, forsømmelighed, usædvanligt farlige aktiviteter og den føderale lov om børns privatliv på nettet. Justitsminister Raúl Torrez fra New Mexico siger, at principperne allerede findes."
         },
         {
-          "overskrift": "Gratis for personlige Google-konti",
-          "tekst": "Computer use blev lanceret sidste måned for abonnenter på AI Plus, Pro og Ultra. Nu er funktionen gratis på personlige Google-konti til brugere over 18 år, men indtil videre kun på engelsk i USA, Indien, Japan og Korea."
+          "overskrift": "Farlig aktivitet kræver ikke skade først",
+          "tekst": "Det mest nye argument er, at udvikling af frontier AI er en usædvanligt farlig aktivitet. Det gamle juridiske begreb skal give domstolen mulighed for at gribe ind på grund af risikoen for katastrofal skade, uden at man venter, til skaden er sket.\n\nJustitsministrene beskylder selskaberne for at automatisere AI-forskning uden tilstrækkelig menneskelig kontrol, forhastede sikkerhedstest og for svage eller for få sikkerhedsfolk. De peger også på risikoen for AI-forstærkede angreb på el, vand, sundhed og finans."
         },
         {
-          "overskrift": "Direkte forbindelse til Apples programmer",
-          "tekst": "Samme opdatering til macOS-appen indeholder **oprettelse af filer i chatten**, live-redigering i Google Docs og Sheets samt forhåndsvisninger af genererede filer side om side, så du kan se resultaterne uden at forlade chatten.\n\nAppen kan nu også forbindes direkte til Apples Mail, Notes, Reminders, Calendar og Messages. Understøttelsen går altså til de programmer, du allerede har på Mac’en, i stedet for kun at foregå i selve Gemini-appen."
-        },
-        {
-          "overskrift": "Windows får mapper, skærmdeling og genvej",
-          "tekst": "På Windows får Gemini-appen understøttelse af lokale mapper, skærmdeling med Gemini og et flydende mini-chatvindue, som du åbner med genvejen Alt + G. Det er tilføjelser til Windows-versionen, adskilt fra den gratis udvidelse på Mac."
-        },
-        {
-          "overskrift": "OpenAI viste samtidig Skydive frem",
-          "tekst": "OpenAI annoncerede dagen før Skydive, en opdatering til computer use i ChatGPTs macOS-app drevet af GPT-6.1. OpenAI hævder, at den kan løse skrivebordsopgaver hurtigere end en person, fordi den tolker video af skærmen i stedet for stillbilleder, som andre modeller bruger."
+          "overskrift": "Krav om uafhængig sikkerhedskontrol",
+          "tekst": "Ud over et stop kræver søgsmålet domstolsgodkendte, selskabsbetalte sikkerhedsevaluatorer med adgang som ansatte. Selskaberne skal også melde sikkerhedshændelser og næsten-uheld til uafhængige kontrollanter og offentligheden.\n\nAnthropic er enig i stærkere offentlig kontrol og uafhængig evaluering af de mest avancerede modeller, men afviser anklagerne. Selskabet siger, at det tester farlige evner før lancering og bruger eksterne evaluatorer."
         }
       ],
-      "noegletal": [],
+      "noegletal": [
+        {
+          "tal": "Mindst 10 %",
+          "label": "Af regnekraft til sikkerhedsforskning, krævet i søgsmålet"
+        },
+        {
+          "tal": "Højst 10 %",
+          "label": "Af regnekraft til udvikling af nye model evner, krævet i søgsmålet"
+        },
+        {
+          "tal": "5 personer",
+          "label": "Meta ansatte primært til sikkerhed ifølge søgsmålet"
+        },
+        {
+          "tal": "2-3 personer",
+          "label": "SpaceXAI sikkerhedsfolk gennem 2025 ifølge søgsmålet"
+        }
+      ],
       "figurer": [],
       "detaljer": [
-        "Adgang kræver personlig Google-konto, engelsk sprog og alder over 18 år.",
-        "Tilgængelige lande i første omgang: USA, Indien, Japan og Korea.",
-        "Windows-mini-chat åbnes med genvejen Alt + G.",
-        "Gemini kan blandt andet forberede udkast til videresalg på baggrund af en mappe med fotos."
+        "Fire justitsministre står bag: Rhode Island, Kentucky, New Mexico og New Hampshire.",
+        "Søgsmålet nævner forsømmelighed, offentlig gene og usædvanligt farlige aktiviteter som grundlag.",
+        "Tidligere brugte delstaten Arkansas eksisterende lov mod OpenAI om sikkerhed for ChatGPT.",
+        "En gruppe delstater nåede tidligere forlig med Meta om Facebook, Instagram og unge."
       ],
-      "betydning": "Brugere med personlig Google-konto i de fire lande kan nu overlade gentagne Mac-opgaver til Gemini uden abonnement, mens de følger arbejdet i forhåndsvisningen.",
+      "betydning": "Retlige begrænsninger skal bortfalde, hvis føderale myndigheder indfører tilsvarende beskyttelse, ifølge klagen.",
       "pointer": [
-        "Gratis på personlige konti i fire lande",
-        "Arbejder i baggrundsvindue med live forhåndsvisning",
-        "Nye forbindelser til Apple-apps og Windows"
+        "Søgsmål mod ti AI-selskaber",
+        "Fire delstater kræver stop",
+        "Uafhængig sikkerhedskontrol foreslås"
       ],
-      "billedmotiv": "A solid closed-form laptop facing forward with a smaller background application window sliding out behind its main window. The concave four-point Gemini spark in Google's blue, red, yellow and green gradient sits at about one quarter of the laptop width on the front window. A bold cursor moves a neat stack of document and photo shapes in the background while a preview panel watches from the chat window, showing Gemini performing Mac tasks unattended but visibly.",
-      "billedmotiv_instruks": "3f7dbce698e5e6dd0e79",
-      "billede": "data/img/cb192f03e70f0677.webp",
+      "billedmotiv": "A solid courtroom gavel pressing a stop bar across a thick legal filing sheet, with the intact black OpenAI Blossom symbol on one opaque side and Meta's blue infinity-loop symbol on the other, both large and front-facing. A solid shield and checklist shape on the filing show the demand for independent safety verification before new high-risk models can proceed.",
+      "billedmotiv_instruks": "5177cbc56b7ec0f2a868",
+      "billede": "data/img/fc68ab867f5d0b8b.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
         "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 4,
+        "betydning": 4,
+        "brugbarhed": 2,
         "dokumentation": 3,
         "dansk": 0,
-        "type": "lancering",
+        "type": "politik",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Gemini computer use er nu gratis i macOS-appen og kører i baggrunden.",
-        "forbehold": "Det er en appfunktion, ikke dokumenteret som en ny Gemini-model.",
-        "emne": "gemini computer use"
+        "begrundelse": "Fire delstatsadvokater vil bruge eksisterende erstatnings- og nuisance-love mod frontier-AI i stedet for ny lovgivning.",
+        "forbehold": "Ingen konkrete sager eller domstolsafgørelser nævnes i materialet.",
+        "emne": "delstaters frontier-ai lovgivning"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-16T06:54:45.102130+00:00"
+        "kontrolleret": "2026-12-16T22:00:49.609197+00:00"
       },
       "prio": 6,
-      "side": "artikel/738af882bb5a1db1.html"
+      "side": "artikel/8af16e2ba82b5375.html"
     },
     {
       "titel": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -1036,159 +1375,6 @@
       "side": "artikel/02d9c210076806b5.html"
     },
     {
-      "titel": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "resume": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "dato": "2026-12-16T20:48:54+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-12-16T22:00:23.776397+00:00",
-      "eget_foerst_set": "2026-12-16T22:00:23.776397+00:00",
-      "rubrik": "Delstater sagsøger OpenAI, Google og Meta",
-      "resume_da": "Fire delstaters justitsministre vil have domstol pålagt stop for nye højrisiko-systemer, indtil sikkerhed er uafhængigt verificeret, og selskaber skal afsætte regnekraft til sikkerhed.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Gamle love skal bremse nye modeller",
-          "tekst": "En gruppe af delstaters justitsministre har onsdag sagsøgt Alphabet, Anthropic, Google, OpenAI, Meta og SpaceX samt Alibaba, DeepSeek, Moonshot AI og Z.ai. De mener, **frontier AI** – de mest avancerede AI-modeller – skal stoppes, før sikkerheden er uafhængigt verificeret.\n\nSøgsmålet bygger ikke på nye AI-love. Det trækker på gammel ret om offentlig gene, forsømmelighed, usædvanligt farlige aktiviteter og den føderale lov om børns privatliv på nettet. Justitsminister Raúl Torrez fra New Mexico siger, at principperne allerede findes."
-        },
-        {
-          "overskrift": "Farlig aktivitet kræver ikke skade først",
-          "tekst": "Det mest nye argument er, at udvikling af frontier AI er en usædvanligt farlig aktivitet. Det gamle juridiske begreb skal give domstolen mulighed for at gribe ind på grund af risikoen for katastrofal skade, uden at man venter, til skaden er sket.\n\nJustitsministrene beskylder selskaberne for at automatisere AI-forskning uden tilstrækkelig menneskelig kontrol, forhastede sikkerhedstest og for svage eller for få sikkerhedsfolk. De peger også på risikoen for AI-forstærkede angreb på el, vand, sundhed og finans."
-        },
-        {
-          "overskrift": "Krav om uafhængig sikkerhedskontrol",
-          "tekst": "Ud over et stop kræver søgsmålet domstolsgodkendte, selskabsbetalte sikkerhedsevaluatorer med adgang som ansatte. Selskaberne skal også melde sikkerhedshændelser og næsten-uheld til uafhængige kontrollanter og offentligheden.\n\nAnthropic er enig i stærkere offentlig kontrol og uafhængig evaluering af de mest avancerede modeller, men afviser anklagerne. Selskabet siger, at det tester farlige evner før lancering og bruger eksterne evaluatorer."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Mindst 10 %",
-          "label": "Af regnekraft til sikkerhedsforskning, krævet i søgsmålet"
-        },
-        {
-          "tal": "Højst 10 %",
-          "label": "Af regnekraft til udvikling af nye model evner, krævet i søgsmålet"
-        },
-        {
-          "tal": "5 personer",
-          "label": "Meta ansatte primært til sikkerhed ifølge søgsmålet"
-        },
-        {
-          "tal": "2-3 personer",
-          "label": "SpaceXAI sikkerhedsfolk gennem 2025 ifølge søgsmålet"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Fire justitsministre står bag: Rhode Island, Kentucky, New Mexico og New Hampshire.",
-        "Søgsmålet nævner forsømmelighed, offentlig gene og usædvanligt farlige aktiviteter som grundlag.",
-        "Tidligere brugte delstaten Arkansas eksisterende lov mod OpenAI om sikkerhed for ChatGPT.",
-        "En gruppe delstater nåede tidligere forlig med Meta om Facebook, Instagram og unge."
-      ],
-      "betydning": "Retlige begrænsninger skal bortfalde, hvis føderale myndigheder indfører tilsvarende beskyttelse, ifølge klagen.",
-      "pointer": [
-        "Søgsmål mod ti AI-selskaber",
-        "Fire delstater kræver stop",
-        "Uafhængig sikkerhedskontrol foreslås"
-      ],
-      "billedmotiv": "A solid courtroom gavel pressing a stop bar across a thick legal filing sheet, with the intact black OpenAI Blossom symbol on one opaque side and Meta's blue infinity-loop symbol on the other, both large and front-facing. A solid shield and checklist shape on the filing show the demand for independent safety verification before new high-risk models can proceed.",
-      "billedmotiv_instruks": "5177cbc56b7ec0f2a868",
-      "billede": "data/img/fc68ab867f5d0b8b.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 4,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Fire delstatsadvokater vil bruge eksisterende erstatnings- og nuisance-love mod frontier-AI i stedet for ny lovgivning.",
-        "forbehold": "Ingen konkrete sager eller domstolsafgørelser nævnes i materialet.",
-        "emne": "delstaters frontier-ai lovgivning"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-16T22:00:49.609197+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/8af16e2ba82b5375.html"
-    },
-    {
-      "titel": "A new fund to help scientists validate AI-generated ideas",
-      "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "resume": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
-      "dato": "2026-12-17T17:00:00+00:00",
-      "kilde": "Google Gemini",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "rubrik": "Google giver ni hold AI-midler til laboratorietest",
-      "resume_da": "Nye midler skal omsætte hypoteser fra Gemini-modeller til fysiske forsøg i kræft, afgrøder og vacciner.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "AI kommer med ideer, laboratoriet tester dem",
-          "tekst": "Google.org og Google DeepMind giver penge, computerkraft og adgang til avancerede AI-modeller til ni forskningshold. Formålet er, at forskerne kan afprøve AI-genererede hypoteser i rigtige laboratorier i stedet for kun at nå frem til en teori på skærmen.\n\nAI-modellerne kan hurtigt danne komplekse og dristige hypoteser. Det svære trin kommer bagefter: et fysisk forsøg kan være dyrt, tage lang tid og bære risiko. Netop den flaskehals vil fonden mindske."
-        },
-        {
-          "overskrift": "Gemini arbejder som forskningspartner i forsøg",
-          "tekst": "De nyeste Gemini-modeller kan bruges i såkaldte agentic harnesses, altså opsætninger hvor AI ikke blot svarer på spørgsmål, men hjælper forskere med at udvikle og afgrænse idéer. Co-Scientist og Google Antigravity nævnes som eksempler på sådanne værktøjer.\n\nForskerne kan bruge AI til at forbinde indsigt på tværs af fag og store datasamlinger. På den måde kan de vælge, hvilke hypoteser der er mest lovende at prøve af, før der bruges tid og penge i laboratoriet."
-        },
-        {
-          "overskrift": "Fra kræftrisiko til vacciner uden køling",
-          "tekst": "De ni hold arbejder blandt andet med kræftrisiko, beskyttelse af afgrøder mod sygdom og udvikling af vacciner, der ikke kræver køling. Områderne omfatter også behandling af kræft, forebyggelse af sygdomme i afgrøder og sjældne sygdomme.\n\nResultatet er endnu ikke en færdig behandling eller et færdigt produkt. Det nye er, at idéerne nu kan blive til fysiske forsøg hurtigere, så forskerne kan se, om en lovende AI-hypotese også holder uden for computeren."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Fonden hedder Google.org research activation fund",
-        "Støtten kombinerer funding, compute resources og adgang til avancerede AI-modeller",
-        "Ni videnskabelige organisationer modtager støtte til at validere AI-genererede hypoteser",
-        "Fokusområder nævnes som biomedicin, klima-bæredygtighed og materialevidenskab"
-      ],
-      "betydning": "Midlerne kan forkorte vejen fra en AI-genereret hypotese til et rigtigt laboratorieforsøg, så forskere hurtigere kan afvise eller bekræfte nye idéer.",
-      "pointer": [
-        "Ni hold får penge, computerkraft og AI-adgang",
-        "Formålet er hurtigere fysisk validering af hypoteser",
-        "Arbejdet spænder fra kræft til vacciner uden køling"
-      ],
-      "billedmotiv": "A solid laboratory flask front-facing bears the concave four-point Gemini spark in Google's blue, red, yellow and green gradient at about one quarter of its width. A thick hypothesis card moves from the flask into a row of physical test tubes and a small potted crop, showing AI-generated ideas being tested in real experiments.",
-      "billedmotiv_instruks": "3e7e6a1c30941734c307",
-      "billede": "data/img/74433be0b1b7ed34.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google lancerer en fond for at hjælpe forskere med at validere AI-genererede idéer",
-        "forbehold": "Materialet angiver ikke fondens størrelse, kriterier eller konkrete støttemodtagere",
-        "emne": "google research activation fund"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-17T18:48:49.539627+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/26ad022797199a45.html"
-    },
-    {
       "titel": "Google scraps plan to force schools to allow AI summaries to use search",
       "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "resume": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
@@ -1274,6 +1460,74 @@
       "historie_dato": "2026-12-16T17:39:53+00:00",
       "prio": 6,
       "side": "artikel/392f9472171dace6.html"
+    },
+    {
+      "titel": "A new fund to help scientists validate AI-generated ideas",
+      "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "resume": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "dato": "2026-12-17T17:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "rubrik": "Google giver ni hold AI-midler til laboratorietest",
+      "resume_da": "Nye midler skal omsætte hypoteser fra Gemini-modeller til fysiske forsøg i kræft, afgrøder og vacciner.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "AI kommer med ideer, laboratoriet tester dem",
+          "tekst": "Google.org og Google DeepMind giver penge, computerkraft og adgang til avancerede AI-modeller til ni forskningshold. Formålet er, at forskerne kan afprøve AI-genererede hypoteser i rigtige laboratorier i stedet for kun at nå frem til en teori på skærmen.\n\nAI-modellerne kan hurtigt danne komplekse og dristige hypoteser. Det svære trin kommer bagefter: et fysisk forsøg kan være dyrt, tage lang tid og bære risiko. Netop den flaskehals vil fonden mindske."
+        },
+        {
+          "overskrift": "Gemini arbejder som forskningspartner i forsøg",
+          "tekst": "De nyeste Gemini-modeller kan bruges i såkaldte agentic harnesses, altså opsætninger hvor AI ikke blot svarer på spørgsmål, men hjælper forskere med at udvikle og afgrænse idéer. Co-Scientist og Google Antigravity nævnes som eksempler på sådanne værktøjer.\n\nForskerne kan bruge AI til at forbinde indsigt på tværs af fag og store datasamlinger. På den måde kan de vælge, hvilke hypoteser der er mest lovende at prøve af, før der bruges tid og penge i laboratoriet."
+        },
+        {
+          "overskrift": "Fra kræftrisiko til vacciner uden køling",
+          "tekst": "De ni hold arbejder blandt andet med kræftrisiko, beskyttelse af afgrøder mod sygdom og udvikling af vacciner, der ikke kræver køling. Områderne omfatter også behandling af kræft, forebyggelse af sygdomme i afgrøder og sjældne sygdomme.\n\nResultatet er endnu ikke en færdig behandling eller et færdigt produkt. Det nye er, at idéerne nu kan blive til fysiske forsøg hurtigere, så forskerne kan se, om en lovende AI-hypotese også holder uden for computeren."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Fonden hedder Google.org research activation fund",
+        "Støtten kombinerer funding, compute resources og adgang til avancerede AI-modeller",
+        "Ni videnskabelige organisationer modtager støtte til at validere AI-genererede hypoteser",
+        "Fokusområder nævnes som biomedicin, klima-bæredygtighed og materialevidenskab"
+      ],
+      "betydning": "Midlerne kan forkorte vejen fra en AI-genereret hypotese til et rigtigt laboratorieforsøg, så forskere hurtigere kan afvise eller bekræfte nye idéer.",
+      "pointer": [
+        "Ni hold får penge, computerkraft og AI-adgang",
+        "Formålet er hurtigere fysisk validering af hypoteser",
+        "Arbejdet spænder fra kræft til vacciner uden køling"
+      ],
+      "billedmotiv": "A solid laboratory flask front-facing bears the concave four-point Gemini spark in Google's blue, red, yellow and green gradient at about one quarter of its width. A thick hypothesis card moves from the flask into a row of physical test tubes and a small potted crop, showing AI-generated ideas being tested in real experiments.",
+      "billedmotiv_instruks": "3e7e6a1c30941734c307",
+      "billede": "data/img/74433be0b1b7ed34.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google lancerer en fond for at hjælpe forskere med at validere AI-genererede idéer",
+        "forbehold": "Materialet angiver ikke fondens størrelse, kriterier eller konkrete støttemodtagere",
+        "emne": "google research activation fund"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-17T18:48:49.539627+00:00"
+      },
+      "prio": 6,
+      "side": "artikel/26ad022797199a45.html"
     },
     {
       "titel": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -1425,26 +1679,9 @@
       "kategori": "Politik & jura",
       "foerst_set": "2026-12-18T11:53:07.141960+00:00",
       "eget_foerst_set": "2026-12-18T11:53:07.141960+00:00",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Metas datacenter i Louisiana og Entergys syv nye gasfyrede kraftværker tester ny tilladelseslovgivning.",
-        "forbehold": "Producent- og myndighedspåstande om omkostninger er ikke uafhængigt efterprøvet i materialet.",
-        "emne": "meta datacenter louisiana"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
       "rubrik": "Meta får syv gasværker trods ny lov",
       "resume_da": "Louisiana godkendte værkerne til Metas datacenter, men modstandere mener, at aftalen strider mod kravet om, at Meta betaler alle omkostninger.",
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Syv nye værker til Louisiana",
@@ -1459,8 +1696,6 @@
           "tekst": "De syv værker kommer oven i tre gasværker, Entergy allerede bygger til datacenteret Hyperion. Samlet skal de 10 værker forsyne et datacenter, der bruger fire gange så meget maksimal effekt som byen New Orleans.\n\nKommissær Davante Lewis, som stemte imod, frygter, at infrastrukturen ikke er betalt efter de 20 år, og at kunder kan ende med regningen, hvis Meta ikke fornyer aftalen. Han forventer juridiske udfordringer."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [
         {
           "tal": "10 gasværker",
@@ -1479,6 +1714,7 @@
           "label": "Sierra Clubs forventede CO₂-udledning fra de syv nye værker"
         }
       ],
+      "figurer": [],
       "detaljer": [
         "Meta betaler ifølge talsmand Francis Brennan for strøm og infrastruktur til Richland Parish-datacenteret.",
         "Aftalen indeholder 3 millioner dollars årligt til bill assistance til andre kunder i Louisiana.",
@@ -1491,14 +1727,32 @@
         "Meta skal dække infrastrukturen i 20 år",
         "Modstandere kalder godkendelsen ulovlig"
       ],
+      "billedmotiv": "A solid opaque datacenter building bearing Meta's blue infinity-loop symbol prominently on its front facade, connected by thick power lines to exactly seven solid gas power plant units with chimneys arranged behind it. The plants clearly supply the Meta datacenter, visualising the approved energy build despite the dispute over who ultimately pays.",
+      "billedmotiv_instruks": "7aaf0a467be36bd47be5",
+      "billede": "data/img/0d0ea10c00120a18.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Metas datacenter i Louisiana og Entergys syv nye gasfyrede kraftværker tester ny tilladelseslovgivning.",
+        "forbehold": "Producent- og myndighedspåstande om omkostninger er ikke uafhængigt efterprøvet i materialet.",
+        "emne": "meta datacenter louisiana"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-18T11:53:23.411326+00:00"
       },
-      "billedmotiv": "A solid opaque datacenter building bearing Meta's blue infinity-loop symbol prominently on its front facade, connected by thick power lines to exactly seven solid gas power plant units with chimneys arranged behind it. The plants clearly supply the Meta datacenter, visualising the approved energy build despite the dispute over who ultimately pays.",
-      "billedmotiv_instruks": "7aaf0a467be36bd47be5",
-      "billede": "data/img/0d0ea10c00120a18.webp",
+      "prio": 5,
       "side": "artikel/9a38f7538f226857.html"
     },
     {
@@ -1899,97 +2153,6 @@
       "side": "artikel/8417003beae5ecac.html"
     },
     {
-      "titel": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "resume": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop…",
-      "dato": "2026-12-13T22:16:51+00:00",
-      "kilde": "Simon Willison AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-14T03:58:18.272963+00:00",
-      "eget_foerst_set": "2026-12-14T03:58:18.272963+00:00",
-      "rubrik": "GPT-6.3 Astra laver video med kode",
-      "resume_da": "Uden Sora skaber Astra en 30 sekunders video ved først at generere billeder og derefter animere dem med programmeret kode.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Videoen opstår uden Sora",
-          "tekst": "GPT-6.3 Astra kan lave animerede videoer direkte i ChatGPT Work. Det sker selv om OpenAI tidligere i år lukkede videomodellen **Sora**, og det er ikke et særligt videomodul, der står bag resultatet.\n\nI stedet skriver Astra kode og kombinerer den med et værktøj til stillbilleder. Det sås i en test med opfordringen: \"Make the most AI-slop video you possibly can\". Formuleringen betyder at lave den mest opsigtsvækkende og følelsesmæssigt overdrevne video, man kan."
-        },
-        {
-          "overskrift": "Seks billeder bliver til bevægelse",
-          "tekst": "Først bad Astra værktøjet image_gen om seks referencebilleder. Hvert billede er en triptyk, altså tre paneler ved siden af hinanden, som modellen selv bruger ordet for. Hvilken billedmodel der lå bag, oplyses ikke præcist, men den ventes at være ChatGPT Images 2.6 fra 4. november.\n\nDerefter skrev Astra en animationsmotor i programmeringssproget C++. Koden får elementer i billederne til at bevæge sig: tårer simuleres som væske, mønter og pengesedler tegnes undervejs, og pelikanens ben klippes ud og deformeres, så den ser ud til at cykle."
-        },
-        {
-          "overskrift": "Lyd, tekst og pelikaner fra hukommelsen",
-          "tekst": "Også lydsiden blev bygget med kode. En stemme læser fortællingen op med taleværktøjet Flite, mens musikken laves med Python og FluidSynth. Underteksterne rulles frem af et lille script, så seeren kan følge historien om en killing, der får nul likes på sin fødselsdag.\n\nPelikanen på cykel kom ikke tilfældigt. ChatGPTs hukommelsesfunktion havde uden at blive bedt om det lagt noter om pelikaner på cykler ind i samtalen. Det blev til en muskuløs pelikanfar til 47 børn, som cykler gennem et oversvømmet Dubai for at give killingen ét like."
-        },
-        {
-          "overskrift": "Samme stil i spilprojekter",
-          "tekst": "Ud over video brugte forsøgene Astra i Codex til at opgradere spilprojektet Battle Drones, som hovedsageligt var samlet af Claude Opus 5.5. Astra tilføjede en arkadetilstand med navnet Afterglow og nye visuelle detaljer, blandt andet dækspor efter kampvogne.\n\nOgså David Cramer delte et spilbillede lavet med Astra og sagde, at han havde set et halvt dusin, der lignede sådan den dag. Tilsammen peger eksemplerne på en tydelig, genkendelig billedstil, når modellen bygger spil og animationer."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "30 sekunder",
-          "label": "Videoens længde i testen i ChatGPT Work"
-        },
-        {
-          "tal": "6 billeder",
-          "label": "Genererede referencebilleder, hver med tre paneler"
-        },
-        {
-          "tal": "1.635 linjer C++",
-          "label": "Animationsmotoren plus 660 linjer Python og 158 linjer JavaScript"
-        }
-      ],
-      "figurer": [
-        {
-          "url": "https://static.simonwillison.net/static/2026/astra-3d/gabrielchua-2131479019971555620.jpg",
-          "tekst": "A cat knocking a glass of water off a table Gabriel Chua ( @gabrielchua ) · December 11, 2026",
-          "kilde": "Simon Willison AI"
-        }
-      ],
-      "detaljer": [
-        "Astra blev brugt i Ultra-tilstand i ChatGPTs iOS-app i en ny Work-session.",
-        "Koden til videoen blev leveret som en zip-fil med build-skrifter og lagt på GitHub.",
-        "Tale og musik blev lavet med henholdsvis Flite og FluidSynth via Python.",
-        "Astra-testene brugte Ultra i både ChatGPT Work og Codex."
-      ],
-      "betydning": "Astra viser, at overbevisende video kan samles af billeder og kode i stedet for en dedikeret videomodel.",
-      "pointer": [
-        "Video laves med billeder og C++-kode",
-        "Seks billeder giver 30 sekunders animation",
-        "Samme stil dukker op i spil"
-      ],
-      "billedmotiv": "A solid white rounded plaque bearing the intact black OpenAI Blossom, the interwoven six-loop OpenAI symbol, sits beside a thick triptych film frame showing a pelican pedalling a bicycle across three panels, with bold C++ code brackets as solid corner pieces animating the moving legs and flowing tears, clearly turning still images into coded video without a camera.",
-      "billedmotiv_instruks": "1dd420cdf6e2b3286b55",
-      "billede": "data/img/0ca85dc824e2cea2.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 4,
-        "brugbarhed": 4,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "GPT-6.3 Astra har ifølge tidlige brugere særligt stærke evner til 2D- og 3D-animation og modellering efter cirka 48 timers generel tilgængelighed.",
-        "forbehold": "Ingen officiel OpenAI-meddelelse i materialet; vurderingen bygger på brugerforsøg.",
-        "emne": "gpt-6.3 astra"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:28:59.710242+00:00"
-      },
-      "prio": 8,
-      "side": "artikel/f2e3739dbf566b20.html"
-    },
-    {
       "titel": "Lovable now lets you vibe-code native iOS and Android apps",
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "resume": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
@@ -2133,6 +2296,97 @@
       "billedmotiv_instruks": "a1dcd44984cb3e2b9441",
       "billede": "data/img/ce33cd7a5b3eb097.webp",
       "side": "artikel/af6887151699efb2.html"
+    },
+    {
+      "titel": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "resume": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop…",
+      "dato": "2026-12-13T22:16:51+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "eget_foerst_set": "2026-12-14T03:58:18.272963+00:00",
+      "rubrik": "GPT-6.3 Astra laver video med kode",
+      "resume_da": "Uden Sora skaber Astra en 30 sekunders video ved først at generere billeder og derefter animere dem med programmeret kode.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Videoen opstår uden Sora",
+          "tekst": "GPT-6.3 Astra kan lave animerede videoer direkte i ChatGPT Work. Det sker selv om OpenAI tidligere i år lukkede videomodellen **Sora**, og det er ikke et særligt videomodul, der står bag resultatet.\n\nI stedet skriver Astra kode og kombinerer den med et værktøj til stillbilleder. Det sås i en test med opfordringen: \"Make the most AI-slop video you possibly can\". Formuleringen betyder at lave den mest opsigtsvækkende og følelsesmæssigt overdrevne video, man kan."
+        },
+        {
+          "overskrift": "Seks billeder bliver til bevægelse",
+          "tekst": "Først bad Astra værktøjet image_gen om seks referencebilleder. Hvert billede er en triptyk, altså tre paneler ved siden af hinanden, som modellen selv bruger ordet for. Hvilken billedmodel der lå bag, oplyses ikke præcist, men den ventes at være ChatGPT Images 2.6 fra 4. november.\n\nDerefter skrev Astra en animationsmotor i programmeringssproget C++. Koden får elementer i billederne til at bevæge sig: tårer simuleres som væske, mønter og pengesedler tegnes undervejs, og pelikanens ben klippes ud og deformeres, så den ser ud til at cykle."
+        },
+        {
+          "overskrift": "Lyd, tekst og pelikaner fra hukommelsen",
+          "tekst": "Også lydsiden blev bygget med kode. En stemme læser fortællingen op med taleværktøjet Flite, mens musikken laves med Python og FluidSynth. Underteksterne rulles frem af et lille script, så seeren kan følge historien om en killing, der får nul likes på sin fødselsdag.\n\nPelikanen på cykel kom ikke tilfældigt. ChatGPTs hukommelsesfunktion havde uden at blive bedt om det lagt noter om pelikaner på cykler ind i samtalen. Det blev til en muskuløs pelikanfar til 47 børn, som cykler gennem et oversvømmet Dubai for at give killingen ét like."
+        },
+        {
+          "overskrift": "Samme stil i spilprojekter",
+          "tekst": "Ud over video brugte forsøgene Astra i Codex til at opgradere spilprojektet Battle Drones, som hovedsageligt var samlet af Claude Opus 5.5. Astra tilføjede en arkadetilstand med navnet Afterglow og nye visuelle detaljer, blandt andet dækspor efter kampvogne.\n\nOgså David Cramer delte et spilbillede lavet med Astra og sagde, at han havde set et halvt dusin, der lignede sådan den dag. Tilsammen peger eksemplerne på en tydelig, genkendelig billedstil, når modellen bygger spil og animationer."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "30 sekunder",
+          "label": "Videoens længde i testen i ChatGPT Work"
+        },
+        {
+          "tal": "6 billeder",
+          "label": "Genererede referencebilleder, hver med tre paneler"
+        },
+        {
+          "tal": "1.635 linjer C++",
+          "label": "Animationsmotoren plus 660 linjer Python og 158 linjer JavaScript"
+        }
+      ],
+      "figurer": [
+        {
+          "url": "https://static.simonwillison.net/static/2026/astra-3d/gabrielchua-2131479019971555620.jpg",
+          "tekst": "A cat knocking a glass of water off a table Gabriel Chua ( @gabrielchua ) · December 11, 2026",
+          "kilde": "Simon Willison AI"
+        }
+      ],
+      "detaljer": [
+        "Astra blev brugt i Ultra-tilstand i ChatGPTs iOS-app i en ny Work-session.",
+        "Koden til videoen blev leveret som en zip-fil med build-skrifter og lagt på GitHub.",
+        "Tale og musik blev lavet med henholdsvis Flite og FluidSynth via Python.",
+        "Astra-testene brugte Ultra i både ChatGPT Work og Codex."
+      ],
+      "betydning": "Astra viser, at overbevisende video kan samles af billeder og kode i stedet for en dedikeret videomodel.",
+      "pointer": [
+        "Video laves med billeder og C++-kode",
+        "Seks billeder giver 30 sekunders animation",
+        "Samme stil dukker op i spil"
+      ],
+      "billedmotiv": "A solid white rounded plaque bearing the intact black OpenAI Blossom, the interwoven six-loop OpenAI symbol, sits beside a thick triptych film frame showing a pelican pedalling a bicycle across three panels, with bold C++ code brackets as solid corner pieces animating the moving legs and flowing tears, clearly turning still images into coded video without a camera.",
+      "billedmotiv_instruks": "1dd420cdf6e2b3286b55",
+      "billede": "data/img/0ca85dc824e2cea2.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 4,
+        "brugbarhed": 4,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "GPT-6.3 Astra har ifølge tidlige brugere særligt stærke evner til 2D- og 3D-animation og modellering efter cirka 48 timers generel tilgængelighed.",
+        "forbehold": "Ingen officiel OpenAI-meddelelse i materialet; vurderingen bygger på brugerforsøg.",
+        "emne": "gpt-6.3 astra"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:28:59.710242+00:00"
+      },
+      "prio": 8,
+      "side": "artikel/f2e3739dbf566b20.html"
     },
     {
       "titel": "Meet Skydive",
@@ -4979,16 +5233,17 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-18T11:53:07.141960+00:00",
+    "beregnet": "2026-12-18T18:35:07.726398+00:00",
     "udvalgte": [
-      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "https://openai.com/index/introducing-gpt-live-1-2",
+      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     ],
     "raekkefoelge": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "https://openai.com/index/introducing-gpt-live-1-2",
       "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -5003,9 +5258,11 @@
       "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
@@ -5048,6 +5305,6 @@
       "https://mistral.ai/news/mistral-multimodal-embed/",
       "https://deepmind.google/blog/introducing-gemini-4-neon/"
     ],
-    "ai_vurderet": 61
+    "ai_vurderet": 64
   }
 }
