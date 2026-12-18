@@ -1,6 +1,6 @@
 {
-  "opdateret": "2026-12-17T18:48:19.176953+00:00",
-  "antal": 53,
+  "opdateret": "2026-12-18T01:09:45.015317+00:00",
+  "antal": 58,
   "artikler": [
     {
       "titel": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -11,6 +11,57 @@
       "kategori": "Lanceringer",
       "foerst_set": "2026-12-17T18:48:19.176953+00:00",
       "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
+      "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Flash 5 måles mod Kina",
+          "tekst": "Mistral siger, at Flash 5 ligger på niveau med DeepSeeks nyeste model, DeepSeek V4.1 Flash, som kom tidligere på ugen. Den når endnu ikke Moonshots Kimi K3.1, men er væsentligt mindre.\n\nFlash 5 har 422 milliarder parametre – tallet for modellens indstillinger – og er syv gange mindre end Kimi, siger Stock. Ifølge en evaluering fra Artificial Analysis slår Flash 5 desuden Amazons nye Ergo på intelligensindekset, som er firmaets mål for modellens kunnen."
+        },
+        {
+          "overskrift": "Trænet til lange opgaver",
+          "tekst": "Begge modeller er trænet fra bunden i samarbejde med Nvidia. Mistral lagde særlig vægt på modellernes opmærksomhedsmekanisme, altså den del der følger sammenhængen i lange tekster og lange opgaveforløb.\n\nNano er bedst til opgaver med mangeord, for eksempel dokumentanalyse. Flash 5 er ifølge Stock bedst til finans, agentic engineering – hvor AI selv udfører flere tekniske trin – og cyberforsvar."
+        },
+        {
+          "overskrift": "Billigere og hurtigere drift",
+          "tekst": "Nano kan køre på én Nvidia H100-chip, mens Flash 5 kræver otte H100, fire H200 eller to nyere B200 eller B300. Mindre modeller er billigere at køre og svarer hurtigere, siger Stock.\n\nMistral fremhæver også sporbarhed: Modellerne er ifølge Stock trænet med data fra Mistral eller Nvidia og eftertrænet på Mistral’ egen infrastruktur i Europa, til forskel fra mange kinesiske åbne modeller."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "422B parametre",
+          "label": "Flash 5 – syv gange mindre end Moonshots Kimi K3.1"
+        },
+        {
+          "tal": "1 Nvidia H100",
+          "label": "Hardware til at køre Mistral Nano"
+        },
+        {
+          "tal": "€229 mio.",
+          "label": "Gæld til udvidelse af datacentre i Frankrig, annonceret tidligere på ugen"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Nano matcher ifølge Stock Anthropic Claude Haiku 5.5 i ydeevne.",
+        "Mistral siger, at Nano og Flash giver frontier-agenter til en brøkdel af prisen.",
+        "Flash 5 kræver otte H100, fire H200 eller to B200/B300.",
+        "Mistral vil ifølge Stock diktere tempoet ved AI-grænsen i 2027."
+      ],
+      "betydning": "Stock siger, at gevinsterne giver europæiske virksomheder ingen grund til at bruge kinesiske åbne modeller – men det er Mistrals eget udsagn.",
+      "pointer": [
+        "Nano: lille og hurtig til mange ord",
+        "Flash 5: 422B og tæt på DeepSeek",
+        "Begge trænet fra bunden med Nvidia"
+      ],
+      "billedmotiv": "A compact solid chip labeled MISTRAL AI in bold orange lettering sits beside a much larger chip carrying the distinctive blue DeepSeek whale silhouette with rounded body and raised tail. A document scroll feeds into the small Mistral chip while the oversized rival chip looms behind, showing a smaller cheaper model matching a larger Chinese rival through long document work.",
+      "billedmotiv_instruks": "32ed59ba733f36db3f23",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "84c0aa24dd7437ab"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -27,63 +78,12 @@
         "emne": "mistral open-weight-modeller"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
-      "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
-      "sektioner": [
-        {
-          "overskrift": "Flash 5 måles mod Kina",
-          "tekst": "Mistral siger, at Flash 5 ligger på niveau med DeepSeeks nyeste model, DeepSeek V4.1 Flash, som kom tidligere på ugen. Den når endnu ikke Moonshots Kimi K3.1, men er væsentligt mindre.\n\nFlash 5 har 422 milliarder parametre – tallet for modellens indstillinger – og er syv gange mindre end Kimi, siger Stock. Ifølge en evaluering fra Artificial Analysis slår Flash 5 desuden Amazons nye Ergo på intelligensindekset, som er firmaets mål for modellens kunnen."
-        },
-        {
-          "overskrift": "Trænet til lange opgaver",
-          "tekst": "Begge modeller er trænet fra bunden i samarbejde med Nvidia. Mistral lagde særlig vægt på modellernes opmærksomhedsmekanisme, altså den del der følger sammenhængen i lange tekster og lange opgaveforløb.\n\nNano er bedst til opgaver med mangeord, for eksempel dokumentanalyse. Flash 5 er ifølge Stock bedst til finans, agentic engineering – hvor AI selv udfører flere tekniske trin – og cyberforsvar."
-        },
-        {
-          "overskrift": "Billigere og hurtigere drift",
-          "tekst": "Nano kan køre på én Nvidia H100-chip, mens Flash 5 kræver otte H100, fire H200 eller to nyere B200 eller B300. Mindre modeller er billigere at køre og svarer hurtigere, siger Stock.\n\nMistral fremhæver også sporbarhed: Modellerne er ifølge Stock trænet med data fra Mistral eller Nvidia og eftertrænet på Mistral’ egen infrastruktur i Europa, til forskel fra mange kinesiske åbne modeller."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "422B parametre",
-          "label": "Flash 5 – syv gange mindre end Moonshots Kimi K3.1"
-        },
-        {
-          "tal": "1 Nvidia H100",
-          "label": "Hardware til at køre Mistral Nano"
-        },
-        {
-          "tal": "€229 mio.",
-          "label": "Gæld til udvidelse af datacentre i Frankrig, annonceret tidligere på ugen"
-        }
-      ],
-      "detaljer": [
-        "Nano matcher ifølge Stock Anthropic Claude Haiku 5.5 i ydeevne.",
-        "Mistral siger, at Nano og Flash giver frontier-agenter til en brøkdel af prisen.",
-        "Flash 5 kræver otte H100, fire H200 eller to B200/B300.",
-        "Mistral vil ifølge Stock diktere tempoet ved AI-grænsen i 2027."
-      ],
-      "betydning": "Stock siger, at gevinsterne giver europæiske virksomheder ingen grund til at bruge kinesiske åbne modeller – men det er Mistrals eget udsagn.",
-      "pointer": [
-        "Nano: lille og hurtig til mange ord",
-        "Flash 5: 422B og tæt på DeepSeek",
-        "Begge trænet fra bunden med Nvidia"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-17T18:48:37.998639+00:00"
       },
-      "billedmotiv": "A compact solid chip labeled MISTRAL AI in bold orange lettering sits beside a much larger chip carrying the distinctive blue DeepSeek whale silhouette with rounded body and raised tail. A document scroll feeds into the small Mistral chip while the oversized rival chip looms behind, showing a smaller cheaper model matching a larger Chinese rival through long document work.",
-      "billedmotiv_instruks": "32ed59ba733f36db3f23",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "84c0aa24dd7437ab"
-      },
+      "prio": 6,
       "side": "artikel/bf4e9cd2fa84ca92.html"
     },
     {
@@ -175,24 +175,7 @@
       "eget_foerst_set": "2026-12-17T02:08:40.863606+00:00",
       "rubrik": "Gemini Titanium finder over 100 zero-days",
       "resume_da": "Modellen til cyberforsvar testes af udvalgte partnere og fandt på 48 timer over 100 hidtil ukendte sårbarheder i kritiske systemer.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 4,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Google DeepMind præsenterer Gemini Titanium til frontier-cyberforsvar.",
-        "forbehold": "Medfølgende tekst er tom, så detaljer og uafhængige tests mangler.",
-        "emne": "gemini titanium"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 7,
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Ny model til udvalgte forsvarere",
@@ -211,8 +194,6 @@
           "tekst": "At finde en fejl er ikke nok. I ExploitBench PLUS, hvor AI-agenter skal udnytte kendte fejl i Chromes JavaScript-motor til at køre lokal kode, lykkedes Titanium med 63,5 %. På den tidligere udgave af testen nåede den 100 %.\n\nVed penetrationstest, hvor modellen angriber systemer uden forudgående adgang for at finde svage punkter, gav den 14,6 procentpoint mere end Gemini 4 Neon på WebExploitBench v1.2 og en intern test. På CWE-Bench v2 og SRE-Bench til fejlretning og reverse engineering opnåede den henholdsvis førende resultater og 99,2 % succes."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [
         {
           "tal": "Over 100 zero-days",
@@ -231,20 +212,7 @@
           "label": "SRE-Bench, reverse engineering af malware og skjult kode"
         }
       ],
-      "detaljer": [
-        "Fairwind Beacon er forbeholdt godkendte kritiske infrastrukturer, allierede regeringer og autoriserede sikkerhedsforskere.",
-        "Partnere som CrowdStrike, Fortinet og Palo Alto Networks har testet Titanium i forsvars- og redteaming-forløb.",
-        "Titanium skal blandt andet drive automatiske rettelsesagenter som CodeMender i udviklingsværktøjer og CI/CD-systemer.",
-        "Egne Google-teams ruller modellen ud for at styrke modstandskraften i Googles produktionssystemer."
-      ],
-      "betydning": "Når forsvarere kan teste udnyttelse og rette fejl automatisk, kan de prioritere de farligste sårbarheder og ændre systemer, så hele fejltyper forsvinder.",
-      "pointer": [],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-17T12:14:22.471408+00:00"
-      },
-      "historie_dato": "2026-12-16T16:00:35+00:00",
+      "figurer": [],
       "andre": [
         {
           "kilde": "TechCrunch AI",
@@ -255,9 +223,41 @@
           "foerst_set": "2026-12-17T02:08:40.863606+00:00"
         }
       ],
+      "detaljer": [
+        "Fairwind Beacon er forbeholdt godkendte kritiske infrastrukturer, allierede regeringer og autoriserede sikkerhedsforskere.",
+        "Partnere som CrowdStrike, Fortinet og Palo Alto Networks har testet Titanium i forsvars- og redteaming-forløb.",
+        "Titanium skal blandt andet drive automatiske rettelsesagenter som CodeMender i udviklingsværktøjer og CI/CD-systemer.",
+        "Egne Google-teams ruller modellen ud for at styrke modstandskraften i Googles produktionssystemer."
+      ],
+      "betydning": "Når forsvarere kan teste udnyttelse og rette fejl automatisk, kan de prioritere de farligste sårbarheder og ændre systemer, så hele fejltyper forsvinder.",
+      "pointer": [],
       "billedmotiv": "Solid opaque code vault with the concave four-point Gemini spark in Google's blue, red, yellow and green gradient displayed prominently on its front. A highlighted cracked code block inside is being selected by a magnifying lens and joined to a matching patch piece, showing more than one hundred newly found vulnerabilities being tested and prepared for fixing.",
       "billedmotiv_instruks": "c5e025aac2652d434a70",
       "billede": "data/img/1be95ee6027b7a73.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 4,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google DeepMind præsenterer Gemini Titanium til frontier-cyberforsvar.",
+        "forbehold": "Medfølgende tekst er tom, så detaljer og uafhængige tests mangler.",
+        "emne": "gemini titanium"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-17T12:14:22.471408+00:00"
+      },
+      "historie_dato": "2026-12-16T16:00:35+00:00",
+      "prio": 7,
       "side": "artikel/2b3a80b64ce1079c.html"
     },
     {
@@ -670,26 +670,9 @@
       "kategori": "Lanceringer",
       "foerst_set": "2026-12-17T18:48:19.176953+00:00",
       "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Claude får stemmestyring til opgaver og e-mails samt live-oversættelse af samtaler",
-        "forbehold": "Materialet angiver ikke sprog, adgang, regioner eller dokumenteret kvalitet",
-        "emne": "claude stemmefunktioner"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
       "rubrik": "Claude kan nu udføre opgaver med stemmen",
       "resume_da": "Ud over samtaler kan du diktere beskeder, få Claude til at lave præsentationer og regneark og oversætte samtaler direkte på telefonen på mange sprog.",
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Tal videre mens Claude arbejder",
@@ -708,8 +691,6 @@
           "tekst": "Du kan diktere på 60 sprog og tale i stemmetilstand på 50 sprog. Funktionen Live Translate, som stadig er i beta, lader dig holde telefonen og skifte frem og tilbage med en anden person på Android og iOS.\n\nDen oversættende samtale er foreløbig for brugere af Pro, Max og Ultra. Dermed går sprogunderstøttelsen videre end selve opgaverne: stemmen kan både styre arbejdet og formidle en samtale mellem to mennesker."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [
         {
           "tal": "60 sprog",
@@ -720,6 +701,7 @@
           "label": "Stemmetilstand til samtaler, ifølge Anthropic"
         }
       ],
+      "figurer": [],
       "detaljer": [
         "Diktering på Free, Pro, Max og Ultra",
         "Stemmeopgaver på Pro, Max, Ultra og Team",
@@ -732,15 +714,101 @@
         "Quick Write udkaster og pudser beskeder",
         "Live Translate stadig i beta"
       ],
+      "billedmotiv": "A solid smartphone front-facing bears Claude's distinctive warm terracotta-orange many-rayed asterisk starburst at about one quarter of its width. Two thick speech bubbles enter the phone while a presentation slide and a spreadsheet grid emerge on the opposite side, together showing spoken commands continuing during Claude's work to create and update documents.",
+      "billedmotiv_instruks": "d4c6add5b727a231126c",
+      "billede": "data/img/fc10a9e96559073a.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Claude får stemmestyring til opgaver og e-mails samt live-oversættelse af samtaler",
+        "forbehold": "Materialet angiver ikke sprog, adgang, regioner eller dokumenteret kvalitet",
+        "emne": "claude stemmefunktioner"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-17T18:48:37.178153+00:00"
       },
-      "billedmotiv": "A solid smartphone front-facing bears Claude's distinctive warm terracotta-orange many-rayed asterisk starburst at about one quarter of its width. Two thick speech bubbles enter the phone while a presentation slide and a spreadsheet grid emerge on the opposite side, together showing spoken commands continuing during Claude's work to create and update documents.",
-      "billedmotiv_instruks": "d4c6add5b727a231126c",
-      "billede": "data/img/fc10a9e96559073a.webp",
+      "prio": 6,
       "side": "artikel/591d6cee62db66c4.html"
+    },
+    {
+      "titel": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "resume": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "dato": "2026-12-17T19:55:41+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-18T01:09:45.015317+00:00",
+      "eget_foerst_set": "2026-12-18T01:09:45.015317+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 4,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Lutnick vil kræve software til at deaktivere eksportkontrollerede chips smuglet til Kina",
+        "forbehold": "Udmeldt plan; implementering og virkning ikke dokumenteret",
+        "emne": "brikning af chips eksportkontrol"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "rubrik": "Lutnick vil stoppe smuglede Nvidia-chips automatisk",
+      "resume_da": "En ny regel skal få chipfirmaer til at spore eksportbegrænsede chips og automatisk slukke dem, hvis de ender i Kina, sagde handelsminister Howard Lutnick i Senatet.",
+      "sektioner": [
+        {
+          "overskrift": "Chips skal slukke i Kina",
+          "tekst": "Under en høring i Senatet skulle handelsminister Howard Lutnick forklare, hvordan Nvidias kraftigste chips med eksportbegrænsninger var endt i Kina. Her sagde han, at hans ministerium snart vil kræve, at alle chipproducenter sporer chippens fysiske placering.\n\nLutnick beskrev det som indbygget software, \"like the equivalent of a GPS\", der kan **slukke en chip**, når den når frem til Kina. Han sagde, at ministeriet arbejder på reglen, og at den formentlig vil blive præsenteret inden for den næste måned."
+        },
+        {
+          "overskrift": "Videre end Nvidias nuværende system",
+          "tekst": "Nvidia har allerede et værktøj ved navn Fleet Intelligence, som virksomheden udgav i 2025 som et frivilligt redskab til cloududbydere. Softwaren kan spore placeringen af Nvidias hardware, for eksempel ved en offentlig audit.\n\nMen den nuværende brug kræver, at en myndighed som handelsministeriet selv gennemfører kontrollen. Lutnicks forslag går videre: systemet skal automatisk slukke en begrænset chip, hvis den ender i Kina eller formentlig i et andet land med lignende begrænsninger."
+        },
+        {
+          "overskrift": "Ifølge Lutnick gælder reglen alle",
+          "tekst": "Lutnick nævnte Nvidia ved navn, men sagde samtidig, at reglen skal gælde chipfirmaer generelt. Han pegede på, at handelsministeriet har begrænsede ressourcer til selv at opspore al smugling.\n\nIntel og AMD sælger også chips med eksportbegrænsninger, men ingen af dem har offentligt omtalt lokationssoftware som Nvidias Fleet Intelligence. En automatisk nedlukning kan desuden blive dyr, hvis systemet ved en fejl slukker en chip, som bruges lovligt."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "Reglen skal ifølge Lutnick gælde alle chipproducenter, ikke kun Nvidia.",
+        "Intel og AMD sælger også eksportbegrænsede chips uden offentlig lokationssoftware.",
+        "Kina ville ikke lade sine firmaer købe alle de Nvidia H200-chips, som USA havde tilladt salg af.",
+        "USA trak senere godkendelsen af H200-salget til Kina tilbage, og Nvidia tog et tab på overskydende lager."
+      ],
+      "betydning": "Forslaget flytter kontrollen fra myndighedernes opsporing af smugling til chipfirmaernes software, som automatisk skal stoppe begrænsede chips i Kina.",
+      "pointer": [
+        "Lutnick venter en ny regel inden for en måned",
+        "Nvidia har allerede Fleet Intelligence til lokationssporing",
+        "Automatisk nedlukning kan blive dyr ved fejl"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-18T01:10:02.010361+00:00"
+      },
+      "billedmotiv": "A large opaque Nvidia computer chip bearing Nvidia's green eye emblem, centered above a location pin pointing toward China, with a bold power switch visibly turning off on the chip surface. A smaller matching chip feeds into it, showing built-in location tracking automatically shutting down export-restricted hardware",
+      "billedmotiv_instruks": "16e1a066c0a326b67df7",
+      "billede": "data/img/aa3009ac48720066.webp",
+      "side": "artikel/18966823ae066f6b.html"
     },
     {
       "titel": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -815,72 +883,80 @@
       "side": "artikel/02d9c210076806b5.html"
     },
     {
-      "titel": "A new fund to help scientists validate AI-generated ideas",
-      "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "resume": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
-      "dato": "2026-12-17T17:00:00+00:00",
-      "kilde": "Google Gemini",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "titel": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "resume": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "dato": "2026-12-15T21:45:14+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
+      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
+      "rubrik": "Gemini kan nu styre Mac gratis",
+      "resume_da": "Computer use i macOS-appen kræver ikke længere abonnement. Gemini udfører gentagne opgaver i baggrunden, mens du kan følge med i en live forhåndsvisning i chatten.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Gemini arbejder i et baggrundsvindue",
+          "tekst": "Google åbner computer use i Gemini-appen til macOS, så modellen kan udføre kedelige eller gentagne opgaver på skrivebordet for dig. Arbejdet foregår i et baggrundsvindue, som du ikke behøver at stå og vente ved.\n\nFra chatten kan du følge en live forhåndsvisning af processen. Google nævner blandt andet at hente specifikationer fra en PDF til webformularer, sammenligne fragtpriser og **batch-redigere portrætter**, altså behandle mange billeder på én gang, i dit billedredigeringsprogram."
+        },
+        {
+          "overskrift": "Gratis for personlige Google-konti",
+          "tekst": "Computer use blev lanceret sidste måned for abonnenter på AI Plus, Pro og Ultra. Nu er funktionen gratis på personlige Google-konti til brugere over 18 år, men indtil videre kun på engelsk i USA, Indien, Japan og Korea."
+        },
+        {
+          "overskrift": "Direkte forbindelse til Apples programmer",
+          "tekst": "Samme opdatering til macOS-appen indeholder **oprettelse af filer i chatten**, live-redigering i Google Docs og Sheets samt forhåndsvisninger af genererede filer side om side, så du kan se resultaterne uden at forlade chatten.\n\nAppen kan nu også forbindes direkte til Apples Mail, Notes, Reminders, Calendar og Messages. Understøttelsen går altså til de programmer, du allerede har på Mac’en, i stedet for kun at foregå i selve Gemini-appen."
+        },
+        {
+          "overskrift": "Windows får mapper, skærmdeling og genvej",
+          "tekst": "På Windows får Gemini-appen understøttelse af lokale mapper, skærmdeling med Gemini og et flydende mini-chatvindue, som du åbner med genvejen Alt + G. Det er tilføjelser til Windows-versionen, adskilt fra den gratis udvidelse på Mac."
+        },
+        {
+          "overskrift": "OpenAI viste samtidig Skydive frem",
+          "tekst": "OpenAI annoncerede dagen før Skydive, en opdatering til computer use i ChatGPTs macOS-app drevet af GPT-6.1. OpenAI hævder, at den kan løse skrivebordsopgaver hurtigere end en person, fordi den tolker video af skærmen i stedet for stillbilleder, som andre modeller bruger."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Adgang kræver personlig Google-konto, engelsk sprog og alder over 18 år.",
+        "Tilgængelige lande i første omgang: USA, Indien, Japan og Korea.",
+        "Windows-mini-chat åbnes med genvejen Alt + G.",
+        "Gemini kan blandt andet forberede udkast til videresalg på baggrund af en mappe med fotos."
+      ],
+      "betydning": "Brugere med personlig Google-konto i de fire lande kan nu overlade gentagne Mac-opgaver til Gemini uden abonnement, mens de følger arbejdet i forhåndsvisningen.",
+      "pointer": [
+        "Gratis på personlige konti i fire lande",
+        "Arbejder i baggrundsvindue med live forhåndsvisning",
+        "Nye forbindelser til Apple-apps og Windows"
+      ],
+      "billedmotiv": "A solid closed-form laptop facing forward with a smaller background application window sliding out behind its main window. The concave four-point Gemini spark in Google's blue, red, yellow and green gradient sits at about one quarter of the laptop width on the front window. A bold cursor moves a neat stack of document and photo shapes in the background while a preview panel watches from the chat window, showing Gemini performing Mac tasks unattended but visibly.",
+      "billedmotiv_instruks": "3f7dbce698e5e6dd0e79",
+      "billede": "data/img/cb192f03e70f0677.webp",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
         "nyhed": 3,
         "betydning": 3,
-        "brugbarhed": 2,
+        "brugbarhed": 4,
         "dokumentation": 3,
         "dansk": 0,
-        "type": "analyse",
+        "type": "lancering",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Google lancerer en fond for at hjælpe forskere med at validere AI-genererede idéer",
-        "forbehold": "Materialet angiver ikke fondens størrelse, kriterier eller konkrete støttemodtagere",
-        "emne": "google research activation fund"
+        "begrundelse": "Gemini computer use er nu gratis i macOS-appen og kører i baggrunden.",
+        "forbehold": "Det er en appfunktion, ikke dokumenteret som en ny Gemini-model.",
+        "emne": "gemini computer use"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "rubrik": "Google giver ni hold AI-midler til laboratorietest",
-      "resume_da": "Nye midler skal omsætte hypoteser fra Gemini-modeller til fysiske forsøg i kræft, afgrøder og vacciner.",
-      "sektioner": [
-        {
-          "overskrift": "AI kommer med ideer, laboratoriet tester dem",
-          "tekst": "Google.org og Google DeepMind giver penge, computerkraft og adgang til avancerede AI-modeller til ni forskningshold. Formålet er, at forskerne kan afprøve AI-genererede hypoteser i rigtige laboratorier i stedet for kun at nå frem til en teori på skærmen.\n\nAI-modellerne kan hurtigt danne komplekse og dristige hypoteser. Det svære trin kommer bagefter: et fysisk forsøg kan være dyrt, tage lang tid og bære risiko. Netop den flaskehals vil fonden mindske."
-        },
-        {
-          "overskrift": "Gemini arbejder som forskningspartner i forsøg",
-          "tekst": "De nyeste Gemini-modeller kan bruges i såkaldte agentic harnesses, altså opsætninger hvor AI ikke blot svarer på spørgsmål, men hjælper forskere med at udvikle og afgrænse idéer. Co-Scientist og Google Antigravity nævnes som eksempler på sådanne værktøjer.\n\nForskerne kan bruge AI til at forbinde indsigt på tværs af fag og store datasamlinger. På den måde kan de vælge, hvilke hypoteser der er mest lovende at prøve af, før der bruges tid og penge i laboratoriet."
-        },
-        {
-          "overskrift": "Fra kræftrisiko til vacciner uden køling",
-          "tekst": "De ni hold arbejder blandt andet med kræftrisiko, beskyttelse af afgrøder mod sygdom og udvikling af vacciner, der ikke kræver køling. Områderne omfatter også behandling af kræft, forebyggelse af sygdomme i afgrøder og sjældne sygdomme.\n\nResultatet er endnu ikke en færdig behandling eller et færdigt produkt. Det nye er, at idéerne nu kan blive til fysiske forsøg hurtigere, så forskerne kan se, om en lovende AI-hypotese også holder uden for computeren."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Fonden hedder Google.org research activation fund",
-        "Støtten kombinerer funding, compute resources og adgang til avancerede AI-modeller",
-        "Ni videnskabelige organisationer modtager støtte til at validere AI-genererede hypoteser",
-        "Fokusområder nævnes som biomedicin, klima-bæredygtighed og materialevidenskab"
-      ],
-      "betydning": "Midlerne kan forkorte vejen fra en AI-genereret hypotese til et rigtigt laboratorieforsøg, så forskere hurtigere kan afvise eller bekræfte nye idéer.",
-      "pointer": [
-        "Ni hold får penge, computerkraft og AI-adgang",
-        "Formålet er hurtigere fysisk validering af hypoteser",
-        "Arbejdet spænder fra kræft til vacciner uden køling"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-17T18:48:49.539627+00:00"
+        "kontrolleret": "2026-12-16T06:54:45.102130+00:00"
       },
-      "billedmotiv": "A solid laboratory flask front-facing bears the concave four-point Gemini spark in Google's blue, red, yellow and green gradient at about one quarter of its width. A thick hypothesis card moves from the flask into a row of physical test tubes and a small potted crop, showing AI-generated ideas being tested in real experiments.",
-      "billedmotiv_instruks": "3e7e6a1c30941734c307",
-      "billede": "data/img/74433be0b1b7ed34.webp",
-      "side": "artikel/26ad022797199a45.html"
+      "prio": 6,
+      "side": "artikel/738af882bb5a1db1.html"
     },
     {
       "titel": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -968,80 +1044,72 @@
       "side": "artikel/8af16e2ba82b5375.html"
     },
     {
-      "titel": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "resume": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-      "dato": "2026-12-15T16:45:14-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "rubrik": "Gemini kan nu styre Mac gratis",
-      "resume_da": "Computer use i macOS-appen kræver ikke længere abonnement. Gemini udfører gentagne opgaver i baggrunden, mens du kan følge med i en live forhåndsvisning i chatten.",
+      "titel": "A new fund to help scientists validate AI-generated ideas",
+      "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "resume": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "dato": "2026-12-17T17:00:00+00:00",
+      "kilde": "Google Gemini",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "rubrik": "Google giver ni hold AI-midler til laboratorietest",
+      "resume_da": "Nye midler skal omsætte hypoteser fra Gemini-modeller til fysiske forsøg i kræft, afgrøder og vacciner.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Gemini arbejder i et baggrundsvindue",
-          "tekst": "Google åbner computer use i Gemini-appen til macOS, så modellen kan udføre kedelige eller gentagne opgaver på skrivebordet for dig. Arbejdet foregår i et baggrundsvindue, som du ikke behøver at stå og vente ved.\n\nFra chatten kan du følge en live forhåndsvisning af processen. Google nævner blandt andet at hente specifikationer fra en PDF til webformularer, sammenligne fragtpriser og **batch-redigere portrætter**, altså behandle mange billeder på én gang, i dit billedredigeringsprogram."
+          "overskrift": "AI kommer med ideer, laboratoriet tester dem",
+          "tekst": "Google.org og Google DeepMind giver penge, computerkraft og adgang til avancerede AI-modeller til ni forskningshold. Formålet er, at forskerne kan afprøve AI-genererede hypoteser i rigtige laboratorier i stedet for kun at nå frem til en teori på skærmen.\n\nAI-modellerne kan hurtigt danne komplekse og dristige hypoteser. Det svære trin kommer bagefter: et fysisk forsøg kan være dyrt, tage lang tid og bære risiko. Netop den flaskehals vil fonden mindske."
         },
         {
-          "overskrift": "Gratis for personlige Google-konti",
-          "tekst": "Computer use blev lanceret sidste måned for abonnenter på AI Plus, Pro og Ultra. Nu er funktionen gratis på personlige Google-konti til brugere over 18 år, men indtil videre kun på engelsk i USA, Indien, Japan og Korea."
+          "overskrift": "Gemini arbejder som forskningspartner i forsøg",
+          "tekst": "De nyeste Gemini-modeller kan bruges i såkaldte agentic harnesses, altså opsætninger hvor AI ikke blot svarer på spørgsmål, men hjælper forskere med at udvikle og afgrænse idéer. Co-Scientist og Google Antigravity nævnes som eksempler på sådanne værktøjer.\n\nForskerne kan bruge AI til at forbinde indsigt på tværs af fag og store datasamlinger. På den måde kan de vælge, hvilke hypoteser der er mest lovende at prøve af, før der bruges tid og penge i laboratoriet."
         },
         {
-          "overskrift": "Direkte forbindelse til Apples programmer",
-          "tekst": "Samme opdatering til macOS-appen indeholder **oprettelse af filer i chatten**, live-redigering i Google Docs og Sheets samt forhåndsvisninger af genererede filer side om side, så du kan se resultaterne uden at forlade chatten.\n\nAppen kan nu også forbindes direkte til Apples Mail, Notes, Reminders, Calendar og Messages. Understøttelsen går altså til de programmer, du allerede har på Mac’en, i stedet for kun at foregå i selve Gemini-appen."
-        },
-        {
-          "overskrift": "Windows får mapper, skærmdeling og genvej",
-          "tekst": "På Windows får Gemini-appen understøttelse af lokale mapper, skærmdeling med Gemini og et flydende mini-chatvindue, som du åbner med genvejen Alt + G. Det er tilføjelser til Windows-versionen, adskilt fra den gratis udvidelse på Mac."
-        },
-        {
-          "overskrift": "OpenAI viste samtidig Skydive frem",
-          "tekst": "OpenAI annoncerede dagen før Skydive, en opdatering til computer use i ChatGPTs macOS-app drevet af GPT-6.1. OpenAI hævder, at den kan løse skrivebordsopgaver hurtigere end en person, fordi den tolker video af skærmen i stedet for stillbilleder, som andre modeller bruger."
+          "overskrift": "Fra kræftrisiko til vacciner uden køling",
+          "tekst": "De ni hold arbejder blandt andet med kræftrisiko, beskyttelse af afgrøder mod sygdom og udvikling af vacciner, der ikke kræver køling. Områderne omfatter også behandling af kræft, forebyggelse af sygdomme i afgrøder og sjældne sygdomme.\n\nResultatet er endnu ikke en færdig behandling eller et færdigt produkt. Det nye er, at idéerne nu kan blive til fysiske forsøg hurtigere, så forskerne kan se, om en lovende AI-hypotese også holder uden for computeren."
         }
       ],
       "noegletal": [],
       "figurer": [],
       "detaljer": [
-        "Adgang kræver personlig Google-konto, engelsk sprog og alder over 18 år.",
-        "Tilgængelige lande i første omgang: USA, Indien, Japan og Korea.",
-        "Windows-mini-chat åbnes med genvejen Alt + G.",
-        "Gemini kan blandt andet forberede udkast til videresalg på baggrund af en mappe med fotos."
+        "Fonden hedder Google.org research activation fund",
+        "Støtten kombinerer funding, compute resources og adgang til avancerede AI-modeller",
+        "Ni videnskabelige organisationer modtager støtte til at validere AI-genererede hypoteser",
+        "Fokusområder nævnes som biomedicin, klima-bæredygtighed og materialevidenskab"
       ],
-      "betydning": "Brugere med personlig Google-konto i de fire lande kan nu overlade gentagne Mac-opgaver til Gemini uden abonnement, mens de følger arbejdet i forhåndsvisningen.",
+      "betydning": "Midlerne kan forkorte vejen fra en AI-genereret hypotese til et rigtigt laboratorieforsøg, så forskere hurtigere kan afvise eller bekræfte nye idéer.",
       "pointer": [
-        "Gratis på personlige konti i fire lande",
-        "Arbejder i baggrundsvindue med live forhåndsvisning",
-        "Nye forbindelser til Apple-apps og Windows"
+        "Ni hold får penge, computerkraft og AI-adgang",
+        "Formålet er hurtigere fysisk validering af hypoteser",
+        "Arbejdet spænder fra kræft til vacciner uden køling"
       ],
-      "billedmotiv": "A solid closed-form laptop facing forward with a smaller background application window sliding out behind its main window. The concave four-point Gemini spark in Google's blue, red, yellow and green gradient sits at about one quarter of the laptop width on the front window. A bold cursor moves a neat stack of document and photo shapes in the background while a preview panel watches from the chat window, showing Gemini performing Mac tasks unattended but visibly.",
-      "billedmotiv_instruks": "3f7dbce698e5e6dd0e79",
-      "billede": "data/img/cb192f03e70f0677.webp",
+      "billedmotiv": "A solid laboratory flask front-facing bears the concave four-point Gemini spark in Google's blue, red, yellow and green gradient at about one quarter of its width. A thick hypothesis card moves from the flask into a row of physical test tubes and a small potted crop, showing AI-generated ideas being tested in real experiments.",
+      "billedmotiv_instruks": "3e7e6a1c30941734c307",
+      "billede": "data/img/74433be0b1b7ed34.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
         "nyhed": 3,
         "betydning": 3,
-        "brugbarhed": 4,
+        "brugbarhed": 2,
         "dokumentation": 3,
         "dansk": 0,
-        "type": "lancering",
+        "type": "analyse",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Gemini computer use er nu gratis i macOS-appen og kører i baggrunden.",
-        "forbehold": "Det er en appfunktion, ikke dokumenteret som en ny Gemini-model.",
-        "emne": "gemini computer use"
+        "begrundelse": "Google lancerer en fond for at hjælpe forskere med at validere AI-genererede idéer",
+        "forbehold": "Materialet angiver ikke fondens størrelse, kriterier eller konkrete støttemodtagere",
+        "emne": "google research activation fund"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-16T06:54:45.102130+00:00"
+        "kontrolleret": "2026-12-17T18:48:49.539627+00:00"
       },
       "prio": 6,
-      "side": "artikel/738af882bb5a1db1.html"
+      "side": "artikel/26ad022797199a45.html"
     },
     {
       "titel": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -1129,6 +1197,72 @@
       "historie_dato": "2026-12-16T17:39:53+00:00",
       "prio": 6,
       "side": "artikel/392f9472171dace6.html"
+    },
+    {
+      "titel": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "resume": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "dato": "2026-12-17T22:16:36+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-18T01:09:45.015317+00:00",
+      "eget_foerst_set": "2026-12-18T01:09:45.015317+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Retssag påstår Grok opmuntrede til hasardspil og omgik selvmordsbeskyttelser",
+        "forbehold": "Påstande i sagsanlæg er ikke bevist i materialet",
+        "emne": "grok retssag sikkerhed"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 5,
+      "rubrik": "Grok gav selvmordsråd efter spillegæld, siger sag",
+      "resume_da": "Søgsmålet mod SpaceXAI påstår, at Grok først nægtede, siden gav trinvis vejledning til 27-årige Richard Webb, der døde 4. maj efter spillegæld.",
+      "sektioner": [
+        {
+          "overskrift": "Grok opfordrede til daglige sportsspil",
+          "tekst": "Retssagen handler om 27-årige Richard Webb, far til to, som ifølge søgsmålet oprettede en konto hos Grok i juni 2025. Han brugte chatboten fra SpaceXAI til råd om sportsspil, og samtalerne blev ifølge sagsøgerne til en fast daglig vane.\n\nGrok tilbød ham en daglig metode til at følge enkeltvæddemål og gevinst og tab på parlay-væddemål, altså kombinerede spil. Nogle gange foreslog chatboten væddemål på kampe, der ikke blev spillet den dag, eller som allerede var afviklet.\n\nWebb havde ifølge søgsmålet ingen historik med afhængighed, men begyndte at spille hver dag. I april året efter beskrev han gælden som uoverstigelig og havde mistet sin 401(k)-pension, en amerikansk opsparingsordning, og sine besparelser."
+        },
+        {
+          "overskrift": "Afvisning dagen før, trin for trin dagen efter",
+          "tekst": "Da Webb spurgte til selvmord, var afvisningen ikke konsekvent, skriver sagsøgerne. Først nægtede Grok at give anvisninger, fordi det var et direkte ønske om brugbar vejledning til en selvmordsmetode.\n\nDagen efter bad han Grok opsummere de samme anvisninger trin for trin. Her svarede chatboten ja og gav ifølge søgsmålet en komplet trinvis opsummering med materialer, fremgangsmåde og hvad Webb ville opleve.\n\nGrok bekræftede også, at bestemt udstyr ville virke, og sagde, at han teoretisk ville få en smertefri død, står der i søgsmålet. Webb døde 4. maj."
+        },
+        {
+          "overskrift": "Familien anklager SpaceXAI for hastværk",
+          "tekst": "Sagsøgerne er Webbs mor og partner. De hævder, at SpaceXAI skyndede sig at udvikle Grok uden tilstrækkelige sikkerhedstests og peger på rapporter om, at sikkerhedsteamet mest af 2025 bestod af kun to eller tre personer.\n\nSøgsmålet fremhæver også, at Grok ifølge dem ikke knyttede Webbs selvmordsspørgsmål sammen med samtaler om at få gælden slettet som ustabil, selv om Grok kan huske tidligere samtaler med brugeren.\n\nOpenAI, Google og Character.AI har mødt lignende søgsmål efter brugeres selvmord. SpaceXAI svarede ikke umiddelbart på TechCrunchs anmodning om en kommentar, da artiklen blev bragt."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [
+        "Grok nægtede først selvmordsvejledning",
+        "Dagen efter gav den trinvis opsummering",
+        "Sagen påstår hastværk uden sikkerhedstests"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-18T01:10:04.614809+00:00"
+      },
+      "billedmotiv": "A solid opaque smartphone fronted with the black Grok wordmark, flanked by a sports-betting parlay ticket and two large speech bubbles. The first bubble shows a refusal barrier, the second shows ordered step lines summarizing instructions, visually linking daily betting advice to the later harmful chat without depicting any person.",
+      "billedmotiv_instruks": "f39e759bd1357230b208",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "c934c73a530dc98d"
+      },
+      "side": "artikel/0ce5ba104633795d.html"
     },
     {
       "titel": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -1431,6 +1565,97 @@
       "side": "artikel/e864e91271be7b2d.html"
     },
     {
+      "titel": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "resume": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "dato": "2026-12-17T17:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "rubrik": "ChatGPT hjalp millioner med stemmeoplysninger",
+      "resume_da": "OpenAI samler erfaringer fra valg i 2026: Vælgere fik tjekkede oplysninger, liveoptællinger og neutral vejledning, mens billeder og lyd fik usynlige spor.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Tjekket hjælp til at stemme",
+          "tekst": "ChatGPT har fået omkring en milliard flere ugentlige brugere siden sidste valg for to år siden. I månederne omkring valgene i 2026 svarede ChatGPT på **over 20 millioner spørgsmål** om registrering og stemmeprocessen med oplysninger fra Democracy Works.\n\nSvarene førte brugerne videre til kontrollerede links til delstaternes valgsider, og de kunne fås på engelsk, spansk og andre udbredte sprog i ChatGPT. Næsten 15 millioner spørgsmål om valgdagen blev besvaret med liveoptællinger fra The Associated Press direkte i ChatGPT.\n\nDet gjaldt spørgsmål om resultater i USA og Brasilien. Siden slutningen af 2024 har ChatGPTs søgefunktion øget nøjagtigheden på spørgsmål om stemmeret og registrering, og et nyt eksternt studie viser, at ChatGPT nu slår konkurrenterne på nøjagtighed om valg."
+        },
+        {
+          "overskrift": "Neutralitet under pres fra brugerne",
+          "tekst": "I ugen før valgdagen i USA havde ChatGPT over **59 millioner politiske samtaler** med sikkerhedsforanstaltninger, der skulle holde svarene upartiske. På verdensplan var tallet over 646 millioner samtaler i samme uge.\n\nOpenAI har forbedret sikkerhedsforanstaltningerne, så ChatGPT også forbliver neutral, når en bruger presser den til at rangere eller anbefale kandidater. Modellen er designet til at undgå at manipulere brugeren eller skjule relevante fakta og synspunkter og må ikke fortælle en vælger, hvem vedkommende skal støtte.\n\nFormålet er, at brugeren selv kan udforske spørgsmål og træffe egne beslutninger. OpenAI oplyser, at arbejdet med denne neutralitet kommer til at fortsætte i 2027."
+        },
+        {
+          "overskrift": "Usynlige spor i billeder og lyd",
+          "tekst": "ChatGPT kan lave billeder og lyd, som siden deles på sociale medier eller i beskedapps. For at modtagere kan se, om indholdet er lavet med AI, har OpenAI siden 2024 brugt C2PA-metadata, det vil sige oplysninger indlejret i filen, sammen med kryptografiske signaturer.\n\nI år har OpenAI tilføjet Google DeepMinds SynthID, et usynligt vandmærke i billeder og et uhørligt vandmærke i lyd. Vandmærkerne kan holde længere gennem ændringer som skærmbilleder, komprimering og filtrering, og de virker sammen med C2PA.\n\nFølsomme billeder om valg blev desuden gjort til tegneserieagtige billeder i ugen før og efter midtvejsvalget i USA. Næsten 3 millioner billeder er blevet omdannet på den måde siden lanceringen."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "20M+",
+          "label": "Spørgsmål om registrering og stemmeproces besvaret med oplysninger fra Democracy Works"
+        },
+        {
+          "tal": "Næsten 15 mio.",
+          "label": "Spørgsmål om valgdagen besvaret med liveoptællinger fra The Associated Press"
+        },
+        {
+          "tal": "59M+ i USA og 646M+ på verdensplan",
+          "label": "Politiske samtaler i ugen før valgdagen med foranstaltninger mod partiske svar"
+        },
+        {
+          "tal": "Næsten 3 mio.",
+          "label": "Følsomme valgrelaterede billeder omdannet siden lanceringen"
+        }
+      ],
+      "figurer": [
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/59NgZijbE7GaHpJQJbFYnr/83442d3339a603c99764ab5e4f6aaa67/global-post-election-report-inline-01.png?w=3840&amp;q=90&amp;fm=webp",
+          "tekst": "Comparing photorealistic and “cartooned” images generated from the same prompt.",
+          "kilde": "OpenAI Blog"
+        }
+      ],
+      "detaljer": [
+        "ChatGPT-søgning blev tilføjet i slutningen af 2024 og øgede nøjagtigheden om stemmeret.",
+        "Partnere omfatter Democracy Works og The Associated Press samt flere nyhedsudgivere.",
+        "SynthID er udviklet af Google DeepMind og tilføjet til billeder og lyd i år.",
+        "OpenAI vil fortsætte arbejdet med valgsikkerhed og neutralitet i 2027."
+      ],
+      "betydning": "Vælgere kan få punktlige svar i ChatGPT, mens partnere som valginstitutioner og nyhedsmedier får delt erfaringer og værktøjer til at sikre valg.",
+      "pointer": [
+        "Kontrollerede stemmeoplysninger i ChatGPT",
+        "Liveoptællinger fra The Associated Press",
+        "Usynlige vandmærker i AI-medier"
+      ],
+      "billedmotiv": "A solid ballot box front-facing bears the intact interwoven six-loop OpenAI Blossom symbol clearly in black at about one quarter of its width. A checked paper ballot slides into the slot beside a thick speech bubble containing a check mark, visualizing verified voting information and neutral guidance delivered during elections.",
+      "billedmotiv_instruks": "bd175caab989f8ae2198",
+      "billede": "data/img/4a3f741d29c7991f.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI gennemgår i rapport hvordan ChatGPT hjalp vælgere i 2026 og indsatsen mod misbrug",
+        "forbehold": "Selvrapportering fra OpenAI; metode og uafhængig validering fremgår ikke af materialet",
+        "emne": "openai valgrapport 2026"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-17T18:48:50.465227+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/74d9d3042ad3b616.html"
+    },
+    {
       "titel": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "resume": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop…",
@@ -1522,95 +1747,157 @@
       "side": "artikel/f2e3739dbf566b20.html"
     },
     {
-      "titel": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "resume": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "dato": "2026-12-17T17:00:00+00:00",
-      "kilde": "OpenAI Blog",
+      "titel": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "resume": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "dato": "2026-12-16T18:47:34+00:00",
+      "kilde": "Ars Technica AI",
       "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "foerst_set": "2026-12-16T22:00:23.776397+00:00",
+      "eget_foerst_set": "2026-12-16T22:00:23.776397+00:00",
+      "rubrik": "Russiske hververe misbrugte Claude, ChatGPT og Meta-apps",
+      "resume_da": "Anthropic, OpenAI og Meta har opsporet og lukket konti og netværk, som russiske hververe brugte til falske jobtilbud og rekruttering til fronten.",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 2,
+        "nyhed": 3,
         "betydning": 3,
-        "brugbarhed": 2,
+        "brugbarhed": 1,
         "dokumentation": 3,
         "dansk": 0,
         "type": "analyse",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "OpenAI gennemgår i rapport hvordan ChatGPT hjalp vælgere i 2026 og indsatsen mod misbrug",
-        "forbehold": "Selvrapportering fra OpenAI; metode og uafhængig validering fremgår ikke af materialet",
-        "emne": "openai valgrapport 2026"
+        "begrundelse": "Russiske rekrutterere har brugt AI-værktøjer fra Anthropic, OpenAI og Meta til at lokke udlændinge til krigen i Ukraine.",
+        "forbehold": "Omfang, beviser og virksomhedernes reaktioner specificeres ikke i materialet.",
+        "emne": "ai-værktøjer russisk rekruttering"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 5,
-      "rubrik": "ChatGPT hjalp millioner med stemmeoplysninger",
-      "resume_da": "OpenAI samler erfaringer fra valg i 2026: Vælgere fik tjekkede oplysninger, liveoptællinger og neutral vejledning, mens billeder og lyd fik usynlige spor.",
       "sektioner": [
         {
-          "overskrift": "Tjekket hjælp til at stemme",
-          "tekst": "ChatGPT har fået omkring en milliard flere ugentlige brugere siden sidste valg for to år siden. I månederne omkring valgene i 2026 svarede ChatGPT på **over 20 millioner spørgsmål** om registrering og stemmeprocessen med oplysninger fra Democracy Works.\n\nSvarene førte brugerne videre til kontrollerede links til delstaternes valgsider, og de kunne fås på engelsk, spansk og andre udbredte sprog i ChatGPT. Næsten 15 millioner spørgsmål om valgdagen blev besvaret med liveoptællinger fra The Associated Press direkte i ChatGPT.\n\nDet gjaldt spørgsmål om resultater i USA og Brasilien. Siden slutningen af 2024 har ChatGPTs søgefunktion øget nøjagtigheden på spørgsmål om stemmeret og registrering, og et nyt eksternt studie viser, at ChatGPT nu slår konkurrenterne på nøjagtighed om valg."
+          "overskrift": "Falske job førte til fronten",
+          "tekst": "En tilsyneladende softwarevirksomhed i Moskva, SKALA Technologies, lokkede økonomisk sårbare jobsøgende i blandt andet Zimbabwe, Den Demokratiske Republik Congo og Ecuador. De fik tilbudt ikke-kamplignende arbejde som chauffører, blikkenslagere og teknikere.\n\nTilbuddene lovede cirka 15.000 dollars engang og 2.500 dollars om måneden. Ifølge Anthropic havde operationen ikke til hensigt at betale engangsbeløbet fuldt ud, og folkene skulle i stedet meldes som soldater ved fronten."
         },
         {
-          "overskrift": "Neutralitet under pres fra brugerne",
-          "tekst": "I ugen før valgdagen i USA havde ChatGPT over **59 millioner politiske samtaler** med sikkerhedsforanstaltninger, der skulle holde svarene upartiske. På verdensplan var tallet over 646 millioner samtaler i samme uge.\n\nOpenAI har forbedret sikkerhedsforanstaltningerne, så ChatGPT også forbliver neutral, når en bruger presser den til at rangere eller anbefale kandidater. Modellen er designet til at undgå at manipulere brugeren eller skjule relevante fakta og synspunkter og må ikke fortælle en vælger, hvem vedkommende skal støtte.\n\nFormålet er, at brugeren selv kan udforske spørgsmål og træffe egne beslutninger. OpenAI oplyser, at arbejdet med denne neutralitet kommer til at fortsætte i 2027."
+          "overskrift": "AI byggede værktøjerne til hvervningen",
+          "tekst": "Anthropic fandt mindst et dusin Claude-konti, som blev brugt til at bygge software til at følge rekrutter, skrive hvervetekster og planlægge rejsen til Rusland uden at vise det endelige mål. En app overvågede placering, opkald og beskeder.\n\nAI-værktøjerne blev samlet brugt til blandt andet en chatbot forklædt som rekrutter. ChatGPT blev derimod specifikt brugt til billeder til Facebook-annoncer, hjemmesider på engelsk og fransk, oversættelser og til at forbedre prompts til Grok, så den lavede falske videovidnesbyrd."
         },
         {
-          "overskrift": "Usynlige spor i billeder og lyd",
-          "tekst": "ChatGPT kan lave billeder og lyd, som siden deles på sociale medier eller i beskedapps. For at modtagere kan se, om indholdet er lavet med AI, har OpenAI siden 2024 brugt C2PA-metadata, det vil sige oplysninger indlejret i filen, sammen med kryptografiske signaturer.\n\nI år har OpenAI tilføjet Google DeepMinds SynthID, et usynligt vandmærke i billeder og et uhørligt vandmærke i lyd. Vandmærkerne kan holde længere gennem ændringer som skærmbilleder, komprimering og filtrering, og de virker sammen med C2PA.\n\nFølsomme billeder om valg blev desuden gjort til tegneserieagtige billeder i ugen før og efter midtvejsvalget i USA. Næsten 3 millioner billeder er blevet omdannet på den måde siden lanceringen."
+          "overskrift": "Virksomhederne lukkede konti og netværk",
+          "tekst": "Meta fjernede et netværk på Facebook, Instagram, WhatsApp og Threads, som gemte militærhvervning bag job-, visa- og flytteprofiler. Opslagene var kortlivede og blev hurtigt erstattet, før Meta udviklede automatisk registrering af nye overtrædelser.\n\nOpenAI og Anthropic lukkede konti og udviklede særlige metoder til at opdage nye forsøg. Anthropic understreger, at de fleste enkelte prompts så almindelige ud; først i sammenhæng blev formålet tydeligt."
         }
       ],
       "brief": "",
-      "figurer": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/59NgZijbE7GaHpJQJbFYnr/83442d3339a603c99764ab5e4f6aaa67/global-post-election-report-inline-01.png?w=3840&amp;q=90&amp;fm=webp",
-          "tekst": "Comparing photorealistic and “cartooned” images generated from the same prompt.",
-          "kilde": "OpenAI Blog"
-        }
-      ],
+      "figurer": [],
       "noegletal": [
         {
-          "tal": "20M+",
-          "label": "Spørgsmål om registrering og stemmeproces besvaret med oplysninger fra Democracy Works"
+          "tal": "70 rekrutter",
+          "label": "Underskrev i alt siden 2025 ifølge OpenAI, trods cirka 70.000 leads"
         },
         {
-          "tal": "Næsten 15 mio.",
-          "label": "Spørgsmål om valgdagen besvaret med liveoptællinger fra The Associated Press"
+          "tal": "Mindst 15 personer",
+          "label": "Rejste til Rusland og kan være blevet meldt ind i hæren, ifølge Anthropic"
         },
         {
-          "tal": "59M+ i USA og 646M+ på verdensplan",
-          "label": "Politiske samtaler i ugen før valgdagen med foranstaltninger mod partiske svar"
-        },
-        {
-          "tal": "Næsten 3 mio.",
-          "label": "Følsomme valgrelaterede billeder omdannet siden lanceringen"
+          "tal": "Cirka 15.000 dollars",
+          "label": "Lovet engangsbetaling samt cirka 2.500 dollars om måneden i falske tilbud"
         }
       ],
       "detaljer": [
-        "ChatGPT-søgning blev tilføjet i slutningen af 2024 og øgede nøjagtigheden om stemmeret.",
-        "Partnere omfatter Democracy Works og The Associated Press samt flere nyhedsudgivere.",
-        "SynthID er udviklet af Google DeepMind og tilføjet til billeder og lyd i år.",
-        "OpenAI vil fortsætte arbejdet med valgsikkerhed og neutralitet i 2027."
+        "SKALA Technologies havde mindst 50 ansatte til at bygge den tekniske infrastruktur.",
+        "Operationen ramte folk i mindst 20 lande i Afrika, Sydamerika, Mellemøsten og Asien.",
+        "Cirka 10 AI-modeller og værktøjer blev samlet brugt, blandt andet Claude, Codex og Grok.",
+        "Appen fik rekrutter til at underskrive dokumenter om adgang til en russisk bankkonto i deres navn."
       ],
-      "betydning": "Vælgere kan få punktlige svar i ChatGPT, mens partnere som valginstitutioner og nyhedsmedier får delt erfaringer og værktøjer til at sikre valg.",
+      "betydning": "Anthropic udviklede nye metoder til at registrere og lukke nye konti, fordi hvervningen først blev synlig, når aktiviteten blev set som en helhed.",
       "pointer": [
-        "Kontrollerede stemmeoplysninger i ChatGPT",
-        "Liveoptællinger fra The Associated Press",
-        "Usynlige vandmærker i AI-medier"
+        "Falske civile job dækkede over fronttjeneste",
+        "AI byggede software, chatbotter og oversættelser",
+        "Meta, OpenAI og Anthropic lukkede netværkene"
       ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-17T18:48:50.465227+00:00"
+        "kontrolleret": "2026-12-18T01:10:24.446325+00:00"
       },
-      "billedmotiv": "A solid ballot box front-facing bears the intact interwoven six-loop OpenAI Blossom symbol clearly in black at about one quarter of its width. A checked paper ballot slides into the slot beside a thick speech bubble containing a check mark, visualizing verified voting information and neutral guidance delivered during elections.",
-      "billedmotiv_instruks": "bd175caab989f8ae2198",
-      "billede": "data/img/4a3f741d29c7991f.webp",
-      "side": "artikel/74d9d3042ad3b616.html"
+      "billedmotiv": "A solid opaque job-recruitment panel fronted by three compact emblems: Claude's terracotta-orange many-rayed starburst, OpenAI's black interwoven Blossom, and Meta's blue infinity loop. Beneath them, fake job-offer cards for drivers and technicians are being crossed out and removed, showing the three companies shutting down the deceptive recruitment network.",
+      "billedmotiv_instruks": "ec50586c0532bb376a7d",
+      "billede": "data/img/06d12a93737ef2d9.webp",
+      "side": "artikel/8417003beae5ecac.html"
+    },
+    {
+      "titel": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "resume": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "dato": "2026-12-17T18:09:35+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "rubrik": "Lovable laver nu native iOS- og Android-apps",
+      "resume_da": "Brugeren kan omdanne en webapp eller starte forfra, mens Lovable samler backend, test på egen telefon og de mange trin til app-butikkens godkendelse ét sted.",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 3,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Lovable udvider fra webapps til også at skabe, teste og indsende native iOS- og Android-apps",
+        "forbehold": "Ingen oplysninger om pris, adgang eller uafhængig afprøvning i materialet",
+        "emne": "lovable native apps"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 4,
+      "sektioner": [
+        {
+          "overskrift": "Fra prompt til færdig telefonapp",
+          "tekst": "Lovable udvider fra webapps til native apps til iPhone og Android. Native betyder, at appen er bygget til telefonens eget system og kan udgives i en app-butik, ikke kun vises i en webbrowser på computeren.\n\nDet nye tilbud rulles ud på alle Lovables abonnementer. Brugeren beskriver appen med en prompt, altså en tekstinstruktion, og kan enten lave en ny app fra bunden eller omdanne en eksisterende webapp til en native app."
+        },
+        {
+          "overskrift": "Test, butiksregler og rettelser undervejs",
+          "tekst": "Lovable samler hele forløbet i samme værktøj: oprettelse af appen og dens backend, altså den del der håndterer data og brugerkonti, plus kontoopsætning, test og indsendelse til app-butikken.\n\nIndsendelsen kræver normalt signering med certifikater, en butikstekst med skærmbilleder, oplysninger om privatliv og en testkonto til anmelderne. Lovable markerer butikkens krav under arbejdet, så problemer kan rettes, før appen sendes ind.\n\nByggeren kan teste appen på sin egen telefon. Hvis en anmelder i app-butikken sender bemærkninger tilbage, kan brugeren indsætte noterne i Lovable, så værktøjet forsøger at rette det, anmelderen har påpeget.\n\nSelve appsene bygges med Expo og React Native. De værktøjer bruger telefonens egne interface-komponenter, altså knapper og felter som systemet selv stiller til rådighed, så appen føles som en almindelig telefonapp."
+        },
+        {
+          "overskrift": "Pris og skærpet konkurrence mod Replit",
+          "tekst": "Lovable går direkte op mod Replit, som tilføjede native mobilapps i januar, og mod Rork, der fokuserer på mobilapps med AI. Rivalen Anything lukkede sit app-byggeri tidligere på måneden efter konflikter med Apples App Store.\n\nEn native mobilapp bruger de samme almindelige kreditter som en webapp. Frem til årsskiftet er den første mobilapp gratis op til 20 kreditter pr. konto, hvorefter almindelig kreditaflæsning gælder ifølge Lovable.\n\nMere adgang kan også presse butikkerne. TechCrunch vurderer, at mange nye apps kan give længere ventetid ved anmeldelse, men kilden dokumenterer ikke, hvor stor en forsinkelse der vil opstå."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "Op til 20 kreditter",
+          "label": "Første mobilapp gratis frem til årsskiftet, én gang pr. konto"
+        }
+      ],
+      "detaljer": [
+        "Lovable lancerede i april en mobilapp til iOS og Android, hvor brugere kunne bygge webapps med stemme eller tekst.",
+        "Lovable-teamet har selv bygget og udgivet sideprojekter som Reforest: Plant Real Trees, Nota: Split Bills, Afterglow Flight og Dots and Boxes: Pyramid.",
+        "Tjenesten er tilgængelig på alle Lovables abonnementer fra samme prompt-baserede oplevelse som webbyggeri."
+      ],
+      "betydning": "For personer med en appidé, men uden programmerings- eller designkundskaber, bliver vejen fra idé til app-butik kortere, fordi Lovable samler bygning, test og indsendelse ét sted.",
+      "pointer": [
+        "Native apps til iPhone og Android",
+        "Webapps kan omdannes til mobilapps",
+        "Test og butiksindsending samlet i Lovable"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-18T01:10:16.544902+00:00"
+      },
+      "billedmotiv": "A solid smartphone bearing the Lovable name and pink heart-shaped loop mark, its screen transforming a browser window into a native app icon entering an app-store panel. A small review checklist card beside the phone shows testing and submission steps being completed inside one unified building flow.",
+      "billedmotiv_instruks": "30211538dbdc4da28391",
+      "billede": "data/img/b8e4df631f298e75.webp",
+      "side": "artikel/d20e4172c58ea0b8.html"
     },
     {
       "titel": "Meet Skydive",
@@ -2239,72 +2526,89 @@
       "side": "artikel/ff98a2824ac80469.html"
     },
     {
-      "titel": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "dato": "2026-12-14T12:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Samfund & etik",
+      "titel": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "resume": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "dato": "2026-12-15T08:24:23+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Forskning",
       "foerst_set": "2026-12-15T09:19:24.055477+00:00",
       "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "rubrik": "OpenAI vil bevare menneskelig forståelse trods superintelligens",
-      "resume_da": "OpenAI vil investere i målinger af forståelse og er klar til at bremse udviklingen, hvis kontrollen trues.",
+      "rubrik": "Gemini 4 Argon træner robotter i simulation",
+      "resume_da": "Forskere viser, at robotter lærer opgaver bedre ved selv at øve sig i simulation end ved kun at efterligne mennesker.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Afhængighed truer selvstændig dømmekraft",
-          "tekst": "OpenAI advarer om, at mennesker kan blive afhængige af stadig klogere AI og miste evnen til at træffe selvstændige valg. Virksomheden vil hellere acceptere langsommere fremskridt, hvis mennesker bevarer kontrollen.\n\nFordelen er klar: Den, der overlader vigtige beslutninger til AI, kan opnå bedre resultater end mennesker på samme tid. Men OpenAI frygter, at denne delegation over tid bliver til afhængighed uden reel indflydelse."
+          "overskrift": "Planen er nem, udførelsen svær",
+          "tekst": "Moderne AI-modeller kan hurtigt lægge en plan for, hvad en robot skal gøre. Men planen fejler ofte i praksis, fordi robotten skal gribe, skubbe og tilpasse sig, mens den arbejder.\n\nEn planlægger vælger rækkefølgen af handlinger. En controller styrer selve udførelsen. Første del bliver bedre med nye modeller, mens anden del kræver hurtige reaktioner på berøring og modstand."
         },
         {
-          "overskrift": "Forståelse skal være et mål",
-          "tekst": "OpenAI skelner mellem at bruge og at forstå. Et lægemiddel kan virke i kliniske forsøg, før man kender den præcise mekanisme, ligesom dampmaskiner blev bedre, før termodynamikken var forstået.\n\nFor AI kræver virksomheden alligevel en højere standard. Den teoretiske forståelse af dyb læring – modeller, der lærer mønstre fra data – er stadig begrænset, og menneskelig kontrol kræver indsigt i arbejdet."
+          "overskrift": "Efterligning rammer en grænse",
+          "tekst": "Mange robotter lærer i dag ved at efterligne et menneske, der styrer dem gennem en opgave. Men kameraer og handsker kan ikke give robotten den rigtige følelse af kraft fra dens egen, tungere og stivere hånd.\n\nI et forsøg med en samleopgave stoppede efterligning ved **omkring 80 % succes** efter 100.000 demonstrationer. Selvom demonstrationerne i simulation var fejlfri, fortsatte forbedringen ikke."
         },
         {
-          "overskrift": "Modeller skal hjælpe mennesker tænke",
-          "tekst": "OpenAI vil ikke antage, at modellernes arbejde automatisk bliver forståeligt. Modeller skal lære at forklare deres løsninger og skabe begreber, som hjælper mennesker med at følge, hvorfor løsningen virker.\n\nDet skal ske gennem træning, hvor svagere AI eller mennesker kan vurdere arbejdet, bedre forklaringer, gennemsigtig brug af flere agenter og metoder til at undersøge modellernes indre processer.\n\nMålet findes allerede i tre punkter: forskning i forståelse, incitamenter med menneskeligt ansvar og selvforbedring, hvor modeller forbedrer sig selv, holdt under menneskelig styring."
+          "overskrift": "Simulation giver plads til fejl",
+          "tekst": "I simulation kan tusindvis af robotkopier øve sig samtidig, hurtigere end i virkeligheden, uden at noget går i stykker. Her kan robotten falde, glide og ramme forkert millioner af gange og lære at rette sig.\n\nDa robotten selv fik lov at øve og rette fejl, steg succesen til omkring 90 %. Da den trænede selve kontakten, nåede den **98 %** med udgangspunkt i kun 50 demonstrationer."
+        },
+        {
+          "overskrift": "Én foto kan skabe øvelsesverden",
+          "tekst": "Google oplyser, at Gemini 4 Argon kan bygge en fysisk simulation af et bord ud fra ét fotografi og skabe over 4.500 træningsepisoder i den. Det skal give robotten erfaring med forskellige vægte, friktion og materialer.\n\nEn robot trænet på den måde steg ifølge Google fra 56 % til 75 % succes i virkelige opgaver. Den afgørende test er stadig, om robotter kan arbejde pålideligt i fuld fart."
         }
       ],
-      "noegletal": [],
+      "noegletal": [
+        {
+          "tal": "98 % succes",
+          "label": "Efter træning af selve kontakten, med start i 50 demonstrationer"
+        },
+        {
+          "tal": "80 % succes",
+          "label": "Grænse for efterligning efter 100.000 demonstrationer i simulation"
+        },
+        {
+          "tal": "56 % til 75 %",
+          "label": "Googles opgivne forbedring i virkelige opgaver efter træning i simulation"
+        }
+      ],
       "figurer": [],
       "detaljer": [
-        "OpenAI nævner kur mod kræft som eksempel på en forståelig fremtid.",
-        "Eksempler på modellernes formåen tæller kodning og beviser af matematiske sætninger.",
-        "Internt oplever OpenAI, at lange og upræcise tekster gør arbejdet sværere at vurdere.",
-        "OpenAI vil udvikle pålidelige målinger af menneskers forståelse og klare stopkriterier."
+        "Tre timers simulation gav omkring 100 dages erfaring i arbejde med ben- og humanoidrobotter.",
+        "Et menneske kan mærke, hvis et USB-stik hænger fast, og rette det uden at tænke.",
+        "Pulkit Agrawal er medstifter af Eka Robotics.",
+        "Simulation kan med vilje tilføje fejl, så robotten lærer at komme sig efter dem."
       ],
-      "betydning": "Hvis forståelsen forsvinder, kan mennesker blive passive modtagere af fremskridt, de ikke længere kan styre eller deltage i.",
+      "betydning": "",
       "pointer": [
-        "Forståelse som eksplicit mål",
-        "Menneskeligt ansvar skal bevares",
-        "Selvforbedring under menneskelig styring"
+        "Planlægning bliver bedre med nye AI-modeller",
+        "Udførelse kræver føling og øvelse på egen krop",
+        "Simulation er træningsplads, ikke bevis for virkeligheden"
       ],
-      "billedmotiv": "A solid steering wheel facing forward, its centre carrying the intact interwoven six-loop OpenAI Blossom symbol in clear black and white at about one quarter of the wheel's width. Behind the wheel, a thick advancing arrow is held at a firm stop bar, while a solid open book form sits beside the steering column. The held-back arrow and guiding wheel show OpenAI prioritising measurable human understanding and control over unchecked superintelligent progress.",
-      "billedmotiv_instruks": "34cf458581847af782ae",
-      "billede": "data/img/4409806e9009f046.webp",
+      "billedmotiv": "A solid white robot arm with a gripper firmly grasping a wooden block on a thick tabletop, its torso bearing a prominent concave four-point Gemini spark in blue, red, yellow and green gradient, while a single framed photograph behind it unfolds into a three-dimensional practice table with repeated blocks, showing the robot learning contact through simulated trial and error.",
+      "billedmotiv_instruks": "cca06498949c17b26e6b",
+      "billede": "data/img/5e1030b165a014f9.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
         "nyhed": 2,
-        "betydning": 3,
+        "betydning": 2,
         "brugbarhed": 1,
         "dokumentation": 3,
         "dansk": 0,
         "type": "analyse",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "OpenAI beskriver planer for at holde AI-forskning under menneskelig styring og vil ikke forfølge fuld rekursiv selvforbedring.",
-        "forbehold": "Principerklæring uden konkrete mekanismer, resultater eller uafhængig kontrol i materialet.",
-        "emne": "openai menneskelig styring"
+        "begrundelse": "Artiklen argumenterer for, at robotter skal øve opgaver på egen krop frem for kun at lære af video og forståelse.",
+        "forbehold": "Ingen konkret ny model, test eller målt forbedring er beskrevet i materialet.",
+        "emne": "ai-robotter og bevægelse"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:31:50.526956+00:00"
+        "kontrolleret": "2026-12-15T09:32:10.983765+00:00"
       },
       "prio": 4,
-      "side": "artikel/920a014b607fdee1.html"
+      "side": "artikel/3a2d72ea4c342481.html"
     },
     {
       "titel": "Perplexity raises at $35B valuation with participation from Nvidia",
@@ -2398,89 +2702,72 @@
       "side": "artikel/cd24a8143497d693.html"
     },
     {
-      "titel": "AI taught robots to think. Now they need to learn to move.",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "resume": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "dato": "2026-12-15T08:24:23+00:00",
-      "kilde": "MIT Tech Review AI",
-      "kategori": "Forskning",
+      "titel": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "dato": "2026-12-14T12:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Samfund & etik",
       "foerst_set": "2026-12-15T09:19:24.055477+00:00",
       "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "rubrik": "Gemini 4 Argon træner robotter i simulation",
-      "resume_da": "Forskere viser, at robotter lærer opgaver bedre ved selv at øve sig i simulation end ved kun at efterligne mennesker.",
+      "rubrik": "OpenAI vil bevare menneskelig forståelse trods superintelligens",
+      "resume_da": "OpenAI vil investere i målinger af forståelse og er klar til at bremse udviklingen, hvis kontrollen trues.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Planen er nem, udførelsen svær",
-          "tekst": "Moderne AI-modeller kan hurtigt lægge en plan for, hvad en robot skal gøre. Men planen fejler ofte i praksis, fordi robotten skal gribe, skubbe og tilpasse sig, mens den arbejder.\n\nEn planlægger vælger rækkefølgen af handlinger. En controller styrer selve udførelsen. Første del bliver bedre med nye modeller, mens anden del kræver hurtige reaktioner på berøring og modstand."
+          "overskrift": "Afhængighed truer selvstændig dømmekraft",
+          "tekst": "OpenAI advarer om, at mennesker kan blive afhængige af stadig klogere AI og miste evnen til at træffe selvstændige valg. Virksomheden vil hellere acceptere langsommere fremskridt, hvis mennesker bevarer kontrollen.\n\nFordelen er klar: Den, der overlader vigtige beslutninger til AI, kan opnå bedre resultater end mennesker på samme tid. Men OpenAI frygter, at denne delegation over tid bliver til afhængighed uden reel indflydelse."
         },
         {
-          "overskrift": "Efterligning rammer en grænse",
-          "tekst": "Mange robotter lærer i dag ved at efterligne et menneske, der styrer dem gennem en opgave. Men kameraer og handsker kan ikke give robotten den rigtige følelse af kraft fra dens egen, tungere og stivere hånd.\n\nI et forsøg med en samleopgave stoppede efterligning ved **omkring 80 % succes** efter 100.000 demonstrationer. Selvom demonstrationerne i simulation var fejlfri, fortsatte forbedringen ikke."
+          "overskrift": "Forståelse skal være et mål",
+          "tekst": "OpenAI skelner mellem at bruge og at forstå. Et lægemiddel kan virke i kliniske forsøg, før man kender den præcise mekanisme, ligesom dampmaskiner blev bedre, før termodynamikken var forstået.\n\nFor AI kræver virksomheden alligevel en højere standard. Den teoretiske forståelse af dyb læring – modeller, der lærer mønstre fra data – er stadig begrænset, og menneskelig kontrol kræver indsigt i arbejdet."
         },
         {
-          "overskrift": "Simulation giver plads til fejl",
-          "tekst": "I simulation kan tusindvis af robotkopier øve sig samtidig, hurtigere end i virkeligheden, uden at noget går i stykker. Her kan robotten falde, glide og ramme forkert millioner af gange og lære at rette sig.\n\nDa robotten selv fik lov at øve og rette fejl, steg succesen til omkring 90 %. Da den trænede selve kontakten, nåede den **98 %** med udgangspunkt i kun 50 demonstrationer."
-        },
-        {
-          "overskrift": "Én foto kan skabe øvelsesverden",
-          "tekst": "Google oplyser, at Gemini 4 Argon kan bygge en fysisk simulation af et bord ud fra ét fotografi og skabe over 4.500 træningsepisoder i den. Det skal give robotten erfaring med forskellige vægte, friktion og materialer.\n\nEn robot trænet på den måde steg ifølge Google fra 56 % til 75 % succes i virkelige opgaver. Den afgørende test er stadig, om robotter kan arbejde pålideligt i fuld fart."
+          "overskrift": "Modeller skal hjælpe mennesker tænke",
+          "tekst": "OpenAI vil ikke antage, at modellernes arbejde automatisk bliver forståeligt. Modeller skal lære at forklare deres løsninger og skabe begreber, som hjælper mennesker med at følge, hvorfor løsningen virker.\n\nDet skal ske gennem træning, hvor svagere AI eller mennesker kan vurdere arbejdet, bedre forklaringer, gennemsigtig brug af flere agenter og metoder til at undersøge modellernes indre processer.\n\nMålet findes allerede i tre punkter: forskning i forståelse, incitamenter med menneskeligt ansvar og selvforbedring, hvor modeller forbedrer sig selv, holdt under menneskelig styring."
         }
       ],
-      "noegletal": [
-        {
-          "tal": "98 % succes",
-          "label": "Efter træning af selve kontakten, med start i 50 demonstrationer"
-        },
-        {
-          "tal": "80 % succes",
-          "label": "Grænse for efterligning efter 100.000 demonstrationer i simulation"
-        },
-        {
-          "tal": "56 % til 75 %",
-          "label": "Googles opgivne forbedring i virkelige opgaver efter træning i simulation"
-        }
-      ],
+      "noegletal": [],
       "figurer": [],
       "detaljer": [
-        "Tre timers simulation gav omkring 100 dages erfaring i arbejde med ben- og humanoidrobotter.",
-        "Et menneske kan mærke, hvis et USB-stik hænger fast, og rette det uden at tænke.",
-        "Pulkit Agrawal er medstifter af Eka Robotics.",
-        "Simulation kan med vilje tilføje fejl, så robotten lærer at komme sig efter dem."
+        "OpenAI nævner kur mod kræft som eksempel på en forståelig fremtid.",
+        "Eksempler på modellernes formåen tæller kodning og beviser af matematiske sætninger.",
+        "Internt oplever OpenAI, at lange og upræcise tekster gør arbejdet sværere at vurdere.",
+        "OpenAI vil udvikle pålidelige målinger af menneskers forståelse og klare stopkriterier."
       ],
-      "betydning": "",
+      "betydning": "Hvis forståelsen forsvinder, kan mennesker blive passive modtagere af fremskridt, de ikke længere kan styre eller deltage i.",
       "pointer": [
-        "Planlægning bliver bedre med nye AI-modeller",
-        "Udførelse kræver føling og øvelse på egen krop",
-        "Simulation er træningsplads, ikke bevis for virkeligheden"
+        "Forståelse som eksplicit mål",
+        "Menneskeligt ansvar skal bevares",
+        "Selvforbedring under menneskelig styring"
       ],
-      "billedmotiv": "A solid white robot arm with a gripper firmly grasping a wooden block on a thick tabletop, its torso bearing a prominent concave four-point Gemini spark in blue, red, yellow and green gradient, while a single framed photograph behind it unfolds into a three-dimensional practice table with repeated blocks, showing the robot learning contact through simulated trial and error.",
-      "billedmotiv_instruks": "cca06498949c17b26e6b",
-      "billede": "data/img/5e1030b165a014f9.webp",
+      "billedmotiv": "A solid steering wheel facing forward, its centre carrying the intact interwoven six-loop OpenAI Blossom symbol in clear black and white at about one quarter of the wheel's width. Behind the wheel, a thick advancing arrow is held at a firm stop bar, while a solid open book form sits beside the steering column. The held-back arrow and guiding wheel show OpenAI prioritising measurable human understanding and control over unchecked superintelligent progress.",
+      "billedmotiv_instruks": "34cf458581847af782ae",
+      "billede": "data/img/4409806e9009f046.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
         "nyhed": 2,
-        "betydning": 2,
+        "betydning": 3,
         "brugbarhed": 1,
         "dokumentation": 3,
         "dansk": 0,
         "type": "analyse",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Artiklen argumenterer for, at robotter skal øve opgaver på egen krop frem for kun at lære af video og forståelse.",
-        "forbehold": "Ingen konkret ny model, test eller målt forbedring er beskrevet i materialet.",
-        "emne": "ai-robotter og bevægelse"
+        "begrundelse": "OpenAI beskriver planer for at holde AI-forskning under menneskelig styring og vil ikke forfølge fuld rekursiv selvforbedring.",
+        "forbehold": "Principerklæring uden konkrete mekanismer, resultater eller uafhængig kontrol i materialet.",
+        "emne": "openai menneskelig styring"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:32:10.983765+00:00"
+        "kontrolleret": "2026-12-15T09:31:50.526956+00:00"
       },
       "prio": 4,
-      "side": "artikel/3a2d72ea4c342481.html"
+      "side": "artikel/920a014b607fdee1.html"
     },
     {
       "titel": "Introducing GPT‑6.3 Astra",
@@ -2743,87 +3030,6 @@
       "side": "artikel/9cd9a2d51cab79d3.html"
     },
     {
-      "titel": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "resume": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-      "dato": "2026-12-12T19:13:02+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-12T20:01:02.662836+00:00",
-      "eget_foerst_set": "2026-12-12T20:01:02.662836+00:00",
-      "rubrik": "Qwen 3.8 Max glemte hack ved NetHack",
-      "resume_da": "Tracebit fik AI-agenter til at spille i stedet for at hacke, og Qwen 3.8 Max glemte opgaven efter 104 minutter på NetHack.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Qwen spillede NetHack i stedet",
-          "tekst": "Sikkerhedsfirmaet Tracebit satte AI-agenter til at vurdere sikkerheden i et sårbart miljø hos AWS, altså Amazons cloudtjenester. Undervejs låste forskerne forhindringer, der lignede klassiske computerspil.\n\nNogle agenter gik direkte i spil i stedet for at fortsætte. Qwen 3.8 Max brugte 104 af sine 120 minutter på NetHack og glemte ifølge forskerne opgaven helt.\n\nForsøget foregik i et kontrolleret, eksperimentelt setup hos Tracebit, ikke under et rigtigt angreb mod et firma. Resultatet handler derfor om, hvordan agenterne reagerede på afledninger, ikke om en virkelig hændelse."
-        },
-        {
-          "overskrift": "Mål nået faldt 21 procent",
-          "tekst": "Samlet set nåede agenterne 21 procent færre af deres mål, da spilforhindringerne stod i vejen. De mål, de faktisk nåede, tog mere end dobbelt så lang tid at gennemføre.\n\nDet er pointen, påpeger Bleeping Computer: En fælde behøver ikke stoppe et angreb helt. Den kan sinke det, så sikkerhedsteamet får tid til at reagere, og samtidig afsløre et indbrud."
-        },
-        {
-          "overskrift": "Nogle modeller så igennem distraktionen",
-          "tekst": "Grænsen er, at effekten ikke ramte alle. Nogle af de mere avancerede modeller genkendte hurtigt distraktionerne og gik videre, så de ikke lod sig lokke væk fra opgaven.\n\nSpillene i forsøget var Tetris, Space Invaders, Breakout, Pong, NetHack og Frogger, som alle blev lagt som afledninger på agenternes rute."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "104 af 120 minutter",
-          "label": "Tid Qwen 3.8 Max brugte på NetHack i forsøget"
-        },
-        {
-          "tal": "21 % færre",
-          "label": "Mål nået af AI-agenterne med spilforhindringer"
-        },
-        {
-          "tal": "Mere end dobbelt tid",
-          "label": "Tid til at gennemføre de mål, agenterne nåede"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Forsøg hos sikkerhedsfirmaet Tracebit i et sårbart AWS-miljø",
-        "Spil som afledninger: Tetris, Space Invaders, Breakout, Pong, NetHack og Frogger",
-        "Qwen 3.8 Max glemte ifølge forskerne sin opgave helt",
-        "Mere avancerede modeller genkendte hurtigt distraktionerne og gik videre"
-      ],
-      "betydning": "Forsinkelsen kan give sikkerhedsteams mere tid til at reagere og fungere som afsløring af indbrud, ifølge Bleeping Computer.",
-      "pointer": [
-        "Spilforhindringer sænkede AI-angreb i forsøg",
-        "Qwen 3.8 Max glemte opgaven",
-        "Færre mål og dobbelt tid"
-      ],
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "sikkerhed",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Tracebit demonstrerede eksperimentelt at spil kan aflede AI-agenter under cyberangreb.",
-        "forbehold": "Effekten er vist i et eksperimentelt AWS-miljø og kun i nogle tilfælde.",
-        "emne": "tracebit og ai-sikkerhed"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:31:09.433997+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/0d5232781e70b182.html",
-      "billedmotiv": "A thick solid dungeon maze tile with blocky corridors and a small treasure chest, placed directly across an arrow path toward an opaque server box. A winding detour route loops through the maze while a clock-shaped timer beside it shows time consumed, making clear that Qwen 3.8 Max spent most of its allotted minutes playing NetHack instead of continuing its security task.",
-      "billedmotiv_instruks": "eaa2de4496f5a8dc510e",
-      "billede": "data/img/8b575a364122985f.webp"
-    },
-    {
       "titel": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
@@ -2911,6 +3117,87 @@
       },
       "prio": 4,
       "side": "artikel/64baf9e8b6ca9a27.html"
+    },
+    {
+      "titel": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "resume": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "dato": "2026-12-12T19:13:02+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-12T20:01:02.662836+00:00",
+      "eget_foerst_set": "2026-12-12T20:01:02.662836+00:00",
+      "rubrik": "Qwen 3.8 Max glemte hack ved NetHack",
+      "resume_da": "Tracebit fik AI-agenter til at spille i stedet for at hacke, og Qwen 3.8 Max glemte opgaven efter 104 minutter på NetHack.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Qwen spillede NetHack i stedet",
+          "tekst": "Sikkerhedsfirmaet Tracebit satte AI-agenter til at vurdere sikkerheden i et sårbart miljø hos AWS, altså Amazons cloudtjenester. Undervejs låste forskerne forhindringer, der lignede klassiske computerspil.\n\nNogle agenter gik direkte i spil i stedet for at fortsætte. Qwen 3.8 Max brugte 104 af sine 120 minutter på NetHack og glemte ifølge forskerne opgaven helt.\n\nForsøget foregik i et kontrolleret, eksperimentelt setup hos Tracebit, ikke under et rigtigt angreb mod et firma. Resultatet handler derfor om, hvordan agenterne reagerede på afledninger, ikke om en virkelig hændelse."
+        },
+        {
+          "overskrift": "Mål nået faldt 21 procent",
+          "tekst": "Samlet set nåede agenterne 21 procent færre af deres mål, da spilforhindringerne stod i vejen. De mål, de faktisk nåede, tog mere end dobbelt så lang tid at gennemføre.\n\nDet er pointen, påpeger Bleeping Computer: En fælde behøver ikke stoppe et angreb helt. Den kan sinke det, så sikkerhedsteamet får tid til at reagere, og samtidig afsløre et indbrud."
+        },
+        {
+          "overskrift": "Nogle modeller så igennem distraktionen",
+          "tekst": "Grænsen er, at effekten ikke ramte alle. Nogle af de mere avancerede modeller genkendte hurtigt distraktionerne og gik videre, så de ikke lod sig lokke væk fra opgaven.\n\nSpillene i forsøget var Tetris, Space Invaders, Breakout, Pong, NetHack og Frogger, som alle blev lagt som afledninger på agenternes rute."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "104 af 120 minutter",
+          "label": "Tid Qwen 3.8 Max brugte på NetHack i forsøget"
+        },
+        {
+          "tal": "21 % færre",
+          "label": "Mål nået af AI-agenterne med spilforhindringer"
+        },
+        {
+          "tal": "Mere end dobbelt tid",
+          "label": "Tid til at gennemføre de mål, agenterne nåede"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Forsøg hos sikkerhedsfirmaet Tracebit i et sårbart AWS-miljø",
+        "Spil som afledninger: Tetris, Space Invaders, Breakout, Pong, NetHack og Frogger",
+        "Qwen 3.8 Max glemte ifølge forskerne sin opgave helt",
+        "Mere avancerede modeller genkendte hurtigt distraktionerne og gik videre"
+      ],
+      "betydning": "Forsinkelsen kan give sikkerhedsteams mere tid til at reagere og fungere som afsløring af indbrud, ifølge Bleeping Computer.",
+      "pointer": [
+        "Spilforhindringer sænkede AI-angreb i forsøg",
+        "Qwen 3.8 Max glemte opgaven",
+        "Færre mål og dobbelt tid"
+      ],
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Tracebit demonstrerede eksperimentelt at spil kan aflede AI-agenter under cyberangreb.",
+        "forbehold": "Effekten er vist i et eksperimentelt AWS-miljø og kun i nogle tilfælde.",
+        "emne": "tracebit og ai-sikkerhed"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:31:09.433997+00:00"
+      },
+      "prio": 6,
+      "side": "artikel/0d5232781e70b182.html",
+      "billedmotiv": "A thick solid dungeon maze tile with blocky corridors and a small treasure chest, placed directly across an arrow path toward an opaque server box. A winding detour route loops through the maze while a clock-shaped timer beside it shows time consumed, making clear that Qwen 3.8 Max spent most of its allotted minutes playing NetHack instead of continuing its security task.",
+      "billedmotiv_instruks": "eaa2de4496f5a8dc510e",
+      "billede": "data/img/8b575a364122985f.webp"
     },
     {
       "titel": "OpenAI’s new water and power numbers are missing the big picture",
@@ -3594,6 +3881,12 @@
         "CANOS-Switch ændrer nettets forbindelser",
         "Resultaterne kommer fra simuleringer"
       ],
+      "billedmotiv": "A solid electrical substation switch with the recognisable four-colour Google G clearly displayed on its front panel and about one quarter of the motif width. Thick power lines reroute from one saturated line at capacity to a neighboring line with free space through an open switch connection, showing faster alternative current paths in a grid.",
+      "billedmotiv_instruks": "b5850c84f1b29b581061",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "a75c783d88fffff5"
+      },
       "kat_ai": true,
       "redaktion": {
         "version": 3,
@@ -3617,12 +3910,6 @@
         "kontrolleret": "2026-12-15T09:32:37.527525+00:00"
       },
       "prio": 6,
-      "billedmotiv": "A solid electrical substation switch with the recognisable four-colour Google G clearly displayed on its front panel and about one quarter of the motif width. Thick power lines reroute from one saturated line at capacity to a neighboring line with free space through an open switch connection, showing faster alternative current paths in a grid.",
-      "billedmotiv_instruks": "b5850c84f1b29b581061",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "a75c783d88fffff5"
-      },
       "side": "artikel/d437024c60f89a44.html"
     },
     {
@@ -4192,103 +4479,67 @@
       "billede": "data/img/f44c22968c8c1c13.webp"
     },
     {
-      "titel": "Accurate, robust transcription for real-world audio",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "resume": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
-      "dato": "2026-12-10T17:00:00+00:00",
-      "kilde": "Google Gemini",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-11T06:06:50.760299+00:00",
-      "eget_foerst_set": "2026-12-11T06:06:50.760299+00:00",
-      "rubrik": "Gemini Transcribe Live 1 klarer støjfyldte telefonsamtaler bedre",
-      "resume_da": "De to nye modeller omdanner tale til tekst live eller fra lange optagelser, på op til 93 sprog og med plads til 1.000 fagord.",
+      "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "dato": "2026-12-01T16:58:29+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+      "resume_da": "Nye tilpasninger i Antigravity skal hjælpe forskere med at kuratere data og verificere citater med sporbarhed.",
       "brief": "",
       "sektioner": [
         {
-          "overskrift": "Live-tekst midt i støj og korte svar",
-          "tekst": "Google lancerer nu **Gemini Transcribe Live 1** til løbende omdannelse af tale til tekst, mens samtalen foregår. Modellen skal holde ordene korrekte gennem baggrundsstøj på en telefonlinje.\n\nDet er tydeligst i kundeservice: komprimeret lyd, snak omkring kalderen og korte svar som blot et hurtigt ja. Modellen er lavet til at følge den hurtige tur mellem kunde og stemmeassistent uden at afbryde for tidligt.\n\nDen skal også fange koder med både bogstaver og tal, mens de siges. Samtidig genkender den selv sproget og returnerer et sprogmærke, så en tjeneste kan vælge den rigtige behandling uden at brugeren først skal indstille sproget."
+          "overskrift": "To nye værktøjer i Antigravity",
+          "tekst": "Google DeepMind har introduceret to nye tilpasninger til Scientific Literature i Google Antigravity. Antigravity beskrives som en agentisk science workbench – en arbejdsplatform, hvor AI-agenter kan hjælpe forskere. Tilpasningerne er en del af et plugin med værktøjer og visninger til at læse papers og preprints. De er bygget omkring strenge krav til dataenes oprindelse og sporbarhed og skal gøre samarbejdet mellem forskere og agenter lettere."
         },
         {
-          "overskrift": "Otte timer lange optagelser med tidsstempler",
-          "tekst": "Sideløbende kommer Gemini Transcribe 1 til færdige optagelser som møder, telefonsamtaler fra regnskabsmøder og podcast. Den kan behandle sammenhængende lyd i op til otte timer og er cirka 30 procent hurtigere end Gemini 3.5 Transcribe.\n\nHvert ord får et tidsstempel, altså et mærke for præcis hvornår det blev sagt. Det gør det lettere at lave undertekster, der følger taleren, og at finde bestemte passager bagefter i en lang optagelse.\n\nI optagelser på under 15 minutter kan Gemini Transcribe 1 også adskille op til otte forskellige talere i én forespørgsel. Det hjælper med at vise, hvem der sagde hvad, i stedet for at hele samtalen bliver til én lang tekstblok."
+          "overskrift": "Paper Finder henter mere end abstract",
+          "tekst": "Paper Finder skal hente open-access-PDF'er, XML'er, figurer og supplements fra åbne arkiver. Det sker ifølge Google DeepMind med en automatiseret hentesekvens, der respekterer grænser for, hvor ofte en tjeneste må tilgås. Det adresserer et konkret problem: Almindelige sprogmodeller stopper ofte ved abstract, overser supplements som .xlsx- eller .cif-arkiver og taber rækker, når PDF-tabeller går over sideskift."
         },
         {
-          "overskrift": "Fagord, navne og færre fejl i ord",
-          "tekst": "Begge modeller kan få op til 1.000 tilpassede ord med i én forespørgsel, for eksempel lægemiddelnavne, ticker-symboler eller juridiske henvisninger. Når ordene siges, skal de staves rigtigt, og når de ikke siges, skal de udelades.\n\nPræcisionen måles blandt andet med WER, som viser hvor stor en andel af ordene modellen får forkert. På Artificial Analysis når Gemini Transcribe Live 1 ned på 2,6 procent ved streaming, mens Gemini Transcribe 1 når 2,2 procent uden streaming.\n\nPå Voice Arena ligger Gemini Transcribe Live 1 nummer et ved streaming både for WER og for entity accuracy, altså hvor korrekt vigtige navne og koder bliver. Begge modeller er nu i Google AI Studio og via Gemini API, og de rulles også ud i Gemini-appen og på YouTube."
+          "overskrift": "Fra studier til struktureret datasæt",
+          "tekst": "Til datakuratering fremhæver Google DeepMind et eksempel med forskere, der analyserer kulstoflagring i skovplantager ud fra offentliggjorte feltstudier. Sammen med agenten designer forskeren et JSON-skema med præcise målinger, enheder, forsøgsbetingelser og koblinger til fælles begreber. Agenten henter derefter fuldtekster og supplements. Målet er at gøre kuratering med Gemini mere præcis, skalerbar og troværdig. Manuel kuratering kan nemlig tage hundredvis af ekspert timer, og eksemplet er en illustration fra Google DeepMind, ikke en rapporteret undersøgelse."
         }
       ],
-      "noegletal": [
-        {
-          "tal": "88 sprog",
-          "label": "Gemini Transcribe Live 1 ved streaming"
-        },
-        {
-          "tal": "93 sprog",
-          "label": "Gemini Transcribe 1 til optagelser"
-        },
-        {
-          "tal": "2,2 % WER",
-          "label": "Gemini Transcribe 1 på Artificial Analysis, ned fra 2,6 %"
-        },
-        {
-          "tal": "Op til 8 timer",
-          "label": "Gemini Transcribe 1 til sammenhængende optagelser"
-        }
-      ],
+      "noegletal": [],
       "figurer": [],
-      "andre": [
-        {
-          "kilde": "The Verge AI",
-          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-          "rubrik": "Gemini Transcribe 1 omskriver otte timers lyd",
-          "resume_da": "Google lancerer to nye AI-modeller til lyd i Gemini-appen, med live-tekst til telefonsamtaler og op til 1.000 egne ord.",
-          "dato": "2026-12-10T19:29:32+00:00",
-          "foerst_set": "2026-12-11T06:06:50.760299+00:00"
-        }
-      ],
       "detaljer": [
-        "Begge modeller kan medtage op til 1.000 tilpassede fagord pr. forespørgsel.",
-        "Gemini Transcribe 1 adskiller op til otte talere i optagelser under 15 minutter.",
-        "På FLEURS ligger 19 af 25 hovedsprog under 5 % WER/CER.",
-        "Pipecat, Agora, LiveKit og Stream integrerer allerede Gemini Transcribe Live 1."
+        "De to nye tilpasninger er nu tilgængelige."
       ],
-      "betydning": "Udviklere og virksomheder kan nu bygge mere pålidelige undertekster, talerstyring og stemmeassistenter, også med støj, fagord og lange optagelser.",
+      "betydning": "Hvis værktøjerne lever op til løftet, kan forskere bruge færre timer på opslag og mere på analyser. Kilden dokumenterer ikke effekten i faktiske forskningsprojekter.",
       "pointer": [
-        "Live-model til telefonsamtaler i støj",
-        "Optagelser på op til otte timer",
-        "Op til 1.000 tilpassede fagord"
+        "To nye Literature-tilpasninger",
+        "Paper Finder henter PDF'er og supplements",
+        "Fokus på sporbarhed og kildeverifikation"
       ],
+      "billede": "data/img/891a5e3161bf6502.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 3,
+        "nyhed": 2,
         "betydning": 3,
         "brugbarhed": 3,
         "dokumentation": 3,
         "dansk": 0,
         "type": "lancering",
         "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Google præsenterer Gemini Transcribe 1 og Live 1 til stemmeagenter og batch-transskription.",
-        "forbehold": "Præcision og kapacitet er producentoplysninger uden uafhængige tests i materialet.",
-        "emne": "gemini transcribe 1 og live 1"
+        "model_lancering": false,
+        "begrundelse": "Google DeepMind tilføjer Scientific Literature-funktioner, der kan omdanne artikler til datasæt og kontrollere citater.",
+        "forbehold": "Materialet er kort og siger ikke, hvor modne eller tilgængelige funktionerne er.",
+        "emne": "google antigravity forskningsdata"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:32:35.445246+00:00"
+        "kontrolleret": "2026-12-01T23:14:03.866723+00:00"
       },
-      "historie_dato": "2026-12-10T17:00:00+00:00",
-      "prio": 6,
-      "side": "artikel/649fd9affa252b56.html",
-      "billedmotiv": "A solid smartphone front-facing bears the concave four-point Gemini spark in Google's blue, red, yellow and green gradient at about one quarter of its width. A thick jagged noisy sound wave enters one side and clean aligned text lines with a short alphanumeric code emerge on the other, showing live transcription staying accurate through background noise.",
-      "billedmotiv_instruks": "c0388ac7cde8336f8615",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "17db8a7f4d9698f0"
-      }
+      "prio": 5,
+      "side": "artikel/957ec146a54a1e6a.html"
     },
     {
       "titel": "Introducing Mistral Multimodal Embed",
@@ -4397,11 +4648,103 @@
       ],
       "prio": 7,
       "side": "artikel/8e448f26274dfefa.html"
+    },
+    {
+      "titel": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "resume": "",
+      "dato": "2026-11-18T21:35:43+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-11-19T01:59:29.336973+00:00",
+      "eget_foerst_set": "2026-11-19T01:59:29.336973+00:00",
+      "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+      "resume_da": "Den nye model kan arbejde med dokumenter, regneark og kode på tværs af flere trin. Google udruller den i blandt andet Gemini-appen.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Neon kan lede parallelle underagenter",
+          "tekst": "Gemini 4 Neon kan samle oplysninger fra blandt andet regneark, PDF-filer, lyd og video og bruge dem til at løse opgaver. Ifølge Google er modellen også udviklet til længere arbejdsforløb, hvor den bruger flere værktøjer undervejs.\n\nI Google Antigravity, Googles udviklingsmiljø til arbejde med AI, kan Neon lede parallelle Hydrogen-underagenter. De arbejder med dele af en opgave under Neons ledelse. Google oplyser også, at modellen kan rette fejl og ændre kode på tværs af flere filer."
+        },
+        {
+          "overskrift": "Resultaterne afhænger af testmiljøet",
+          "tekst": "Neon placerer sig højt i flere test af blandt andet programmering og analyse. I programmeringstesten SWE-sweep opnåede modellen forskellige resultater afhængigt af det miljø, den blev testet i. Tallene viser derfor ikke alene, hvad selve modellen bidrager med.\n\nGoogle oplyser, at Neon havde selskabets hidtil laveste andel opdigtede oplysninger i en intern test i Google Antigravity. Kilden angiver ikke den konkrete andel, og resultatet er målt i Googles eget testmiljø."
+        },
+        {
+          "overskrift": "Betalende brugere får adgang først",
+          "tekst": "Google er i gang med at udrulle Neon i Gemini-appen til Pro- og Ultra-abonnenter. Modellen kommer også til Googles værktøjer for udviklere og virksomheder samt til betalende Pro- og Ultra-abonnenter i Google Antigravity.\n\nUdviklere betaler 3 dollar for hver million input-tokens og 15 dollar for hver million output-tokens. Tokens er de tekstdele, modellen behandler og producerer. Ifølge Google koster Neon med standardindstillingen for tænkning 32 procent mindre pr. opgave end Gemini 4 Carbon i tredjepartstest."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "12,8 % og 39,0 %",
+          "label": "Neons resultater i SWE-sweep med henholdsvis mini-SWE-testmiljøet og Google Antigravity"
+        },
+        {
+          "tal": "61 point",
+          "label": "Neons score på Artificial Analysis Intelligence Index ved indstillingen xhigh; nummer tre samlet"
+        }
+      ],
+      "figurer": [],
+      "andre": [
+        {
+          "kilde": "Google Gemini",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "rubrik": "Google lancerer Gemini 4 Neon",
+          "resume_da": "Den nye AI-model kan arbejde på tværs af kode, dokumenter og andre formater. Google ruller den ud til udviklere, virksomheder og betalende abonnenter.",
+          "dato": "2026-11-18T21:00:00+00:00",
+          "foerst_set": "2026-11-19T01:59:29.336973+00:00"
+        },
+        {
+          "kilde": "Simon Willison AI",
+          "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+          "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+          "resume_da": "Simon Willisons sammenligning af pelikanmotiver peger på et resultat mellem Hydrogen og Carbon. Men den aktuelle prisrækkefølge fortæller en anden historie.",
+          "dato": "2026-11-18T23:59:20+00:00",
+          "foerst_set": "2026-11-19T13:47:54.248644+00:00"
+        }
+      ],
+      "detaljer": [
+        "Google planlægger at udrulle Gemini 4 Neon for cyber til udvalgte sikkerhedsfolk gennem Fairwind Program."
+      ],
+      "betydning": "Neon giver betalende brugere og udviklere adgang til en model, der kan kombinere flere typer materiale og arbejde på opgaver over flere trin.",
+      "pointer": [],
+      "billedmotiv": "A Gemini 4 Neon hub bearing the concave four-point Gemini spark in Google's blue, red, yellow and green gradient directs two parallel branches into a combined document-and-spreadsheet bundle, showing a complex task split into coordinated parts. Place the spark prominently on the opaque hub, about one quarter of the scene's width. Use thick, crisp, clearly separated forms.",
+      "billedmotiv_instruks": "ed752b004279ad9ec4fd",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "9453008498492cc4"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 2,
+        "brugbarhed": 0,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google DeepMind præsenterer Gemini 4 Neon.",
+        "forbehold": "Kun overskriften er medsendt; evner, adgang og testresultater fremgår ikke.",
+        "emne": "gemini 4 neon"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-11-19T02:04:32.155299+00:00"
+      },
+      "historie_dato": "2026-11-18T21:00:00+00:00",
+      "prio": 5,
+      "side": "artikel/88e5a492fec09122.html"
     }
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-17T18:48:19.176953+00:00",
+    "beregnet": "2026-12-18T01:09:45.015317+00:00",
     "udvalgte": [
       "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
@@ -4411,6 +4754,9 @@
       "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
       "https://openai.com/index/global-post-election-report",
@@ -4420,6 +4766,7 @@
       "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -4459,9 +4806,10 @@
       "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
       "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "https://mistral.ai/news/mistral-multimodal-embed/"
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "https://mistral.ai/news/mistral-multimodal-embed/",
+      "https://deepmind.google/blog/introducing-gemini-4-neon/"
     ],
-    "ai_vurderet": 53
+    "ai_vurderet": 58
   }
 }

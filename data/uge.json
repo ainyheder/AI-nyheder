@@ -1,10 +1,10 @@
 {
- "rubrik": "Mindre modeller, skarpe værktøjer og større kontrol",
- "indledning": "Periodens største skift er ikke kun større modeller, men AI der deles op i specialiserede værktøjer til beslutninger, cyberforsvar og skærmstyring.",
+ "rubrik": "Fra altmuligchat til specialister: ugens modeller deler arbejdet op",
+ "indledning": "Syv dage med nye flagskibe, små beslutningsmodeller og cyberforsvar — og et krav om uafhængig kontrol, mens evnerne vokser.",
  "historier": [
   {
    "overskrift": "GPT-6.3 Astra ser bevægelse og hører lyd",
-   "tekst": "OpenAI lancerer GPT-6.3 Astra som ny flagskibsmodel med direkte forståelse af bevægelse og lyd i video, stærkere kodning og ingeniørarbejde samt lavere pris per opgave end rivaler. Brugen i ChatGPT tredobles, og API-hastigheden hæves med 25 procent, ifølge OpenAI.",
+   "tekst": "OpenAI lancerer GPT-6.3 Astra som ny flagskibsmodel. Den kan følge bevægelse og lyd direkte i video, klare komplekse kodnings- og ingeniøropgaver og bruges tre gange så meget i ChatGPT. OpenAI oplyser højere point end Gemini 4 Neon og Claude Fable 5.2 på Terminal-Bench 4.1 og lavere pris per opgave, men der er tale om producentens opgørelser.",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
    "kategori": "Lanceringer",
    "billede": "data/img/a2c86d2d6279bb6e.webp",
@@ -26,7 +26,7 @@
   },
   {
    "overskrift": "Gemini Titanium finder over 100 zero-days",
-   "tekst": "Google DeepMind introducerer Gemini Titanium til cyberforsvar, trænet til at finde sårbarheder, udnytte og rette dem. I en tidlig test fandt fem forskergrupper på 48 timer over 100 hidtil ukendte zero-days i kritiske systemer, som nu går gennem ansvarlig offentliggørelse.",
+   "tekst": "Google DeepMind introducerer Gemini Titanium, en model til cyberforsvar, som kan finde, teste og hjælpe med at rette sårbarheder. I en tidlig test opdagede fem forskere på 48 timer over 100 hidtil ukendte zero-days i kritiske systemer. Adgangen er begrænset via Fairwind Beacon til betroede partnere, og fundene går gennem ansvarlig offentliggørelse.",
    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "kategori": "Lanceringer",
    "billede": "data/img/1be95ee6027b7a73.webp",
@@ -48,7 +48,7 @@
   },
   {
    "overskrift": "Nvidia lancerer åben beslutningsmodel",
-   "tekst": "Nvidia lancerer Nemotron 3.5 Decision, en åben beslutningsmodel med 8 milliarder parametre til hurtige, gentagelige valg for AI-agenter. Vægtene kan hentes frit og eftertrænes på egne data, og usikre valg kan videregives til en større model eller et menneske, oplyser Nvidia.",
+   "tekst": "Nvidia lancerer Nemotron 3.5 Decision, en åben beslutningsmodel med otte milliarder parametre. Den vurderer sandsynligheder for enkle, gentagelige valg, som støtte til AI-agenter, og kan eftertrænes på egne data. Vægtene kan hentes fra Hugging Face. Nvidia lover sikkerhedstjek, hvor usikre valg kan videregives til en større model eller et menneske.",
    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
    "kategori": "Lanceringer",
    "billede": "data/img/c6d3bc34f15a8031.webp",
@@ -61,7 +61,7 @@
   },
   {
    "overskrift": "Gemini Decision 2 svarer på millisekunder",
-   "tekst": "Google lancerer Gemini Decision 2, som bedømmer tekst, billeder, lyd, video og PDF mod hundredvis af faste spørgsmål på én gang. Modellen returnerer sandsynligheder på 120-170 millisekunder, scorer 79 på Artificial Analysis Decision Index og koster fortsat 0,10 dollar per million inputtokens.",
+   "tekst": "Google lancerer Gemini Decision 2, som bedømmer tekst, billeder, lyd, video og PDF mod mange faste spørgsmål i én gennemgang. Modellen returnerer sandsynligheder på 120-170 millisekunder og deler førstepladsen på Artificial Analysis Decision Index med scoren 79. Prisen er 0,10 dollar per million inputtokens, mens outputtokens koster 0 dollar.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
    "kategori": "Lanceringer",
    "billede": "data/img/4533f79f0fd6f283.webp",
@@ -73,38 +73,21 @@
    "artikel_signatur": "ad12e0874a1652b85f493ebeed325c8bd60f8b37ffb402677e348251f445885b"
   },
   {
-   "overskrift": "Skydive styrer Mac’en med levende video",
-   "tekst": "OpenAI lancerer Skydive i ChatGPT til macOS, hvor modellen ser hele skrivebordet som levende video og bruger tale til at klikke, skrive og navigere. Brugeren kan afbryde undervejs. OpenAI måler cirka to minutter per opgave mod elleve minutter før på OSWorld 2.1.",
-   "link": "https://openai.com/index/meet-skydive",
+   "overskrift": "Mistral udfordrer Kinas åbne AI med Nano",
+   "tekst": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen. Flash 5 har 422 milliarder parametre, beskrives som syv gange mindre end Moonshots Kimi og på niveau med DeepSeek V4.1 Flash. Nano kan køre på én Nvidia H100-chip, Flash 5 kræver otte.",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "kategori": "Lanceringer",
    "billede": "",
-   "dato": "2026-12-14T18:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-     "rubrik": "ChatGPT styrer Mac 17 gange hurtigere",
-     "resume_da": "OpenAIs nye Skydive lader ChatGPT se skærmen live, markere vigtige steder og udføre opgaver på cirka to minutter mod tidligere elleve minutter.",
-     "dato": "2026-12-14T14:00:00-05:00",
-     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
-    },
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-     "rubrik": "OpenAI Skydive styrer computeren med stemmen",
-     "resume_da": "Skydive i ChatGPT desktop-appen udfører opgaver ved taleopfordringer med 300 klik i minuttet, men forbruget begrænser brugen til få timer om ugen.",
-     "dato": "2026-12-14T19:38:11+00:00",
-     "foerst_set": "2026-12-14T21:29:01.028891+00:00"
-    }
-   ],
-   "titel": "Meet Skydive",
-   "rubrik": "OpenAI Skydive styrer Mac ved stemmen",
-   "resume_da": "Skydive omsætter tale og tekst til handlinger på Mac-skærmen i realtid, med levende video, afbrydelser undervejs og målt hastighed langt over tidligere computerstyring.",
-   "artikel_signatur": "e9721000231e430359b2f18fb628b4107c8daa40c633c67dbbf211eb2ec1598b"
+   "dato": "2026-12-17T18:29:37+00:00",
+   "andre": [],
+   "titel": "Mistral takes aim at China’s open AI dominance with two new models",
+   "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
+   "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
+   "artikel_signatur": "095eab999ceead85dc28a8f1fc32f8ba1d827cede560df9c1fdfa3b9368a59b9"
   },
   {
-   "overskrift": "Delstater sagsøger de største AI-selskaber",
-   "tekst": "Fire delstaters justitsministre sagsøger blandt andet Google, OpenAI, Meta og Anthropic og beder domstolen stoppe nye højrisikosystemer, indtil sikkerheden er uafhængigt verificeret. Søgsmålet bygger på gammel ret om offentlig gene og usædvanligt farlige aktiviteter og kræver selskabsbetalte sikkerhedsevaluatorer.",
+   "overskrift": "Delstater sagsøger AI-firmaer for uafhængig kontrol",
+   "tekst": "Fire delstaters justitsministre sagsøger blandt andet OpenAI, Google, Anthropic og Meta. De kræver stop for nye højrisiko-systemer, indtil sikkerheden er uafhængigt verificeret, samt selskabsbetalte sikkerhedsevaluatorer og indberetning af hændelser. Søgsmålet bygger på eksisterende ret om offentlig gene, forsømmelighed og usædvanligt farlige aktiviteter.",
    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
    "kategori": "Politik & jura",
    "billede": "data/img/fc68ab867f5d0b8b.webp",
@@ -118,23 +101,24 @@
  ],
  "overblik": [
   {
-   "tekst": "Ugens tyngdepunkt er GPT-6.3 Astra, der udvider flagskibsmodellen fra tekst og billeder til direkte forståelse af bevægelse og lyd. Det gør den egnet til at følge handlinger i video, ikke kun læse en transskription, og OpenAI kobler samtidig evnen til kodning, engineering og lavere pris per opgave. Skydive viser samme retning i praksis: i stedet for gentagne skærmbilleder ser modellen hele skrivebordet løbende, så den kan reagere, mens en opgave kører, og brugeren kan gribe ind.",
+   "tekst": "Ugens vigtigste forandring er arbejdsdelingen. OpenAI lancerer GPT-6.3 Astra som bred flagskibsmodel, der for første gang opfatter bevægelse og lyd direkte i video og samtidig skal klare kodning og engineering billigere per opgave. Google DeepMind går den modsatte vej med Gemini Titanium, der kun skal finde, teste og hjælpe med at rette sikkerhedsfejl — og i en tidlig test var med til at finde over 100 ukendte zero-days. Begge dele handler om at matche modelen til opgaven frem for at lade én chatbot gøre alting.",
    "links": [
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://openai.com/index/meet-skydive"
-   ]
-  },
-  {
-   "tekst": "Ved siden af den store model vokser en anden type frem. Beslutningsmodeller skriver ikke lange forklaringer, men returnerer sandsynligheder for faste spørgsmål. Google og Nvidia lancerede begge sådanne modeller med få timers mellemrum 15. december, men med modsatte strategier: Gemini Decision 2 er en lukket cloudtjeneste til hurtige ja/nej- og rubrikbedømelser, mens Nvidias Nemotron 3.5 Decision er åben, kan eftertrænes på egne data og kan eskalere usikre valg. Gemini Titanium peger samme sted hen i sikkerhed: en specialmodel, der både finder fejl, tester udnyttelse og hjælper med rettelser, i stedet for kun at svare på spørgsmål.",
-   "links": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
    ]
   },
   {
-   "tekst": "Samtidig bliver kontrollen med de specialiserede systemer et retligt spørgsmål. Delstaternes søgsmål mod blandt andet Google, OpenAI, Meta og Anthropic kræver stop for nye højrisikosystemer, indtil sikkerheden er uafhængigt verificeret, og selskabsbetalte evaluatorer med adgang inde i virksomhederne. Kravet møder den udvikling, ugens lanceringer viser: evnerne spredes til beslutninger, skærmstyring og cyberforsvar, hvor fejl opstår undervejs i handlinger og ikke kun i færdige svar. For læseren er pointen derfor både praktisk og juridisk – nye værktøjer bliver hurtigere, men spørgsmålet om, hvem der uafhængigt tjekker dem, er ikke afgjort.",
+   "tekst": "Inden for samme uge bliver beslutningsmodellerne konkrete. Nvidias åbne Nemotron 3.5 Decision giver sandsynligheder for enkle valg og kan eftertrænes på egne data, mens Googles Gemini Decision 2 kan stille hundredvis af faste spørgsmål til tekst, billede, lyd, video og PDF i én gennemgang på millisekunder. Forskellen er adgang: Nvidia fremhæver åbne vægte, Google en lukket tjene­ste med fast pris per input. Mistral trækker i samme retning som Nvidia, men for store modeller: Nano og Flash 5 skal ifølge Mistral matche kinesiske rivaler med mindre regnekraft og data fra Europa.",
    "links": [
+    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   ]
+  },
+  {
+   "tekst": "Samtidig skærpes presset på, hvem der må kontrollere den slags evner. Titanium er låst bag betroede partnere, fordi den også kan misbruges til angreb, og fire delstaters justitsministre beder nu retten stoppe nye højrisiko-systemer, indtil sikkerheden er uafhængigt verificeret. Det afgørende er ikke, om påstande om ydeevne holder i første omgang, men om der findes en dokumenteret, uafhængig prøve af modeller, der både kan forsvare og angribe, bedømme og handle.",
+   "links": [
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
    ]
   }
@@ -142,13 +126,13 @@
  "tendens": "",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "e235f12940f6141d93f4877053997a3dde5e1b991bc9169d07c73cbc1585689a",
- "dato": "2026-12-17T18:52:07.120910+00:00",
- "opdateret": "2026-12-17T18:52:07.120910+00:00",
- "periode_fra": "2026-12-09T23:00:00+00:00",
- "periode_til": "2026-12-16T23:00:00+00:00",
+ "basis_signatur": "534ed4a12564098e0207d743b0394abfb6db1e9c6a1768996909159376382297",
+ "dato": "2026-12-18T01:12:14.772934+00:00",
+ "opdateret": "2026-12-18T01:12:14.772934+00:00",
+ "periode_fra": "2026-12-10T23:00:00+00:00",
+ "periode_til": "2026-12-17T23:00:00+00:00",
  "stats": {
-  "historier": 45,
+  "historier": 55,
   "kilder": 8
  }
 }
