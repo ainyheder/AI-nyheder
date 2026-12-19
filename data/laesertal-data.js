@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-19T11:24:29.949403+00:00",
+ "opdateret": "2026-12-19T18:05:07.094731+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -102,7 +102,7 @@ window.LAESERTAL = {
      0,
      1,
      0,
-     1,
+     2,
      0
     ]
    },
@@ -136,7 +136,7 @@ window.LAESERTAL = {
      5,
      4,
      4,
-     5,
+     6,
      3,
      0
     ]
@@ -207,7 +207,7 @@ window.LAESERTAL = {
      1,
      1,
      0,
-     0,
+     2,
      0
     ]
    },
@@ -249,14 +249,14 @@ window.LAESERTAL = {
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 64,
- "sidevisninger_i_alt": 118,
+ "besoeg_i_alt": 68,
+ "sidevisninger_i_alt": 131,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 62,
-   "visninger": 112
+   "besoeg": 66,
+   "visninger": 125
   },
   {
    "sti": "/faq.html",
@@ -282,10 +282,14 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 63
+   "besoeg": 66
   },
   {
    "fra": "www.bing.com",
+   "besoeg": 1
+  },
+  {
+   "fra": "www.google.com",
    "besoeg": 1
   }
  ],
@@ -294,13 +298,18 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 61,
-    "visninger": 61
+    "besoeg": 64,
+    "visninger": 64
    },
    {
     "fra": "herfra selv",
     "besoeg": 0,
-    "visninger": 50
+    "visninger": 59
+   },
+   {
+    "fra": "www.google.com",
+    "besoeg": 1,
+    "visninger": 1
    },
    {
     "fra": "www.bing.com",
@@ -343,28 +352,28 @@ window.LAESERTAL = {
  "serie": [
   {
    "dato": "2026-11-20",
-   "besoeg": 10,
-   "visninger": 20
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-11-21",
-   "besoeg": 10,
-   "visninger": 10
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-11-22",
-   "besoeg": 10,
-   "visninger": 10
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-11-23",
-   "besoeg": 20,
+   "besoeg": 10,
    "visninger": 20
   },
   {
    "dato": "2026-11-24",
    "besoeg": 0,
-   "visninger": 0
+   "visninger": 10
   },
   {
    "dato": "2026-11-25",
@@ -374,7 +383,7 @@ window.LAESERTAL = {
   {
    "dato": "2026-11-26",
    "besoeg": 0,
-   "visninger": 0
+   "visninger": 10
   },
   {
    "dato": "2026-11-27",
@@ -383,8 +392,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-11-28",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-11-29",
@@ -393,8 +402,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-11-30",
-   "besoeg": 10,
-   "visninger": 30
+   "besoeg": 20,
+   "visninger": 20
   },
   {
    "dato": "2026-12-01",
@@ -403,28 +412,28 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-02",
-   "besoeg": 10,
+   "besoeg": 0,
    "visninger": 10
   },
   {
    "dato": "2026-12-03",
-   "besoeg": 0,
-   "visninger": 0
-  },
-  {
-   "dato": "2026-12-04",
    "besoeg": 10,
    "visninger": 10
   },
   {
-   "dato": "2026-12-05",
+   "dato": "2026-12-04",
    "besoeg": 0,
    "visninger": 0
   },
   {
+   "dato": "2026-12-05",
+   "besoeg": 10,
+   "visninger": 10
+  },
+  {
    "dato": "2026-12-06",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-12-07",
@@ -433,8 +442,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-08",
-   "besoeg": 20,
-   "visninger": 20
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-12-09",
@@ -443,8 +452,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-10",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-12-11",
@@ -453,13 +462,13 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-12",
-   "besoeg": 30,
-   "visninger": 30
+   "besoeg": 20,
+   "visninger": 20
   },
   {
    "dato": "2026-12-13",
-   "besoeg": 20,
-   "visninger": 20
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-14",
@@ -468,28 +477,28 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-15",
-   "besoeg": 30,
-   "visninger": 90
+   "besoeg": 20,
+   "visninger": 60
   },
   {
    "dato": "2026-12-16",
-   "besoeg": 10,
-   "visninger": 20
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-17",
-   "besoeg": 10,
+   "besoeg": 0,
    "visninger": 10
   },
   {
    "dato": "2026-12-18",
    "besoeg": 0,
-   "visninger": 0
+   "visninger": 10
   },
   {
    "dato": "2026-12-19",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 20,
+   "visninger": 30
   }
  ],
  "artikler": [],

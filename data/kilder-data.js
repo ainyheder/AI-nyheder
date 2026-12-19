@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-19T11:21:27.857047+00:00",
- "artikler_i_alt": 64,
+ "opdateret": "2026-12-19T18:01:25.058334+00:00",
+ "artikler_i_alt": 71,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -63,7 +63,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 5,
-   "som_ekstra": 0,
+   "som_ekstra": 1,
    "seneste": [
     {
      "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
@@ -73,6 +73,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon",
+     "dato": "",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
     },
     {
      "rubrik": "Gemini Helium koder hurtigere til lavere pris",
@@ -132,6 +141,10 @@ window.KILDER_STATUS = {
     [
      "The Verge AI",
      1
+    ],
+    [
+     "Google DeepMind",
+     1
     ]
    ]
   },
@@ -176,7 +189,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 1,
-   "som_ekstra": 1,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "GPT-6.3 Astra slår rivaler på Terminal-Bench",
@@ -186,6 +199,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-6.3 Astra ser bevægelse og hører lyd"
+    },
+    {
+     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
+     "dato": "",
+     "foerst_set": "2026-11-19T13:47:54",
+     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+     "side": "",
+     "hvor": "under",
+     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
     },
     {
      "rubrik": "GPT-6.3 Astra laver video med kode",
@@ -201,6 +223,10 @@ window.KILDER_STATUS = {
     [
      "OpenAI Blog",
      1
+    ],
+    [
+     "Google DeepMind",
+     1
     ]
    ]
   },
@@ -214,7 +240,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 22,
+   "i_listen": 23,
    "som_ekstra": 6,
    "seneste": [
     {
@@ -286,6 +312,15 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-19T01:00:00",
      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
      "side": "artikel/d4585979f4441154.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Wall Street satser på Anthropic i overhalingsbanen",
+     "dato": "2026-12-18T20:48:26",
+     "foerst_set": "2026-12-19T01:00:00",
+     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "side": "artikel/0e0621b8ee3c6f2a.html",
      "hvor": "forside",
      "under": ""
     },
@@ -376,15 +411,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-17T02:08:40",
      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
      "side": "artikel/ced3bc7080bfe395.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Adobe lader Photoshop-brugere slå AI fra",
-     "dato": "2026-12-16T14:00:00",
-     "foerst_set": "2026-12-16T22:00:23",
-     "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-     "side": "artikel/e6e5333c2bf5fb57.html",
      "hvor": "forside",
      "under": ""
     }
@@ -595,7 +621,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 12,
-   "i_listen": 4,
+   "i_listen": 5,
    "som_ekstra": 2,
    "seneste": [
     {
@@ -631,6 +657,15 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-18T18:35:07",
      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
      "side": "artikel/4519756e6941e898.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "LG AIbyME viser ChatGPT direkte på skærmen",
+     "dato": "2026-12-17T19:18:22",
+     "foerst_set": "2026-12-18T01:09:45",
+     "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+     "side": "artikel/63757e917def82f3.html",
      "hvor": "forside",
      "under": ""
     },
@@ -708,7 +743,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 13,
+   "i_listen": 15,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -730,11 +765,29 @@ window.KILDER_STATUS = {
      "under": ""
     },
     {
+     "rubrik": "GPT‑5.6 gennemgår Qodo‑kode 1,5 gange hurtigere",
+     "dato": "2026-12-18T00:00:00",
+     "foerst_set": "2026-12-19T01:00:00",
+     "link": "https://openai.com/business/customer-stories/qodo",
+     "side": "artikel/6bf880564f5637c8.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
      "dato": "2026-12-18T08:00:00",
      "foerst_set": "2026-12-18T18:35:07",
      "link": "https://openai.com/index/introducing-gpt-live-1-2",
      "side": "artikel/e451cf9264914a20.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "ChatGPT bygger selv svarskærme til dig",
+     "dato": "2026-12-18T08:00:00",
+     "foerst_set": "2026-12-18T18:35:07",
+     "link": "https://openai.com/index/how-we-built-intelligent-ui",
+     "side": "artikel/f001ab0ca8b9d539.html",
      "hvor": "forside",
      "under": ""
     },
@@ -800,24 +853,6 @@ window.KILDER_STATUS = {
      "side": "artikel/384a148c8c3442b9.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Med Codex tog Isabella animationen hele vejen",
-     "dato": "2026-12-14T00:00:00",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-     "side": "artikel/7acefc725aae4417.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "GPT-6.3 Astra ser bevægelse og hører lyd",
-     "dato": "2026-12-11T19:00:00",
-     "foerst_set": "2026-12-12T01:52:28",
-     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "side": "artikel/041adb55434aecb5.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -842,10 +877,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 1,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 4,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -856,11 +891,46 @@ window.KILDER_STATUS = {
      "side": "artikel/2b3a80b64ce1079c.html",
      "hvor": "forside",
      "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
+     "dato": "2026-11-18T21:35:43",
+     "foerst_set": "2026-11-19T01:59:29",
+     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+     "side": "artikel/88e5a492fec09122.html",
+     "hvor": "forside",
+     "under": ""
     }
    ],
    "overlap": [
     [
      "TechCrunch AI",
+     1
+    ],
+    [
+     "Google Gemini",
+     1
+    ],
+    [
+     "Simon Willison AI",
      1
     ]
    ]
