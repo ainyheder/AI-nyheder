@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 65014,
-  "output": 9647,
-  "maalinger": 9,
-  "opdateret": "2026-12-20T00:22:37.307810+00:00"
+  "input": 1314,
+  "output": 597,
+  "maalinger": 1,
+  "opdateret": "2026-12-20T11:29:15.580228+00:00"
  },
  "version": 1,
- "genereret": "2026-12-20T00:22:37.311470+00:00",
+ "genereret": "2026-12-20T11:29:15.583940+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,15 +213,15 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-20T00:21:35.137355+00:00",
-  "antal": 68,
-  "med_billede": 56,
-  "paa_dansk": 68,
+  "opdateret": "2026-12-20T11:29:00.692076+00:00",
+  "antal": 66,
+  "med_billede": 55,
+  "paa_dansk": 66,
   "kategorier": {
    "Lanceringer": 22,
    "Samfund \u0026 etik": 13,
    "Politik \u0026 jura": 8,
-   "Forskning": 9,
+   "Forskning": 7,
    "Hverdags-AI": 8,
    "Penge \u0026 marked": 8
   },
@@ -229,7 +229,7 @@ window.KOMMANDO_DATA = {
    "Google Gemini": 5,
    "OpenAI Blog": 15,
    "TechCrunch AI": 24,
-   "Google DeepMind": 3,
+   "Google DeepMind": 1,
    "The Verge AI": 11,
    "Ars Technica AI": 5,
    "Anthropic News": 1,
@@ -249,24 +249,24 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/baecf3d2835e9039.webp"
    },
    {
-    "titel": "Introducing GPT-Live-1.2 with full-duplex video",
-    "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "side": "artikel/e451cf9264914a20.html",
-    "kategori": "Lanceringer",
-    "kilde": "OpenAI Blog",
-    "dato": "2026-12-18T08:00:00+00:00",
-    "billede": "data/img/75cac6dd410dfaba.webp"
+    "titel": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "rubrik": "FAA-whistleblower kritiserer SMART-systemets hastige indførelse",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "side": "artikel/d833a98998087d39.html",
+    "kategori": "Samfund \u0026 etik",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-19T20:43:28+00:00",
+    "billede": "data/img/0af62acf3ead6203.webp"
    },
    {
-    "titel": "Thinking Machines launches its real-time AI model in limited preview",
-    "rubrik": "Thinking Machines lader Inkling Interaction tale undervejs",
-    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "side": "artikel/aa114080021af83d.html",
-    "kategori": "Lanceringer",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-18T01:32:25+00:00",
-    "billede": "data/img/4094f54c30b5d3e1.webp"
+    "titel": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "rubrik": "FTC og DOJ kræver kontrol af reverse acquihires",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "side": "artikel/a7c752d18f14ce59.html",
+    "kategori": "Politik \u0026 jura",
+    "kilde": "The Verge AI",
+    "dato": "2026-12-18T17:37:33-05:00",
+    "billede": "data/img/e6f463ad0700636c.webp"
    }
   ],
   "seneste": [
@@ -393,21 +393,21 @@ window.KOMMANDO_DATA = {
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-20T00:21:35.137355+00:00",
+  "opdateret": "2026-12-20T11:29:00.692076+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
   "regelbaseret_udvalg": [],
   "udgivet_udvalg": [
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "https://openai.com/index/introducing-gpt-live-1-2",
-   "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
   ],
   "vaerktoejer": [],
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-20T00:21:34.722153+00:00",
+  "opdateret": "2026-12-20T11:29:00.341468+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -934,8 +934,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-20T00:21:35.137355+00:00",
-  "artikler_i_alt": 68,
+  "opdateret": "2026-12-20T11:29:00.692076+00:00",
+  "artikler_i_alt": 66,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1602,10 +1602,10 @@ window.KOMMANDO_DATA = {
     "kun_aktuel": false,
     "max": 15,
     "aktiv": true,
-    "status": "ok",
-    "fejl": "",
-    "hentet": 15,
-    "i_listen": 3,
+    "status": "fejl",
+    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+    "hentet": 0,
+    "i_listen": 1,
     "som_ekstra": 0,
     "seneste": [
      {
@@ -1614,24 +1614,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-17T02:08:40",
       "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "side": "artikel/2b3a80b64ce1079c.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-      "dato": "2026-12-11T14:59:34",
-      "foerst_set": "2026-12-12T01:52:28",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "side": "artikel/d437024c60f89a44.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-      "dato": "2026-12-01T16:58:29",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "side": "artikel/957ec146a54a1e6a.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1668,12 +1650,12 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-20T00:22:31.470240+00:00",
+  "opdateret": "2026-12-20T11:29:06.620206+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 68,
-  "sidevisninger_i_alt": 133,
+  "besoeg_i_alt": 69,
+  "sidevisninger_i_alt": 134,
   "ai_chat_besoeg": 0,
   "serie": [
    {
@@ -1830,8 +1812,8 @@ window.KOMMANDO_DATA = {
   "sider": [
    {
     "sti": "/",
-    "besoeg": 66,
-    "visninger": 127
+    "besoeg": 67,
+    "visninger": 128
    },
    {
     "sti": "/faq.html",
@@ -1858,7 +1840,7 @@ window.KOMMANDO_DATA = {
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 66
+    "besoeg": 67
    },
    {
     "fra": "www.bing.com",
