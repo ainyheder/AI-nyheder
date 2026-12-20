@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-19T18:01:25.058334+00:00",
- "artikler_i_alt": 71,
+ "opdateret": "2026-12-20T00:21:35.137355+00:00",
+ "artikler_i_alt": 68,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -25,7 +25,12 @@ window.KILDER_STATUS = {
      "under": ""
     }
    ],
-   "overlap": []
+   "overlap": [
+    [
+     "TechCrunch AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "Mistral AI",
@@ -63,7 +68,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 5,
-   "som_ekstra": 1,
+   "som_ekstra": 0,
    "seneste": [
     {
      "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
@@ -73,15 +78,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Neon",
-     "dato": "",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
     },
     {
      "rubrik": "Gemini Helium koder hurtigere til lavere pris",
@@ -141,10 +137,6 @@ window.KILDER_STATUS = {
     [
      "The Verge AI",
      1
-    ],
-    [
-     "Google DeepMind",
-     1
     ]
    ]
   },
@@ -189,7 +181,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 1,
-   "som_ekstra": 2,
+   "som_ekstra": 1,
    "seneste": [
     {
      "rubrik": "GPT-6.3 Astra slår rivaler på Terminal-Bench",
@@ -199,15 +191,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-6.3 Astra ser bevægelse og hører lyd"
-    },
-    {
-     "rubrik": "Google placerer Gemini 4 Neon mellem modeller",
-     "dato": "",
-     "foerst_set": "2026-11-19T13:47:54",
-     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-     "side": "",
-     "hvor": "under",
-     "under": "Google lancerer Gemini 4 Neon til komplekse opgaver"
     },
     {
      "rubrik": "GPT-6.3 Astra laver video med kode",
@@ -223,10 +206,6 @@ window.KILDER_STATUS = {
     [
      "OpenAI Blog",
      1
-    ],
-    [
-     "Google DeepMind",
-     1
     ]
    ]
   },
@@ -240,9 +219,18 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 23,
-   "som_ekstra": 6,
+   "i_listen": 24,
+   "som_ekstra": 7,
    "seneste": [
+    {
+     "rubrik": "Anthropic blokerer AI-forskning i næste Opus",
+     "dato": "",
+     "foerst_set": "2026-12-20T00:21:35",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "side": "",
+     "hvor": "under",
+     "under": "Anthropic blokerer Claude til forskning i træning"
+    },
     {
      "rubrik": "ChatGPT får live video med GPT-Live-1.2",
      "dato": "",
@@ -305,6 +293,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Bjorn Bonebreaker når 850.000 Spotify-lyttere"
+    },
+    {
+     "rubrik": "FAA-whistleblower kritiserer SMART-systemets hastige indførelse",
+     "dato": "2026-12-19T20:43:28",
+     "foerst_set": "2026-12-20T00:21:35",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "side": "artikel/d833a98998087d39.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "EFF kræver fravalg af AI i Google Search",
@@ -404,15 +401,6 @@ window.KILDER_STATUS = {
      "side": "artikel/bb86d3d2955f5d1a.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Tidligere forskere: OpenAI og Anthropic bøjede sikkerhed",
-     "dato": "2026-12-17T00:21:58",
-     "foerst_set": "2026-12-17T02:08:40",
-     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-     "side": "artikel/ced3bc7080bfe395.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -426,6 +414,10 @@ window.KILDER_STATUS = {
     ],
     [
      "Google DeepMind",
+     1
+    ],
+    [
+     "Anthropic News",
      1
     ],
     [
@@ -444,7 +436,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 14,
+   "i_listen": 11,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -579,15 +571,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-14T21:29:01",
      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
      "side": "artikel/efd824ae6af7861e.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Qwen 3.8 Max glemte hack ved NetHack",
-     "dato": "2026-12-12T19:13:02",
-     "foerst_set": "2026-12-12T20:01:02",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-     "side": "artikel/0d5232781e70b182.html",
      "hvor": "forside",
      "under": ""
     }
@@ -880,7 +863,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 15,
-   "i_listen": 4,
+   "i_listen": 3,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -909,28 +892,11 @@ window.KILDER_STATUS = {
      "side": "artikel/957ec146a54a1e6a.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Google lancerer Gemini 4 Neon til komplekse opgaver",
-     "dato": "2026-11-18T21:35:43",
-     "foerst_set": "2026-11-19T01:59:29",
-     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "side": "artikel/88e5a492fec09122.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "TechCrunch AI",
-     1
-    ],
-    [
-     "Google Gemini",
-     1
-    ],
-    [
-     "Simon Willison AI",
      1
     ]
    ]
