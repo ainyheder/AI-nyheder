@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-20T11:29:00.692076+00:00",
- "artikler_i_alt": 66,
+ "opdateret": "2026-12-20T18:06:57.983483+00:00",
+ "artikler_i_alt": 69,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -436,7 +436,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 11,
+   "i_listen": 12,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -474,6 +474,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "OpenAI hævder løsning på Birch og Swinnerton-Dyer",
+     "dato": "2026-12-20T06:59:15",
+     "foerst_set": "2026-12-20T18:06:57",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "side": "artikel/e3c49bf4f5297d4e.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "FTC og DOJ kræver kontrol af reverse acquihires",
@@ -860,10 +869,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 1,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -872,6 +881,24 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-17T02:08:40",
      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
      "side": "artikel/2b3a80b64ce1079c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
      "hvor": "forside",
      "under": ""
     }
