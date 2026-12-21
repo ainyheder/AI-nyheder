@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-21T13:58:18.076919+00:00",
- "artikler_i_alt": 70,
+ "opdateret": "2026-12-21T21:57:51.754244+00:00",
+ "artikler_i_alt": 67,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -162,9 +162,9 @@
    "kun_aktuel": false,
    "max": 12,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "HTTPError: HTTP Error 429: Too Many Requests",
-   "hentet": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 12,
    "i_listen": 0,
    "som_ekstra": 0,
    "seneste": [],
@@ -181,17 +181,8 @@
    "fejl": "",
    "hentet": 10,
    "i_listen": 2,
-   "som_ekstra": 1,
+   "som_ekstra": 0,
    "seneste": [
-    {
-     "rubrik": "GPT-6.3 Astra slår rivaler på Terminal-Bench",
-     "dato": "",
-     "foerst_set": "2026-12-12T01:52:28",
-     "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-     "side": "",
-     "hvor": "under",
-     "under": "GPT-6.3 Astra ser bevægelse og hører lyd"
-    },
     {
      "rubrik": "Willison: kodebrugere og humanister ser AI forskelligt",
      "dato": "2026-12-19T21:53:24",
@@ -211,12 +202,7 @@
      "under": ""
     }
    ],
-   "overlap": [
-    [
-     "OpenAI Blog",
-     1
-    ]
-   ]
+   "overlap": []
   },
   {
    "navn": "TechCrunch AI",
@@ -229,8 +215,17 @@
    "fejl": "",
    "hentet": 10,
    "i_listen": 23,
-   "som_ekstra": 7,
+   "som_ekstra": 8,
    "seneste": [
+    {
+     "rubrik": "Anthropic Sonnet 5.6 får ny 3D-byggefunktion",
+     "dato": "",
+     "foerst_set": "2026-12-21T21:57:51",
+     "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "side": "",
+     "hvor": "under",
+     "under": "Claude Opus 5.6 begrænses i AI-forskning"
+    },
     {
      "rubrik": "Anthropic blokerer AI-forskning i næste Opus",
      "dato": "",
@@ -406,7 +401,7 @@
    "overlap": [
     [
      "The Verge AI",
-     3
+     4
     ],
     [
      "OpenAI Blog",
@@ -436,7 +431,7 @@
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 13,
+   "i_listen": 14,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -476,6 +471,15 @@
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
+     "rubrik": "Claude Opus 5.6 begrænses i AI-forskning",
+     "dato": "2026-12-21T14:00:00",
+     "foerst_set": "2026-12-21T21:57:51",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "side": "artikel/a20eee0a5843347a.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "EIM1 trænede digte til egen dattermodel",
      "dato": "2026-12-20T21:03:04",
      "foerst_set": "2026-12-21T13:58:18",
@@ -495,7 +499,7 @@
     },
     {
      "rubrik": "FTC og DOJ kræver kontrol af reverse acquihires",
-     "dato": "2026-12-18T17:37:33",
+     "dato": "2026-12-18T22:37:33",
      "foerst_set": "2026-12-19T01:00:00",
      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
      "side": "artikel/a7c752d18f14ce59.html",
@@ -513,7 +517,7 @@
     },
     {
      "rubrik": "Meta får syv gasværker trods ny lov",
-     "dato": "2026-12-17T21:01:55",
+     "dato": "2026-12-18T02:01:55",
      "foerst_set": "2026-12-18T11:53:07",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
      "side": "artikel/9a38f7538f226857.html",
@@ -530,20 +534,20 @@
      "under": ""
     },
     {
-     "rubrik": "Google Lyria 4 skitserer sangen før lyd",
-     "dato": "2026-12-15T18:12:17",
-     "foerst_set": "2026-12-16T06:53:51",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-     "side": "artikel/83fb83d1df814040.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "AI-agenter skjuler sidetopgave bedre end før",
      "dato": "2026-12-15T19:00:00",
      "foerst_set": "2026-12-16T06:53:51",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
      "side": "artikel/d83494b1d0966ddf.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google Lyria 4 skitserer sangen før lyd",
+     "dato": "2026-12-15T18:12:17",
+     "foerst_set": "2026-12-16T06:53:51",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+     "side": "artikel/83fb83d1df814040.html",
      "hvor": "forside",
      "under": ""
     },
@@ -573,21 +577,12 @@
      "side": "artikel/2ec8b6a502e41630.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "John Ternus bruger AI mange gange dagligt",
-     "dato": "2026-12-14T17:37:01",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-     "side": "artikel/9cd9a2d51cab79d3.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "TechCrunch AI",
-     3
+     4
     ],
     [
      "Ars Technica AI",
@@ -610,9 +605,9 @@
    "kun_aktuel": false,
    "max": 12,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "HTTPError: HTTP Error 403: Forbidden",
-   "hentet": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 12,
    "i_listen": 5,
    "som_ekstra": 2,
    "seneste": [
@@ -735,7 +730,7 @@
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 15,
+   "i_listen": 13,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -855,10 +850,6 @@
     [
      "The Verge AI",
      1
-    ],
-    [
-     "Simon Willison AI",
-     1
     ]
    ]
   },
@@ -869,10 +860,10 @@
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 15,
-   "i_listen": 3,
+   "status": "fejl",
+   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "hentet": 0,
+   "i_listen": 1,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -881,24 +872,6 @@
      "foerst_set": "2026-12-17T02:08:40",
      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
      "side": "artikel/2b3a80b64ce1079c.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-     "dato": "2026-12-11T14:59:34",
-     "foerst_set": "2026-12-12T01:52:28",
-     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-     "side": "artikel/d437024c60f89a44.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-     "dato": "2026-12-01T16:58:29",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "side": "artikel/957ec146a54a1e6a.html",
      "hvor": "forside",
      "under": ""
     }
