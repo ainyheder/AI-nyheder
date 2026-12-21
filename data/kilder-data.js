@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-21T00:53:32.562397+00:00",
- "artikler_i_alt": 65,
+ "opdateret": "2026-12-21T13:58:18.076919+00:00",
+ "artikler_i_alt": 70,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -162,9 +162,9 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 12,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 12,
+   "status": "fejl",
+   "fejl": "HTTPError: HTTP Error 429: Too Many Requests",
+   "hentet": 0,
    "i_listen": 0,
    "som_ekstra": 0,
    "seneste": [],
@@ -180,7 +180,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 1,
+   "i_listen": 2,
    "som_ekstra": 1,
    "seneste": [
     {
@@ -191,6 +191,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-6.3 Astra ser bevægelse og hører lyd"
+    },
+    {
+     "rubrik": "Willison: kodebrugere og humanister ser AI forskelligt",
+     "dato": "2026-12-19T21:53:24",
+     "foerst_set": "2026-12-20T00:21:35",
+     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "side": "artikel/616a2c53f1a06144.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "GPT-6.3 Astra laver video med kode",
@@ -219,7 +228,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 22,
+   "i_listen": 23,
    "som_ekstra": 7,
    "seneste": [
     {
@@ -284,6 +293,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Apple udskyder Siri Recap og Live Rewind"
+    },
+    {
+     "rubrik": "Astrologi-apps overgår datingapps i Indien",
+     "dato": "2026-12-21T01:00:00",
+     "foerst_set": "2026-12-21T13:58:18",
+     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+     "side": "artikel/7e12dc6a3163db92.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
@@ -383,15 +401,6 @@ window.KILDER_STATUS = {
      "side": "artikel/d20e4172c58ea0b8.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Meta åbner Muse Realtime Voice for udviklere",
-     "dato": "2026-12-17T18:00:31",
-     "foerst_set": "2026-12-17T18:48:19",
-     "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-     "side": "artikel/af6887151699efb2.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -427,7 +436,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 12,
+   "i_listen": 13,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -465,6 +474,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "EIM1 trænede digte til egen dattermodel",
+     "dato": "2026-12-20T21:03:04",
+     "foerst_set": "2026-12-21T13:58:18",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "side": "artikel/67b217a77e66c4a4.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "OpenAI hævder løsning på Birch og Swinnerton-Dyer",
@@ -564,15 +582,6 @@ window.KILDER_STATUS = {
      "side": "artikel/9cd9a2d51cab79d3.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Apple udskyder Siri Recap og Live Rewind",
-     "dato": "2026-12-14T18:16:12",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-     "side": "artikel/efd824ae6af7861e.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -601,9 +610,9 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 12,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 12,
+   "status": "fejl",
+   "fejl": "HTTPError: HTTP Error 403: Forbidden",
+   "hentet": 0,
    "i_listen": 5,
    "som_ekstra": 2,
    "seneste": [
@@ -860,10 +869,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 1,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -872,6 +881,24 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-17T02:08:40",
      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
      "side": "artikel/2b3a80b64ce1079c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
      "hvor": "forside",
      "under": ""
     }
