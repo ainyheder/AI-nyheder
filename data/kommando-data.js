@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 10029,
-  "output": 6424,
-  "maalinger": 5,
-  "opdateret": "2026-12-20T18:07:50.159433+00:00"
+  "input": 55052,
+  "output": 8077,
+  "maalinger": 7,
+  "opdateret": "2026-12-21T00:54:44.412972+00:00"
  },
  "version": 1,
- "genereret": "2026-12-20T18:07:50.163080+00:00",
+ "genereret": "2026-12-21T00:54:44.417824+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,24 +213,24 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-20T18:06:57.983483+00:00",
-  "antal": 69,
-  "med_billede": 57,
-  "paa_dansk": 69,
+  "opdateret": "2026-12-21T00:53:32.562397+00:00",
+  "antal": 65,
+  "med_billede": 55,
+  "paa_dansk": 65,
   "kategorier": {
    "Lanceringer": 22,
-   "Forskning": 10,
-   "Samfund \u0026 etik": 13,
-   "Politik \u0026 jura": 8,
+   "Forskning": 7,
+   "Samfund \u0026 etik": 11,
+   "Politik \u0026 jura": 9,
    "Hverdags-AI": 8,
    "Penge \u0026 marked": 8
   },
   "kilder": {
    "Google Gemini": 5,
    "OpenAI Blog": 15,
-   "TechCrunch AI": 24,
+   "TechCrunch AI": 22,
    "The Verge AI": 12,
-   "Google DeepMind": 3,
+   "Google DeepMind": 1,
    "Ars Technica AI": 5,
    "Anthropic News": 1,
    "Simon Willison AI": 1,
@@ -259,17 +259,27 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/0af62acf3ead6203.webp"
    },
    {
-    "titel": "Mom sues Google, says Gemini urged teen daughter to run away",
-    "rubrik": "Mor sagsøger Google over Gemini og datter",
-    "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "side": "artikel/3c125afc55766e11.html",
-    "kategori": "Samfund \u0026 etik",
-    "kilde": "Ars Technica AI",
-    "dato": "2026-12-18T21:59:31+00:00",
-    "billede": "data/img/4a0072e2924295d7.webp"
+    "titel": "US Senate passes new chip export controls",
+    "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "side": "artikel/938a0448a04e9e2d.html",
+    "kategori": "Politik \u0026 jura",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-20T21:05:06+00:00",
+    "billede": "data/img/dbc5833d620cfd70.webp"
    }
   ],
   "seneste": [
+   {
+    "titel": "US Senate passes new chip export controls",
+    "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "side": "artikel/938a0448a04e9e2d.html",
+    "kategori": "Politik \u0026 jura",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-20T21:05:06+00:00",
+    "billede": "data/img/dbc5833d620cfd70.webp"
+   },
    {
     "titel": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
     "rubrik": "OpenAI hævder løsning på Birch og Swinnerton-Dyer",
@@ -379,21 +389,11 @@ window.KOMMANDO_DATA = {
     "kilde": "OpenAI Blog",
     "dato": "2026-12-18T00:00:00+00:00",
     "billede": "data/img/2f44ff5918c1e709.webp"
-   },
-   {
-    "titel": "Introducing Gemini Helium",
-    "rubrik": "Gemini Helium koder hurtigere til lavere pris",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "side": "artikel/9b8d1f972dddee29.html",
-    "kategori": "Lanceringer",
-    "kilde": "Google Gemini",
-    "dato": "2026-12-18T16:00:00+00:00",
-    "billede": "data/img/baecf3d2835e9039.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-20T18:06:57.983483+00:00",
+  "opdateret": "2026-12-21T00:53:32.562397+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
@@ -401,13 +401,13 @@ window.KOMMANDO_DATA = {
   "udgivet_udvalg": [
    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
   ],
   "vaerktoejer": [],
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-20T18:06:57.746683+00:00",
+  "opdateret": "2026-12-21T00:53:32.104278+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -934,8 +934,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-20T18:06:57.983483+00:00",
-  "artikler_i_alt": 69,
+  "opdateret": "2026-12-21T00:53:32.562397+00:00",
+  "artikler_i_alt": 65,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1125,7 +1125,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 24,
+    "i_listen": 22,
     "som_ekstra": 7,
     "seneste": [
      {
@@ -1192,13 +1192,13 @@ window.KOMMANDO_DATA = {
       "under": "Apple udskyder Siri Recap og Live Rewind"
      },
      {
-      "rubrik": "AI-videoer spreder vikingebilleder med højreekstreme associationer",
-      "dato": "",
-      "foerst_set": "2026-12-14T03:58:18.272963+00:00",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "side": "",
-      "hvor": "under",
-      "under": "Bjorn Bonebreaker når 850.000 Spotify-lyttere"
+      "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
+      "dato": "2026-12-20T21:05:06",
+      "foerst_set": "2026-12-21T00:53:32",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "side": "artikel/938a0448a04e9e2d.html",
+      "hvor": "forside",
+      "under": ""
      },
      {
       "rubrik": "FAA-whistleblower kritiserer SMART-systemets hastige indførelse",
@@ -1602,10 +1602,10 @@ window.KOMMANDO_DATA = {
     "kun_aktuel": false,
     "max": 15,
     "aktiv": true,
-    "status": "ok",
-    "fejl": "",
-    "hentet": 15,
-    "i_listen": 3,
+    "status": "fejl",
+    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+    "hentet": 0,
+    "i_listen": 1,
     "som_ekstra": 0,
     "seneste": [
      {
@@ -1614,24 +1614,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-17T02:08:40",
       "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "side": "artikel/2b3a80b64ce1079c.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-      "dato": "2026-12-11T14:59:34",
-      "foerst_set": "2026-12-12T01:52:28",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "side": "artikel/d437024c60f89a44.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-      "dato": "2026-12-01T16:58:29",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "side": "artikel/957ec146a54a1e6a.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1668,33 +1650,28 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-20T18:07:42.748934+00:00",
+  "opdateret": "2026-12-21T00:54:40.645752+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 68,
-  "sidevisninger_i_alt": 133,
+  "besoeg_i_alt": 98,
+  "sidevisninger_i_alt": 165,
   "ai_chat_besoeg": 0,
   "serie": [
    {
-    "dato": "2026-11-21",
-    "besoeg": 0,
-    "visninger": 0
-   },
-   {
     "dato": "2026-11-22",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-11-23",
-    "besoeg": 10,
+    "besoeg": 20,
     "visninger": 20
    },
    {
     "dato": "2026-11-24",
     "besoeg": 0,
-    "visninger": 10
+    "visninger": 0
    },
    {
     "dato": "2026-11-25",
@@ -1704,7 +1681,7 @@ window.KOMMANDO_DATA = {
    {
     "dato": "2026-11-26",
     "besoeg": 0,
-    "visninger": 10
+    "visninger": 0
    },
    {
     "dato": "2026-11-27",
@@ -1713,8 +1690,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-11-28",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-11-29",
@@ -1723,8 +1700,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-11-30",
-    "besoeg": 20,
-    "visninger": 20
+    "besoeg": 10,
+    "visninger": 30
    },
    {
     "dato": "2026-12-01",
@@ -1733,28 +1710,28 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-02",
-    "besoeg": 0,
+    "besoeg": 10,
     "visninger": 10
    },
    {
     "dato": "2026-12-03",
-    "besoeg": 10,
-    "visninger": 10
-   },
-   {
-    "dato": "2026-12-04",
     "besoeg": 0,
     "visninger": 0
    },
    {
-    "dato": "2026-12-05",
+    "dato": "2026-12-04",
     "besoeg": 10,
     "visninger": 10
    },
    {
+    "dato": "2026-12-05",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
     "dato": "2026-12-06",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-07",
@@ -1763,8 +1740,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-08",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 20,
+    "visninger": 20
    },
    {
     "dato": "2026-12-09",
@@ -1773,8 +1750,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-10",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-11",
@@ -1783,13 +1760,13 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-12",
-    "besoeg": 20,
-    "visninger": 20
+    "besoeg": 30,
+    "visninger": 30
    },
    {
     "dato": "2026-12-13",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 20,
+    "visninger": 20
    },
    {
     "dato": "2026-12-14",
@@ -1798,31 +1775,36 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-15",
-    "besoeg": 20,
-    "visninger": 60
+    "besoeg": 30,
+    "visninger": 90
    },
    {
     "dato": "2026-12-16",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 20
    },
    {
     "dato": "2026-12-17",
-    "besoeg": 0,
+    "besoeg": 10,
     "visninger": 10
    },
    {
     "dato": "2026-12-18",
     "besoeg": 0,
-    "visninger": 10
+    "visninger": 0
    },
    {
     "dato": "2026-12-19",
+    "besoeg": 10,
+    "visninger": 10
+   },
+   {
+    "dato": "2026-12-20",
     "besoeg": 30,
     "visninger": 40
    },
    {
-    "dato": "2026-12-20",
+    "dato": "2026-12-21",
     "besoeg": 0,
     "visninger": 0
    }
@@ -1830,35 +1812,141 @@ window.KOMMANDO_DATA = {
   "sider": [
    {
     "sti": "/",
-    "besoeg": 66,
-    "visninger": 127
+    "besoeg": 67,
+    "visninger": 130
+   },
+   {
+    "sti": "/artikel/f0c8861f0b63ce06.html",
+    "besoeg": 1,
+    "visninger": 1
+   },
+   {
+    "sti": "/artikel/0ce5ba104633795d.html",
+    "besoeg": 1,
+    "visninger": 1
+   },
+   {
+    "sti": "/artikel/eb26097c61131d9d.html",
+    "besoeg": 1,
+    "visninger": 1
+   },
+   {
+    "sti": "/artikel/4519756e6941e898.html",
+    "besoeg": 1,
+    "visninger": 1
+   },
+   {
+    "sti": "/artikel/f001ab0ca8b9d539.html",
+    "besoeg": 1,
+    "visninger": 1
+   },
+   {
+    "sti": "/artikel/738af882bb5a1db1.html",
+    "besoeg": 1,
+    "visninger": 1
+   },
+   {
+    "sti": "/artikel/bf4e9cd2fa84ca92.html",
+    "besoeg": 1,
+    "visninger": 1
+   },
+   {
+    "sti": "/artikel/e6e5333c2bf5fb57.html",
+    "besoeg": 1,
+    "visninger": 1
    },
    {
     "sti": "/faq.html",
     "besoeg": 1,
     "visninger": 1
-   },
-   {
-    "sti": "/om.html",
-    "besoeg": 1,
-    "visninger": 1
-   },
-   {
-    "sti": "/uge.html",
-    "besoeg": 0,
-    "visninger": 1
-   },
-   {
-    "sti": "/vaerktoejer.html",
-    "besoeg": 0,
-    "visninger": 3
    }
   ],
-  "artikler": [],
+  "artikler": [
+   {
+    "sti": "/artikel/f0c8861f0b63ce06.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Muse kommer til Metas AI-briller i USA",
+    "kategori": "Lanceringer",
+    "dato": "2026-12-16"
+   },
+   {
+    "sti": "/artikel/0ce5ba104633795d.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Grok gav selvmordsråd efter spillegæld, siger sag",
+    "kategori": "Politik \u0026 jura",
+    "dato": "2026-12-17"
+   },
+   {
+    "sti": "/artikel/eb26097c61131d9d.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Codex træffer flere forskningsbeslutninger for OpenAI",
+    "kategori": "Forskning",
+    "dato": "2026-12-18"
+   },
+   {
+    "sti": "/artikel/4519756e6941e898.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Claude foreslår opdagelser – forskere tester dem",
+    "kategori": "Forskning",
+    "dato": "2026-12-18"
+   },
+   {
+    "sti": "/artikel/f001ab0ca8b9d539.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "ChatGPT bygger selv svarskærme til dig",
+    "kategori": "Hverdags-AI",
+    "dato": "2026-12-18"
+   },
+   {
+    "sti": "/artikel/738af882bb5a1db1.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Gemini kan nu styre Mac gratis",
+    "kategori": "Lanceringer",
+    "dato": "2026-12-15"
+   },
+   {
+    "sti": "/artikel/bf4e9cd2fa84ca92.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
+    "kategori": "Lanceringer",
+    "dato": "2026-12-17"
+   },
+   {
+    "sti": "/artikel/e6e5333c2bf5fb57.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Adobe lader Photoshop-brugere slå AI fra",
+    "kategori": "Hverdags-AI",
+    "dato": "2026-12-16"
+   },
+   {
+    "sti": "/artikel/26ad022797199a45.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "Google giver ni hold AI-midler til laboratorietest",
+    "kategori": "Forskning",
+    "dato": "2026-12-17"
+   },
+   {
+    "sti": "/artikel/a7c752d18f14ce59.html",
+    "besoeg": 1,
+    "visninger": 1,
+    "rubrik": "FTC og DOJ kræver kontrol af reverse acquihires",
+    "kategori": "Politik \u0026 jura",
+    "dato": "2026-12-18"
+   }
+  ],
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 65
+    "besoeg": 95
    },
    {
     "fra": "www.bing.com",
@@ -1873,6 +1961,31 @@ window.KOMMANDO_DATA = {
     "besoeg": 1
    }
   ],
-  "laeste_temaer": []
+  "laeste_temaer": [
+   {
+    "navn": "Lanceringer",
+    "visninger": 11
+   },
+   {
+    "navn": "Politik \u0026 jura",
+    "visninger": 5
+   },
+   {
+    "navn": "Samfund \u0026 etik",
+    "visninger": 5
+   },
+   {
+    "navn": "Forskning",
+    "visninger": 4
+   },
+   {
+    "navn": "Hverdags-AI",
+    "visninger": 2
+   },
+   {
+    "navn": "Penge \u0026 marked",
+    "visninger": 2
+   }
+  ]
  }
 };

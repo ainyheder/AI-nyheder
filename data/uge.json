@@ -1,54 +1,10 @@
 {
- "rubrik": "Specialmodeller, live stemme og nye kontrolkrav",
- "indledning": "Ugen bød på hurtigere kode- og beslutningsmodeller, stemmer der ser med, og nye forsøg på at bremse de mest følsomme forskningsopgaver.",
+ "rubrik": "Billigere, smallere og altid på: ugen da modellerne specialiserede sig",
+ "indledning": "Ugens vigtigste forandring er ikke én større alt-mulig-model, men flere snævre modeller til stemme, beslutninger, kode og cyberforsvar – hver med fart, pris eller adgang som salgsargument.",
  "historier": [
   {
-   "overskrift": "GPT-Live-1.2 ser, mens den lytter og taler",
-   "tekst": "OpenAI lancerer GPT-Live-1.2, som lytter, taler og ser kamera eller delt skærm i realtid. Modellen er nu standardstemme for betalende brugere i ChatGPT, mens GPT-Live-1.2 Quip er standard for Free- og Go-brugere. Live video rulles ud på iOS og Android, og udviklere kan bruge modellen via API.",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2",
-   "kategori": "Lanceringer",
-   "billede": "data/img/75cac6dd410dfaba.webp",
-   "dato": "2026-12-18T08:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "rubrik": "ChatGPT får live video med GPT-Live-1.2",
-     "resume_da": "Du kan vise ChatGPT dine omgivelser eller dele telefonens skærm og få svar under en stemmesamtale.",
-     "dato": "2026-12-18T16:00:00+00:00",
-     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
-    }
-   ],
-   "titel": "Introducing GPT-Live-1.2 with full-duplex video",
-   "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
-   "resume_da": "OpenAIs nye stemmemodel følger live kamera og skærm, mens den lytter og svarer. Den erstatter standardstemmen for betalende brugere i ChatGPT.",
-   "artikel_signatur": "8e8c20545a95a0c0622f14ec2ffab9605070bb2088cfb2061bc83d245a79c882"
-  },
-  {
-   "overskrift": "Gemini Helium koder hurtigere og billigere",
-   "tekst": "Google lancerer Gemini Helium til kode og lange arbejdsforløb. Google oplyser, at modellen ved normal tænkeniveau matcher forgængeren Gemini Hydrogen, men bruger over 40 procent færre tokens, altså små tekststykker. I Googles egne tests faldt den anslåede pris pr. kodetrin med 20-30 procent ved medium niveau.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/baecf3d2835e9039.webp",
-   "dato": "2026-12-18T16:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "Ars Technica AI",
-     "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-     "rubrik": "Gemini Helium erstatter Hydrogen med bedre score",
-     "resume_da": "Den lettere model bruger færre tokens, koster det samme og når markedet i Gemini-appen og som udviklerværktøj med det samme.",
-     "dato": "2026-12-18T16:33:45+00:00",
-     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
-    }
-   ],
-   "titel": "Introducing Gemini Helium",
-   "rubrik": "Gemini Helium koder hurtigere til lavere pris",
-   "resume_da": "Google lancerer Gemini Helium til kode og lange arbejdsgange. Modellen matcher større modeller på flere tests, bruger færre tekststykker undervejs og koster mindre pr. opgave.",
-   "artikel_signatur": "291e0d31de510fa9b0e48315cff571a683c3b4551471d1b2e5fb29b2875a247c"
-  },
-  {
-   "overskrift": "Gemini Titanium fandt over 100 zero-days",
-   "tekst": "Google DeepMind introducerer Gemini Titanium til cyberforsvar. Fem sikkerhedsforskere testede den i 48 timer og rapporterede over 100 hidtil ukendte sårbarheder, såkaldte zero-days, i kritiske systemer. Adgangen er begrænset til betroede partnere gennem Fairwind Beacon, og fundene går gennem ansvarlig offentliggørelse til ejerne.",
+   "overskrift": "Gemini Titanium finder over 100 zero-days",
+   "tekst": "Google DeepMind har lanceret Gemini Titanium til cyberforsvar, som skal finde sårbarheder, teste udnyttelse og hjælpe med rettelser. I en tidlig test fandt fem forskergrupper på 48 timer over 100 hidtil ukendte zero-days i kritiske systemer. Adgangen er begrænset til betroede partnere gennem Fairwind Beacon, og fundene går gennem ansvarlig offentliggørelse.",
    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "kategori": "Lanceringer",
    "billede": "data/img/1be95ee6027b7a73.webp",
@@ -69,21 +25,52 @@
    "artikel_signatur": "1e7a344b5b348e1713685954eeda119537508437911bd09b177fe12765a7c6ad"
   },
   {
-   "overskrift": "Mistral lancerer Nano og Flash 5",
-   "tekst": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen. Flash 5 har 422 milliarder parametre og er ifølge Mistral syv gange mindre end Moonshots Kimi K3.1. Nano kan køre på én Nvidia H100-chip, mens Flash 5 kræver otte H100 eller tilsvarende.",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "overskrift": "Gemini Helium koder hurtigere til lavere pris",
+   "tekst": "Google har lanceret Gemini Helium til kode og lange, gentagne arbejdsgange, hvor den skal være hurtigere og billigere end Gemini Hydrogen. Ved normalt tænkeniveau matcher den Hydrogens højeste resultat med over 40 procent færre tokens i svaret, oplyser Google. Modellen koster 1,50 dollar pr. million ind-token og 7,50 dollar pr. million ud-token.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "kategori": "Lanceringer",
-   "billede": "",
-   "dato": "2026-12-17T18:29:37+00:00",
-   "andre": [],
-   "titel": "Mistral takes aim at China’s open AI dominance with two new models",
-   "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
-   "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
-   "artikel_signatur": "095eab999ceead85dc28a8f1fc32f8ba1d827cede560df9c1fdfa3b9368a59b9"
+   "billede": "data/img/baecf3d2835e9039.webp",
+   "dato": "2026-12-18T16:00:00+00:00",
+   "andre": [
+    {
+     "kilde": "Ars Technica AI",
+     "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "rubrik": "Gemini Helium erstatter Hydrogen med bedre score",
+     "resume_da": "Den lettere model bruger færre tokens, koster det samme og når markedet i Gemini-appen og som udviklerværktøj med det samme.",
+     "dato": "2026-12-18T16:33:45+00:00",
+     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
+    }
+   ],
+   "titel": "Introducing Gemini Helium",
+   "rubrik": "Gemini Helium koder hurtigere til lavere pris",
+   "resume_da": "Google lancerer Gemini Helium til kode og lange arbejdsgange. Modellen matcher større modeller på flere tests, bruger færre tekststykker undervejs og koster mindre pr. opgave.",
+   "artikel_signatur": "291e0d31de510fa9b0e48315cff571a683c3b4551471d1b2e5fb29b2875a247c"
   },
   {
-   "overskrift": "Nvidia lancerer åben beslutningsmodel",
-   "tekst": "Nvidia lancerer Nemotron 3.5 Decision, en åben beslutningsmodel med 8 milliarder parametre til enkle, gentagelige valg. Vægtene kan hentes frit fra Hugging Face og eftertrænes på egne data, oplyser Nvidia. Er sandsynligheden for et valg lav, lover Nvidia, at opgaven kan videregives til en større model eller et menneske.",
+   "overskrift": "GPT-Live-1.2 kan nu se, mens den taler",
+   "tekst": "OpenAI lancerer GPT-Live-1.2, som kan lytte, tale og se gennem live kamera eller skærmdeling i samme samtale. Modellen er nu standardstemme for betalende brugere i ChatGPT, mens en Quip-version gælder for Free- og Go-brugere. OpenAI siger, at den bedre vurderer, hvornår den skal tale, holde pause eller rette brugeren undervejs.",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "kategori": "Lanceringer",
+   "billede": "data/img/75cac6dd410dfaba.webp",
+   "dato": "2026-12-18T08:00:00+00:00",
+   "andre": [
+    {
+     "kilde": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "rubrik": "ChatGPT får live video med GPT-Live-1.2",
+     "resume_da": "Du kan vise ChatGPT dine omgivelser eller dele telefonens skærm og få svar under en stemmesamtale.",
+     "dato": "2026-12-18T16:00:00+00:00",
+     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
+    }
+   ],
+   "titel": "Introducing GPT-Live-1.2 with full-duplex video",
+   "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
+   "resume_da": "OpenAIs nye stemmemodel følger live kamera og skærm, mens den lytter og svarer. Den erstatter standardstemmen for betalende brugere i ChatGPT.",
+   "artikel_signatur": "8e8c20545a95a0c0622f14ec2ffab9605070bb2088cfb2061bc83d245a79c882"
+  },
+  {
+   "overskrift": "Nvidia lancerer Nemotron 3.5 Decision som åben beslutningsmodel",
+   "tekst": "Nvidia har lanceret Nemotron 3.5 Decision, en åben beslutningsmodel med otte milliarder parametre til hurtige, gentagelige valg for AI-agenter. Vægtene kan hentes fra Hugging Face og eftertrænes på egne data. Nvidia lover sikkerhedstjek, hvor usikre valg sendes videre til en større model eller et menneske; det er producentens egne oplysninger.",
    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
    "kategori": "Lanceringer",
    "billede": "data/img/c6d3bc34f15a8031.webp",
@@ -95,61 +82,65 @@
    "artikel_signatur": "1f24439a216e787be7a084a551de0742c3795afb6430bafb697ec55bbeb09330"
   },
   {
-   "overskrift": "Anthropic vil blokere forskning i grundtræning",
-   "tekst": "Anthropic vil fra næste Opus-model blokere synligt arbejde med grundtræning, såkaldt pretraining, og lade opgaven falde tilbage til en ældre Claude-model. Virksomheden vil også ændre træningen af offentlige modeller, så nye versioner bliver langsommere bedre til selve AI-forskning. Målet er at give regler og sikkerhedsarbejde mere tid.",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "kategori": "Samfund & etik",
-   "billede": "data/img/1be0c10a58238477.webp",
-   "dato": "2026-12-18T00:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-     "rubrik": "Anthropic blokerer AI-forskning i næste Opus",
-     "resume_da": "Anthropic vil i næste Opus blokere forskning i pretraining, så AI ikke selv accelererer mod farligere modeller. Blokerede brugere kan fortsætte på en ældre model.",
-     "dato": "2026-12-19T20:05:57+00:00",
-     "foerst_set": "2026-12-20T00:21:35.137355+00:00"
-    }
-   ],
-   "titel": "Expanding our safeguards on AI research",
-   "rubrik": "Anthropic blokerer Claude til forskning i træning",
-   "resume_da": "Næste Opus-model skal stoppe synligt ved grundtræning og falde tilbage til en ældre model. Ændringer i selve træningen af offentlige Claude-modeller skal også sænke tempoet.",
-   "artikel_signatur": "5d42353e9000c521175b7bd5b8cb793a666ea0d4a79088ac7de585161fbc0e85"
+   "overskrift": "Gemini Decision 2 scorer 79 på millisekunder",
+   "tekst": "Google lancerer Gemini Decision 2, som i én gennemgang kan bedømme tekst, billeder, lyd, video og PDF mod hundredvis af faste ja/nej-spørgsmål, flervalg eller rubrikker. Den returnerer sandsynligheder på 120-170 millisekunder og deler førstepladsen på Artificial Analysis Decision Index med scoren 79, oplyser Google. Input faktureres én gang pr. forespørgsel.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "kategori": "Lanceringer",
+   "billede": "data/img/4533f79f0fd6f283.webp",
+   "dato": "2026-12-15T21:00:00+00:00",
+   "andre": [],
+   "titel": "Gemini Decision 2: A frontier decision model",
+   "rubrik": "Gemini Decision 2 scorer 79 og svarer på millisekunder",
+   "resume_da": "Modellen bedømmer tekst, billeder, lyd, video og PDF mod mange faste spørgsmål på én gang, uden gebyr for outputtokens.",
+   "artikel_signatur": "ad12e0874a1652b85f493ebeed325c8bd60f8b37ffb402677e348251f445885b"
+  },
+  {
+   "overskrift": "Mistral udfordrer Kinas åbne AI med Nano og Flash 5",
+   "tekst": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler ved en brøkdel af størrelsen og omkostningen. Flash 5 beskrives som på niveau med DeepSeek V4.1 Flash, mens Nano skal kunne køre på én Nvidia H100-chip. Mistral fremhæver træning med data fra Mistral eller Nvidia og eftertræning på egen infrastruktur i Europa.",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "kategori": "Lanceringer",
+   "billede": "",
+   "dato": "2026-12-17T18:29:37+00:00",
+   "andre": [],
+   "titel": "Mistral takes aim at China’s open AI dominance with two new models",
+   "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
+   "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
+   "artikel_signatur": "095eab999ceead85dc28a8f1fc32f8ba1d827cede560df9c1fdfa3b9368a59b9"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens tydeligste skift er ikke kun større modeller, men mere specialiserede og umiddelbare værktøjer. OpenAI lader GPT-Live-1.2 se kamera og skærm, mens den taler, så vejledning kan følge med i en sammensætning, en plante eller en formular, uden at brugeren først skal sende et foto. Det peger samme vej som de øvrige stemme- og agentfunktioner i ugen, men her bliver adgangen konkret: modellen er standardstemme i ChatGPT for betalende brugere og kommer til udviklere via API.",
+   "tekst": "Periodens gennemgående træk er specialisering frem for størrelse alene. Googles Gemini Helium er bygget til kode og virksomhedsopgaver, der gentages i stort antal, og Google oppgiver lavere pris pr. opgave og færre tokens end forgængeren. Samme logik ses i Gemini Titanium, der ikke skriver generelle svar, men skal finde fejl, afprøve udnyttelse og hjælpe med rettelser. At fem forskerhold på 48 timer rapporterede over 100 ukendte zero-days viser potentialet, men adgangen er bevidst snæver via Fairwind Beacon, og fundene skal først offentliggøres ansvarligt.",
    "links": [
-    "https://openai.com/index/introducing-gpt-live-1-2"
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
    ]
   },
   {
-   "tekst": "Pris og hastighed bliver samtidig et kapløb. Gemini Helium skal ifølge Google matche Hydrogens bedste resultat med færre tokens og gennemføre kodetrinnene op til dobbelt så hurtigt ved højeste tænkeniveau. Mistral går samme retning fra den modsatte side med mindre modeller, der ifølge firmaet kan ligge tæt på større rivaler, og Nvidia Nemotron 3.5 Decision flytter enkle valg væk fra de store sprogmodeller til en åben model, der kan eftertrænes og, ifølge Nvidia, sende usikre valg videre. Fælles er et løfte om lavere omkostninger pr. opgave, men tallene for Helium, Mistral og Nemotron er i materialet overvejende producenternes egne påstande.",
+   "tekst": "Beslutningsmodellerne gør specialiseringen konkret: I stedet for at generere en lang forklaring returnerer de sandsynligheder for faste spørgsmål. Gemini Decision 2 kan stille hundredvis af spørgsmål til samme dokument, billede, lyd eller video i én gennemgang, mens Nvidias åbne Nemotron 3.5 Decision kan hentes frit og eftertrænes på egne data. Forskellen er adgang, ikke kun tempo: Google sælger en færdig API-tjeneste, mens Nvidia giver vægtene væk og lover, at usikre valg kan sendes videre til større model eller menneske.",
    "links": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
    ]
   },
   {
-   "tekst": "Jo mere modellerne rykker ind i sikkerhed og forskning, jo tydeligere bliver grænsen for deres adgang. Gemini Titanium skal finde, teste udnyttelse af og hjælpe med at rette fejl, og i den begrænsede test fandt udvalgte forskere over 100 ukendte sårbarheder på 48 timer. Anthropic trækker modsat adgangen ind og vil blokere offentlige brugere i grundtræningsforskning, netop fordi effektivitetsfund kan spredes hurtigt. Læseren står derfor med to sider af samme udvikling: hverdagsopgaver og kodning gøres billigere og mere løbende, mens de mest følsomme evner i stigende grad låses til godkendte partnere eller synligt stoppes.",
+   "tekst": "Samtidig rykker modellerne tættere på brugeren i øjeblikket. GPT-Live-1.2 bliver standardstemme i ChatGPT og kan følge live kamera og skærm, mens den taler, så vejledning kan ske undervejs i stedet for via stillbilleder bagefter. Mistrals Nano og Flash 5 peger modsat på, at kapacitet også kan gøres mindre og mere kontrollerbar i Europa. Sammen tegner ugen et marked, hvor værdien i stigende grad afgøres af opgave, latenstid, pris pr. kald og hvem der kontrollerer data og infrastruktur.",
    "links": [
-    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
    ]
   }
  ],
- "tendens": "Flere af ugens hastigheds- og sikkerhedstal kommer fra producenterne selv eller begrænsede partnerforsøg, så de næste uafhængige målinger af Helium, Titanium og beslutningsmodellerne er afgørende for, hvor store fremskridtene reelt er.",
+ "tendens": "",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "42f6f9a08d2a2741e700d7a5ee81a204276c91be45ccc76443249ea8e19c2410",
- "dato": "2026-12-20T00:22:22.862648+00:00",
- "opdateret": "2026-12-20T18:07:42.572715+00:00",
- "periode_fra": "2026-12-12T23:00:00+00:00",
- "periode_til": "2026-12-19T23:00:00+00:00",
+ "basis_signatur": "b89b52fbccca7da52decdcc34f980a1b0f2dfc2e696841c1f1a1f03d38564e7c",
+ "dato": "2026-12-21T00:54:29.166773+00:00",
+ "opdateret": "2026-12-21T00:54:29.166773+00:00",
+ "periode_fra": "2026-12-13T23:00:00+00:00",
+ "periode_til": "2026-12-20T23:00:00+00:00",
  "stats": {
-  "historier": 63,
-  "kilder": 9
+  "historier": 61,
+  "kilder": 8
  }
 }

@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-20T18:06:57.983483+00:00",
- "artikler_i_alt": 69,
+ "opdateret": "2026-12-21T00:53:32.562397+00:00",
+ "artikler_i_alt": 65,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -219,7 +219,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 24,
+   "i_listen": 22,
    "som_ekstra": 7,
    "seneste": [
     {
@@ -286,13 +286,13 @@ window.KILDER_STATUS = {
      "under": "Apple udskyder Siri Recap og Live Rewind"
     },
     {
-     "rubrik": "AI-videoer spreder vikingebilleder med højreekstreme associationer",
-     "dato": "",
-     "foerst_set": "2026-12-14T03:58:18.272963+00:00",
-     "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-     "side": "",
-     "hvor": "under",
-     "under": "Bjorn Bonebreaker når 850.000 Spotify-lyttere"
+     "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
+     "dato": "2026-12-20T21:05:06",
+     "foerst_set": "2026-12-21T00:53:32",
+     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "side": "artikel/938a0448a04e9e2d.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "FAA-whistleblower kritiserer SMART-systemets hastige indførelse",
@@ -390,15 +390,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-17T18:48:19",
      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
      "side": "artikel/af6887151699efb2.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Meta Muse kan nu lave billeder og videoer",
-     "dato": "2026-12-17T01:09:22",
-     "foerst_set": "2026-12-17T02:08:40",
-     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-     "side": "artikel/bb86d3d2955f5d1a.html",
      "hvor": "forside",
      "under": ""
     }
@@ -869,10 +860,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 15,
-   "i_listen": 3,
+   "status": "fejl",
+   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "hentet": 0,
+   "i_listen": 1,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -881,24 +872,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-17T02:08:40",
      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
      "side": "artikel/2b3a80b64ce1079c.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-     "dato": "2026-12-11T14:59:34",
-     "foerst_set": "2026-12-12T01:52:28",
-     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-     "side": "artikel/d437024c60f89a44.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-     "dato": "2026-12-01T16:58:29",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "side": "artikel/957ec146a54a1e6a.html",
      "hvor": "forside",
      "under": ""
     }
