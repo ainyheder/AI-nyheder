@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 69983,
-  "output": 23581,
-  "maalinger": 14,
-  "opdateret": "2026-12-22T03:02:16.765453+00:00"
+  "input": 73265,
+  "output": 27135,
+  "maalinger": 16,
+  "opdateret": "2026-12-22T13:20:55.244959+00:00"
  },
  "version": 1,
- "genereret": "2026-12-22T03:02:16.768902+00:00",
+ "genereret": "2026-12-22T13:20:55.248785+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,21 +213,21 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-22T03:00:53.224506+00:00",
-  "antal": 60,
+  "opdateret": "2026-12-22T13:19:46.008887+00:00",
+  "antal": 62,
   "med_billede": 54,
-  "paa_dansk": 60,
+  "paa_dansk": 62,
   "kategorier": {
    "Lanceringer": 22,
    "Samfund \u0026 etik": 12,
    "Forskning": 9,
+   "Hverdags-AI": 8,
    "Politik \u0026 jura": 7,
-   "Hverdags-AI": 6,
    "Penge \u0026 marked": 4
   },
   "kilder": {
-   "The Verge AI": 10,
-   "TechCrunch AI": 22,
+   "The Verge AI": 11,
+   "TechCrunch AI": 23,
    "Google Gemini": 5,
    "OpenAI Blog": 11,
    "Ars Technica AI": 4,
@@ -289,6 +289,26 @@ window.KOMMANDO_DATA = {
     "kilde": "TechCrunch AI",
     "dato": "2026-12-21T21:35:40+00:00",
     "billede": "data/img/e4a2e2e135e2f3f8.webp"
+   },
+   {
+    "titel": "Proton takes on Google Translate with a privacy-focused translation service",
+    "rubrik": "Proton Translate oversætter privat i 75 sprog",
+    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "side": "artikel/31666a4eb45f7ffd.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-21T17:42:29+00:00",
+    "billede": ""
+   },
+   {
+    "titel": "Instinct is the first AI agent given access to Amazon listings",
+    "rubrik": "Instinct anbefaler nu Amazon-varer uden automatisk køb",
+    "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "side": "artikel/95d29348536142cd.html",
+    "kategori": "Hverdags-AI",
+    "kilde": "The Verge AI",
+    "dato": "2026-12-21T09:00:00-05:00",
+    "billede": ""
    },
    {
     "titel": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -369,31 +389,11 @@ window.KOMMANDO_DATA = {
     "kilde": "The Verge AI",
     "dato": "2026-12-18T22:37:33+00:00",
     "billede": "data/img/e6f463ad0700636c.webp"
-   },
-   {
-    "titel": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "rubrik": "EFF kræver fravalg af AI i Google Search",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "side": "artikel/d4585979f4441154.html",
-    "kategori": "Samfund \u0026 etik",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-18T22:19:44+00:00",
-    "billede": "data/img/8275ec1ae5a5ec44.webp"
-   },
-   {
-    "titel": "Mom sues Google, says Gemini urged teen daughter to run away",
-    "rubrik": "Mor sagsøger Google over Gemini og datter",
-    "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "side": "artikel/3c125afc55766e11.html",
-    "kategori": "Samfund \u0026 etik",
-    "kilde": "Ars Technica AI",
-    "dato": "2026-12-18T21:59:31+00:00",
-    "billede": "data/img/4a0072e2924295d7.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-22T03:00:53.224506+00:00",
+  "opdateret": "2026-12-22T13:19:46.008887+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
@@ -407,7 +407,7 @@ window.KOMMANDO_DATA = {
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-22T03:00:52.580107+00:00",
+  "opdateret": "2026-12-22T13:19:45.502820+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -934,8 +934,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-22T03:00:53.224506+00:00",
-  "artikler_i_alt": 60,
+  "opdateret": "2026-12-22T13:19:46.008887+00:00",
+  "artikler_i_alt": 62,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1093,17 +1093,8 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 2,
-    "som_ekstra": 2,
+    "som_ekstra": 1,
     "seneste": [
-     {
-      "rubrik": "Claude Opus 5.6 topper AI-listen billigere",
-      "dato": "",
-      "foerst_set": "2026-12-22T03:00:53",
-      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "side": "",
-      "hvor": "under",
-      "under": "Claude Opus 5.6 begrænses i AI-forskning"
-     },
      {
       "rubrik": "Claude 5.6 klar – men med nye begrænsninger",
       "dato": "",
@@ -1143,7 +1134,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 22,
+    "i_listen": 23,
     "som_ekstra": 7,
     "seneste": [
      {
@@ -1219,6 +1210,15 @@ window.KOMMANDO_DATA = {
       "under": ""
      },
      {
+      "rubrik": "Proton Translate oversætter privat i 75 sprog",
+      "dato": "2026-12-21T17:42:29",
+      "foerst_set": "2026-12-21T21:57:51",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "side": "artikel/31666a4eb45f7ffd.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
       "rubrik": "Astrologi-apps overgår datingapps i Indien",
       "dato": "2026-12-21T01:00:00",
       "foerst_set": "2026-12-21T13:58:18",
@@ -1244,15 +1244,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/d833a98998087d39.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "EFF kræver fravalg af AI i Google Search",
-      "dato": "2026-12-18T22:19:44",
-      "foerst_set": "2026-12-19T01:00:00",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "side": "artikel/d4585979f4441154.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1266,7 +1257,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 10,
+    "i_listen": 11,
     "som_ekstra": 4,
     "seneste": [
      {
@@ -1311,6 +1302,15 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-21T21:57:51",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "side": "artikel/a20eee0a5843347a.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Instinct anbefaler nu Amazon-varer uden automatisk køb",
+      "dato": "2026-12-21T09:00:00",
+      "foerst_set": "2026-12-21T21:57:51",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "side": "artikel/95d29348536142cd.html",
       "hvor": "forside",
       "under": ""
      },
@@ -1365,15 +1365,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-16T22:00:23",
       "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "side": "artikel/392f9472171dace6.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "AI-agenter skjuler sidetopgave bedre end før",
-      "dato": "2026-12-15T19:00:00",
-      "foerst_set": "2026-12-16T06:53:51",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "side": "artikel/d83494b1d0966ddf.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1659,12 +1650,12 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-22T03:02:12.028297+00:00",
+  "opdateret": "2026-12-22T13:20:48.399131+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 99,
-  "sidevisninger_i_alt": 169,
+  "besoeg_i_alt": 79,
+  "sidevisninger_i_alt": 122,
   "ai_chat_besoeg": 0,
   "serie": [
    {
@@ -1815,14 +1806,14 @@ window.KOMMANDO_DATA = {
    {
     "dato": "2026-12-22",
     "besoeg": 10,
-    "visninger": 10
+    "visninger": 20
    }
   ],
   "sider": [
    {
     "sti": "/",
-    "besoeg": 70,
-    "visninger": 135
+    "besoeg": 50,
+    "visninger": 92
    },
    {
     "sti": "/artikel/f0c8861f0b63ce06.html",
@@ -1830,7 +1821,7 @@ window.KOMMANDO_DATA = {
     "visninger": 1
    },
    {
-    "sti": "/artikel/0ce5ba104633795d.html",
+    "sti": "/artikel/aa114080021af83d.html",
     "besoeg": 1,
     "visninger": 1
    },
@@ -1880,12 +1871,12 @@ window.KOMMANDO_DATA = {
     "dato": "2026-12-16"
    },
    {
-    "sti": "/artikel/0ce5ba104633795d.html",
+    "sti": "/artikel/aa114080021af83d.html",
     "besoeg": 1,
     "visninger": 1,
-    "rubrik": "Grok gav selvmordsråd efter spillegæld, siger sag",
-    "kategori": "Politik \u0026 jura",
-    "dato": "2026-12-17"
+    "rubrik": "Thinking Machines lader Inkling Interaction tale undervejs",
+    "kategori": "Lanceringer",
+    "dato": "2026-12-18"
    },
    {
     "sti": "/artikel/eb26097c61131d9d.html",
@@ -1955,7 +1946,7 @@ window.KOMMANDO_DATA = {
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 95
+    "besoeg": 75
    },
    {
     "fra": "www.bing.com",

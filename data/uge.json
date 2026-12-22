@@ -1,10 +1,10 @@
 {
- "rubrik": "Fra bredere adgang til kontrolleret adgang",
- "indledning": "Ugens vigtigste forandring er, at nye modeller både bliver mere specialiserede og mere afgrænsede: evnerne rulles ud i stemme og kode, mens adgangen strammes netop dér, hvor evnen kan bruges farligt.",
+ "rubrik": "Åbne og lukkede modeller får hver deres adgangsregler",
+ "indledning": "Ugen bød på nye modeller til tale, beslutninger og kode, men den største ændring var, hvordan adgang til de stærkeste evner nu styres forskelligt.",
  "historier": [
   {
-   "overskrift": "Claude 5.6 begrænser AI-forskning",
-   "tekst": "Anthropic lancerede Claude Opus 5.6 og Sonnet 5.6 til kodning og professionelt arbejde, men begrænsede samtidig hjælpen til tidlig AI-udvikling, især pretraining. Grænserne gælder eksterne brugere, ikke Anthropics interne modeller, og nogle forespørgsler kan fejlagtigt blive blokeret, oplyser virksomheden.",
+   "overskrift": "Claude 5.6 lanceret med nye forskningsgrænser",
+   "tekst": "Anthropic lancerede Claude Opus 5.6 og Sonnet 5.6 til kodning og professionelt arbejde, men begrænser samtidig hjælp til tidlig AI-udvikling, især pretraining. Grænserne mod avanceret AI-forskning gælder kun Opus, mens interne modeller er undtaget, hvilket har rejst kritik om konkurrencefordel og tillid.",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "kategori": "Lanceringer",
    "billede": "data/img/31f459cb8e986f37.webp",
@@ -20,14 +20,6 @@
     },
     {
      "kilde": "Simon Willison AI",
-     "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-     "rubrik": "Claude Opus 5.6 topper AI-listen billigere",
-     "resume_da": "Anthropic udgiver Claude Opus 5.6, der topper Artificial Analysis Intelligence Index med 65 point og koster under halvdelen pr. opgave af Fable 5.2.",
-     "dato": "2026-12-21T23:59:32+00:00",
-     "foerst_set": "2026-12-22T03:00:53.224506+00:00"
-    },
-    {
-     "kilde": "Simon Willison AI",
      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
      "rubrik": "Claude 5.6 klar – men med nye begrænsninger",
      "resume_da": "Anthropic lancerer Claude Sonnet 5.6 og Opus 5.6 til samme pris som forgængerne, med dobbelt brugslimit og gratis nulstilling til abonnenter i ferien.",
@@ -38,55 +30,11 @@
    "titel": "Anthropic debuts new models with controversial restrictions on AI research",
    "rubrik": "Claude Opus 5.6 begrænses i AI-forskning",
    "resume_da": "Anthropic lancerer Claude Opus 5.6 og Claude Sonnet 5.6 til kodning og professionelt arbejde, men begrænser samtidig hjælpen til tidlig AI-udvikling.",
-   "artikel_signatur": "8b35ae72dba863e48579f479e8d6186c1bf9830ff90345fbd8c17764000f302b"
+   "artikel_signatur": "a2a8697065bb29c9a622823c5bffb93b04a4e5a8fb626bfc6df3cc05567d4f28"
   },
   {
-   "overskrift": "GPT-Live-1.2 ser, mens den taler",
-   "tekst": "GPT-Live-1.2 kan lytte, tale og se live kamera eller skærm samtidig i ChatGPT, i stedet for at vente på et foto bagefter. Modellen er standardstemme for betalende brugere, mens en Quip-udgave er standard for Free- og Go-brugere på iOS og Android, oplyser OpenAI.",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2",
-   "kategori": "Lanceringer",
-   "billede": "data/img/75cac6dd410dfaba.webp",
-   "dato": "2026-12-18T08:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "rubrik": "ChatGPT får live video med GPT-Live-1.2",
-     "resume_da": "Du kan vise ChatGPT dine omgivelser eller dele telefonens skærm og få svar under en stemmesamtale.",
-     "dato": "2026-12-18T16:00:00+00:00",
-     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
-    }
-   ],
-   "titel": "Introducing GPT-Live-1.2 with full-duplex video",
-   "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
-   "resume_da": "OpenAIs nye stemmemodel følger live kamera og skærm, mens den lytter og svarer. Den erstatter standardstemmen for betalende brugere i ChatGPT.",
-   "artikel_signatur": "8e8c20545a95a0c0622f14ec2ffab9605070bb2088cfb2061bc83d245a79c882"
-  },
-  {
-   "overskrift": "Gemini Helium koder billigere",
-   "tekst": "Gemini Helium er Googles nye model til gentagne kode- og virksomhedsopgaver i flere trin. Google oplyser, at den ved normal tænkeniveau matcher forgængerens bedste resultat med over 40 procent færre tokens i svaret, og i interne tests kostede den mindre pr. opgave.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/baecf3d2835e9039.webp",
-   "dato": "2026-12-18T16:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "Ars Technica AI",
-     "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-     "rubrik": "Gemini Helium erstatter Hydrogen med bedre score",
-     "resume_da": "Den lettere model bruger færre tokens, koster det samme og når markedet i Gemini-appen og som udviklerværktøj med det samme.",
-     "dato": "2026-12-18T16:33:45+00:00",
-     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
-    }
-   ],
-   "titel": "Introducing Gemini Helium",
-   "rubrik": "Gemini Helium koder hurtigere til lavere pris",
-   "resume_da": "Google lancerer Gemini Helium til kode og lange arbejdsgange. Modellen matcher større modeller på flere tests, bruger færre tekststykker undervejs og koster mindre pr. opgave.",
-   "artikel_signatur": "291e0d31de510fa9b0e48315cff571a683c3b4551471d1b2e5fb29b2875a247c"
-  },
-  {
-   "overskrift": "Gemini Titanium finder sikkerhedsfejl",
-   "tekst": "Gemini Titanium er Googles model til cyberforsvar, som skal finde fejl, teste misbrug og hjælpe med rettelser. I en tidlig test fandt fem forskergrupper over 100 hidtil ukendte sårbarheder i kritiske systemer på 48 timer, oplyser Google DeepMind.",
+   "overskrift": "Gemini Titanium finder over 100 zero-days",
+   "tekst": "Google DeepMind introducerede Gemini Titanium til cyberforsvar, som skal finde sårbarheder, teste udnyttelse og hjælpe med rettelser. I en 48 timers test med fem sikkerhedsgrupper blev over 100 hidtil ukendte zero-days rapporteret. Adgangen gives kun via det strengt godkendte Fairwind Beacon-program til betroede partnere.",
    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "kategori": "Lanceringer",
    "billede": "data/img/1be95ee6027b7a73.webp",
@@ -107,8 +55,43 @@
    "artikel_signatur": "1e7a344b5b348e1713685954eeda119537508437911bd09b177fe12765a7c6ad"
   },
   {
-   "overskrift": "Nvidia åbner beslutningsmodel",
-   "tekst": "Nvidia Nemotron 3.5 Decision er en åben beslutningsmodel med 8 milliarder parametre til enkle, gentagelige opgaver for AI-agenter. Vægtene kan hentes frit og eftertrænes på egne data, og ved lav sandsynlighed kan opgaven videregives til en større model eller et menneske.",
+   "overskrift": "GPT-6.2 Cyber åbnes for godkendte forsvarere",
+   "tekst": "OpenAI frigav GPT-6.2 Cyber til udvalgte hold i Daybreak Red og løsner begrænsninger, så godkendte forsvarere kan få hjælp til simulerede angreb og red-teaming. Modellen scorede ifølge OpenAI højere end Astra og rivaler i ExploitBench Plus, men pris og bred tilgængelighed er ikke oplyst.",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "kategori": "Lanceringer",
+   "billede": "data/img/e4a2e2e135e2f3f8.webp",
+   "dato": "2026-12-21T21:35:40+00:00",
+   "andre": [],
+   "titel": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "rubrik": "OpenAI løsner adgang til GPT-6.2 Cyber",
+   "resume_da": "Modellen skal hjælpe godkendte sikkerhedshold med simulerede angreb, som OpenAI ellers afviser, og adgangen udvides også til flere partnere.",
+   "artikel_signatur": "ae1e4b598669a1052428225fe057b821658a23d3cb9af48cc35ccb09f226eb85"
+  },
+  {
+   "overskrift": "GPT-Live-1.2 ser, mens den taler",
+   "tekst": "GPT-Live-1.2 er nu standardstemme for betalende ChatGPT-brugere og kan lytte, tale og se live kamera eller skærm samtidig. Med full-duplex kan den afbryde, skelne talere og give rettelser undervejs. Livevideo ruller ud på iOS og Android, mens API-adgang åbner for udviklere.",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "kategori": "Lanceringer",
+   "billede": "data/img/75cac6dd410dfaba.webp",
+   "dato": "2026-12-18T08:00:00+00:00",
+   "andre": [
+    {
+     "kilde": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "rubrik": "ChatGPT får live video med GPT-Live-1.2",
+     "resume_da": "Du kan vise ChatGPT dine omgivelser eller dele telefonens skærm og få svar under en stemmesamtale.",
+     "dato": "2026-12-18T16:00:00+00:00",
+     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
+    }
+   ],
+   "titel": "Introducing GPT-Live-1.2 with full-duplex video",
+   "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
+   "resume_da": "OpenAIs nye stemmemodel følger live kamera og skærm, mens den lytter og svarer. Den erstatter standardstemmen for betalende brugere i ChatGPT.",
+   "artikel_signatur": "8e8c20545a95a0c0622f14ec2ffab9605070bb2088cfb2061bc83d245a79c882"
+  },
+  {
+   "overskrift": "Nvidia lancerer åben beslutningsmodel",
+   "tekst": "Nvidia lancerede Nemotron 3.5 Decision, en åben beslutningsmodel med 8 milliarder parametre til hurtige, gentagelige agentopgaver. Den kan eftertrænes på egne data og sende usikre valg videre til større model eller menneske. Vægtene kan hentes frit fra Hugging Face, tilpasset Nvidias hardware.",
    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
    "kategori": "Lanceringer",
    "billede": "data/img/c6d3bc34f15a8031.webp",
@@ -120,52 +103,64 @@
    "artikel_signatur": "1f24439a216e787be7a084a551de0742c3795afb6430bafb697ec55bbeb09330"
   },
   {
-   "overskrift": "OpenAI løsner cyberbegrænsninger",
-   "tekst": "OpenAI har frigivet GPT-6.2 Cyber til udvalgte hold i Daybreak Red og løsnet begrænsninger for simulerede angreb til red-teaming. Modellen scorede ifølge OpenAI højere end GPT-6.3 Astra og rivaler i ExploitBench Plus, men prisen er ikke oplyst.",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "overskrift": "Gemini Helium koder billigere og hurtigere",
+   "tekst": "Google lancerede Gemini Helium til gentagen kode og flertrinsarbejde i virksomheder. Google oplyser, at den ved normal tænkeniveau matcher forgængeren med over 40 procent færre tokens og i egne tests kostede 17 procent mindre pr. opgave. Prisen er 1,50 dollar pr. million ind-token og 7,50 dollar pr. million ud-token.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "kategori": "Lanceringer",
-   "billede": "data/img/e4a2e2e135e2f3f8.webp",
-   "dato": "2026-12-21T21:35:40+00:00",
-   "andre": [],
-   "titel": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "rubrik": "OpenAI løsner adgang til GPT-6.2 Cyber",
-   "resume_da": "Modellen skal hjælpe godkendte sikkerhedshold med simulerede angreb, som OpenAI ellers afviser, og adgangen udvides også til flere partnere.",
-   "artikel_signatur": "ae1e4b598669a1052428225fe057b821658a23d3cb9af48cc35ccb09f226eb85"
+   "billede": "data/img/baecf3d2835e9039.webp",
+   "dato": "2026-12-18T16:00:00+00:00",
+   "andre": [
+    {
+     "kilde": "Ars Technica AI",
+     "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "rubrik": "Gemini Helium erstatter Hydrogen med bedre score",
+     "resume_da": "Den lettere model bruger færre tokens, koster det samme og når markedet i Gemini-appen og som udviklerværktøj med det samme.",
+     "dato": "2026-12-18T16:33:45+00:00",
+     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
+    }
+   ],
+   "titel": "Introducing Gemini Helium",
+   "rubrik": "Gemini Helium koder hurtigere til lavere pris",
+   "resume_da": "Google lancerer Gemini Helium til kode og lange arbejdsgange. Modellen matcher større modeller på flere tests, bruger færre tekststykker undervejs og koster mindre pr. opgave.",
+   "artikel_signatur": "291e0d31de510fa9b0e48315cff571a683c3b4551471d1b2e5fb29b2875a247c"
   }
  ],
  "overblik": [
   {
-   "tekst": "Anthropic og OpenAI trak i modsatte retninger, men til samme formål: at styre adgangen efter brug. Claude Opus 5.6 og Sonnet 5.6 skal bruges til kodning og dagligt arbejde, men afvises fra tidlig AI-forskning, fordi hurtigere algoritmer kan gøre træning billigere og stærkere. OpenAI gjorde det modsatte for GPT-6.2 Cyber, som netop får lov at udføre simulerede angreb, men kun for godkendte forsvarshold. Forskellen er ikke åbenhed versus lukkethed i almindelighed, men hvem der må bruge en bestemt evne til hvad.",
+   "tekst": "Periodens vigtigste forandring var ikke kun nye evner, men nye skel for, hvem der må bruge dem. Anthropic lancerede Claude Opus 5.6 og Sonnet 5.6 til kodning og professionelt arbejde, men vil afvise mere forskning i pretraining, det tidligste træningstrin, især i Opus. Interne modeller er undtaget, og nogle brugere kan søge om verificering, så grænsen er selektiv snarere end absolut. Samme mønster ses i cyberforsvar: Gemini Titanium gives kun til godkendte partnere via Fairwind Beacon, mens GPT-6.2 Cyber løsnes for udvalgte forsvarshold i Daybreak Red.",
    "links": [
     "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
    ]
   },
   {
-   "tekst": "Samtidig bliver flere opgaver flyttet fra de største modeller til mindre, målrettede. Gemini Helium skal klare lange kode- og virksomhedsforløb med færre tekststykker og lavere omkostning pr. opgave i Googles egne tests. Nvidias Nemotron 3.5 Decision går et skridt videre ved kun at vurdere sandsynligheder for valg og lade større modeller eller mennesker tage over, når sandsynligheden er lav. Det er producenternes egne tal og løfter, men retningen er klar: billig og hurtig vurdering i bunden, dyrere ræsonnement og menneskelig kontrol i toppen.",
+   "tekst": "Forskellen er retningen. Anthropic strammer adgangen til tidlig modeludvikling for at bremse ukontrolleret selvforbedring, mens OpenAI letter begrænsninger for forsvarere, som ellers møder angribere med åbne, mindre begrænsede modeller. Google placerer sig med Titanium i midten: modellen er kraftigere end en almindelig chatbot, fordi den både finder fejl, tester udnyttelse og hjælper med rettelser, men netop derfor kræver den ekstra godkendelse. For læseren betyder det, at samme evne kan være lukket for offentligheden og åben for et verificeret hold på samme uge.",
    "links": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
    ]
   },
   {
-   "tekst": "Evnerne når også ud i nye grænseflader og ind i sikkerhedsarbejdet. GPT-Live-1.2 kan følge kamera og skærm, mens samtalen foregår, så vejledning kan rettes til undervejs i stedet for bagefter. Gemini Titanium bruger tilsvarende agenter til hele forløbet fra fejl fundet til misbrug testet og fejl rettet, men adgangen går gennem et program for betroede partnere. Ugen viser derfor ikke ét løb mod én større model, men en opdeling: bredere brug i hverdagen, specialiserede modeller til rutinearbejde og nøje afgrænsede rum til de farligste evner.",
+   "tekst": "Ved siden af de lukkede spidsmodeller voksede de specialiserede modeller frem. GPT-Live-1.2 gør stemmesamtale til noget, der kan se kamera og skærm samtidig og afbryde naturligt, mens Nvidia Nemotron 3.5 Decision og Gemini Helium sigter mod gentagne opgaver, hvor fart og pris pr. opgave tæller mere end lange forklaringer. Det er to sider af samme bevægelse: frontier-modellerne får strengere adgangsporte, mens mindre modeller til tale, beslutninger og kode gøres billigere, åbnere og lettere at bygge ind i hverdagen.",
    "links": [
     "https://openai.com/index/introducing-gpt-live-1-2",
-    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
    ]
   }
  ],
- "tendens": "",
+ "tendens": "Anthropic siger, at begrænsningerne på Claude 5.6 skal indsnævres over tid, efterhånden som erfaringerne vokser, og at harmløse forespørgsler i starten kan blive blokeret. Om verificeringsprogrammerne bliver brede nok til eksterne forskere, er endnu uafklaret.",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "4a5a96fb6dfa43c9e43c5869c3b89681197d25d8e00ce33295bff23bb9151c13",
- "dato": "2026-12-22T03:02:01.283293+00:00",
- "opdateret": "2026-12-22T03:02:01.283293+00:00",
+ "basis_signatur": "33d707e651019353568f1833ae055467a2ec6a4786e7c982bce212e2d144403a",
+ "dato": "2026-12-22T13:20:36.262996+00:00",
+ "opdateret": "2026-12-22T13:20:36.262996+00:00",
  "periode_fra": "2026-12-14T23:00:00+00:00",
  "periode_til": "2026-12-21T23:00:00+00:00",
  "stats": {
-  "historier": 50,
+  "historier": 52,
   "kilder": 9
  }
 }
