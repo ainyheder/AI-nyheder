@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-22T13:19:46.008887+00:00",
- "artikler_i_alt": 62,
+ "opdateret": "2026-12-22T20:08:26.574401+00:00",
+ "artikler_i_alt": 59,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -70,6 +70,15 @@ window.KILDER_STATUS = {
    "i_listen": 5,
    "som_ekstra": 0,
    "seneste": [
+    {
+     "rubrik": "Gemini Helium klarer Hydrogen med færre tokens",
+     "dato": "",
+     "foerst_set": "2026-12-22T20:08:26.574401+00:00",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini Helium koder hurtigere til lavere pris"
+    },
     {
      "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
      "dato": "",
@@ -181,13 +190,22 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 2,
-   "som_ekstra": 1,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "Claude 5.6 klar – men med nye begrænsninger",
      "dato": "",
      "foerst_set": "2026-12-22T03:00:53",
      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "side": "",
+     "hvor": "under",
+     "under": "Claude Opus 5.6 begrænses i AI-forskning"
+    },
+    {
+     "rubrik": "Claude Opus 5.6 topper AI-indekset",
+     "dato": "",
+     "foerst_set": "2026-12-22T03:00:53",
+     "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
      "side": "",
      "hvor": "under",
      "under": "Claude Opus 5.6 begrænses i AI-forskning"
@@ -214,7 +232,7 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "The Verge AI",
-     1
+     2
     ]
    ]
   },
@@ -436,7 +454,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 11,
+   "i_listen": 12,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -474,6 +492,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "Google indrømmer: AI-svar giver færre besøg",
+     "dato": "2026-12-22T08:27:18",
+     "foerst_set": "2026-12-22T20:08:26",
+     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "side": "artikel/3218bf9a8cc58352.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Claude Opus 5.6 begrænses i AI-forskning",
@@ -557,20 +584,20 @@ window.KILDER_STATUS = {
      "under": ""
     },
     {
-     "rubrik": "Google Lyria 4 skitserer sangen før lyd",
-     "dato": "2026-12-15T18:12:17",
-     "foerst_set": "2026-12-16T06:53:51",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-     "side": "artikel/83fb83d1df814040.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "Gemini kan nu styre Mac gratis",
      "dato": "2026-12-15T21:45:14",
      "foerst_set": "2026-12-16T06:53:51",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
      "side": "artikel/738af882bb5a1db1.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google Lyria 4 skitserer sangen før lyd",
+     "dato": "2026-12-15T18:12:17",
+     "foerst_set": "2026-12-16T06:53:51",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+     "side": "artikel/83fb83d1df814040.html",
      "hvor": "forside",
      "under": ""
     }
@@ -582,7 +609,7 @@ window.KILDER_STATUS = {
     ],
     [
      "Simon Willison AI",
-     1
+     2
     ],
     [
      "Ars Technica AI",
@@ -712,9 +739,18 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 25,
-   "i_listen": 11,
+   "i_listen": 9,
    "som_ekstra": 0,
    "seneste": [
+    {
+     "rubrik": "ChatGPT for Financial Services får GPT-6.3 Astra",
+     "dato": "2026-12-22T19:00:00",
+     "foerst_set": "2026-12-22T20:08:26",
+     "link": "https://openai.com/index/chatgpt-financial-services-updates",
+     "side": "artikel/84e64b8c45edc5d5.html",
+     "hvor": "forside",
+     "under": ""
+    },
     {
      "rubrik": "Codex træffer flere forskningsbeslutninger for OpenAI",
      "dato": "2026-12-18T11:30:00",
@@ -770,33 +806,6 @@ window.KILDER_STATUS = {
      "under": ""
     },
     {
-     "rubrik": "OpenAI vil bevare menneskelig forståelse trods superintelligens",
-     "dato": "2026-12-14T12:00:00",
-     "foerst_set": "2026-12-15T09:19:24",
-     "link": "https://openai.com/index/preserving-human-understanding",
-     "side": "artikel/920a014b607fdee1.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Blogforslag: Forsikring skal vurdere AI-risiko",
-     "dato": "2026-12-14T18:00:00",
-     "foerst_set": "2026-12-15T09:19:24",
-     "link": "https://openai.com/index/is-insurance-the-answer",
-     "side": "artikel/6ed95464f4605b40.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Codex tester MIXI-spil og bygger robot-prototype",
-     "dato": "2026-12-14T00:00:00",
-     "foerst_set": "2026-12-15T09:19:24",
-     "link": "https://openai.com/business/customer-stories/mixi-codex",
-     "side": "artikel/cd69c02bcf747a9e.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "OpenAI Skydive styrer Mac ved stemmen",
      "dato": "2026-12-14T18:00:00",
      "foerst_set": "2026-12-14T21:29:01",
@@ -833,10 +842,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 15,
-   "i_listen": 3,
+   "status": "fejl",
+   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "hentet": 0,
+   "i_listen": 1,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -845,24 +854,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-17T02:08:40",
      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
      "side": "artikel/2b3a80b64ce1079c.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-     "dato": "2026-12-11T14:59:34",
-     "foerst_set": "2026-12-12T01:52:28",
-     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-     "side": "artikel/d437024c60f89a44.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-     "dato": "2026-12-01T16:58:29",
-     "foerst_set": "2026-12-01T23:01:56",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "side": "artikel/957ec146a54a1e6a.html",
      "hvor": "forside",
      "under": ""
     }

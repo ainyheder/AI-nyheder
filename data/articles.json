@@ -1,6 +1,6 @@
 {
-  "opdateret": "2026-12-22T13:19:46.008887+00:00",
-  "antal": 62,
+  "opdateret": "2026-12-22T20:08:26.574401+00:00",
+  "antal": 59,
   "artikler": [
     {
       "titel": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -53,6 +53,14 @@
           "rubrik": "Claude 5.6 klar – men med nye begrænsninger",
           "resume_da": "Anthropic lancerer Claude Sonnet 5.6 og Opus 5.6 til samme pris som forgængerne, med dobbelt brugslimit og gratis nulstilling til abonnenter i ferien.",
           "dato": "2026-12-21T23:47:39+00:00",
+          "foerst_set": "2026-12-22T03:00:53.224506+00:00"
+        },
+        {
+          "kilde": "Simon Willison AI",
+          "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "rubrik": "Claude Opus 5.6 topper AI-indekset",
+          "resume_da": "Anthropic udgiver Claude Opus 5.6 og Claude Sonnet 5.6, og Opus-modellen når 65 point til under halvdelen af Fable 5.2’s omkostning per opgave.",
+          "dato": "2026-12-21T23:59:32+00:00",
           "foerst_set": "2026-12-22T03:00:53.224506+00:00"
         }
       ],
@@ -177,6 +185,153 @@
       },
       "prio": 6,
       "side": "artikel/f6c8b31ce80ce13a.html"
+    },
+    {
+      "titel": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "resume": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "dato": "2026-12-22T19:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-22T20:08:26.574401+00:00",
+      "eget_foerst_set": "2026-12-22T20:08:26.574401+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Ny ChatGPT til finansielle ydelser med GPT-6.3 Astra, stærkere ræsonnement og screening.",
+        "forbehold": "Producentens effektpåstande er ikke uafhængigt afprøvet.",
+        "emne": "chatgpt financial services og gpt-6.3 astra"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "rubrik": "ChatGPT for Financial Services får GPT-6.3 Astra",
+      "resume_da": "Opdateringen giver finansfolk stærkere vurdering, bedre søgning i dokumenter og nye værktøjer til at udvælge selskaber, sammenligne lånevilkår og fortsætte analyser på tværs af programmer.",
+      "sektioner": [
+        {
+          "overskrift": "GPT-6.3 Astra skelner mellem vækst og opkøb",
+          "tekst": "OpenAI har opdateret ChatGPT for Financial Services med GPT-6.3 Astra, der er trænet til at vurdere finansielle spørgsmål og bruge finansiel søgning mere effektivt på tværs af komplekse dokumenter.\n\nDet kan for eksempel hjælpe en analytiker med at skelne mellem vækst i en virksomheds egen forretning og vækst, der kommer fra et nyligt opkøb. Det kan ændre vurderingen af, hvad der driver virksomhedens resultater."
+        },
+        {
+          "overskrift": "Søgning finder detaljer gemt i footnotes",
+          "tekst": "ChatGPT for Financial Services har fået et nyt finansielt søgeindeks, bygget på samme infrastruktur som ChatGPTs websøgning. Modellerne bruger mere tid på at bearbejde og opsummere dokumenter, før brugeren søger i dem.\n\nDet gør det lettere at finde oplysninger i lange indberetninger, telefonmøder om regnskaber og investorpræsentationer. En enkelt note kan for eksempel ændre billedet af, hvor meget gæld en virksomhed snart skal refinansiere.\n\nI tests med både det gamle og det nye indeks klarede GPT-6.3 Astra sig bedre med det nye på benchmarksne FrontierFinance og Vals AI's Finance Agent v2.1. Det gjaldt på alle fem testede niveauer for ræsonneringsindsats."
+        },
+        {
+          "overskrift": "Værktøjer til screening, lånevilkår og præsentationer",
+          "tekst": "Med Company Screeners kan investorer hurtigt samle en kortliste over selskaber, der matcher deres kriterier, og derefter spørge, hvad der driver væksten, med henvisninger til de underliggende regnskabsoplysninger.\n\nEmail with ChatGPT kan sammenligne en långivers oprindelige og reviderede lånevilkår side om side i indbakken og fremhæve ændringer i renter, gebyrer og låneloft, som bankfolk kan drøfte med kunder.\n\nAnalyser kan fortsætte fra ChatGPT til Excel, Word og PowerPoint med delt historik og hukommelse. Earnings Calls & Live Events lader desuden forskere springe fra en linje i et transskript til det tilsvarende øjeblik i optagelsen.\n\nTjenesten får også konsensusestimater fra LSEG I/B/E/S, så analytikere kan sammenligne rapporterede resultater med markedets forventninger, og private selskabsdata fra Grata Intelligence til blandt andet at identificere mulige opkøbsmål."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "50,9 %",
+          "label": "Gennemsnit for GPT-6.3 Astra på 56 interne investeringsbankopgaver"
+        },
+        {
+          "tal": "46,8 %",
+          "label": "Gennemsnit for Claude Fable 5.2 på de samme 56 opgaver"
+        },
+        {
+          "tal": "Ca. 70 % lavere",
+          "label": "Pris pr. opgave for GPT-6.3 Astra i samme sammenligning"
+        }
+      ],
+      "detaljer": [
+        "GPT-6.3 Astra er trænet på opgaver fra virkelige finansielle transaktioner til at finde og afstemme oplysninger på tværs af dokumenter.",
+        "Ud over de nye data bruger tjenesten blandt andet data fra Daloopa, PitchBook, LSEG News, Quartr, Crunchbase og Nasdaq.",
+        "Samarbejde med blandt andre BBVA, Evercore, Millennium, Cantor Fitzgerald og a16z har præget træning, evaluering og værktøjer."
+      ],
+      "betydning": "Finansfolk kan vurdere flere investeringsmuligheder grundigere, fordi modellen bedre forbinder oplysninger på tværs af regnskabsdokumenter.",
+      "pointer": [
+        "GPT-6.3 Astra styrker finansiel vurdering og søgning",
+        "Ny søgning finder detaljer i lange dokumenter",
+        "Screening og lånesammenligning indbygget i ChatGPT"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-22T20:08:49.305217+00:00"
+      },
+      "billedmotiv": "A front-facing opaque financial report page bearing the intact interwoven six-loop OpenAI Blossom symbol in black at about one quarter width, with a large solid magnifying frame highlighting a small boxed footnote about upcoming debt refinancing. A second overlapping report sheet behind it shows a highlighted acquisition note, showing GPT-6.3 Astra finding decisive details across complex documents for financial analysis.",
+      "billedmotiv_instruks": "bcb303bfec3994f19063",
+      "billede": "data/img/755abcc7eb9da2f3.webp",
+      "side": "artikel/84e64b8c45edc5d5.html"
+    },
+    {
+      "titel": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "resume": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+      "dato": "2026-12-22T08:27:18-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-22T20:08:26.574401+00:00",
+      "eget_foerst_set": "2026-12-22T20:08:26.574401+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 4,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google erkender, at AI-søgning får langt færre til at klikke videre til kildens websteder.",
+        "forbehold": "Udsagnet stod i et nu slettet indlæg og er ikke nærmere kvantificeret.",
+        "emne": "ai-søgning og webtrafik"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "rubrik": "Google indrømmer: AI-svar giver færre besøg",
+      "resume_da": "En slettet blogtekst fra Google Cloud beskriver, hvordan AI-svar i stigende grad erstatter klik til kilder, og bloggen blev fjernet for at undgå forvirring.",
+      "sektioner": [
+        {
+          "overskrift": "Færre klik til kilderne",
+          "tekst": "Google har erkendt, at AI-søgning aktivt reducerer trafikken til de udgivere og websites, som funktionerne henter information fra. Det stod i et nu slettet indlæg på Google Cloud-bloggen, offentliggjort den 15. december.\n\nForfatterne Vinod Muralidhar og Mike Hansen skrev, at »langt færre mennesker« klikker videre til de kilder, som AI-svarmotorer henviser til. De fleste websites blev aldrig bygget til denne situation, lød det."
+        },
+        {
+          "overskrift": "Den gamle aftale bryder sammen",
+          "tekst": "I 25 år var aftalen mellem websites og crawlere enkel: En bot gennemgår sidens HTML, altså dens tekniske opbygning, rangerer den mod konkurrenter og viser mennesket ti blå links at klikke på. Det var grundlaget for SEO, altså tilpasning til søgemaskiner.\n\nAI-svarmotorer arbejder anderledes. De læser sidens indhold direkte, opsummerer det og giver brugeren ét svar. Hvis crawleren ikke kan fortolke siden, kommer produktet eller indholdet ikke med i svaret."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [],
+      "detaljer": [
+        "Bloggen blev offentliggjort 15. december og spottet af Search Engine Roundtable.",
+        "Forfatterne var Vinod Muralidhar og Mike Hansen fra Google Cloud.",
+        "Google Zero beskriver en fremtid, hvor AI-overblik erstatter kliktrafik til websites.",
+        "Googles søgechef Liz Reid har tidligere kaldt søgetrafikken relativt stabil."
+      ],
+      "betydning": "Hvis en AI-crawler ikke kan læse en side, kan indholdet udeblive fra svaret uden en synlig straf i rangeringen.",
+      "pointer": [
+        "AI-svar giver færre klik videre",
+        "Sider kan mangle i svar",
+        "Google fjernede blogindlægget"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-22T20:08:58.459495+00:00"
+      },
+      "billedmotiv": "A front-facing opaque browser search card bearing Google's recognisable four-colour G at about one quarter width, its top occupied by one large solid AI answer block covering rows of smaller source-link bars beneath. A thick white cursor arrow veers away from the covered links toward the answer block, visually showing users receiving the answer without clicking through to the cited websites.",
+      "billedmotiv_instruks": "7de26576abae6f87a4dc",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "8b86c7df5897c73a"
+      },
+      "side": "artikel/3218bf9a8cc58352.html"
     },
     {
       "titel": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -318,6 +473,14 @@
           "resume_da": "Den lettere model bruger færre tokens, koster det samme og når markedet i Gemini-appen og som udviklerværktøj med det samme.",
           "dato": "2026-12-18T16:33:45+00:00",
           "foerst_set": "2026-12-18T18:35:07.726398+00:00"
+        },
+        {
+          "kilde": "Google Gemini",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "rubrik": "Gemini Helium klarer Hydrogen med færre tokens",
+          "resume_da": "Helium bruger over 40 procent færre tokens end Hydrogen ved samme toplinjeniveau og gør færre fejl i interne kodetests, så den kan overtage rutineopgaver parallelt.",
+          "dato": "2026-12-22T19:20:00+00:00",
+          "foerst_set": "2026-12-22T20:08:26.574401+00:00"
         }
       ],
       "detaljer": [
@@ -435,6 +598,88 @@
       "side": "artikel/e3c49bf4f5297d4e.html"
     },
     {
+      "titel": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "resume": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "dato": "2026-12-21T17:42:29+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "rubrik": "Proton Translate oversætter privat i 75 sprog",
+      "resume_da": "Ny oversættelsestjeneste fra Proton bruger Lumo og kryptering, så private dokumenter kan oversættes uden lagring på serveren.",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 3,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Proton lancerer AI-oversættelsestjeneste til tekst, billeder og dokumenter på 75 sprog uden opbevaring af indhold.",
+        "forbehold": "Materialet oplyser ikke, hvilken model der bruges, eller dokumenterer kvaliteten.",
+        "emne": "proton translate"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 5,
+      "sektioner": [
+        {
+          "overskrift": "Oversæt tekst, billeder og dokumenter",
+          "tekst": "Proton Translate oversætter tekst, billeder og dokumenter på nettet, blandt andet PDF-filer, Word-dokumenter og PowerPoint-præsentationer. Tjenesten dækker 75 sprog og er udviklet af Proton, den schweiziske virksomhed bag privat prioriterede onlinetjenester.\n\nBrugeren kan vælge hurtig oversættelse eller den langsommere Careful-tilstand, som Proton beskriver som mere nøjagtig. Man kan også vælge en stil, for eksempel mere bogstavelig, uformel eller neutral."
+        },
+        {
+          "overskrift": "Kryptering undervejs mellem browser og server",
+          "tekst": "Oversættelsen drives af Lumo, Protons AI-assistent med fokus på privatliv. Browseren krypterer tekst og filer – det vil sige gør indholdet ulæseligt undervejs – før de sendes til oversættelse over internettet.\n\nProtons AI-server låser materialet op, oversætter det og krypterer resultatet, så browseren kan låse det op igen. Ved dokumenter genopbygger browseren det oprindelige layout i midlertidig hukommelse uden at gemme indholdet på disk.\n\nProton oplyser, at serveren ikke gemmer logfiler over forespørgsler og ikke bruger data til at træne AI-modeller. Hos Google Translate kan brugerdata derimod bruges til AI-træning efter Googles generelle privatlivspolitik."
+        },
+        {
+          "overskrift": "Længere tekster kræver konto eller abonnement",
+          "tekst": "Gratis oversættelse uden konto er begrænset til 2.000 tegn ad gangen. Registrerede brugere får 5.000 tegn, mens kunder på en betalt Proton-plan kan oversætte op til 10.000 tegn ad gangen.\n\nProton tilbyder også en API, så udviklere kan indbygge tjenesten i egne hjemmesider og apps. Firmaet overvejer særlige mobilapps, hvis interessen bliver stor nok, men lover dem ikke ved lanceringen."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "75 sprog",
+          "label": "Antal sprog ved lanceringen"
+        },
+        {
+          "tal": "2.000 tegn",
+          "label": "Gratis uden konto ad gangen"
+        },
+        {
+          "tal": "10.000 tegn",
+          "label": "På betalt Proton-plan ad gangen"
+        }
+      ],
+      "detaljer": [
+        "Proton byggede tjenesten til egne datterselskaber i omkring et dusin lande, hvor følsomme dokumenter kræver oversættelse.",
+        "Proton Translate API kan bringe tjenesten til udvikleres egne hjemmesider og apps."
+      ],
+      "betydning": "Proton mener, tjenesten kan gøre brugere tryggere ved oversættelse af følsomme dokumenter som lægejournaler, kontrakter og økonomiske filer, de nødig uploader til Google Translate.",
+      "pointer": [
+        "75 sprog: tekst, billeder og dokumenter",
+        "To tilstande: hurtig eller Careful",
+        "2.000 tegn gratis uden konto"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-22T13:20:16.498345+00:00"
+      },
+      "billedmotiv": "A solid document page split into two opaque panels, left with dense scrambled lines inside a closed padlock shape, right with the same document clearly translated into different alphabets, connected by a thick encrypted arrow. A compact purple Proton shield emblem with the white Proton wordmark sits front-facing on the document corner, about a quarter of the width. The locked-to-readable transformation shows private translation without server storage.",
+      "billedmotiv_instruks": "843e8ba5bc78cb219b79",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "a257a424ed2f287b"
+      },
+      "side": "artikel/31666a4eb45f7ffd.html"
+    },
+    {
       "titel": "Introducing GPT-Live-1.2 with full-duplex video",
       "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "resume": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
@@ -531,88 +776,6 @@
       "side": "artikel/e451cf9264914a20.html"
     },
     {
-      "titel": "Proton takes on Google Translate with a privacy-focused translation service",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "resume": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "dato": "2026-12-21T17:42:29+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "rubrik": "Proton Translate oversætter privat i 75 sprog",
-      "resume_da": "Ny oversættelsestjeneste fra Proton bruger Lumo og kryptering, så private dokumenter kan oversættes uden lagring på serveren.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 3,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Proton lancerer AI-oversættelsestjeneste til tekst, billeder og dokumenter på 75 sprog uden opbevaring af indhold.",
-        "forbehold": "Materialet oplyser ikke, hvilken model der bruges, eller dokumenterer kvaliteten.",
-        "emne": "proton translate"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 5,
-      "sektioner": [
-        {
-          "overskrift": "Oversæt tekst, billeder og dokumenter",
-          "tekst": "Proton Translate oversætter tekst, billeder og dokumenter på nettet, blandt andet PDF-filer, Word-dokumenter og PowerPoint-præsentationer. Tjenesten dækker 75 sprog og er udviklet af Proton, den schweiziske virksomhed bag privat prioriterede onlinetjenester.\n\nBrugeren kan vælge hurtig oversættelse eller den langsommere Careful-tilstand, som Proton beskriver som mere nøjagtig. Man kan også vælge en stil, for eksempel mere bogstavelig, uformel eller neutral."
-        },
-        {
-          "overskrift": "Kryptering undervejs mellem browser og server",
-          "tekst": "Oversættelsen drives af Lumo, Protons AI-assistent med fokus på privatliv. Browseren krypterer tekst og filer – det vil sige gør indholdet ulæseligt undervejs – før de sendes til oversættelse over internettet.\n\nProtons AI-server låser materialet op, oversætter det og krypterer resultatet, så browseren kan låse det op igen. Ved dokumenter genopbygger browseren det oprindelige layout i midlertidig hukommelse uden at gemme indholdet på disk.\n\nProton oplyser, at serveren ikke gemmer logfiler over forespørgsler og ikke bruger data til at træne AI-modeller. Hos Google Translate kan brugerdata derimod bruges til AI-træning efter Googles generelle privatlivspolitik."
-        },
-        {
-          "overskrift": "Længere tekster kræver konto eller abonnement",
-          "tekst": "Gratis oversættelse uden konto er begrænset til 2.000 tegn ad gangen. Registrerede brugere får 5.000 tegn, mens kunder på en betalt Proton-plan kan oversætte op til 10.000 tegn ad gangen.\n\nProton tilbyder også en API, så udviklere kan indbygge tjenesten i egne hjemmesider og apps. Firmaet overvejer særlige mobilapps, hvis interessen bliver stor nok, men lover dem ikke ved lanceringen."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "75 sprog",
-          "label": "Antal sprog ved lanceringen"
-        },
-        {
-          "tal": "2.000 tegn",
-          "label": "Gratis uden konto ad gangen"
-        },
-        {
-          "tal": "10.000 tegn",
-          "label": "På betalt Proton-plan ad gangen"
-        }
-      ],
-      "detaljer": [
-        "Proton byggede tjenesten til egne datterselskaber i omkring et dusin lande, hvor følsomme dokumenter kræver oversættelse.",
-        "Proton Translate API kan bringe tjenesten til udvikleres egne hjemmesider og apps."
-      ],
-      "betydning": "Proton mener, tjenesten kan gøre brugere tryggere ved oversættelse af følsomme dokumenter som lægejournaler, kontrakter og økonomiske filer, de nødig uploader til Google Translate.",
-      "pointer": [
-        "75 sprog: tekst, billeder og dokumenter",
-        "To tilstande: hurtig eller Careful",
-        "2.000 tegn gratis uden konto"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-22T13:20:16.498345+00:00"
-      },
-      "billedmotiv": "A solid document page split into two opaque panels, left with dense scrambled lines inside a closed padlock shape, right with the same document clearly translated into different alphabets, connected by a thick encrypted arrow. A compact purple Proton shield emblem with the white Proton wordmark sits front-facing on the document corner, about a quarter of the width. The locked-to-readable transformation shows private translation without server storage.",
-      "billedmotiv_instruks": "843e8ba5bc78cb219b79",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "a257a424ed2f287b"
-      },
-      "side": "artikel/31666a4eb45f7ffd.html"
-    },
-    {
       "titel": "Instinct is the first AI agent given access to Amazon listings",
       "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "resume": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
@@ -621,6 +784,43 @@
       "kategori": "Hverdags-AI",
       "foerst_set": "2026-12-21T21:57:51.754244+00:00",
       "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "rubrik": "Instinct anbefaler nu Amazon-varer uden automatisk køb",
+      "resume_da": "Instinct kan nu blande Amazon-varer i personlige produktanbefalinger uden kontoforbindelse, mens selve betalingen forbliver hos Amazon.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Instinct får adgang til Amazons vareudvalg",
+          "tekst": "Instinct kan nu vise konkrete Amazon-varer, når du beder dens AI-agent om at anbefale et produkt. En AI-agent er et program, der kan forstå en opgave og handle på dine vegne på nettet.\n\nDet gør Instinct til den første eksterne personlige AI-assistent med en godkendt shoppingaftale med Amazon. Aftalen betyder, at vareudvalget fra Amazon kan indgå direkte i de anbefalinger, Instinct giver dig."
+        },
+        {
+          "overskrift": "Købet klarer du selv på Amazon",
+          "tekst": "Instinct foretager ikke købet for dig og kræver ingen opsætning eller sammenkædning af konto. Når du har fået en anbefaling, sender agenten dig videre til Amazons app eller hjemmeside, hvor du selv gennemfører betalingen sikkert.\n\nGrundlægger Noah Shinn siger, at Instincts opgave ikke er at sælge folk flere ting, men at hjælpe dem med at finde de rigtige. Han fremhæver Instincts kendskab til den enkelte bruger kombineret med Amazons udvalg, priser og levering."
+        },
+        {
+          "overskrift": "Amazon har før afvist andre AI-agenter",
+          "tekst": "Amazon har tidligere blokeret andre agenter fra at handle på platformen, herunder Metas Muse, med henvisning til bekymringer om privatliv og sikkerhed. Instinct undgik de problemer ved netop ikke at automatisere hele købsprocessen.\n\nInstinct lancerede sin egen app tidligere i denne måned og er en lille spiller i det voksende marked for personlige AI-agenter. Amazon-aftalen er derfor et usædvanligt tidligt gennembrud for virksomheden."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Ingen opsætning eller kontoforbindelse er nødvendig for at se Amazon-anbefalinger i Instinct.",
+        "Amazon har tidligere blokeret blandt andre Metas Muse fra shopping på platformen.",
+        "Instincts grundlægger hedder Noah Shinn."
+      ],
+      "betydning": "For Instinct, som lancerede sin app tidligere i måneden, er aftalen et gennembrud mod større rivaler i markedet for personlige AI-agenter.",
+      "pointer": [
+        "Instinct viser Amazon-varer i anbefalinger",
+        "Du betaler selv hos Amazon",
+        "Første godkendte eksterne Amazon-integration"
+      ],
+      "billedmotiv": "A solid recommendation card showing a single product box, separated by a thick gap and a one-way arrow from a second solid checkout box. The product box carries Amazon's recognizable black lowercase amazon wordmark with the orange smile arrow beneath it, front-facing and clearly legible. The separation and arrow show Instinct recommending an Amazon item while payment remains on Amazon, with no automatic purchase.",
+      "billedmotiv_instruks": "c3d554ec3fec97d71a26",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "e4a482cba0b3dffb"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -637,49 +837,12 @@
         "emne": "instinct amazon-integration"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 5,
-      "rubrik": "Instinct anbefaler nu Amazon-varer uden automatisk køb",
-      "resume_da": "Instinct kan nu blande Amazon-varer i personlige produktanbefalinger uden kontoforbindelse, mens selve betalingen forbliver hos Amazon.",
-      "sektioner": [
-        {
-          "overskrift": "Instinct får adgang til Amazons vareudvalg",
-          "tekst": "Instinct kan nu vise konkrete Amazon-varer, når du beder dens AI-agent om at anbefale et produkt. En AI-agent er et program, der kan forstå en opgave og handle på dine vegne på nettet.\n\nDet gør Instinct til den første eksterne personlige AI-assistent med en godkendt shoppingaftale med Amazon. Aftalen betyder, at vareudvalget fra Amazon kan indgå direkte i de anbefalinger, Instinct giver dig."
-        },
-        {
-          "overskrift": "Købet klarer du selv på Amazon",
-          "tekst": "Instinct foretager ikke købet for dig og kræver ingen opsætning eller sammenkædning af konto. Når du har fået en anbefaling, sender agenten dig videre til Amazons app eller hjemmeside, hvor du selv gennemfører betalingen sikkert.\n\nGrundlægger Noah Shinn siger, at Instincts opgave ikke er at sælge folk flere ting, men at hjælpe dem med at finde de rigtige. Han fremhæver Instincts kendskab til den enkelte bruger kombineret med Amazons udvalg, priser og levering."
-        },
-        {
-          "overskrift": "Amazon har før afvist andre AI-agenter",
-          "tekst": "Amazon har tidligere blokeret andre agenter fra at handle på platformen, herunder Metas Muse, med henvisning til bekymringer om privatliv og sikkerhed. Instinct undgik de problemer ved netop ikke at automatisere hele købsprocessen.\n\nInstinct lancerede sin egen app tidligere i denne måned og er en lille spiller i det voksende marked for personlige AI-agenter. Amazon-aftalen er derfor et usædvanligt tidligt gennembrud for virksomheden."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Ingen opsætning eller kontoforbindelse er nødvendig for at se Amazon-anbefalinger i Instinct.",
-        "Amazon har tidligere blokeret blandt andre Metas Muse fra shopping på platformen.",
-        "Instincts grundlægger hedder Noah Shinn."
-      ],
-      "betydning": "For Instinct, som lancerede sin app tidligere i måneden, er aftalen et gennembrud mod større rivaler i markedet for personlige AI-agenter.",
-      "pointer": [
-        "Instinct viser Amazon-varer i anbefalinger",
-        "Du betaler selv hos Amazon",
-        "Første godkendte eksterne Amazon-integration"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-22T13:20:19.786613+00:00"
       },
-      "billedmotiv": "A solid recommendation card showing a single product box, separated by a thick gap and a one-way arrow from a second solid checkout box. The product box carries Amazon's recognizable black lowercase amazon wordmark with the orange smile arrow beneath it, front-facing and clearly legible. The separation and arrow show Instinct recommending an Amazon item while payment remains on Amazon, with no automatic purchase.",
-      "billedmotiv_instruks": "c3d554ec3fec97d71a26",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "e4a482cba0b3dffb"
-      },
+      "prio": 5,
       "side": "artikel/95d29348536142cd.html"
     },
     {
@@ -817,6 +980,69 @@
       "side": "artikel/aa114080021af83d.html"
     },
     {
+      "titel": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "resume": "The House could take up the bill on Monday.",
+      "dato": "2026-12-20T21:05:06+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-21T00:53:32.562397+00:00",
+      "eget_foerst_set": "2026-12-21T00:53:32.562397+00:00",
+      "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
+      "resume_da": "Lovforslaget skal stoppe levering af de kraftigste chips og chipmaskiner til Kina og Iran og kræve sporing af chipplaceringer. Sagen går nu til Repræsentanternes Hus.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Enigt ja i Senatet",
+          "tekst": "Det amerikanske Senat har enstemmigt vedtaget nye eksportkontroller for avancerede AI-chips. Vedtagelsen kommer, efter at Kinas adgang til de mest avancerede chips er kommet under fornyet opmærksomhed.\n\nLovforslaget samler tekst fra tre tidligere forslag: **AI Overwatch Act**, Chip Security Act og MATCH Act. De tre lå tidligere i et forsvarsbudget, som ikke blev vedtaget."
+        },
+        {
+          "overskrift": "Kina og Iran rammes af forbud",
+          "tekst": "Lovforslaget skal blokere eksport af de mest kraftfulde AI-chips til amerikanske modstandere som Kina og Iran. Det skal også blokere salg af udstyr til at fremstille chips til virksomheder i disse lande.\n\nVirksomheder skal desuden spore, hvor deres avancerede chips befinder sig. Kravet gælder altså ikke kun selve salget, men også chippernes placering efterfølgende."
+        },
+        {
+          "overskrift": "Nu behandles sagen i Repræsentanternes Hus",
+          "tekst": "Senator Elizabeth Warren fra Massachusetts, som er demokrat og kommende formand for Senatets bankudvalg, kalder vedtagelsen et afgørende skridt. Hun siger, at avanceret amerikansk teknologi ikke må ende hos Kina eller andre lande, som vækker bekymring.\n\nLovforslaget går nu videre til Repræsentanternes Hus. Her kan det blive taget op på mandag, skriver CNBC ifølge TechCrunch."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "",
+      "pointer": [
+        "Enstemmigt ja i Senatet",
+        "Kina og Iran nævnes direkte",
+        "Videre til Repræsentanternes Hus"
+      ],
+      "billedmotiv": "A solid opaque advanced AI microchip with a dark blue body and sharply defined gold circuit traces, blocked by a thick red-and-white striped barrier gate locked directly across its front, with a solid red location-tracking pin firmly attached to one corner of the chip, clear separated contours and no text.",
+      "billedmotiv_instruks": "c149590508ef89b173a6",
+      "billede": "data/img/dbc5833d620cfd70.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Det amerikanske senat har vedtaget nye eksportkontroller for chips; Repræsentanternes Hus kan behandle lovforslaget mandag.",
+        "forbehold": "Tynd omtale uden detaljer om kontrollerne, eller om lovforslaget vedtages endeligt.",
+        "emne": "amerikanske chip-eksportkontroller"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-21T00:53:49.949144+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/938a0448a04e9e2d.html"
+    },
+    {
       "titel": "Mistral takes aim at China’s open AI dominance with two new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "resume": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
@@ -899,69 +1125,6 @@
       },
       "prio": 6,
       "side": "artikel/bf4e9cd2fa84ca92.html"
-    },
-    {
-      "titel": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "resume": "The House could take up the bill on Monday.",
-      "dato": "2026-12-20T21:05:06+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-12-21T00:53:32.562397+00:00",
-      "eget_foerst_set": "2026-12-21T00:53:32.562397+00:00",
-      "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
-      "resume_da": "Lovforslaget skal stoppe levering af de kraftigste chips og chipmaskiner til Kina og Iran og kræve sporing af chipplaceringer. Sagen går nu til Repræsentanternes Hus.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Enigt ja i Senatet",
-          "tekst": "Det amerikanske Senat har enstemmigt vedtaget nye eksportkontroller for avancerede AI-chips. Vedtagelsen kommer, efter at Kinas adgang til de mest avancerede chips er kommet under fornyet opmærksomhed.\n\nLovforslaget samler tekst fra tre tidligere forslag: **AI Overwatch Act**, Chip Security Act og MATCH Act. De tre lå tidligere i et forsvarsbudget, som ikke blev vedtaget."
-        },
-        {
-          "overskrift": "Kina og Iran rammes af forbud",
-          "tekst": "Lovforslaget skal blokere eksport af de mest kraftfulde AI-chips til amerikanske modstandere som Kina og Iran. Det skal også blokere salg af udstyr til at fremstille chips til virksomheder i disse lande.\n\nVirksomheder skal desuden spore, hvor deres avancerede chips befinder sig. Kravet gælder altså ikke kun selve salget, men også chippernes placering efterfølgende."
-        },
-        {
-          "overskrift": "Nu behandles sagen i Repræsentanternes Hus",
-          "tekst": "Senator Elizabeth Warren fra Massachusetts, som er demokrat og kommende formand for Senatets bankudvalg, kalder vedtagelsen et afgørende skridt. Hun siger, at avanceret amerikansk teknologi ikke må ende hos Kina eller andre lande, som vækker bekymring.\n\nLovforslaget går nu videre til Repræsentanternes Hus. Her kan det blive taget op på mandag, skriver CNBC ifølge TechCrunch."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [
-        "Enstemmigt ja i Senatet",
-        "Kina og Iran nævnes direkte",
-        "Videre til Repræsentanternes Hus"
-      ],
-      "billedmotiv": "A solid opaque advanced AI microchip with a dark blue body and sharply defined gold circuit traces, blocked by a thick red-and-white striped barrier gate locked directly across its front, with a solid red location-tracking pin firmly attached to one corner of the chip, clear separated contours and no text.",
-      "billedmotiv_instruks": "c149590508ef89b173a6",
-      "billede": "data/img/dbc5833d620cfd70.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Det amerikanske senat har vedtaget nye eksportkontroller for chips; Repræsentanternes Hus kan behandle lovforslaget mandag.",
-        "forbehold": "Tynd omtale uden detaljer om kontrollerne, eller om lovforslaget vedtages endeligt.",
-        "emne": "amerikanske chip-eksportkontroller"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-21T00:53:49.949144+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/938a0448a04e9e2d.html"
     },
     {
       "titel": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -1594,6 +1757,90 @@
       "side": "artikel/2b3a80b64ce1079c.html"
     },
     {
+      "titel": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "resume": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "dato": "2026-12-21T01:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-12-21T13:58:18.076919+00:00",
+      "eget_foerst_set": "2026-12-21T13:58:18.076919+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Astrologi-apps i Indien overhalede dating-apps med over 100 % downloadvækst, hjulpet af AI.",
+        "forbehold": "Kort omtale uden detaljer om AI-funktioner eller metode bag tallene.",
+        "emne": "astrologi-apps indien"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "rubrik": "Astrologi-apps overgår datingapps i Indien",
+      "resume_da": "Fra januar til november blev astrologi-apps i Indien hentet over 190 millioner gange, mens datingapps faldt til 171 millioner. Nye AI-apps fra 2025 står for en stor del af væksten.",
+      "sektioner": [
+        {
+          "overskrift": "Første gang foran datingapps",
+          "tekst": "Mellem januar og november fik astrologi-apps i Indien mere end **190 millioner downloads**, over 100 % flere end året før. Datingapps faldt 15 % til 171 millioner og blev overhalet i juni.\n\nAstrologi har længe givet svar om ægteskab, karriere og fremtid. Apps som Astrotalk og AstroSage gav adgang via chat og opkald, og nu tilbyder nye AI-apps mere personlige og hurtigere læsninger."
+        },
+        {
+          "overskrift": "Nye AI-apps driver væksten",
+          "tekst": "Halvdelen af de ti mest downloaded astrologi-apps i Indien i år blev lanceret i 2025 eller senere. Alene Astro99 og Reva stod for over halvdelen af væksten i tredje kvartal.\n\nAstro99 skiftede fokus til AI sidste år og blev nummer fire efter månedlige brugere. Reva, lanceret i år af Mohalla Tech bag ShareChat, blev nummer ni, mens Astrotalk og AstroSage stadig lå øverst.\n\nDe etablerede apps mistede tilsyneladende ikke brugere. Astrotalk, AstroSage, Astroyogi og InstaAstro voksede tilsammen 10 % i månedlige brugere, og højst cirka 11 % af Astro99- og Reva-brugere brugte samtidig en af dem."
+        },
+        {
+          "overskrift": "Downloads giver ikke flest penge",
+          "tekst": "Indien står for 67 % af verdens astrologi-downloads i årets første elleve måneder. Overhalingen ses ifølge Sensor Tower ikke tilsvarende i USA, Storbritannien, Tyskland eller Japan.\n\nDatingapps tjente stadig mest i butikkerne: 40 millioner dollars i netto køb inde i appsene, op 15 %. Astrologi-apps faldt til 544.000 dollars fra 881.000, men tallet udelader betaling uden for App Store og Google Play.\n\nSpørgsmålet er, om væksten holder. Omkring 80 % af Android-downloads af Astro99 og Reva fra juni til november kom fra betalt brugerhvervning, mod 50 til 70 % for etablerede apps."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "Over 190 mio. downloads",
+          "label": "Astrologi-apps i Indien januar-november, op over 100 % år-over-år"
+        },
+        {
+          "tal": "171 mio. downloads",
+          "label": "Datingapps i Indien januar-november, ned 15 % år-over-år"
+        },
+        {
+          "tal": "67 %",
+          "label": "Indiens andel af verdens astrologi-downloads i årets første 11 måneder"
+        },
+        {
+          "tal": "40 mio. dollars",
+          "label": "Datingapps' netto køb i apps i Indien, op 15 % år-over-år"
+        }
+      ],
+      "detaljer": [
+        "Astro99 og Reva stod alene for over 50 % af væksten i tredje kvartal",
+        "De fire etablerede apps voksede samlet 10 % i månedlige brugere",
+        "Indtægtstallene for astrologi-apps udelader betaling uden for App Store og Google Play"
+      ],
+      "betydning": "AI-apps ser ud til at udvide publikummet frem for blot at flytte brugere fra etablerede astrologi-apps, vurderer Sensor Tower.",
+      "pointer": [
+        "Astrologi-apps: over 190 mio. downloads",
+        "Datingapps: 171 mio., ned 15 %",
+        "Indien: 67 % af verdens downloads"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-21T13:58:47.445916+00:00"
+      },
+      "billedmotiv": "A large solid zodiac wheel with raised star and moon symbols positioned clearly ahead of a smaller solid heart-and-arrow dating symbol, both mounted as thick opaque emblems on a flat chart bar rising higher on the right, showing astrology apps overtaking dating apps in India downloads.",
+      "billedmotiv_instruks": "75698c03704b8913c62b",
+      "billede": "data/img/7d6b0f3a88f5f9f0.webp",
+      "side": "artikel/7e12dc6a3163db92.html"
+    },
+    {
       "titel": "From better models to faster inference with Etched",
       "link": "https://openai.com/index/faster-inference-with-etched",
       "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
@@ -1777,90 +2024,6 @@
       "side": "artikel/1abea68a9dccdf2f.html"
     },
     {
-      "titel": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "resume": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "dato": "2026-12-21T01:00:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-21T13:58:18.076919+00:00",
-      "eget_foerst_set": "2026-12-21T13:58:18.076919+00:00",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Astrologi-apps i Indien overhalede dating-apps med over 100 % downloadvækst, hjulpet af AI.",
-        "forbehold": "Kort omtale uden detaljer om AI-funktioner eller metode bag tallene.",
-        "emne": "astrologi-apps indien"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "rubrik": "Astrologi-apps overgår datingapps i Indien",
-      "resume_da": "Fra januar til november blev astrologi-apps i Indien hentet over 190 millioner gange, mens datingapps faldt til 171 millioner. Nye AI-apps fra 2025 står for en stor del af væksten.",
-      "sektioner": [
-        {
-          "overskrift": "Første gang foran datingapps",
-          "tekst": "Mellem januar og november fik astrologi-apps i Indien mere end **190 millioner downloads**, over 100 % flere end året før. Datingapps faldt 15 % til 171 millioner og blev overhalet i juni.\n\nAstrologi har længe givet svar om ægteskab, karriere og fremtid. Apps som Astrotalk og AstroSage gav adgang via chat og opkald, og nu tilbyder nye AI-apps mere personlige og hurtigere læsninger."
-        },
-        {
-          "overskrift": "Nye AI-apps driver væksten",
-          "tekst": "Halvdelen af de ti mest downloaded astrologi-apps i Indien i år blev lanceret i 2025 eller senere. Alene Astro99 og Reva stod for over halvdelen af væksten i tredje kvartal.\n\nAstro99 skiftede fokus til AI sidste år og blev nummer fire efter månedlige brugere. Reva, lanceret i år af Mohalla Tech bag ShareChat, blev nummer ni, mens Astrotalk og AstroSage stadig lå øverst.\n\nDe etablerede apps mistede tilsyneladende ikke brugere. Astrotalk, AstroSage, Astroyogi og InstaAstro voksede tilsammen 10 % i månedlige brugere, og højst cirka 11 % af Astro99- og Reva-brugere brugte samtidig en af dem."
-        },
-        {
-          "overskrift": "Downloads giver ikke flest penge",
-          "tekst": "Indien står for 67 % af verdens astrologi-downloads i årets første elleve måneder. Overhalingen ses ifølge Sensor Tower ikke tilsvarende i USA, Storbritannien, Tyskland eller Japan.\n\nDatingapps tjente stadig mest i butikkerne: 40 millioner dollars i netto køb inde i appsene, op 15 %. Astrologi-apps faldt til 544.000 dollars fra 881.000, men tallet udelader betaling uden for App Store og Google Play.\n\nSpørgsmålet er, om væksten holder. Omkring 80 % af Android-downloads af Astro99 og Reva fra juni til november kom fra betalt brugerhvervning, mod 50 til 70 % for etablerede apps."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "Over 190 mio. downloads",
-          "label": "Astrologi-apps i Indien januar-november, op over 100 % år-over-år"
-        },
-        {
-          "tal": "171 mio. downloads",
-          "label": "Datingapps i Indien januar-november, ned 15 % år-over-år"
-        },
-        {
-          "tal": "67 %",
-          "label": "Indiens andel af verdens astrologi-downloads i årets første 11 måneder"
-        },
-        {
-          "tal": "40 mio. dollars",
-          "label": "Datingapps' netto køb i apps i Indien, op 15 % år-over-år"
-        }
-      ],
-      "detaljer": [
-        "Astro99 og Reva stod alene for over 50 % af væksten i tredje kvartal",
-        "De fire etablerede apps voksede samlet 10 % i månedlige brugere",
-        "Indtægtstallene for astrologi-apps udelader betaling uden for App Store og Google Play"
-      ],
-      "betydning": "AI-apps ser ud til at udvide publikummet frem for blot at flytte brugere fra etablerede astrologi-apps, vurderer Sensor Tower.",
-      "pointer": [
-        "Astrologi-apps: over 190 mio. downloads",
-        "Datingapps: 171 mio., ned 15 %",
-        "Indien: 67 % af verdens downloads"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-21T13:58:47.445916+00:00"
-      },
-      "billedmotiv": "A large solid zodiac wheel with raised star and moon symbols positioned clearly ahead of a smaller solid heart-and-arrow dating symbol, both mounted as thick opaque emblems on a flat chart bar rising higher on the right, showing astrology apps overtaking dating apps in India downloads.",
-      "billedmotiv_instruks": "75698c03704b8913c62b",
-      "billede": "data/img/7d6b0f3a88f5f9f0.webp",
-      "side": "artikel/7e12dc6a3163db92.html"
-    },
-    {
       "titel": "Claude will now let you trigger tasks and write emails by voice",
       "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "resume": "Claude can also now live translate a conversation with another person",
@@ -2019,6 +2182,69 @@
       },
       "prio": 6,
       "side": "artikel/18966823ae066f6b.html"
+    },
+    {
+      "titel": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "resume": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass…",
+      "dato": "2026-12-19T21:53:24+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-20T00:21:35.137355+00:00",
+      "eget_foerst_set": "2026-12-20T00:21:35.137355+00:00",
+      "rubrik": "Willison: kodebrugere og humanister ser AI forskelligt",
+      "resume_da": "Maciej Cegłowski beskriver en skarp kløft: praktisk brug af AI til kode og data giver overbevisning, mens møde med AI kun som tekst skaber skepsis.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Brug i arbejdet ændrer synet",
+          "tekst": "Simon Willison samlede 19. december 2026 et citat af Maciej Cegłowski om en skarp deling blandt deltagere i en samtale om AI. Skillet var enkelt: nogle brugte AI-assistenter, altså værktøjer der hjælper med at skrive kode, i deres arbejde, mens andre kun havde mødt dem som tekst.\n\nDe første havde skrevet kode eller bearbejdet data med hjælp fra AI. Ifølge citatet var de fuldstændig overbeviste om, at AI er en transformerende teknologi, fordi de havde set virkningen i deres eget praktiske arbejde og ikke kun hørt om den udefra.\n\nPointen er forskellen i kontaktflade. Hvem der har ladet systemet ændre en arbejdsopgave, og hvem der kun har læst eller bedt om tekst, ender med helt forskellige erfaringer at vurdere ud fra."
+        },
+        {
+          "overskrift": "Humaniora mødte især teksten",
+          "tekst": "Deltagere fra humaniora og samfundsvidenskab var derimod mere tilbøjelige til at affeje AI som overvurderet. Deres billede var præget af massekrænkelser af ophavsretten, altså brug af andres værker uden tilladelse, som blev forvandlet til dårlige studenterskrifter, snarere end af hjælp til kode og data i hverdagen.\n\nDerfor blev samtalen næsten umulig at føre på tværs, skriver Cegłowski via Willison. Den, der forklarede sin overbevisning, risikerede at lyde nedladende eller som medlem af en kult, mens den anden side hørte løfter, ikke erfaringer."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Citatet er tilskrevet Maciej Cegłowski og samlet af Simon Willison.",
+        "Opslaget er dateret 19. december 2026.",
+        "Grupperne i citatet er kodebrugere og deltagere fra humaniora og samfundsvidenskab."
+      ],
+      "betydning": "Uenigheden bliver svær at diskutere, fordi den ene side taler ud fra praktisk brug og den anden ud fra tekst alene.",
+      "pointer": [
+        "Kode- og dataarbejde: overbevisning om forandring",
+        "Humaniora: skepsis og copyright-kritik",
+        "Tværgående samtale opleves svær"
+      ],
+      "billedmotiv": "Two solid opposing shapes: on the left a thick bracketed code block with a wrench-like transformation notch changing a small data cube, on the right a plain stacked text page with dense lines, separated by a sharp vertical crack, showing practical code users versus text-only encounters with AI.",
+      "billedmotiv_instruks": "fc1040c8a0e6ee5d6369",
+      "billede": "data/img/49f5ac52a2a9162d.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Citat fremhæver skel mellem praktiske AI-brugere og humaniora-deltagere i synet på AI.",
+        "forbehold": "Materialet er et kort citat uden metode eller fuld undersøgelse.",
+        "emne": "ai-kodeassistenter"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-21T13:58:37.203901+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/616a2c53f1a06144.html"
     },
     {
       "titel": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -2310,69 +2536,6 @@
       },
       "prio": 5,
       "side": "artikel/0ce5ba104633795d.html"
-    },
-    {
-      "titel": "Quoting Maciej Cegłowski",
-      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "resume": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass…",
-      "dato": "2026-12-19T21:53:24+00:00",
-      "kilde": "Simon Willison AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-20T00:21:35.137355+00:00",
-      "eget_foerst_set": "2026-12-20T00:21:35.137355+00:00",
-      "rubrik": "Willison: kodebrugere og humanister ser AI forskelligt",
-      "resume_da": "Maciej Cegłowski beskriver en skarp kløft: praktisk brug af AI til kode og data giver overbevisning, mens møde med AI kun som tekst skaber skepsis.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Brug i arbejdet ændrer synet",
-          "tekst": "Simon Willison samlede 19. december 2026 et citat af Maciej Cegłowski om en skarp deling blandt deltagere i en samtale om AI. Skillet var enkelt: nogle brugte AI-assistenter, altså værktøjer der hjælper med at skrive kode, i deres arbejde, mens andre kun havde mødt dem som tekst.\n\nDe første havde skrevet kode eller bearbejdet data med hjælp fra AI. Ifølge citatet var de fuldstændig overbeviste om, at AI er en transformerende teknologi, fordi de havde set virkningen i deres eget praktiske arbejde og ikke kun hørt om den udefra.\n\nPointen er forskellen i kontaktflade. Hvem der har ladet systemet ændre en arbejdsopgave, og hvem der kun har læst eller bedt om tekst, ender med helt forskellige erfaringer at vurdere ud fra."
-        },
-        {
-          "overskrift": "Humaniora mødte især teksten",
-          "tekst": "Deltagere fra humaniora og samfundsvidenskab var derimod mere tilbøjelige til at affeje AI som overvurderet. Deres billede var præget af massekrænkelser af ophavsretten, altså brug af andres værker uden tilladelse, som blev forvandlet til dårlige studenterskrifter, snarere end af hjælp til kode og data i hverdagen.\n\nDerfor blev samtalen næsten umulig at føre på tværs, skriver Cegłowski via Willison. Den, der forklarede sin overbevisning, risikerede at lyde nedladende eller som medlem af en kult, mens den anden side hørte løfter, ikke erfaringer."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Citatet er tilskrevet Maciej Cegłowski og samlet af Simon Willison.",
-        "Opslaget er dateret 19. december 2026.",
-        "Grupperne i citatet er kodebrugere og deltagere fra humaniora og samfundsvidenskab."
-      ],
-      "betydning": "Uenigheden bliver svær at diskutere, fordi den ene side taler ud fra praktisk brug og den anden ud fra tekst alene.",
-      "pointer": [
-        "Kode- og dataarbejde: overbevisning om forandring",
-        "Humaniora: skepsis og copyright-kritik",
-        "Tværgående samtale opleves svær"
-      ],
-      "billedmotiv": "Two solid opposing shapes: on the left a thick bracketed code block with a wrench-like transformation notch changing a small data cube, on the right a plain stacked text page with dense lines, separated by a sharp vertical crack, showing practical code users versus text-only encounters with AI.",
-      "billedmotiv_instruks": "fc1040c8a0e6ee5d6369",
-      "billede": "data/img/49f5ac52a2a9162d.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Citat fremhæver skel mellem praktiske AI-brugere og humaniora-deltagere i synet på AI.",
-        "forbehold": "Materialet er et kort citat uden metode eller fuld undersøgelse.",
-        "emne": "ai-kodeassistenter"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-21T13:58:37.203901+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/616a2c53f1a06144.html"
     },
     {
       "titel": "Adobe will let Photoshop and Lightroom users turn off generative AI",
@@ -2694,6 +2857,91 @@
       "side": "artikel/0e0621b8ee3c6f2a.html"
     },
     {
+      "titel": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "resume": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "dato": "2026-12-16T20:48:54+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-16T22:00:23.776397+00:00",
+      "eget_foerst_set": "2026-12-16T22:00:23.776397+00:00",
+      "rubrik": "Delstater sagsøger OpenAI, Google og Meta",
+      "resume_da": "Fire delstaters justitsministre vil have domstol pålagt stop for nye højrisiko-systemer, indtil sikkerhed er uafhængigt verificeret, og selskaber skal afsætte regnekraft til sikkerhed.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Gamle love skal bremse nye modeller",
+          "tekst": "En gruppe af delstaters justitsministre har onsdag sagsøgt Alphabet, Anthropic, Google, OpenAI, Meta og SpaceX samt Alibaba, DeepSeek, Moonshot AI og Z.ai. De mener, **frontier AI** – de mest avancerede AI-modeller – skal stoppes, før sikkerheden er uafhængigt verificeret.\n\nSøgsmålet bygger ikke på nye AI-love. Det trækker på gammel ret om offentlig gene, forsømmelighed, usædvanligt farlige aktiviteter og den føderale lov om børns privatliv på nettet. Justitsminister Raúl Torrez fra New Mexico siger, at principperne allerede findes."
+        },
+        {
+          "overskrift": "Farlig aktivitet kræver ikke skade først",
+          "tekst": "Det mest nye argument er, at udvikling af frontier AI er en usædvanligt farlig aktivitet. Det gamle juridiske begreb skal give domstolen mulighed for at gribe ind på grund af risikoen for katastrofal skade, uden at man venter, til skaden er sket.\n\nJustitsministrene beskylder selskaberne for at automatisere AI-forskning uden tilstrækkelig menneskelig kontrol, forhastede sikkerhedstest og for svage eller for få sikkerhedsfolk. De peger også på risikoen for AI-forstærkede angreb på el, vand, sundhed og finans."
+        },
+        {
+          "overskrift": "Krav om uafhængig sikkerhedskontrol",
+          "tekst": "Ud over et stop kræver søgsmålet domstolsgodkendte, selskabsbetalte sikkerhedsevaluatorer med adgang som ansatte. Selskaberne skal også melde sikkerhedshændelser og næsten-uheld til uafhængige kontrollanter og offentligheden.\n\nAnthropic er enig i stærkere offentlig kontrol og uafhængig evaluering af de mest avancerede modeller, men afviser anklagerne. Selskabet siger, at det tester farlige evner før lancering og bruger eksterne evaluatorer."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "Mindst 10 %",
+          "label": "Af regnekraft til sikkerhedsforskning, krævet i søgsmålet"
+        },
+        {
+          "tal": "Højst 10 %",
+          "label": "Af regnekraft til udvikling af nye model evner, krævet i søgsmålet"
+        },
+        {
+          "tal": "5 personer",
+          "label": "Meta ansatte primært til sikkerhed ifølge søgsmålet"
+        },
+        {
+          "tal": "2-3 personer",
+          "label": "SpaceXAI sikkerhedsfolk gennem 2025 ifølge søgsmålet"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Fire justitsministre står bag: Rhode Island, Kentucky, New Mexico og New Hampshire.",
+        "Søgsmålet nævner forsømmelighed, offentlig gene og usædvanligt farlige aktiviteter som grundlag.",
+        "Tidligere brugte delstaten Arkansas eksisterende lov mod OpenAI om sikkerhed for ChatGPT.",
+        "En gruppe delstater nåede tidligere forlig med Meta om Facebook, Instagram og unge."
+      ],
+      "betydning": "Retlige begrænsninger skal bortfalde, hvis føderale myndigheder indfører tilsvarende beskyttelse, ifølge klagen.",
+      "pointer": [
+        "Søgsmål mod ti AI-selskaber",
+        "Fire delstater kræver stop",
+        "Uafhængig sikkerhedskontrol foreslås"
+      ],
+      "billedmotiv": "A solid courtroom gavel pressing a stop bar across a thick legal filing sheet, with the intact black OpenAI Blossom symbol on one opaque side and Meta's blue infinity-loop symbol on the other, both large and front-facing. A solid shield and checklist shape on the filing show the demand for independent safety verification before new high-risk models can proceed.",
+      "billedmotiv_instruks": "5177cbc56b7ec0f2a868",
+      "billede": "data/img/fc68ab867f5d0b8b.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 4,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Fire delstatsadvokater vil bruge eksisterende erstatnings- og nuisance-love mod frontier-AI i stedet for ny lovgivning.",
+        "forbehold": "Ingen konkrete sager eller domstolsafgørelser nævnes i materialet.",
+        "emne": "delstaters frontier-ai lovgivning"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-16T22:00:49.609197+00:00"
+      },
+      "prio": 6,
+      "side": "artikel/8af16e2ba82b5375.html"
+    },
+    {
       "titel": "Gemini Decision 2: A frontier decision model",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "resume": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
@@ -2780,91 +3028,6 @@
       "side": "artikel/217cf31cfb1bfab0.html"
     },
     {
-      "titel": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "resume": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "dato": "2026-12-16T20:48:54+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-12-16T22:00:23.776397+00:00",
-      "eget_foerst_set": "2026-12-16T22:00:23.776397+00:00",
-      "rubrik": "Delstater sagsøger OpenAI, Google og Meta",
-      "resume_da": "Fire delstaters justitsministre vil have domstol pålagt stop for nye højrisiko-systemer, indtil sikkerhed er uafhængigt verificeret, og selskaber skal afsætte regnekraft til sikkerhed.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Gamle love skal bremse nye modeller",
-          "tekst": "En gruppe af delstaters justitsministre har onsdag sagsøgt Alphabet, Anthropic, Google, OpenAI, Meta og SpaceX samt Alibaba, DeepSeek, Moonshot AI og Z.ai. De mener, **frontier AI** – de mest avancerede AI-modeller – skal stoppes, før sikkerheden er uafhængigt verificeret.\n\nSøgsmålet bygger ikke på nye AI-love. Det trækker på gammel ret om offentlig gene, forsømmelighed, usædvanligt farlige aktiviteter og den føderale lov om børns privatliv på nettet. Justitsminister Raúl Torrez fra New Mexico siger, at principperne allerede findes."
-        },
-        {
-          "overskrift": "Farlig aktivitet kræver ikke skade først",
-          "tekst": "Det mest nye argument er, at udvikling af frontier AI er en usædvanligt farlig aktivitet. Det gamle juridiske begreb skal give domstolen mulighed for at gribe ind på grund af risikoen for katastrofal skade, uden at man venter, til skaden er sket.\n\nJustitsministrene beskylder selskaberne for at automatisere AI-forskning uden tilstrækkelig menneskelig kontrol, forhastede sikkerhedstest og for svage eller for få sikkerhedsfolk. De peger også på risikoen for AI-forstærkede angreb på el, vand, sundhed og finans."
-        },
-        {
-          "overskrift": "Krav om uafhængig sikkerhedskontrol",
-          "tekst": "Ud over et stop kræver søgsmålet domstolsgodkendte, selskabsbetalte sikkerhedsevaluatorer med adgang som ansatte. Selskaberne skal også melde sikkerhedshændelser og næsten-uheld til uafhængige kontrollanter og offentligheden.\n\nAnthropic er enig i stærkere offentlig kontrol og uafhængig evaluering af de mest avancerede modeller, men afviser anklagerne. Selskabet siger, at det tester farlige evner før lancering og bruger eksterne evaluatorer."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Mindst 10 %",
-          "label": "Af regnekraft til sikkerhedsforskning, krævet i søgsmålet"
-        },
-        {
-          "tal": "Højst 10 %",
-          "label": "Af regnekraft til udvikling af nye model evner, krævet i søgsmålet"
-        },
-        {
-          "tal": "5 personer",
-          "label": "Meta ansatte primært til sikkerhed ifølge søgsmålet"
-        },
-        {
-          "tal": "2-3 personer",
-          "label": "SpaceXAI sikkerhedsfolk gennem 2025 ifølge søgsmålet"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Fire justitsministre står bag: Rhode Island, Kentucky, New Mexico og New Hampshire.",
-        "Søgsmålet nævner forsømmelighed, offentlig gene og usædvanligt farlige aktiviteter som grundlag.",
-        "Tidligere brugte delstaten Arkansas eksisterende lov mod OpenAI om sikkerhed for ChatGPT.",
-        "En gruppe delstater nåede tidligere forlig med Meta om Facebook, Instagram og unge."
-      ],
-      "betydning": "Retlige begrænsninger skal bortfalde, hvis føderale myndigheder indfører tilsvarende beskyttelse, ifølge klagen.",
-      "pointer": [
-        "Søgsmål mod ti AI-selskaber",
-        "Fire delstater kræver stop",
-        "Uafhængig sikkerhedskontrol foreslås"
-      ],
-      "billedmotiv": "A solid courtroom gavel pressing a stop bar across a thick legal filing sheet, with the intact black OpenAI Blossom symbol on one opaque side and Meta's blue infinity-loop symbol on the other, both large and front-facing. A solid shield and checklist shape on the filing show the demand for independent safety verification before new high-risk models can proceed.",
-      "billedmotiv_instruks": "5177cbc56b7ec0f2a868",
-      "billede": "data/img/fc68ab867f5d0b8b.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 4,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Fire delstatsadvokater vil bruge eksisterende erstatnings- og nuisance-love mod frontier-AI i stedet for ny lovgivning.",
-        "forbehold": "Ingen konkrete sager eller domstolsafgørelser nævnes i materialet.",
-        "emne": "delstaters frontier-ai lovgivning"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-16T22:00:49.609197+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/8af16e2ba82b5375.html"
-    },
-    {
       "titel": "How we built Intelligent UI in ChatGPT",
       "link": "https://openai.com/index/how-we-built-intelligent-ui",
       "resume": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
@@ -2922,87 +3085,6 @@
       },
       "prio": 4,
       "side": "artikel/f001ab0ca8b9d539.html"
-    },
-    {
-      "titel": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "resume": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
-      "dato": "2026-12-15T18:12:17+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Google Lyria 4 planlægger sangstruktur med sektioner, BPM og instrumentering før generering og muliggør målrettede ændringer.",
-        "forbehold": "Materialet dokumenterer ikke uafhængig afprøvning eller producentens bredere påstande.",
-        "emne": "google lyria 4"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 7,
-      "rubrik": "Google Lyria 4 skitserer sangen før lyd",
-      "resume_da": "Modellen laver en tidskodet oversigt over intro, vers og omkvæd, så du kan ændre enkelte dele i stedet for at starte hele sangen forfra.",
-      "sektioner": [
-        {
-          "overskrift": "Tidskodet oversigt viser sangens dele",
-          "tekst": "Lyria 4 er den nyeste version af Googles musik-AI. Før den laver lyd, lægger den en oversigt over sangen med dele som intro, opbygning, vers, omkvæd, bro og outro.\n\nOversigten har også **tidskoder** og oplysninger om BPM, altså tempo, instrumenter, stil og sangtekst. Dermed kan du bede AI'en om at rette ét afsnit uden at ændre resten."
-        },
-        {
-          "overskrift": "Enkelte spor kan ændres alene",
-          "tekst": "Du kan også redigere enkelte spor i sangen, for eksempel trommer eller vokal. Google kalder det promptstyrket stem-redigering, hvor du med en tekstbesked kan trække lyde ud, bytte dem eller lægge instrumenter om.\n\nAI'en kan beholde den præcise vokal og skifte akkompagnementet ud til en coverversion. Den kan også skifte genre og lave alternative udgaver som pop, R&B, akustisk eller elektronisk dansemusik."
-        },
-        {
-          "overskrift": "Længere sange fra egne lyde",
-          "tekst": "Sangene kan nu vare fra 45 sekunder til fem minutter. Det er længere end før, hvor maksimum var tre minutter, så der er plads til flere dele i samme nummer.\n\nTidligere brugte du kun tekstbeskeder. Nu kan du uploade et enkelt spor som et trommeslag, et guitarloop eller en vokaloptagelse og bygge instrumenter lag for lag omkring det.\n\nEt nynnet motiv eller et stilklip på 5 til 20 sekunder kan også styre resultatet. En stemmeoptagelse kan desuden bruges til at skabe en ny sang i samme vokalstil."
-        },
-        {
-          "overskrift": "Sangtekst på flere sprog",
-          "tekst": "Google siger, at noget af teksten eller hele teksten kan oversættes til engelsk, spansk, fransk, italiensk, portugisisk og japansk.\n\nLyria 4 rulles ud fra i dag i Google Flow Music, Gemini API, Google AI Studio og Gemini-appen til abonnenter på Google AI Ultra."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "45 sekunder til 5 minutter",
-          "label": "Lyria 4-sporlængde mod tidligere maksimum på 3 minutter"
-        },
-        {
-          "tal": "5 til 20 sekunder",
-          "label": "Længde på stilklip, der kan bruges som reference"
-        }
-      ],
-      "detaljer": [
-        "Oversigten angiver intro, opbygning, vers, omkvæd, bro og outro.",
-        "Den bevarer den præcise vokal, mens akkompagnementet kan udskiftes.",
-        "Et nynn kan omdannes til et instrument eller styre en ny melodi.",
-        "Lyria 4 erstatter et tidligere maksimum på tre minutter."
-      ],
-      "betydning": "Brugeren kan nu arbejde målrettet med dele af en sang i stedet for at generere hele nummeret igen ved hver ændring.",
-      "pointer": [
-        "Tidskodet oversigt over hele sangen",
-        "Redigér enkeltspor og genre separat",
-        "Op til fem minutter pr. nummer"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-16T06:54:24.643882+00:00"
-      },
-      "billedmotiv": "A solid horizontal song timeline facing forward, divided into thick labelled segments for intro, verse, chorus, bridge and outro, with Google's recognisable four-colour G at about one quarter of the timeline's width. One middle segment is lifted out as a separate coloured block while a single vocal note shape remains fixed in place, showing Lyria 4 revising one part of a song instead of regenerating the whole track.",
-      "billedmotiv_instruks": "960e74b65d30027e26c7",
-      "billede": "data/img/d86fbf1f64becb99.webp",
-      "side": "artikel/83fb83d1df814040.html"
     },
     {
       "titel": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -3704,6 +3786,87 @@
       "side": "artikel/af6887151699efb2.html"
     },
     {
+      "titel": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "resume": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
+      "dato": "2026-12-15T18:12:17+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
+      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google Lyria 4 planlægger sangstruktur med sektioner, BPM og instrumentering før generering og muliggør målrettede ændringer.",
+        "forbehold": "Materialet dokumenterer ikke uafhængig afprøvning eller producentens bredere påstande.",
+        "emne": "google lyria 4"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 7,
+      "rubrik": "Google Lyria 4 skitserer sangen før lyd",
+      "resume_da": "Modellen laver en tidskodet oversigt over intro, vers og omkvæd, så du kan ændre enkelte dele i stedet for at starte hele sangen forfra.",
+      "sektioner": [
+        {
+          "overskrift": "Tidskodet oversigt viser sangens dele",
+          "tekst": "Lyria 4 er den nyeste version af Googles musik-AI. Før den laver lyd, lægger den en oversigt over sangen med dele som intro, opbygning, vers, omkvæd, bro og outro.\n\nOversigten har også **tidskoder** og oplysninger om BPM, altså tempo, instrumenter, stil og sangtekst. Dermed kan du bede AI'en om at rette ét afsnit uden at ændre resten."
+        },
+        {
+          "overskrift": "Enkelte spor kan ændres alene",
+          "tekst": "Du kan også redigere enkelte spor i sangen, for eksempel trommer eller vokal. Google kalder det promptstyrket stem-redigering, hvor du med en tekstbesked kan trække lyde ud, bytte dem eller lægge instrumenter om.\n\nAI'en kan beholde den præcise vokal og skifte akkompagnementet ud til en coverversion. Den kan også skifte genre og lave alternative udgaver som pop, R&B, akustisk eller elektronisk dansemusik."
+        },
+        {
+          "overskrift": "Længere sange fra egne lyde",
+          "tekst": "Sangene kan nu vare fra 45 sekunder til fem minutter. Det er længere end før, hvor maksimum var tre minutter, så der er plads til flere dele i samme nummer.\n\nTidligere brugte du kun tekstbeskeder. Nu kan du uploade et enkelt spor som et trommeslag, et guitarloop eller en vokaloptagelse og bygge instrumenter lag for lag omkring det.\n\nEt nynnet motiv eller et stilklip på 5 til 20 sekunder kan også styre resultatet. En stemmeoptagelse kan desuden bruges til at skabe en ny sang i samme vokalstil."
+        },
+        {
+          "overskrift": "Sangtekst på flere sprog",
+          "tekst": "Google siger, at noget af teksten eller hele teksten kan oversættes til engelsk, spansk, fransk, italiensk, portugisisk og japansk.\n\nLyria 4 rulles ud fra i dag i Google Flow Music, Gemini API, Google AI Studio og Gemini-appen til abonnenter på Google AI Ultra."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "45 sekunder til 5 minutter",
+          "label": "Lyria 4-sporlængde mod tidligere maksimum på 3 minutter"
+        },
+        {
+          "tal": "5 til 20 sekunder",
+          "label": "Længde på stilklip, der kan bruges som reference"
+        }
+      ],
+      "detaljer": [
+        "Oversigten angiver intro, opbygning, vers, omkvæd, bro og outro.",
+        "Den bevarer den præcise vokal, mens akkompagnementet kan udskiftes.",
+        "Et nynn kan omdannes til et instrument eller styre en ny melodi.",
+        "Lyria 4 erstatter et tidligere maksimum på tre minutter."
+      ],
+      "betydning": "Brugeren kan nu arbejde målrettet med dele af en sang i stedet for at generere hele nummeret igen ved hver ændring.",
+      "pointer": [
+        "Tidskodet oversigt over hele sangen",
+        "Redigér enkeltspor og genre separat",
+        "Op til fem minutter pr. nummer"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-16T06:54:24.643882+00:00"
+      },
+      "billedmotiv": "A solid horizontal song timeline facing forward, divided into thick labelled segments for intro, verse, chorus, bridge and outro, with Google's recognisable four-colour G at about one quarter of the timeline's width. One middle segment is lifted out as a separate coloured block while a single vocal note shape remains fixed in place, showing Lyria 4 revising one part of a song instead of regenerating the whole track.",
+      "billedmotiv_instruks": "960e74b65d30027e26c7",
+      "billede": "data/img/d86fbf1f64becb99.webp",
+      "side": "artikel/83fb83d1df814040.html"
+    },
+    {
       "titel": "LG announces \"AI sidekick\" software for its 2027 monitors",
       "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
       "resume": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
@@ -4350,74 +4513,6 @@
       "side": "artikel/3a2d72ea4c342481.html"
     },
     {
-      "titel": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "dato": "2026-12-14T12:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "rubrik": "OpenAI vil bevare menneskelig forståelse trods superintelligens",
-      "resume_da": "OpenAI vil investere i målinger af forståelse og er klar til at bremse udviklingen, hvis kontrollen trues.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Afhængighed truer selvstændig dømmekraft",
-          "tekst": "OpenAI advarer om, at mennesker kan blive afhængige af stadig klogere AI og miste evnen til at træffe selvstændige valg. Virksomheden vil hellere acceptere langsommere fremskridt, hvis mennesker bevarer kontrollen.\n\nFordelen er klar: Den, der overlader vigtige beslutninger til AI, kan opnå bedre resultater end mennesker på samme tid. Men OpenAI frygter, at denne delegation over tid bliver til afhængighed uden reel indflydelse."
-        },
-        {
-          "overskrift": "Forståelse skal være et mål",
-          "tekst": "OpenAI skelner mellem at bruge og at forstå. Et lægemiddel kan virke i kliniske forsøg, før man kender den præcise mekanisme, ligesom dampmaskiner blev bedre, før termodynamikken var forstået.\n\nFor AI kræver virksomheden alligevel en højere standard. Den teoretiske forståelse af dyb læring – modeller, der lærer mønstre fra data – er stadig begrænset, og menneskelig kontrol kræver indsigt i arbejdet."
-        },
-        {
-          "overskrift": "Modeller skal hjælpe mennesker tænke",
-          "tekst": "OpenAI vil ikke antage, at modellernes arbejde automatisk bliver forståeligt. Modeller skal lære at forklare deres løsninger og skabe begreber, som hjælper mennesker med at følge, hvorfor løsningen virker.\n\nDet skal ske gennem træning, hvor svagere AI eller mennesker kan vurdere arbejdet, bedre forklaringer, gennemsigtig brug af flere agenter og metoder til at undersøge modellernes indre processer.\n\nMålet findes allerede i tre punkter: forskning i forståelse, incitamenter med menneskeligt ansvar og selvforbedring, hvor modeller forbedrer sig selv, holdt under menneskelig styring."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "OpenAI nævner kur mod kræft som eksempel på en forståelig fremtid.",
-        "Eksempler på modellernes formåen tæller kodning og beviser af matematiske sætninger.",
-        "Internt oplever OpenAI, at lange og upræcise tekster gør arbejdet sværere at vurdere.",
-        "OpenAI vil udvikle pålidelige målinger af menneskers forståelse og klare stopkriterier."
-      ],
-      "betydning": "Hvis forståelsen forsvinder, kan mennesker blive passive modtagere af fremskridt, de ikke længere kan styre eller deltage i.",
-      "pointer": [
-        "Forståelse som eksplicit mål",
-        "Menneskeligt ansvar skal bevares",
-        "Selvforbedring under menneskelig styring"
-      ],
-      "billedmotiv": "A solid steering wheel facing forward, its centre carrying the intact interwoven six-loop OpenAI Blossom symbol in clear black and white at about one quarter of the wheel's width. Behind the wheel, a thick advancing arrow is held at a firm stop bar, while a solid open book form sits beside the steering column. The held-back arrow and guiding wheel show OpenAI prioritising measurable human understanding and control over unchecked superintelligent progress.",
-      "billedmotiv_instruks": "34cf458581847af782ae",
-      "billede": "data/img/4409806e9009f046.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI beskriver planer for at holde AI-forskning under menneskelig styring og vil ikke forfølge fuld rekursiv selvforbedring.",
-        "forbehold": "Principerklæring uden konkrete mekanismer, resultater eller uafhængig kontrol i materialet.",
-        "emne": "openai menneskelig styring"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:31:50.526956+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/920a014b607fdee1.html"
-    },
-    {
       "titel": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
@@ -4507,157 +4602,6 @@
       "side": "artikel/64baf9e8b6ca9a27.html"
     },
     {
-      "titel": "Is insurance the answer?",
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "resume": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "dato": "2026-12-14T18:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "rubrik": "Blogforslag: Forsikring skal vurdere AI-risiko",
-      "resume_da": "Et blogindlæg foreslår, at forsikringsselskaber prissætter risikoen ved avanceret AI og vælger uafhængige testere, så sikkerhed får en pris.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Mellem statsforbud og virkningsløs rådgivning",
-          "tekst": "Forslaget står i et blogindlæg, hvor forfatteren understreger, at synspunkterne er hans egne og ikke nødvendigvis OpenAIs. Idéen handler om frontier-AI, altså de mest avancerede AI-systemer under udvikling.\n\nI dag diskuteres to yderpunkter. Enten skal uafhængige vurderinger godkendes af myndighederne, før en model må udgives, på samme måde som lægemidler kan godkendes i USA. Eller også skal vurderingerne blot være rådgivende, uden mulighed for at stoppe en farlig udgivelse.\n\nBegge dele skaber problemer, mener forfatteren. Myndigheder får skyld, hvis noget går galt, men ingen direkte gevinst ved succes. Rådgivning uden konsekvenser kan derimod blive tandløs, hvis et firma ignorerer advarslerne og alligevel udgiver systemet."
-        },
-        {
-          "overskrift": "Forsikring presser på sikkerhed og tempo",
-          "tekst": "Forsikring er den mellemvej, blogindlægget peger på. Et forsikringsselskab sætter en pris på risikoen i stedet for kun at mene noget om den, og dets egne penge står på spil.\n\nSelskabet tjener kun, hvis udviklingen går fremad uden skader. Undervurderer det risikoen og må udbetale erstatninger, taber det penge og kan i værste fald gå konkurs. Derfor har det både interesse i fart og i at kræve sikkerhed."
-        },
-        {
-          "overskrift": "Forsikringsselskabet vælger de uafhængige testere",
-          "tekst": "Uafhængige eksperter kan teste systemerne teknisk, før forsikringen prissættes. I forslaget vælger forsikringsselskabet disse testere, ikke AI-firmaet selv.\n\nDet giver selskabet en direkte grund til at vælge troværdige og uafhængige testere: fejl kan koste dyrt. Samtidig mindsker det risikoen for, at AI-firmaer vælger loyale testere, eller at myndigheder vælger efter politiske mål."
-        },
-        {
-          "overskrift": "En forsikring, der endnu ikke findes",
-          "tekst": "Der findes i dag ingen sådan forsikring for avanceret AI. Blogindlægget skitserer kun en mulig begyndelse, som ikke er vedtaget eller indført.\n\nDen første dækning kunne gælde interne systemer, som et laboratorium tester eller bruger til forskning. Hvis kontrollen over et system mistes, skulle policen dække juridiske omkostninger og skader. Nye risici opstår ofte først inde i laboratoriet, før systemet bliver offentligt."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "",
-      "pointer": [
-        "Forsikring som mellemvej mellem forbud og rådgivning",
-        "Prisen på risiko er drivkraften",
-        "Ingen AI-forsikring findes endnu"
-      ],
-      "billedmotiv": "A thick solid blue shield protects a small central computer chip, with a large dollar-sign price tag tied to the shield and a magnifying glass examining a checklist bearing a bold checkmark beside it, showing an insurer pricing advanced AI risk and choosing independent testers rather than approving or merely advising on a release.",
-      "billedmotiv_instruks": "822f69504defc09623e3",
-      "billede": "data/img/78797922bf03088f.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Dean Ball undersøger, om forsikring og uafhængige vurderinger kan prissætte risikoen ved frontier-agenter.",
-        "forbehold": "Materialet præsenterer en idé til prissætning, ikke en etableret forsikringsmodel.",
-        "emne": "forsikring af frontier ai-agenter"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:35:01.460957+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/6ed95464f4605b40.html"
-    },
-    {
-      "titel": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "dato": "2026-12-11T14:59:34+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
-      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
-      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-      "resume_da": "Google DeepMind viser to AI-modeller, der i simuleringer hurtigt finder billigere måder at lede strøm uden om overbelastede linjer.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Nok strøm, men for få frie veje",
-          "tekst": "Google DeepMinds Energy Grids Team har udviklet modellerne **CANOS-PST** og **CANOS-Switch**, som kan hjælpe operatører med at løse flaskehalse i elnettet.\n\nProblemet er ikke altid mangel på strøm. Nogle linjer kan kun føre en begrænset mængde, og bliver de overbelastet, risikerer de at overophede. Derfor må operatører ofte skrue op og ned for kraftværkernes produktion, selv om der ellers er ledig plads på nabolinjerne."
-        },
-        {
-          "overskrift": "To måder at styre strømmen på",
-          "tekst": "CANOS-PST retter sig mod såkaldte faseforskydende transformere, der styrer, hvor meget strøm der løber på hver linje. CANOS-Switch bruger i stedet kontakter, som åbner og lukker forbindelser i transformerstationer og dermed ændrer nettets opbygning.\n\nBegge metoder kan flytte strøm fra en overbelastet linje til en linje med ledig kapacitet. Men én lille ændring påvirker hele nettet, så traditionelle værktøjer skal gennemregne mange muligheder og nettets vekselstrømsfysik. Det tager for lang tid i den daglige drift."
-        },
-        {
-          "overskrift": "Millisekunder i simuleringer af virkelige net",
-          "tekst": "De to modeller er bygget til at respektere fysikkens regler, samtidig med at de finder en løsning hurtigt. De får et øjebliksbillede af nettet, blandt andet dets overordnede opbygning, som grundlag for beregningerne.\n\nI simuleringer baseret på realistiske net fandt modellerne nye strømveje på millisekunder, altså tusindedele af et sekund. Det er ordrer af størrelse hurtigere end de sammenlignede metoder og uden at kræve dyre ændringer i produktionen. Resultaterne er dog fra simuleringer, ikke fra drift af et rigtigt elnet."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Over 17 mia. dollar",
-          "label": "Omkostninger ved flaskehalse i USA i 2025"
-        },
-        {
-          "tal": "Anslået 8,9 mia. euro",
-          "label": "Omkostninger til håndtering af flaskehalse i Europa i 2024"
-        },
-        {
-          "tal": "Millisekunder",
-          "label": "CANOS-modellernes tid i simuleringer baseret på realistiske net"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "CANOS-PST fokuserer på styring af strømfordelingen ved hjælp af faseforskydende transformere.",
-        "CANOS-Switch fokuserer på at åbne og lukke forbindelser i transformerstationer.",
-        "Operatører bruger ofte sidsteøjebliksændringer i kraftværkernes planlagte produktion for at fjerne flaskehalse.",
-        "Uudnyttet kapacitet kan findes på nabolinjer, mens få andre linjer er overbelastede."
-      ],
-      "betydning": "Hvis resultaterne også holder i virkelig drift, kan operatører afhjælpe flaskehalse uden så ofte at ændre kraftværkernes produktion.",
-      "pointer": [
-        "CANOS-PST styrer strømmen mellem linjer",
-        "CANOS-Switch ændrer nettets forbindelser",
-        "Resultaterne kommer fra simuleringer"
-      ],
-      "billedmotiv": "A solid electrical substation switch with the recognisable four-colour Google G clearly displayed on its front panel and about one quarter of the motif width. Thick power lines reroute from one saturated line at capacity to a neighboring line with free space through an open switch connection, showing faster alternative current paths in a grid.",
-      "billedmotiv_instruks": "b5850c84f1b29b581061",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "a75c783d88fffff5"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google DeepMind præsenterer CANOS-PST og CANOS-Switch til aflastning af elnettet på millisekunder.",
-        "forbehold": "Materialet indeholder ingen metode, målinger eller uafhængig afprøvning af effekten.",
-        "emne": "google deepmind canos"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:32:37.527525+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/d437024c60f89a44.html"
-    },
-    {
       "titel": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
       "resume": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
@@ -4723,160 +4667,6 @@
       },
       "prio": 3,
       "side": "artikel/384a148c8c3442b9.html"
-    },
-    {
-      "titel": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "dato": "2026-12-14T00:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "eget_foerst_set": "2026-12-15T09:19:24.055477+00:00",
-      "rubrik": "Codex tester MIXI-spil og bygger robot-prototype",
-      "resume_da": "En medarbejder uden kodeerfaring byggede Romi-softwaren på en dag, mens AI spiller MIXI-mobilspil på rigtige telefoner.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Codex spiller spillene på rigtige telefoner",
-          "tekst": "Monster Strike og Kotodaman får hele tiden nye funktioner, så MIXI's kvalitetsteam må teste stadig mere i hånden. Nu bruger teamet Codex til at spille spillene på rigtige Android- og iOS-telefoner.\n\nForbindelsen sker via MCP, en fælles standard som lader AI arbejde direkte sammen med fysiske enheder. Codex læser skærmen, vælger hvor det skal trykke og gennemfører handlingerne.\n\nAI'en hænger ofte fast samme sted som spillere med lille erfaring, fortæller MIXI's chief AI officer Tatsuma Murase. Derfor finder den både fejl og punkter, hvor spillet kan blive lettere for spillerne."
-        },
-        {
-          "overskrift": "Uerfaren medarbejder byggede Romi-prototype",
-          "tekst": "En medarbejder uden kodeerfaring byggede softwaren til et forsøg med den talende robot Romi i seniorboliger. Systemet skal minde beboere om at tænde aircondition, når temperaturen stiger, så risikoen for hedeslag mindskes.\n\nMed Codex og RomiCore SDK, et sæt værktøjer til at styre Romi, koblede medarbejderen robotten til en sensor for temperatur og fugtighed. Personen designede systemet, skrev programmet og samlede selv en infrarød modtager.\n\nPrototypen stod klar på én dag, og hele systemet var klar til afprøvning på cirka en uge inklusive indkøb af dele i Tokyo. Et tilsvarende forløb med maskindele og programkode kan ellers tage flere måneder."
-        },
-        {
-          "overskrift": "Små teams tester nye tjenester hurtigere",
-          "tekst": "MIXI har spredt Codex til teams uden for ingeniørafdelinger, blandt andet ledelse, jura og HR. Små teams på fire til seks personer kan nu afprøve en ny tjeneste på få måneder mod cirka 18 måneder før.\n\nRegler for sikkerhed og fortrolige oplysninger følger hver udgivelse. Afdelingerne melder hver måned til AI Promotion Committee, hvad arbejdet har givet, og hvor hurtigt en idé når markedet."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "1 dag",
-          "label": "Softwareprototype til Romi-forsøget"
-        },
-        {
-          "tal": "Ca. 1 uge",
-          "label": "Fra start til klar afprøvning inklusive indkøb"
-        },
-        {
-          "tal": "18 måneder → få måneder",
-          "label": "Tid til at afprøve en ny tjeneste i Small Pods"
-        }
-      ],
-      "figurer": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/4IFXJPVQNBrPnuiPGpgNav/53113b143f197c6382f7d09635c39567/0-2.jpeg?w=3840&amp;q=90&amp;fm=webp",
-          "tekst": "Two round Romi robots sit side by side on a table.",
-          "kilde": "OpenAI Blog"
-        },
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/7JcRsyCMcGCDE8mz3ZvD9H/02d7347c535894fdd7bcebcbb1d7d4f5/0-3.jpeg?w=3840&amp;q=90&amp;fm=webp",
-          "tekst": "Three team members gather around a table as one looks at a phone.",
-          "kilde": "OpenAI Blog"
-        }
-      ],
-      "detaljer": [
-        "Codex bruges nu af spiltestere på rigtige Android- og iOS-enheder",
-        "Romi-forsøget laves med Koji Hara fra Yokohama City University og Gakken Cocofump",
-        "MIXI introducerede ChatGPT Enterprise i marts 2025 og udbredte Codex fra foråret 2026"
-      ],
-      "betydning": "Når rutinetjek og prototypebygning går hurtigere, kan testere og nye teams bruge tiden på at forbedre oplevelser og afprøve flere idéer.",
-      "pointer": [
-        "AI spiller og finder fejl",
-        "Prototype på én dag",
-        "Ny tjeneste på få måneder"
-      ],
-      "billedmotiv": "A small solid talking robot facing forward with the intact interwoven six-loop OpenAI Blossom symbol in black at about one quarter of its chest width, beside a thick smartphone showing a bold simple game shape. A temperature sensor block connects robot and phone by one short solid cable, and a stylised air-conditioner rectangle sits above them. The linked robot and phone show Codex both prototyping Romi and playing MIXI games on real devices.",
-      "billedmotiv_instruks": "eaec39cc249c68bf3e8f",
-      "billede": "data/img/f7629f8811f77824.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "MIXI bruger Codex til at teste mobilspil og bygge værktøjer; en medarbejder uden kodeerfaring tilsluttede en robot på cirka en uge.",
-        "forbehold": "Eksemplet er en OpenAI-kundehistorie uden uafhængig afprøvning i materialet.",
-        "emne": "mixi og codex"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:46:39.850857+00:00"
-      },
-      "prio": 3,
-      "side": "artikel/cd69c02bcf747a9e.html"
-    },
-    {
-      "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "dato": "2026-12-01T16:58:29+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-      "resume_da": "Nye tilpasninger i Antigravity skal hjælpe forskere med at kuratere data og verificere citater med sporbarhed.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "To nye værktøjer i Antigravity",
-          "tekst": "Google DeepMind har introduceret to nye tilpasninger til Scientific Literature i Google Antigravity. Antigravity beskrives som en agentisk science workbench – en arbejdsplatform, hvor AI-agenter kan hjælpe forskere. Tilpasningerne er en del af et plugin med værktøjer og visninger til at læse papers og preprints. De er bygget omkring strenge krav til dataenes oprindelse og sporbarhed og skal gøre samarbejdet mellem forskere og agenter lettere."
-        },
-        {
-          "overskrift": "Paper Finder henter mere end abstract",
-          "tekst": "Paper Finder skal hente open-access-PDF'er, XML'er, figurer og supplements fra åbne arkiver. Det sker ifølge Google DeepMind med en automatiseret hentesekvens, der respekterer grænser for, hvor ofte en tjeneste må tilgås. Det adresserer et konkret problem: Almindelige sprogmodeller stopper ofte ved abstract, overser supplements som .xlsx- eller .cif-arkiver og taber rækker, når PDF-tabeller går over sideskift."
-        },
-        {
-          "overskrift": "Fra studier til struktureret datasæt",
-          "tekst": "Til datakuratering fremhæver Google DeepMind et eksempel med forskere, der analyserer kulstoflagring i skovplantager ud fra offentliggjorte feltstudier. Sammen med agenten designer forskeren et JSON-skema med præcise målinger, enheder, forsøgsbetingelser og koblinger til fælles begreber. Agenten henter derefter fuldtekster og supplements. Målet er at gøre kuratering med Gemini mere præcis, skalerbar og troværdig. Manuel kuratering kan nemlig tage hundredvis af ekspert timer, og eksemplet er en illustration fra Google DeepMind, ikke en rapporteret undersøgelse."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "De to nye tilpasninger er nu tilgængelige."
-      ],
-      "betydning": "Hvis værktøjerne lever op til løftet, kan forskere bruge færre timer på opslag og mere på analyser. Kilden dokumenterer ikke effekten i faktiske forskningsprojekter.",
-      "pointer": [
-        "To nye Literature-tilpasninger",
-        "Paper Finder henter PDF'er og supplements",
-        "Fokus på sporbarhed og kildeverifikation"
-      ],
-      "billede": "data/img/891a5e3161bf6502.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google DeepMind tilføjer Scientific Literature-funktioner, der kan omdanne artikler til datasæt og kontrollere citater.",
-        "forbehold": "Materialet er kort og siger ikke, hvor modne eller tilgængelige funktionerne er.",
-        "emne": "google antigravity forskningsdata"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:14:03.866723+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/957ec146a54a1e6a.html"
     },
     {
       "titel": "Introducing Mistral Multimodal Embed",
@@ -4989,18 +4779,20 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-22T13:19:46.008887+00:00",
+    "beregnet": "2026-12-22T20:08:26.574401+00:00",
     "udvalgte": [
       "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
     ],
     "raekkefoelge": [
       "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "https://openai.com/index/chatgpt-financial-services-updates",
       "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
       "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -5049,16 +4841,11 @@
       "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "https://openai.com/index/norad-tracks-santa-2026",
-      "https://openai.com/index/is-insurance-the-answer",
       "https://openai.com/index/meet-skydive",
       "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "https://openai.com/index/preserving-human-understanding",
-      "https://openai.com/business/customer-stories/mixi-codex",
       "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "https://mistral.ai/news/mistral-multimodal-embed/"
     ],
-    "ai_vurderet": 62
+    "ai_vurderet": 59
   }
 }
