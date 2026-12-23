@@ -1,10 +1,10 @@
 {
- "rubrik": "Mere evne, strammere adgang og billigere drift",
- "indledning": "Ugen samler tre bevægelser: stærkere specialmodeller, billigere kodearbejde og stemmer, der kan se med under samtalen.",
+ "rubrik": "AI under nøglerum: nye modeller deles op efter tillid",
+ "indledning": "Ugen samler nye avancerede modeller med skarpere grænser for, hvem der må bruge dem til forskning og sikkerhedsarbejde.",
  "historier": [
   {
-   "overskrift": "Claude 5.6 lanceres med grænser for AI-forskning",
-   "tekst": "Anthropic lancerede Claude Opus 5.6 og Claude Sonnet 5.6 til kodning og professionelt arbejde, men begrænsede samtidig hjælpen til tidlig AI-forskning, især grundtræning kaldet pretraining. Grænsen for avanceret AI-forskning gælder kun Opus 5.6. Anthropic siger, at tiltaget skal hindre ukontrolleret selvforbedring, mens kritikere peger på, at virksomhedens interne modeller er undtaget.",
+   "overskrift": "Claude Opus 5.6 begrænses i AI-forskning",
+   "tekst": "Anthropic lancerede Claude Opus 5.6 og Claude Sonnet 5.6 til kodning og professionelt arbejde, men begrænser samtidig hjælpen til tidlig AI-forskning, især pretraining, det første store trin i modeltræning. Grænsen mod avanceret AI-forskning gælder kun Opus 5.6, mens eksterne brugere kan falde tilbage til ældre modeller.",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "kategori": "Lanceringer",
    "billede": "data/img/31f459cb8e986f37.webp",
@@ -33,8 +33,8 @@
    "artikel_signatur": "a2a8697065bb29c9a622823c5bffb93b04a4e5a8fb626bfc6df3cc05567d4f28"
   },
   {
-   "overskrift": "Gemini Titanium finder over 100 ukendte sårbarheder",
-   "tekst": "Google DeepMind introducerede Gemini Titanium, en model til cyberforsvar, som skal finde sikkerhedsfejl, teste udnyttelse og hjælpe med rettelser. Adgangen gives gennem Fairwind Beacon til godkendte partnere. I en tidlig test fandt fem forskere over 100 hidtil ukendte sårbarheder på 48 timer, oplyser Google, og fundene går nu gennem ansvarlig offentliggørelse til ejerne.",
+   "overskrift": "Gemini Titanium finder over 100 zero-days",
+   "tekst": "Google DeepMind introducerede Gemini Titanium til cyberforsvar gennem det betroede Fairwind Beacon-program. I en 48 timers tidlig test fandt fem forskergrupper over 100 hidtil ukendte zero-days, altså ukendte sikkerhedsfejl, i kritiske systemer. Fundene går gennem ansvarlig offentliggørelse, så ejerne kan rette fejlene først.",
    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "kategori": "Lanceringer",
    "billede": "data/img/1be95ee6027b7a73.webp",
@@ -55,8 +55,8 @@
    "artikel_signatur": "1e7a344b5b348e1713685954eeda119537508437911bd09b177fe12765a7c6ad"
   },
   {
-   "overskrift": "GPT-6.2 Cyber åbner for godkendte forsvarshold",
-   "tekst": "OpenAI frigav GPT-6.2 Cyber til udvalgte hold i Daybreak Red og løsner samtidig nogle begrænsninger for godkendte sikkerhedsfolk, som skal kunne simulere angreb mod egne systemer. OpenAI oplyser, at modellen scorede højere end GPT-6.3 Astra og rivaler i virksomhedens egen ExploitBench Plus-test. Adgangen udvides også til flere partnere, mens prisen ikke er oplyst.",
+   "overskrift": "GPT-6.2 Cyber gives til godkendte forsvarshold",
+   "tekst": "OpenAI frigav GPT-6.2 Cyber til udvalgte hold i Daybreak Red-programmet og løsner begrænsninger for godkendte sikkerhedshold, som skal simulere angreb på egne systemer. I OpenAIs egen ExploitBench Plus-test scorede modellen over GPT-6.3 Astra og Googles Gemini Titanium. Prisen er ikke oplyst, og adgangen er fortsat udvalgt.",
    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
    "kategori": "Lanceringer",
    "billede": "data/img/e4a2e2e135e2f3f8.webp",
@@ -68,8 +68,30 @@
    "artikel_signatur": "ae1e4b598669a1052428225fe057b821658a23d3cb9af48cc35ccb09f226eb85"
   },
   {
+   "overskrift": "GPT-Live-1.2 ser, mens den taler",
+   "tekst": "OpenAI lancerede GPT-Live-1.2, en fulddupleks stemmemodel, som hører, ser gennem kamera eller skærmdeling og svarer samtidig i samme samtale. Den skal blandt andet guide brugeren trin for trin og oversætte tekst i realtid. Modellen er nu standardstemme for betalende ChatGPT-brugere, mens udviklere kan bruge den via API.",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "kategori": "Lanceringer",
+   "billede": "data/img/75cac6dd410dfaba.webp",
+   "dato": "2026-12-18T08:00:00+00:00",
+   "andre": [
+    {
+     "kilde": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "rubrik": "ChatGPT får live video med GPT-Live-1.2",
+     "resume_da": "Du kan vise ChatGPT dine omgivelser eller dele telefonens skærm og få svar under en stemmesamtale.",
+     "dato": "2026-12-18T16:00:00+00:00",
+     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
+    }
+   ],
+   "titel": "Introducing GPT-Live-1.2 with full-duplex video",
+   "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
+   "resume_da": "OpenAIs nye stemmemodel følger live kamera og skærm, mens den lytter og svarer. Den erstatter standardstemmen for betalende brugere i ChatGPT.",
+   "artikel_signatur": "8e8c20545a95a0c0622f14ec2ffab9605070bb2088cfb2061bc83d245a79c882"
+  },
+  {
    "overskrift": "Gemini Helium koder hurtigere til lavere pris",
-   "tekst": "Google lancerede Gemini Helium til kode og lange arbejdsgange i stort antal. Google oplyser, at modellen ved normal tænkeniveau matcher Gemini Hydrogens højeste resultat med over 40 procent færre tokens, altså tekststykker, og at kodetrinnene ved højeste niveau kan gå op til dobbelt så hurtigt. Prisen er 1,50 dollar pr. million ind-token og 7,50 dollar ud-token.",
+   "tekst": "Google lancerede Gemini Helium til gentagne kode- og virksomhedsopgaver i flere trin. Ifølge Google matcher modellen forgængeren Gemini Hydrogens højeste resultat ved normal tænkeniveau, men bruger over 40 procent færre tokens, altså tekststykker. Interne tests viser lavere pris pr. opgave, og modellen rulles ud i API og Gemini-appen.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "kategori": "Lanceringer",
    "billede": "data/img/baecf3d2835e9039.webp",
@@ -98,44 +120,22 @@
    "artikel_signatur": "feb1348d05b9bdabbac5106bd9700b1a395b6743b9b952ff17c63aca571e1696"
   },
   {
-   "overskrift": "Mistral udfordrer Kinas åbne AI med to nye modeller",
-   "tekst": "Mistral lancerede Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen. Flash 5 har 422 milliarder parametre, indstillinger i modellen, og er syv gange mindre end Moonshots Kimi K3.1, siger Mistral. Modellerne er trænet med Nvidia og eftertrænet på Mistrals infrastruktur i Europa, frem for med kinesiske åbne data.",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "kategori": "Lanceringer",
-   "billede": "",
-   "dato": "2026-12-17T18:29:37+00:00",
+   "overskrift": "Delstater sagsøger AI-firmaer over sikkerhed",
+   "tekst": "Fire delstaters justitsministre sagsøgte blandt andre Alphabet, Anthropic, Google, OpenAI, Meta og kinesiske AI-firmaer. De beder domstolen stoppe nye højrisikosystemer, indtil sikkerheden er uafhængigt verificeret, og kræver selskabsbetalte evaluatorer samt indberetning af sikkerhedshændelser. Søgsmålet bruger eksisterende ret om blandt andet forsømmelighed og usædvanligt farlige aktiviteter.",
+   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "kategori": "Politik & jura",
+   "billede": "data/img/fc68ab867f5d0b8b.webp",
+   "dato": "2026-12-16T20:48:54+00:00",
    "andre": [],
-   "titel": "Mistral takes aim at China’s open AI dominance with two new models",
-   "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
-   "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
-   "artikel_signatur": "095eab999ceead85dc28a8f1fc32f8ba1d827cede560df9c1fdfa3b9368a59b9"
-  },
-  {
-   "overskrift": "GPT-Live-1.2 kan se, mens den taler",
-   "tekst": "OpenAIs GPT-Live-1.2 kan se gennem livekamera og skærm, mens den lytter og svarer i samme samtale, i stedet for at vente på et senere sendt foto. Modellen er nu standardstemme for betalende brugere i ChatGPT, mens GPT-Live-1.2 Quip er standard for Free- og Go-brugere. Udviklere kan også bruge modellen i OpenAI API til egne stemmetjenester.",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2",
-   "kategori": "Lanceringer",
-   "billede": "data/img/75cac6dd410dfaba.webp",
-   "dato": "2026-12-18T08:00:00+00:00",
-   "andre": [
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "rubrik": "ChatGPT får live video med GPT-Live-1.2",
-     "resume_da": "Du kan vise ChatGPT dine omgivelser eller dele telefonens skærm og få svar under en stemmesamtale.",
-     "dato": "2026-12-18T16:00:00+00:00",
-     "foerst_set": "2026-12-18T18:35:07.726398+00:00"
-    }
-   ],
-   "titel": "Introducing GPT-Live-1.2 with full-duplex video",
-   "rubrik": "GPT-Live-1.2 kan nu se, mens den taler",
-   "resume_da": "OpenAIs nye stemmemodel følger live kamera og skærm, mens den lytter og svarer. Den erstatter standardstemmen for betalende brugere i ChatGPT.",
-   "artikel_signatur": "8e8c20545a95a0c0622f14ec2ffab9605070bb2088cfb2061bc83d245a79c882"
+   "titel": "State AGs say they don’t need new laws to rein in frontier AI",
+   "rubrik": "Delstater sagsøger OpenAI, Google og Meta",
+   "resume_da": "Fire delstaters justitsministre vil have domstol pålagt stop for nye højrisiko-systemer, indtil sikkerhed er uafhængigt verificeret, og selskaber skal afsætte regnekraft til sikkerhed.",
+   "artikel_signatur": "6eed24e113254e48746f7e259fd2b2834a3add266c6f0683bd9af6982cd848df"
   }
  ],
  "overblik": [
   {
-   "tekst": "Periodens mest gennemgående linje er ikke bare nye modeller, men hvem der får lov til at bruge de mest følsomme evner. Anthropic gør Claude Opus 5.6 og Sonnet 5.6 bedre til kodning og arbejde, men blokerer samtidig direkte hjælp til den tidligste træning, hvor nye algoritmer kan gøre AI billigere og stærkere. Samme logik ses i cyberforsvar: Googles Gemini Titanium og OpenAIs GPT-6.2 Cyber må teste angreb og udnyttelse, men kun for godkendte partnere og forsvarshold. Forskellen er retningen: Anthropic strammer yderligere, mens OpenAI løsner for udvalgte forsvarere, fordi de ellers møder u-begrænsede åbne modeller.",
+   "tekst": "Ugens vigtigste mønster er adgang efter tillid. Anthropic begrænser Claude Opus 5.6 i tidlig AI-forskning, fordi netop algoritmer kan spredes og sænke behovet for regnekraft, mens interne modeller beholder bredere adgang. Google kræver ekstra godkendelse til Gemini Titanium, og OpenAI løsner til gengæld begrænsninger for udvalgte forsvarshold med GPT-6.2 Cyber. Forskellen er altså ikke åbenhed mod lukkethed generelt, men hvem der vurderes betroet nok til de mest dobbeltanvendelige evner.",
    "links": [
     "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -143,25 +143,26 @@
    ]
   },
   {
-   "tekst": "Ved siden af portvagterne går effektiviteten den modsatte vej. Google præsenterer Gemini Helium som en model til gentaget kode- og virksomhedsarbejde, der bruger færre tokens og koster mindre pr. opgave, mens Mistral siger, at Nano og Flash 5 når tæt på større rivaler med langt færre parametre og computerkrav. Det er to forskellige svar på samme praktiske problem: Helium sænker regningen inde i Googles eget system, mens Mistral fremhæver europæisk træning og sporbarhed som alternativ til kinesiske åbne modeller. Begge påstande kommer fra producenterne og deres tests, men retningen for læseren er klar: evnerne flyttes fra størst mulige modeller til modeller, der er billigere at køre i hverdagen.",
+   "tekst": "Parallelt bliver hverdagsbrugen mere umiddelbar og billig. GPT-Live-1.2 kan se, lytte og svare i samme samtale, mens Gemini Helium ifølge Google leverer lignende kode- og agentresultater med færre tekststykker og lavere pris pr. opgave. Begge historier handler om at sænke friktionen: stemmen reagerer uden venten på et foto, og modellen kan bruges oftere til rutinepræget arbejde. Det er producenternes egne beskrivelser, ikke uafhængige afprøvninger her.",
    "links": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
    ]
   },
   {
-   "tekst": "For almindelige brugere er forandringen mere direkte synlig i GPT-Live-1.2. Stemmemodellen ser kamera og skærm, mens samtalen kører, og kan rette og forklare undervejs i stedet for at svare bagefter på et stillbillede. Det står i kontrast til ugens øvrige historier: her rulles evnen bredt ud som standard i ChatGPT og til udviklere, mens de farligste forsknings- og cyberfunktioner samles bag godkendelser. Ugen viser derfor en AI, der bliver mere nærværende i samtalen og billigere i driften, men samtidig mere opdelt efter tillid og formål.",
+   "tekst": "Søgsmålet fra fire delstaters justitsministre sætter spørgsmålstegn ved den ordning. Det kræver stop for nye højrisikosystemer, indtil sikkerheden er uafhængigt verificeret, siger klagen. Selskabernes egne betroede programmer er ikke det samme som offentlig kontrol. For læseren er modsætningen konkret: Anthropic siger, at grænser skal give regler og sikkerhed tid, mens sagsøgerne mener, at domstole bør tvinge tempoet ned, indtil uafhængig verificering findes.",
    "links": [
-    "https://openai.com/index/introducing-gpt-live-1-2"
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
    ]
   }
  ],
- "tendens": "",
+ "tendens": "Det er endnu uafklaret, hvem der får adgang til de betroede programmer for cyberforsvar og AI-forskning, og om uafhængige evaluatorer får reel adgang til de produkter, almindelige brugere møder.",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "e9fddf431059c74d193f5a10c5c24eed2e185782f86854091c362ad2cc233071",
- "dato": "2026-12-23T01:57:50.854489+00:00",
- "opdateret": "2026-12-23T01:57:50.854489+00:00",
+ "basis_signatur": "7ca531897fe100fa8427ed9b08360f2a2af86b0dde693b84d6bd61e478e483d6",
+ "dato": "2026-12-23T13:01:14.330766+00:00",
+ "opdateret": "2026-12-23T13:01:14.330766+00:00",
  "periode_fra": "2026-12-15T23:00:00+00:00",
  "periode_til": "2026-12-22T23:00:00+00:00",
  "stats": {

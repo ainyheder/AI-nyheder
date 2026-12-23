@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-23T01:56:02.864684+00:00",
- "artikler_i_alt": 58,
+ "opdateret": "2026-12-23T12:58:36.413093+00:00",
+ "artikler_i_alt": 62,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -189,7 +189,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 2,
+   "i_listen": 3,
    "som_ekstra": 1,
    "seneste": [
     {
@@ -200,6 +200,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude Opus 5.6 begrænses i AI-forskning"
+    },
+    {
+     "rubrik": "Claude skriver næsten al kode hos Anthropic",
+     "dato": "2026-12-23T10:29:47",
+     "foerst_set": "2026-12-23T12:58:36",
+     "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "side": "artikel/e4a4693781501565.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Willison: kodebrugere og humanister ser AI forskelligt",
@@ -445,7 +454,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 9,
+   "i_listen": 12,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -494,6 +503,33 @@ window.KILDER_STATUS = {
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
+     "rubrik": "Violet Phone koster 99 dollar, kræver egne apps",
+     "dato": "2026-12-23T05:39:56",
+     "foerst_set": "2026-12-23T12:58:36",
+     "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "side": "artikel/74598437c9933e33.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Alpha School fanger elever i doomløkker",
+     "dato": "2026-12-23T07:00:00",
+     "foerst_set": "2026-12-23T12:58:36",
+     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "side": "artikel/80842a345d8b2e7d.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Meta påstår skjult ansigtsblur på Ray-Ban-briller",
+     "dato": "2026-12-23T07:30:00",
+     "foerst_set": "2026-12-23T12:58:36",
+     "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "side": "artikel/e27b5ad02846536a.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "Google indrømmer: AI-svar giver færre besøg",
      "dato": "2026-12-22T08:27:18",
      "foerst_set": "2026-12-22T20:08:26",
@@ -513,7 +549,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Instinct anbefaler nu Amazon-varer uden automatisk køb",
-     "dato": "2026-12-21T09:00:00",
+     "dato": "2026-12-21T14:00:00",
      "foerst_set": "2026-12-21T21:57:51",
      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
      "side": "artikel/95d29348536142cd.html",
@@ -522,7 +558,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "EIM1 trænede digte til egen dattermodel",
-     "dato": "2026-12-20T21:03:04",
+     "dato": "2026-12-21T02:03:04",
      "foerst_set": "2026-12-21T13:58:18",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
      "side": "artikel/67b217a77e66c4a4.html",
