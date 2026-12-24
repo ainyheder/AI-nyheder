@@ -1,10 +1,10 @@
 {
- "rubrik": "Mere kraft, men adgang i lag",
- "indledning": "Ugen samler stærkere modeller med stram kontrol over de mest følsomme anvendelser, mens billigere og lettere modeller skal bruges oftere i hverdagen.",
+ "rubrik": "Billigere modeller, skarpere grænser for adgang",
+ "indledning": "Ugen bød på nye modeller til kode og stemme, men den tydeligste fælleslinje var, hvordan adgangen til de stærkeste evner nu deles op efter bruger og formål.",
  "historier": [
   {
-   "overskrift": "Claude 5.6 ankommer med stop for tidlig AI-forskning",
-   "tekst": "Anthropic lancerede Claude Opus 5.6 og Claude Sonnet 5.6 til kodning og professionelt arbejde, men begrænser samtidig hjælpen til tidlig AI-udvikling, især pretraining, hvor modellen lærer grundlæggende mønstre. Grænserne gælder eksterne brugere, ikke Anthropics interne modeller, og særlige undtagelser kræver verificering.",
+   "overskrift": "Claude Opus og Sonnet 5.6 får nye AI-grænser",
+   "tekst": "Anthropic lancerede Claude Opus 5.6 og Claude Sonnet 5.6 til kodning og professionelt arbejde, men begrænser samtidig hjælpen til tidlig AI-udvikling, især pretraining. Grænsen for avanceret AI-forskning gælder kun Opus, mens eksterne brugere kan søge undtagelser via virksomhedens verificeringsprogrammer. Interne modeller er undtaget fra grænserne.",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "kategori": "Lanceringer",
    "billede": "data/img/31f459cb8e986f37.webp",
@@ -33,43 +33,8 @@
    "artikel_signatur": "f7313f6c679b45cf9f64f3e17ff2e0cea1c59675d78b9b621378bd8143b4a22a"
   },
   {
-   "overskrift": "Gemini Titanium finder over 100 ukendte sikkerhedsfejl",
-   "tekst": "Google DeepMind lancerede Gemini Titanium til cyberforsvar, som skal finde sårbarheder, teste udnyttelse og hjælpe med rettelser. I en tidlig test fandt fem forskergrupper over 100 hidtil ukendte zero-days, altså ukendte sikkerhedsfejl, på 48 timer. Adgangen gives kun til godkendte partnere gennem Fairwind Beacon.",
-   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/1be95ee6027b7a73.webp",
-   "dato": "2026-12-16T16:00:35+00:00",
-   "andre": [
-    {
-     "kilde": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-     "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-     "resume_da": "Fem forskere brugte modellen til at opdage over 100 hidtil ukendte fejl i kritiske systemer på 48 timer.",
-     "dato": "2026-12-16T22:01:11+00:00",
-     "foerst_set": "2026-12-17T02:08:40.863606+00:00"
-    }
-   ],
-   "titel": "Advancing frontier cyber defense with Gemini Titanium",
-   "rubrik": "Gemini Titanium finder over 100 zero-days",
-   "resume_da": "Modellen til cyberforsvar testes af udvalgte partnere og fandt på 48 timer over 100 hidtil ukendte sårbarheder i kritiske systemer.",
-   "artikel_signatur": "1e7a344b5b348e1713685954eeda119537508437911bd09b177fe12765a7c6ad"
-  },
-  {
-   "overskrift": "GPT-6.2 Cyber gives til godkendte forsvarshold",
-   "tekst": "OpenAI frigav GPT-6.2 Cyber til udvalgte hold i Daybreak Red, som skal hjælpe med simulerede angreb og red-teaming, altså kontrollerede angreb på egne systemer. Modellen scorer ifølge OpenAI højere end GPT-6.3 Astra og rivaler i ExploitBench Plus. Samtidig udvider OpenAI adgangen til flere sikkerhedspartnere og forskere.",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "kategori": "Lanceringer",
-   "billede": "data/img/e4a2e2e135e2f3f8.webp",
-   "dato": "2026-12-21T21:35:40+00:00",
-   "andre": [],
-   "titel": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "rubrik": "OpenAI løsner adgang til GPT-6.2 Cyber",
-   "resume_da": "Modellen skal hjælpe godkendte sikkerhedshold med simulerede angreb, som OpenAI ellers afviser, og adgangen udvides også til flere partnere.",
-   "artikel_signatur": "ae1e4b598669a1052428225fe057b821658a23d3cb9af48cc35ccb09f226eb85"
-  },
-  {
-   "overskrift": "Gemini Helium koder hurtigere og billigere",
-   "tekst": "Google lancerede Gemini Helium til kode og lange, gentagne arbejdsgange. Modellen matcher ifølge Google forgængeren Gemini Hydrogen ved normal tænkeniveau, men bruger over 40 procent færre tokens, altså små tekststykker. I Googles tests faldt omkostningen pr. opgave, mens modellen rulles ud i API, AI Studio og Gemini-appen.",
+   "overskrift": "Gemini Helium koder hurtigere til lavere pris",
+   "tekst": "Google lancerede Gemini Helium til gentagne kodeopgaver og lange arbejdsgange med flere trin. Ifølge Google matcher modellen forgængeren Gemini Hydrogen ved lavere tænkeniveau, men bruger over 40 procent færre tekststykker. Prisen er 1,50 dollar pr. million ind-token og 7,50 dollar pr. million ud-token, og kontekstvinduet er på 1 million tokens.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "kategori": "Lanceringer",
    "billede": "data/img/baecf3d2835e9039.webp",
@@ -98,8 +63,21 @@
    "artikel_signatur": "feb1348d05b9bdabbac5106bd9700b1a395b6743b9b952ff17c63aca571e1696"
   },
   {
-   "overskrift": "GPT-Live-1.2 ser med, mens den taler",
-   "tekst": "OpenAIs GPT-Live-1.2 kan lytte, tale og se på samme tid via kamera eller skærmdeling, så brugeren kan få rettelser undervejs i en samtale. Modellen er nu standardstemme for betalende ChatGPT-brugere, mens en Quip-version er standard for Free- og Go-brugere. Udviklere får adgang via OpenAI API.",
+   "overskrift": "Mistral udfordrer Kinas åbne AI med Nano",
+   "tekst": "Mistral lancerede Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen. Flash 5 har 422 milliarder parametre og er ifølge Mistral syv gange mindre end Moonshots Kimi K3.1, mens Nano kan køre på én Nvidia H100-chip. Modellerne er trænet fra bunden i samarbejde med Nvidia i Europa.",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "kategori": "Lanceringer",
+   "billede": "",
+   "dato": "2026-12-17T18:29:37+00:00",
+   "andre": [],
+   "titel": "Mistral takes aim at China’s open AI dominance with two new models",
+   "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
+   "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
+   "artikel_signatur": "095eab999ceead85dc28a8f1fc32f8ba1d827cede560df9c1fdfa3b9368a59b9"
+  },
+  {
+   "overskrift": "GPT-Live-1.2 kan se, mens den taler",
+   "tekst": "OpenAIs GPT-Live-1.2 kan lytte, tale og se på samme tid gennem kamera eller skærmdeling, i stedet for at vente på et foto bagefter. Modellen er nu standardstemme for betalende brugere i ChatGPT, mens GPT-Live-1.2 Quip er standard for Free- og Go-brugere. Udviklere kan også bruge modellen i OpenAI API.",
    "link": "https://openai.com/index/introducing-gpt-live-1-2",
    "kategori": "Lanceringer",
    "billede": "data/img/75cac6dd410dfaba.webp",
@@ -120,52 +98,54 @@
    "artikel_signatur": "8e8c20545a95a0c0622f14ec2ffab9605070bb2088cfb2061bc83d245a79c882"
   },
   {
-   "overskrift": "Mistral udfordrer kinesiske åbne modeller",
-   "tekst": "Mistral lancerede Nano og Flash 5, som virksomheden siger matcher større rivaler til en brøkdel af størrelsen og omkostningen. Flash 5 er ifølge Mistral syv gange mindre end Moonshots Kimi K3.1 og på niveau med DeepSeek V4.1 Flash. Modellerne er trænet med Nvidia og eftertrænet i Europa med sporbarhed som salgsargument.",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "overskrift": "OpenAI løsner adgang til GPT-6.2 Cyber",
+   "tekst": "OpenAI frigav GPT-6.2 Cyber til udvalgte hold i Daybreak Red til simulerede angreb, red-teaming, som virksomhedens almindelige modeller typisk nægter at hjælpe med. OpenAI udvider også Daybreak Blue og lancerer Daybreak for Cryptography for udvalgte forskere. Prisen for GPT-6.2 Cyber er ikke oplyst, og modellen er kun til godkendte forsvarshold.",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
    "kategori": "Lanceringer",
-   "billede": "",
-   "dato": "2026-12-17T18:29:37+00:00",
+   "billede": "data/img/e4a2e2e135e2f3f8.webp",
+   "dato": "2026-12-21T21:35:40+00:00",
    "andre": [],
-   "titel": "Mistral takes aim at China’s open AI dominance with two new models",
-   "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
-   "resume_da": "Mistral lancerer Nano og Flash 5, som firmaet siger matcher større rivaler til en brøkdel af størrelsen og omkostningen.",
-   "artikel_signatur": "095eab999ceead85dc28a8f1fc32f8ba1d827cede560df9c1fdfa3b9368a59b9"
+   "titel": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "rubrik": "OpenAI løsner adgang til GPT-6.2 Cyber",
+   "resume_da": "Modellen skal hjælpe godkendte sikkerhedshold med simulerede angreb, som OpenAI ellers afviser, og adgangen udvides også til flere partnere.",
+   "artikel_signatur": "ae1e4b598669a1052428225fe057b821658a23d3cb9af48cc35ccb09f226eb85"
   }
  ],
  "overblik": [
   {
-   "tekst": "Ugens vigtigste ændring er, at frontier-modeller i stigende grad opdeles efter adgang. Anthropic lancerer Claude Opus 5.6 og Sonnet 5.6 til kodning, men vil blokere ekstern hjælp til pretraining og avanceret AI-forskning, mens virksomhedens egne interne modeller ikke er omfattet. Google og OpenAI trækker samme grænse på cyberområdet: Gemini Titanium og GPT-6.2 Cyber skal hjælpe godkendte forsvarere med at finde og teste sårbarheder, men adgangen er begrænset til udvalgte partnere. Fællesnævneren er ikke hemmeligholdelse af modellerne, men kontrol med anvendelser, hvor bedre evner også kan accelerere angreb eller udviklingen af stærkere systemer.",
+   "tekst": "Periodens vigtigste forandring var ikke én enkelt model, men at fart og omkostning blev centrale salgsargumenter på tværs af firmaer. Google præsenterede Gemini Helium til gentagne kodeopgaver og arbejdsgange med flere trin og oplyste færre tekststykker, lavere pris pr. opgave og hurtigere kodetrinn ved højt tænkeniveau i egne tests. Mistral gik samme vej med Nano og Flash 5 og hævdede, at mindre modeller kan matche større rivaler til en brøkdel af størrelsen, mens Nano kan køre på én chip. Anthropic lancerede samtidig Claude Opus 5.6 og Sonnet 5.6 til kodning og professionelt arbejde til samme pris som forgængerne, så konkurrencen i stigende grad handler om hvor meget arbejde en model kan udføre pr. krone og pr. minut, ikke kun om den højeste score på en enkelt test.",
+   "links": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   ]
+  },
+  {
+   "tekst": "Samtidig blev grænsen mellem åben adgang og godkendte brugere skarpere. Anthropic begrænser hjælpen til tidlig AI-udvikling og pretraining for eksterne brugere, især i Opus 5.6, mens virksomhedens egne interne modeller ikke er omfattet. OpenAI bevægede sig den modsatte vej for et afgrænset område: GPT-6.2 Cyber gives til udvalgte forsvarshold, fordi almindelige modeller afviser simulerede angreb, selv om forsvarere har brug for netop den hjælp. Fælles for de to er altså ikke at lukke helt eller åbne helt, men at give særlige evner til særligt godkendte brugere. For læseren betyder det, at adgang i stigende grad afhænger af, hvem man er, og hvilket arbejde man vil udføre.",
    "links": [
     "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
    ]
   },
   {
-   "tekst": "Samtidig bliver de modeller, der skal bruges rutinemæssigt, mindre og billigere pr. opgave. Gemini Helium bruger ifølge Google over 40 procent færre tokens end Gemini Hydrogen ved samme toplinjeniveau, og Mistral siger, at Nano og Flash 5 matcher større rivaler trods langt mindre størrelse. Det er to forskellige svar på samme praktiske problem: Helium sænker regningen pr. gennemløb, mens Mistral kombinerer Nvidia-træning med eftertræning i Europa og sporbarhed som alternativ til kinesiske åbne modeller. Begge påstande hviler på producenternes egne opgørelser, men retningen er klar: effektivitet bliver et konkurrenceparameter ved siden af spidsevne.",
+   "tekst": "Modsat de afgrænsede sikkerhedsprogrammer blev stemme og direkte opfølgning gjort til hverdag for millioner. GPT-Live-1.2 kan følge kamera og skærm, mens den lytter og svarer, og er nu standardstemme for betalende ChatGPT-brugere, mens en lettere variant er standard for Free- og Go-brugere. Det peger samme retning som de billigere kodemodeller: AI skal ikke kun svare på enkeltstående spørgsmål, men blive ved med at følge arbejdet, mens det foregår. Ugens udvikling er derfor todelt. Brugen bliver bredere, hurtigere og mere løbende, mens de mest følsomme forsknings- og sikkerhedsevner samles bag godkendelser.",
    "links": [
+    "https://openai.com/index/introducing-gpt-live-1-2",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-   ]
-  },
-  {
-   "tekst": "For almindelige brugere viser ugen også et skift i grænsefladen. GPT-Live-1.2 kan følge kamera og skærm, mens den lytter og taler, så vejledning kan ske undervejs i stedet for bagefter. Samlet tegner historierne et billede af AI, der bliver mere tilgængelig i form af stemme, lavere pris og mindre modeller, mens de mest risikofyldte forsknings-, trænings- og angrebsopgaver flyttes bag godkendelser. Spændingen for læseren er derfor ikke kun, hvad modellerne kan, men hvem der får lov til at bruge hvilken del af evnerne.",
-   "links": [
-    "https://openai.com/index/introducing-gpt-live-1-2"
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
    ]
   }
  ],
- "tendens": "",
+ "tendens": "Det er endnu uafklaret, hvordan Anthropics verificeringsprogrammer for undtagelser og OpenAIs udvidede Daybreak-programmer i praksis vil fordele adgangen mellem godkendte brugere og firmaernes interne hold.",
  "version": 3,
  "metode": "ai",
- "basis_signatur": "08f2e3840937c28a3d25b888dcf6aeec8ce66fa1eaeff3409409add8a7f0371f",
- "dato": "2026-12-23T19:48:39.059156+00:00",
- "opdateret": "2026-12-23T19:48:39.059156+00:00",
- "periode_fra": "2026-12-15T23:00:00+00:00",
- "periode_til": "2026-12-22T23:00:00+00:00",
+ "basis_signatur": "78a4e9efd17174b441802824e84f2d8832dcd53c4181a0788f0ade79e6b760ae",
+ "dato": "2026-12-24T02:10:57.356739+00:00",
+ "opdateret": "2026-12-24T02:10:57.356739+00:00",
+ "periode_fra": "2026-12-16T23:00:00+00:00",
+ "periode_til": "2026-12-23T23:00:00+00:00",
  "stats": {
-  "historier": 50,
-  "kilder": 8
+  "historier": 51,
+  "kilder": 7
  }
 }

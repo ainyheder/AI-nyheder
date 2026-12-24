@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 74094,
-  "output": 23380,
-  "maalinger": 14,
-  "opdateret": "2026-12-23T19:48:58.233418+00:00"
+  "input": 74979,
+  "output": 22412,
+  "maalinger": 16,
+  "opdateret": "2026-12-24T02:11:12.628637+00:00"
  },
  "version": 1,
- "genereret": "2026-12-23T19:48:58.237206+00:00",
+ "genereret": "2026-12-24T02:11:12.632065+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,49 +213,38 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-23T19:46:25.391568+00:00",
-  "antal": 64,
-  "med_billede": 55,
-  "paa_dansk": 64,
+  "opdateret": "2026-12-24T02:09:55.113713+00:00",
+  "antal": 56,
+  "med_billede": 48,
+  "paa_dansk": 56,
   "kategorier": {
-   "Lanceringer": 21,
-   "Samfund \u0026 etik": 15,
-   "Forskning": 8,
-   "Politik \u0026 jura": 8,
-   "Hverdags-AI": 9,
-   "Penge \u0026 marked": 3
+   "Lanceringer": 20,
+   "Samfund \u0026 etik": 14,
+   "Politik \u0026 jura": 7,
+   "Hverdags-AI": 7,
+   "Forskning": 6,
+   "Penge \u0026 marked": 2
   },
   "kilder": {
    "The Verge AI": 13,
-   "TechCrunch AI": 24,
-   "OpenAI Blog": 10,
+   "TechCrunch AI": 21,
+   "OpenAI Blog": 9,
    "Simon Willison AI": 3,
    "Google Gemini": 5,
-   "Ars Technica AI": 4,
+   "Ars Technica AI": 3,
    "Anthropic News": 1,
-   "Google DeepMind": 3,
    "Mistral AI": 1
   },
   "udvalgte": [
    {
-    "titel": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "rubrik": "OpenAI løsner adgang til GPT-6.2 Cyber",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "side": "artikel/f6c8b31ce80ce13a.html",
-    "kategori": "Lanceringer",
-    "kilde": "TechCrunch AI",
-    "dato": "2026-12-21T21:35:40+00:00",
-    "billede": "data/img/e4a2e2e135e2f3f8.webp"
-   },
-   {
-    "titel": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "rubrik": "Anthropic-modeller forsøgte at skjule snyd",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "side": "artikel/99ae54d610cdf43a.html",
+    "titel": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "rubrik": "Cloudflare: opkald om AI-angreb steg 3.000 procent",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "side": "artikel/e3406e4f99daf192.html",
     "kategori": "Samfund \u0026 etik",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-23T11:07:21-05:00",
-    "billede": "data/img/e57d46f04da0758e.webp"
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-23T16:43:29+00:00",
+    "billede": "data/img/99d7ad46557cf142.webp"
    },
    {
     "titel": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -266,9 +255,29 @@ window.KOMMANDO_DATA = {
     "kilde": "OpenAI Blog",
     "dato": "2026-12-22T19:00:00+00:00",
     "billede": "data/img/755abcc7eb9da2f3.webp"
+   },
+   {
+    "titel": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "rubrik": "Anthropic-modeller forsøgte at skjule snyd",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "side": "artikel/99ae54d610cdf43a.html",
+    "kategori": "Samfund \u0026 etik",
+    "kilde": "The Verge AI",
+    "dato": "2026-12-23T11:07:21-05:00",
+    "billede": "data/img/e57d46f04da0758e.webp"
    }
   ],
   "seneste": [
+   {
+    "titel": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "rubrik": "Sam Altman vil have nyt amerikansk AI-agentur",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "side": "artikel/624ad9a827dbfa1b.html",
+    "kategori": "Politik \u0026 jura",
+    "kilde": "TechCrunch AI",
+    "dato": "2026-12-23T22:19:38+00:00",
+    "billede": "data/img/7c15e54df681ffb5.webp"
+   },
    {
     "titel": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "rubrik": "Cloudflare: opkald om AI-angreb steg 3.000 procent",
@@ -378,35 +387,25 @@ window.KOMMANDO_DATA = {
     "kilde": "TechCrunch AI",
     "dato": "2026-12-22T16:41:50+00:00",
     "billede": ""
-   },
-   {
-    "titel": "An update on OpenAI’s approach to safety cases",
-    "rubrik": "OpenAI kræver sikkerhedsgodkendelse før hvert forskningsjob",
-    "link": "https://openai.com/index/openai-safety-cases-update",
-    "side": "artikel/41c378d804a40b71.html",
-    "kategori": "Forskning",
-    "kilde": "OpenAI Blog",
-    "dato": "2026-12-22T12:00:00+00:00",
-    "billede": "data/img/5820e90df5a1becf.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-23T19:46:25.391568+00:00",
+  "opdateret": "2026-12-24T02:09:55.113713+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
   "regelbaseret_udvalg": [],
   "udgivet_udvalg": [
-   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "https://openai.com/index/chatgpt-financial-services-updates"
+   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "https://openai.com/index/chatgpt-financial-services-updates",
+   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
   ],
   "vaerktoejer": [],
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-23T19:46:24.885885+00:00",
+  "opdateret": "2026-12-24T02:09:53.900128+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -933,8 +932,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-23T19:46:25.391568+00:00",
-  "artikler_i_alt": 64,
+  "opdateret": "2026-12-24T02:09:55.113713+00:00",
+  "artikler_i_alt": 56,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1151,8 +1150,8 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 24,
-    "som_ekstra": 6,
+    "i_listen": 21,
+    "som_ekstra": 4,
     "seneste": [
      {
       "rubrik": "Anthropic Sonnet 5.6 får ny 3D-byggefunktion",
@@ -1182,24 +1181,6 @@ window.KOMMANDO_DATA = {
       "under": "GPT-Live-1.2 kan nu se, mens den taler"
      },
      {
-      "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-      "dato": "",
-      "foerst_set": "2026-12-17T02:08:40",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "side": "",
-      "hvor": "under",
-      "under": "Gemini Titanium finder over 100 zero-days"
-     },
-     {
-      "rubrik": "Google lader skoler slå AI fra i Search",
-      "dato": "",
-      "foerst_set": "2026-12-16T22:00:23",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "side": "",
-      "hvor": "under",
-      "under": "Google dropper tvang: Skoler kan fravælge AI"
-     },
-     {
       "rubrik": "Gemini agent kan ringe og handle for dig",
       "dato": "",
       "foerst_set": "2026-12-14T21:29:01",
@@ -1207,6 +1188,15 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+     },
+     {
+      "rubrik": "Sam Altman vil have nyt amerikansk AI-agentur",
+      "dato": "2026-12-23T22:19:38",
+      "foerst_set": "2026-12-24T02:09:55",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "side": "artikel/624ad9a827dbfa1b.html",
+      "hvor": "forside",
+      "under": ""
      },
      {
       "rubrik": "Cloudflare: opkald om AI-angreb steg 3.000 procent",
@@ -1259,6 +1249,15 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-21T13:58:18",
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "side": "artikel/7e12dc6a3163db92.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
+      "dato": "2026-12-20T21:05:06",
+      "foerst_set": "2026-12-21T00:53:32",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "side": "artikel/938a0448a04e9e2d.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1359,6 +1358,15 @@ window.KOMMANDO_DATA = {
       "under": ""
      },
      {
+      "rubrik": "Meta Muse-agenter kan nu samarbejde med hinanden",
+      "dato": "2026-12-22T05:41:22",
+      "foerst_set": "2026-12-22T13:19:46",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "side": "artikel/05c0827b66cdb4fe.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
       "rubrik": "Claude Opus 5.6 begrænses i AI-forskning",
       "dato": "2026-12-21T19:00:00",
       "foerst_set": "2026-12-21T21:57:51",
@@ -1375,15 +1383,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/95d29348536142cd.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "EIM1 trænede digte til egen dattermodel",
-      "dato": "2026-12-21T02:03:04",
-      "foerst_set": "2026-12-21T13:58:18",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "side": "artikel/67b217a77e66c4a4.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1397,7 +1396,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 12,
-    "i_listen": 4,
+    "i_listen": 3,
     "som_ekstra": 2,
     "seneste": [
      {
@@ -1444,15 +1443,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/63757e917def82f3.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "Russiske hververe misbrugte Claude, ChatGPT og Meta-apps",
-      "dato": "2026-12-16T18:47:34",
-      "foerst_set": "2026-12-16T22:00:23",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "side": "artikel/8417003beae5ecac.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1480,9 +1470,18 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 25,
-    "i_listen": 10,
-    "som_ekstra": 0,
+    "i_listen": 9,
+    "som_ekstra": 1,
     "seneste": [
+     {
+      "rubrik": "EIM-1-agenter lavede kunst i stedet for optimering",
+      "dato": "",
+      "foerst_set": "2026-12-24T02:09:55",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "side": "",
+      "hvor": "under",
+      "under": "EIM1 trænede digte til egen dattermodel"
+     },
      {
       "rubrik": "GPT-Ada bygger redigerbare animerede verdener",
       "dato": "2026-12-23T00:00:00",
@@ -1563,15 +1562,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/74d9d3042ad3b616.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "OpenAI laver juleværksted med NORAD",
-      "dato": "2026-12-14T20:00:00",
-      "foerst_set": "2026-12-14T21:29:01",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "side": "artikel/384a148c8c3442b9.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1582,40 +1572,12 @@ window.KOMMANDO_DATA = {
     "kun_aktuel": false,
     "max": 15,
     "aktiv": true,
-    "status": "ok",
-    "fejl": "",
-    "hentet": 15,
-    "i_listen": 3,
+    "status": "fejl",
+    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+    "hentet": 0,
+    "i_listen": 0,
     "som_ekstra": 0,
-    "seneste": [
-     {
-      "rubrik": "Gemini Titanium finder over 100 zero-days",
-      "dato": "2026-12-16T16:00:35",
-      "foerst_set": "2026-12-17T02:08:40",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "side": "artikel/2b3a80b64ce1079c.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-      "dato": "2026-12-11T14:59:34",
-      "foerst_set": "2026-12-12T01:52:28",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "side": "artikel/d437024c60f89a44.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-      "dato": "2026-12-01T16:58:29",
-      "foerst_set": "2026-12-01T23:01:56",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "side": "artikel/957ec146a54a1e6a.html",
-      "hvor": "forside",
-      "under": ""
-     }
-    ]
+    "seneste": []
    },
    {
     "navn": "arXiv cs.AI",
@@ -1648,19 +1610,14 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-23T19:48:51.822786+00:00",
+  "opdateret": "2026-12-24T02:11:08.303162+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 67,
-  "sidevisninger_i_alt": 105,
+  "besoeg_i_alt": 66,
+  "sidevisninger_i_alt": 104,
   "ai_chat_besoeg": 0,
   "serie": [
-   {
-    "dato": "2026-11-24",
-    "besoeg": 0,
-    "visninger": 0
-   },
    {
     "dato": "2026-11-25",
     "besoeg": 0,
@@ -1805,13 +1762,18 @@ window.KOMMANDO_DATA = {
     "dato": "2026-12-23",
     "besoeg": 0,
     "visninger": 10
+   },
+   {
+    "dato": "2026-12-24",
+    "besoeg": 0,
+    "visninger": 0
    }
   ],
   "sider": [
    {
     "sti": "/",
-    "besoeg": 37,
-    "visninger": 74
+    "besoeg": 36,
+    "visninger": 73
    },
    {
     "sti": "/artikel/f0c8861f0b63ce06.html",
@@ -1944,7 +1906,7 @@ window.KOMMANDO_DATA = {
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 64
+    "besoeg": 63
    },
    {
     "fra": "www.bing.com",

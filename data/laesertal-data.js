@@ -1,10 +1,9 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-23T19:48:51.822786+00:00",
+ "opdateret": "2026-12-24T02:11:08.303162+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
   "datoer": [
-   "2026-11-24",
    "2026-11-25",
    "2026-11-26",
    "2026-11-27",
@@ -33,48 +32,13 @@ window.LAESERTAL = {
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "serier": [
    {
-    "navn": "Samfund & etik",
-    "tal": [
-     8,
-     4,
-     1,
-     0,
-     1,
-     1,
-     3,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     1,
-     2,
-     2,
-     0,
-     1,
-     3,
-     3,
-     2,
-     0,
-     1,
-     1,
-     4
-    ]
-   },
-   {
     "navn": "Lanceringer",
     "tal": [
-     0,
      0,
      0,
      0,
@@ -102,14 +66,49 @@ window.LAESERTAL = {
      0,
      0,
      2,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "navn": "Samfund & etik",
+    "tal": [
+     4,
      1,
-     2
+     0,
+     1,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     2,
+     2,
+     0,
+     1,
+     3,
+     3,
+     2,
+     0,
+     1,
+     1,
+     4,
+     0
     ]
    },
    {
     "navn": "Hverdags-AI",
     "tal": [
-     4,
      2,
      1,
      2,
@@ -138,75 +137,41 @@ window.LAESERTAL = {
      0,
      3,
      1,
-     1
-    ]
-   },
-   {
-    "navn": "Forskning",
-    "tal": [
-     5,
-     3,
-     1,
-     0,
-     0,
-     0,
-     5,
-     5,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     1,
-     1,
-     0,
-     2,
-     0,
-     1,
-     3,
-     0,
-     1,
-     0,
      1,
      0
     ]
    },
    {
-    "navn": "Penge & marked",
+    "navn": "Forskning",
     "tal": [
-     7,
-     2,
+     3,
+     1,
+     0,
+     0,
+     0,
+     5,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
      1,
      0,
      2,
      0,
      1,
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     3,
      0,
      1,
      0,
-     0,
-     4,
      1,
-     1,
-     0,
-     2,
-     0,
-     0,
-     0,
      0,
      0
     ]
@@ -214,7 +179,6 @@ window.LAESERTAL = {
    {
     "navn": "Politik & jura",
     "tal": [
-     0,
      2,
      0,
      0,
@@ -243,20 +207,56 @@ window.LAESERTAL = {
      1,
      0,
      1,
+     1,
+     0
+    ]
+   },
+   {
+    "navn": "Penge & marked",
+    "tal": [
+     2,
+     1,
+     0,
+     2,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     4,
+     1,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
      0
     ]
    }
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 67,
- "sidevisninger_i_alt": 105,
+ "besoeg_i_alt": 66,
+ "sidevisninger_i_alt": 104,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 37,
-   "visninger": 74
+   "besoeg": 36,
+   "visninger": 73
   },
   {
    "sti": "/artikel/f0c8861f0b63ce06.html",
@@ -412,7 +412,7 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 64
+   "besoeg": 63
   },
   {
    "fra": "www.bing.com",
@@ -437,8 +437,8 @@ window.LAESERTAL = {
    },
    {
     "fra": "direkte",
-    "besoeg": 34,
-    "visninger": 34
+    "besoeg": 33,
+    "visninger": 33
    },
    {
     "fra": "www.google.com",
@@ -680,11 +680,6 @@ window.LAESERTAL = {
  ],
  "serie": [
   {
-   "dato": "2026-11-24",
-   "besoeg": 0,
-   "visninger": 0
-  },
-  {
    "dato": "2026-11-25",
    "besoeg": 0,
    "visninger": 0
@@ -828,6 +823,11 @@ window.LAESERTAL = {
    "dato": "2026-12-23",
    "besoeg": 0,
    "visninger": 10
+  },
+  {
+   "dato": "2026-12-24",
+   "besoeg": 0,
+   "visninger": 0
   }
  ],
  "artikler": [
