@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-24T19:45:46.086139+00:00",
- "artikler_i_alt": 61,
+ "opdateret": "2026-12-25T02:03:56.601984+00:00",
+ "artikler_i_alt": 52,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -246,7 +246,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 23,
+   "i_listen": 14,
    "som_ekstra": 4,
    "seneste": [
     {
@@ -397,7 +397,7 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "The Verge AI",
-     2
+     1
     ],
     [
      "OpenAI Blog",
@@ -424,7 +424,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 16,
-   "som_ekstra": 3,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "Matematikere kræver OpenAI forklare BSD-resultat",
@@ -443,15 +443,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude foreslår opdagelser – forskere tester dem"
-    },
-    {
-     "rubrik": "Claude skriver nu direkte i andre programmer",
-     "dato": "",
-     "foerst_set": "2026-12-18T01:09:45",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-     "side": "",
-     "hvor": "under",
-     "under": "Claude kan nu udføre opgaver med stemmen"
     },
     {
      "rubrik": "Gemini bliver agent i én samtale",
@@ -574,7 +565,7 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "TechCrunch AI",
-     2
+     1
     ],
     [
      "Simon Willison AI",
@@ -622,6 +613,15 @@ window.KILDER_STATUS = {
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
+     "rubrik": "Britisk dommer guider AI-brug i retten",
+     "dato": "2026-12-23T18:30:32",
+     "foerst_set": "2026-12-23T19:46:25",
+     "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+     "side": "artikel/5a65c9ef309545bb.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "Mor sagsøger Google over Gemini og datter",
      "dato": "2026-12-18T21:59:31",
      "foerst_set": "2026-12-19T01:00:00",
@@ -636,15 +636,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-18T18:35:07",
      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
      "side": "artikel/4519756e6941e898.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "LG AIbyME viser ChatGPT direkte på skærmen",
-     "dato": "2026-12-17T19:18:22",
-     "foerst_set": "2026-12-18T01:09:45",
-     "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-     "side": "artikel/63757e917def82f3.html",
      "hvor": "forside",
      "under": ""
     }

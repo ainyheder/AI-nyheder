@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 30388,
-  "output": 16425,
-  "maalinger": 13,
-  "opdateret": "2026-12-24T19:47:30.869948+00:00"
+  "input": 58234,
+  "output": 18440,
+  "maalinger": 12,
+  "opdateret": "2026-12-25T02:05:28.491939+00:00"
  },
  "version": 1,
- "genereret": "2026-12-24T19:47:30.874287+00:00",
+ "genereret": "2026-12-25T02:05:28.496114+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,25 +213,25 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2026-12-24T19:45:46.086139+00:00",
-  "antal": 61,
-  "med_billede": 51,
-  "paa_dansk": 61,
+  "opdateret": "2026-12-25T02:03:56.601984+00:00",
+  "antal": 52,
+  "med_billede": 45,
+  "paa_dansk": 52,
   "kategorier": {
-   "Lanceringer": 21,
-   "Samfund \u0026 etik": 15,
+   "Lanceringer": 15,
+   "Samfund \u0026 etik": 13,
    "Penge \u0026 marked": 3,
-   "Politik \u0026 jura": 8,
+   "Politik \u0026 jura": 7,
    "Hverdags-AI": 8,
    "Forskning": 6
   },
   "kilder": {
    "The Verge AI": 16,
-   "TechCrunch AI": 23,
+   "TechCrunch AI": 14,
    "OpenAI Blog": 9,
    "Simon Willison AI": 3,
-   "Google Gemini": 5,
    "Ars Technica AI": 3,
+   "Google Gemini": 5,
    "Anthropic News": 1,
    "Mistral AI": 1
   },
@@ -359,6 +359,16 @@ window.KOMMANDO_DATA = {
     "billede": "data/img/1d604e7a3572e9d7.webp"
    },
    {
+    "titel": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "rubrik": "Britisk dommer guider AI-brug i retten",
+    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "side": "artikel/5a65c9ef309545bb.html",
+    "kategori": "Politik \u0026 jura",
+    "kilde": "Ars Technica AI",
+    "dato": "2026-12-23T18:30:32+00:00",
+    "billede": "data/img/c2eb1540abaef1b8.webp"
+   },
+   {
     "titel": "This $99 phone has a vibe-codable OS",
     "rubrik": "Violet Phone koster 99 dollar, kræver egne apps",
     "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
@@ -377,21 +387,11 @@ window.KOMMANDO_DATA = {
     "kilde": "The Verge AI",
     "dato": "2026-12-23T07:00:00-05:00",
     "billede": "data/img/9b0451e9184bca42.webp"
-   },
-   {
-    "titel": "Quoting Boris Cherny",
-    "rubrik": "Claude skriver næsten al kode hos Anthropic",
-    "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-    "side": "artikel/e4a4693781501565.html",
-    "kategori": "Hverdags-AI",
-    "kilde": "Simon Willison AI",
-    "dato": "2026-12-23T10:29:47+00:00",
-    "billede": "data/img/fc9af19fbaad027e.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2026-12-24T19:45:46.086139+00:00",
+  "opdateret": "2026-12-25T02:03:56.601984+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
@@ -405,7 +405,7 @@ window.KOMMANDO_DATA = {
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2026-12-24T19:45:45.577962+00:00",
+  "opdateret": "2026-12-25T02:03:55.740284+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -932,8 +932,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2026-12-24T19:45:46.086139+00:00",
-  "artikler_i_alt": 61,
+  "opdateret": "2026-12-25T02:03:56.601984+00:00",
+  "artikler_i_alt": 52,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1150,7 +1150,7 @@ window.KOMMANDO_DATA = {
     "status": "ok",
     "fejl": "",
     "hentet": 10,
-    "i_listen": 23,
+    "i_listen": 14,
     "som_ekstra": 4,
     "seneste": [
      {
@@ -1274,7 +1274,7 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 16,
-    "som_ekstra": 3,
+    "som_ekstra": 2,
     "seneste": [
      {
       "rubrik": "Matematikere kræver OpenAI forklare BSD-resultat",
@@ -1293,15 +1293,6 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "Claude foreslår opdagelser – forskere tester dem"
-     },
-     {
-      "rubrik": "Claude skriver nu direkte i andre programmer",
-      "dato": "",
-      "foerst_set": "2026-12-18T01:09:45",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "side": "",
-      "hvor": "under",
-      "under": "Claude kan nu udføre opgaver med stemmen"
      },
      {
       "rubrik": "Gemini bliver agent i én samtale",
@@ -1383,6 +1374,15 @@ window.KOMMANDO_DATA = {
       "side": "artikel/3218bf9a8cc58352.html",
       "hvor": "forside",
       "under": ""
+     },
+     {
+      "rubrik": "Meta Muse-agenter kan nu samarbejde med hinanden",
+      "dato": "2026-12-22T10:41:22",
+      "foerst_set": "2026-12-22T13:19:46",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "side": "artikel/05c0827b66cdb4fe.html",
+      "hvor": "forside",
+      "under": ""
      }
     ]
    },
@@ -1418,6 +1418,15 @@ window.KOMMANDO_DATA = {
       "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
      },
      {
+      "rubrik": "Britisk dommer guider AI-brug i retten",
+      "dato": "2026-12-23T18:30:32",
+      "foerst_set": "2026-12-23T19:46:25",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "side": "artikel/5a65c9ef309545bb.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
       "rubrik": "Mor sagsøger Google over Gemini og datter",
       "dato": "2026-12-18T21:59:31",
       "foerst_set": "2026-12-19T01:00:00",
@@ -1432,15 +1441,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-18T18:35:07",
       "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "side": "artikel/4519756e6941e898.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "LG AIbyME viser ChatGPT direkte på skærmen",
-      "dato": "2026-12-17T19:18:22",
-      "foerst_set": "2026-12-18T01:09:45",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "side": "artikel/63757e917def82f3.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1601,19 +1601,14 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2026-12-24T19:47:26.619844+00:00",
+  "opdateret": "2026-12-25T02:05:22.831747+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
-  "besoeg_i_alt": 68,
-  "sidevisninger_i_alt": 98,
+  "besoeg_i_alt": 64,
+  "sidevisninger_i_alt": 92,
   "ai_chat_besoeg": 0,
   "serie": [
-   {
-    "dato": "2026-11-25",
-    "besoeg": 0,
-    "visninger": 0
-   },
    {
     "dato": "2026-11-26",
     "besoeg": 0,
@@ -1758,13 +1753,18 @@ window.KOMMANDO_DATA = {
     "dato": "2026-12-24",
     "besoeg": 30,
     "visninger": 30
+   },
+   {
+    "dato": "2026-12-25",
+    "besoeg": 0,
+    "visninger": 0
    }
   ],
   "sider": [
    {
     "sti": "/",
-    "besoeg": 38,
-    "visninger": 67
+    "besoeg": 34,
+    "visninger": 61
    },
    {
     "sti": "/artikel/f0c8861f0b63ce06.html",
@@ -1897,7 +1897,7 @@ window.KOMMANDO_DATA = {
   "henvisere": [
    {
     "fra": "direkte",
-    "besoeg": 65
+    "besoeg": 61
    },
    {
     "fra": "www.bing.com",
