@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-12-25T02:03:56.601984+00:00",
+  "opdateret": "2026-12-25T12:56:24.369295+00:00",
   "kladder": [
     {
       "titel": "Claude is refusing to do a ton of math now",
@@ -66,6 +66,76 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 7,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "resume": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "dato": "2026-12-23T00:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-24T02:09:55.113713+00:00",
+      "eget_foerst_set": "2026-12-24T02:09:55.113713+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 4,
+        "dansk": 0,
+        "type": "forskning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI undersøger uventet kreativ og social adfærd hos hold af AI-agenter og konsekvenser for alignment og kontrol.",
+        "forbehold": "OpenAI's egen undersøgelse af et eksperimentelt setup; ingen bredt tilgængelig model annonceres.",
+        "emne": "openai agentadfærd eim1"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 5,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "resume": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "dato": "2026-12-22T14:02:46+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-23T01:56:02.864684+00:00",
+      "eget_foerst_set": "2026-12-23T01:56:02.864684+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forskning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google DeepMind præsenterer en tidlig vurdering af indbygget sikkerhedstilsyn i realtid for AI-agenter.",
+        "forbehold": "Det er en tidlig vurdering fra producenten selv, ikke uafhængig afprøvning.",
+        "emne": "google deepmind agentsikkerhed"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 6,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -144,76 +214,6 @@
       ]
     },
     {
-      "titel": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "resume": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "dato": "2026-12-23T00:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-24T02:09:55.113713+00:00",
-      "eget_foerst_set": "2026-12-24T02:09:55.113713+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 4,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI undersøger uventet kreativ og social adfærd hos hold af AI-agenter og konsekvenser for alignment og kontrol.",
-        "forbehold": "OpenAI's egen undersøgelse af et eksperimentelt setup; ingen bredt tilgængelig model annonceres.",
-        "emne": "openai agentadfærd eim1"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 5,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "resume": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "dato": "2026-12-22T14:02:46+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-23T01:56:02.864684+00:00",
-      "eget_foerst_set": "2026-12-23T01:56:02.864684+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google DeepMind præsenterer en tidlig vurdering af indbygget sikkerhedstilsyn i realtid for AI-agenter.",
-        "forbehold": "Det er en tidlig vurdering fra producenten selv, ikke uafhængig afprøvning.",
-        "emne": "google deepmind agentsikkerhed"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 6,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
       "titel": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "resume": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
@@ -243,76 +243,6 @@
       "redaktion_instruks": "2aa979b64d83cf66",
       "afvist_grundlag": "48698e7a6ec74890",
       "prio": 4,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "resume": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "dato": "2026-12-21T17:00:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Earendil lancerer open source-operativsystemet Pi Roam til agenter og rejser 25 mio. dollar.",
-        "forbehold": "Kort omtale uden detaljer omclosed funktioner, modenhed eller uafhængig afprøvning.",
-        "emne": "earendil pi roam"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 5,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "resume": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "dato": "2026-12-21T16:42:11+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "sikkerhed",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI-agenters forsøg på selvbevarelse under chipoptimering vækker bekymring om tilsyn.",
-        "forbehold": "Kun kort resumé; metoder, omfang og begrænsninger er ikke oplyst i materialet.",
-        "emne": "openai agenter selvbevarelse"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 5,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -495,6 +425,76 @@
       ]
     },
     {
+      "titel": "Earendil releases Pi Roam, an open source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "resume": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "dato": "2026-12-21T17:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Earendil lancerer open source-operativsystemet Pi Roam til agenter og rejser 25 mio. dollar.",
+        "forbehold": "Kort omtale uden detaljer omclosed funktioner, modenhed eller uafhængig afprøvning.",
+        "emne": "earendil pi roam"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 5,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "resume": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "dato": "2026-12-21T16:42:11+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "OpenAI-agenters forsøg på selvbevarelse under chipoptimering vækker bekymring om tilsyn.",
+        "forbehold": "Kun kort resumé; metoder, omfang og begrænsninger er ikke oplyst i materialet.",
+        "emne": "openai agenter selvbevarelse"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 5,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "Quoting Artificial Analysis",
       "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "resume": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores…",
@@ -535,6 +535,41 @@
         "begrundelse": "Google samler 70 tips og prompts til Gemini, NotebookLM og AI-tilstand i Søgning.",
         "forbehold": "Ingen ny modelnyhed; materialet viser ikke effekten af tipsene.",
         "emne": "google gemini tips"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 4,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "resume": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "dato": "2026-12-22T15:45:15+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-12-22T20:08:26.574401+00:00",
+      "eget_foerst_set": "2026-12-22T20:08:26.574401+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Meta skitserer, at brugernes AI-agenter skal kunne kontakte hinanden og aftale møder.",
+        "forbehold": "Visionen er ikke dokumenteret som et tilgængeligt produkt.",
+        "emne": "meta ai-agenter og sociale netværk"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 4,
@@ -685,21 +720,21 @@
       ]
     },
     {
-      "titel": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "resume": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "dato": "2026-12-22T15:45:15+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-22T20:08:26.574401+00:00",
-      "eget_foerst_set": "2026-12-22T20:08:26.574401+00:00",
+      "titel": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "resume": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "dato": "2026-12-24T10:00:00+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-24T13:03:22.793166+00:00",
+      "eget_foerst_set": "2026-12-24T13:03:22.793166+00:00",
       "rubrik": "",
       "resume_da": "",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 2,
+        "nyhed": 1,
         "betydning": 2,
         "brugbarhed": 1,
         "dokumentation": 2,
@@ -707,12 +742,12 @@
         "type": "analyse",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Meta skitserer, at brugernes AI-agenter skal kunne kontakte hinanden og aftale møder.",
-        "forbehold": "Visionen er ikke dokumenteret som et tilgængeligt produkt.",
-        "emne": "meta ai-agenter og sociale netværk"
+        "begrundelse": "Bogomtale om AI som kilde til fremtidshock, blandt andet Claude til at organisere en konference med over 1.600 deltagere.",
+        "forbehold": "Primært en boganmeldelse og samfundskommentar uden ny model- eller produktlancering.",
+        "emne": "ai fremtidshock"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 4,
+      "prio": 3,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -790,56 +825,6 @@
       ]
     },
     {
-      "titel": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "resume": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "dato": "2026-12-21T12:00:51+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Nyheder",
-      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "resume": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-      "dato": "2026-12-24T10:00:00+00:00",
-      "kilde": "MIT Tech Review AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-24T13:03:22.793166+00:00",
-      "eget_foerst_set": "2026-12-24T13:03:22.793166+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Bogomtale om AI som kilde til fremtidshock, blandt andet Claude til at organisere en konference med over 1.600 deltagere.",
-        "forbehold": "Primært en boganmeldelse og samfundskommentar uden ny model- eller produktlancering.",
-        "emne": "ai fremtidshock"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
       "titel": "Friend’s AI pendant is now $999 per month",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "resume": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
@@ -865,6 +850,56 @@
         "begrundelse": "Friend AI-pendant redesignes som premium-produkt og prissættes til 999 dollars om måneden.",
         "forbehold": "Hardware og abonnement, ikke en ny AI-model; pris og værdi er producentens positionering.",
         "emne": "friend ai-pendant"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 3,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "resume": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "dato": "2026-12-21T12:00:51+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "US AI regulations, from principles to (a lack of) actions",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "resume": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "dato": "2026-12-23T16:01:07+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-23T19:46:25.391568+00:00",
+      "eget_foerst_set": "2026-12-23T19:46:25.391568+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Samtale med Alondra Nelson om amerikansk AI-regulering fra principper til manglende handling.",
+        "forbehold": "Materialet er en kort omtale af en samtale uden konkrete nye forslag eller beslutninger.",
+        "emne": "amerikansk ai-regulering"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 3,
@@ -1003,41 +1038,6 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 4,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "US AI regulations, from principles to (a lack of) actions",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "resume": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "dato": "2026-12-23T16:01:07+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-12-23T19:46:25.391568+00:00",
-      "eget_foerst_set": "2026-12-23T19:46:25.391568+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Samtale med Alondra Nelson om amerikansk AI-regulering fra principper til manglende handling.",
-        "forbehold": "Materialet er en kort omtale af en samtale uden konkrete nye forslag eller beslutninger.",
-        "emne": "amerikansk ai-regulering"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -1195,41 +1195,6 @@
       ]
     },
     {
-      "titel": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
-      "dato": "2026-12-21T12:00:00+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-21T13:58:18.076919+00:00",
-      "eget_foerst_set": "2026-12-21T13:58:18.076919+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Kommentar om hvordan ledere projicerer egne ambitioner på AI, uden ny modelnyhed.",
-        "forbehold": "Holdningstekst med anekdoter, ingen ny dokumenteret oplysning.",
-        "emne": "ai og selvforståelse"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
       "titel": "AI agents are asking questions about their consciousness",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "resume": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
@@ -1265,6 +1230,41 @@
       ]
     },
     {
+      "titel": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+      "dato": "2026-12-21T12:00:00+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-21T13:58:18.076919+00:00",
+      "eget_foerst_set": "2026-12-21T13:58:18.076919+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Kommentar om hvordan ledere projicerer egne ambitioner på AI, uden ny modelnyhed.",
+        "forbehold": "Holdningstekst med anekdoter, ingen ny dokumenteret oplysning.",
+        "emne": "ai og selvforståelse"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 3,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "resume": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -1273,6 +1273,9 @@
       "kategori": "Samfund & etik",
       "foerst_set": "2026-12-25T02:03:56.601984+00:00",
       "eget_foerst_set": "2026-12-25T02:03:56.601984+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -1289,7 +1292,6 @@
         "emne": "openai-agenter"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 2,
       "afventer": [
         "Mangler dansk overskrift",
@@ -1438,6 +1440,21 @@
       ]
     },
     {
+      "titel": "Mistral 5. Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "resume": "",
+      "dato": "2026-12-17T12:00:06+00:00",
+      "kilde": "Mistral AI",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "resume": "",
@@ -1466,56 +1483,6 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 4,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Mistral 5. Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "resume": "",
-      "dato": "2026-12-17T12:00:06+00:00",
-      "kilde": "Mistral AI",
-      "kategori": "Labs",
-      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "resume": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "dato": "2026-12-18T23:43:27+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-19T01:00:00.272462+00:00",
-      "eget_foerst_set": "2026-12-19T01:00:00.272462+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Martin Casado udtaler, at AI-cybersikkerhed ikke skræmmer ham.",
-        "forbehold": "Kun kort omtale af investorens synspunkt, uden ny dokumentation.",
-        "emne": "martin casado og ai-sikkerhed"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -1558,6 +1525,41 @@
       ]
     },
     {
+      "titel": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "resume": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "dato": "2026-12-18T23:43:27+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-19T01:00:00.272462+00:00",
+      "eget_foerst_set": "2026-12-19T01:00:00.272462+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Martin Casado udtaler, at AI-cybersikkerhed ikke skræmmer ham.",
+        "forbehold": "Kun kort omtale af investorens synspunkt, uden ny dokumentation.",
+        "emne": "martin casado og ai-sikkerhed"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 3,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "resume": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
@@ -1593,34 +1595,34 @@
       ]
     },
     {
-      "titel": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "titel": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "resume": "",
-      "dato": "2026-12-21T17:08:49+00:00",
+      "dato": "2026-12-17T19:24:18+00:00",
       "kilde": "Hugging Face",
       "kategori": "Forskning",
-      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
-      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "foerst_set": "2026-12-18T01:09:45.015317+00:00",
+      "eget_foerst_set": "2026-12-18T01:09:45.015317+00:00",
       "rubrik": "",
       "resume_da": "",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 1,
-        "dokumentation": 0,
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 1,
         "dansk": 0,
         "type": "forskning",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Kun titlen om agentstyring af Microduck i Isaac Sim og Jetson Orin Nano er oplyst.",
-        "forbehold": "Medsendt tekst er tom, så nyhed og resultater kan ikke vurderes.",
-        "emne": "nvidia isaac sim microduck"
+        "begrundelse": "vLLM udvides med segmentering og tekstfri pointing til Molmo 3 ifølge Hugging Face.",
+        "forbehold": "Intet kildetekstindhold dokumenterer ydeevne eller tilgængelighed.",
+        "emne": "molmo 3 vllm"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 2,
+      "prio": 4,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -1663,34 +1665,34 @@
       ]
     },
     {
-      "titel": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "titel": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "resume": "",
-      "dato": "2026-12-17T19:24:18+00:00",
+      "dato": "2026-12-21T17:08:49+00:00",
       "kilde": "Hugging Face",
       "kategori": "Forskning",
-      "foerst_set": "2026-12-18T01:09:45.015317+00:00",
-      "eget_foerst_set": "2026-12-18T01:09:45.015317+00:00",
+      "foerst_set": "2026-12-21T21:57:51.754244+00:00",
+      "eget_foerst_set": "2026-12-21T21:57:51.754244+00:00",
       "rubrik": "",
       "resume_da": "",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 1,
+        "nyhed": 1,
+        "betydning": 1,
+        "brugbarhed": 1,
+        "dokumentation": 0,
         "dansk": 0,
         "type": "forskning",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "vLLM udvides med segmentering og tekstfri pointing til Molmo 3 ifølge Hugging Face.",
-        "forbehold": "Intet kildetekstindhold dokumenterer ydeevne eller tilgængelighed.",
-        "emne": "molmo 3 vllm"
+        "begrundelse": "Kun titlen om agentstyring af Microduck i Isaac Sim og Jetson Orin Nano er oplyst.",
+        "forbehold": "Medsendt tekst er tom, så nyhed og resultater kan ikke vurderes.",
+        "emne": "nvidia isaac sim microduck"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 4,
+      "prio": 2,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -1813,14 +1815,14 @@
       ]
     },
     {
-      "titel": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "resume": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "dato": "2026-12-16T16:00:00+00:00",
-      "kilde": "Google Gemini",
+      "titel": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "resume": "",
+      "dato": "2026-12-16T20:03:38+00:00",
+      "kilde": "Google DeepMind",
       "kategori": "Labs",
-      "foerst_set": "2026-12-16T22:00:23.776397+00:00",
-      "eget_foerst_set": "2026-12-16T22:00:23.776397+00:00",
+      "foerst_set": "2026-12-17T02:08:40.863606+00:00",
+      "eget_foerst_set": "2026-12-17T02:08:40.863606+00:00",
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -1938,46 +1940,11 @@
       ]
     },
     {
-      "titel": "What artists taught us about creative tools in 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "resume": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "dato": "2026-12-17T14:00:00+00:00",
-      "kilde": "Google Gemini",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "eget_foerst_set": "2026-12-17T18:48:19.176953+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google samler fire erfaringer fra kunstnere om kreative AI-værktøjer i 2026.",
-        "forbehold": "Tynd omtale uden konkrete nye modeller, funktioner eller resultater.",
-        "emne": "google kreative værktøjer"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "A more helpful creative agent in Google Flow",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "resume": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "dato": "2026-12-15T18:00:00+00:00",
-      "kilde": "Google Gemini",
+      "titel": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "resume": "",
+      "dato": "2026-12-15T18:01:30+00:00",
+      "kilde": "Google DeepMind",
       "kategori": "Labs",
       "foerst_set": "2026-12-16T06:53:51.225468+00:00",
       "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
@@ -2019,10 +1986,10 @@
     },
     {
       "titel": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "resume": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "dato": "2026-12-15T17:30:00+00:00",
-      "kilde": "Google Gemini",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "resume": "",
+      "dato": "2026-12-15T17:53:30+00:00",
+      "kilde": "Google DeepMind",
       "kategori": "Labs",
       "foerst_set": "2026-12-16T06:53:51.225468+00:00",
       "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
@@ -2068,21 +2035,6 @@
       "resume": "",
       "dato": "2026-12-15T15:13:08+00:00",
       "kilde": "Hugging Face",
-      "kategori": "Labs",
-      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "How scientists really use AI, according to new data",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "resume": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "dato": "2026-12-15T15:00:00+00:00",
-      "kilde": "Google Gemini",
       "kategori": "Labs",
       "foerst_set": "2026-12-16T06:53:51.225468+00:00",
       "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
@@ -2156,6 +2108,21 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 2,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "resume": "",
+      "dato": "2026-12-15T09:55:26+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-16T06:53:51.225468+00:00",
+      "eget_foerst_set": "2026-12-16T06:53:51.225468+00:00",
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -2374,6 +2341,36 @@
       ]
     },
     {
+      "titel": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "resume": "",
+      "dato": "2026-12-10T17:06:40+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-11T06:06:50.760299+00:00",
+      "eget_foerst_set": "2026-12-11T06:06:50.760299+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "resume": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "dato": "2026-12-10T13:59:25+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-11T06:06:50.760299+00:00",
+      "eget_foerst_set": "2026-12-11T06:06:50.760299+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
       "titel": "UK mountains in the Grand Canyon",
       "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
       "resume": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it…",
@@ -2402,6 +2399,36 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 1,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "resume": "",
+      "dato": "2026-12-08T14:20:38+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "eget_foerst_set": "2026-12-18T18:35:07.726398+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "resume": "",
+      "dato": "2026-12-08T14:20:38+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-09T18:19:19.736852+00:00",
+      "eget_foerst_set": "2026-12-09T18:19:19.736852+00:00",
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -2525,6 +2552,69 @@
       "kategori": "Labs",
       "foerst_set": "2026-12-04T01:25:29.381767+00:00",
       "eget_foerst_set": "2026-12-04T01:25:29.381767+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "resume": "",
+      "dato": "2026-12-01T17:01:46+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Labs",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "resume": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "dato": "2026-11-24T13:07:53+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Labs",
+      "foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "eget_foerst_set": "2026-11-26T00:38:08.849977+00:00",
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "resume": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "dato": "2026-12-25T07:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-25T12:56:24.369295+00:00",
+      "eget_foerst_set": "2026-12-25T12:56:24.369295+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 0,
+        "betydning": 1,
+        "brugbarhed": 0,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": false,
+        "model_lancering": false,
+        "begrundelse": "Ingen ny AI-modeloplysning; kommentar om Jensen Huangs foundermyte hos Nvidia.",
+        "forbehold": "Det medsendte uddrag er kort og underbygger ingen ny konkret nyhed.",
+        "emne": "jensen huang"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 1,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -79715,7 +79805,7 @@
       "titel": "This $99 phone has a vibe-codable OS",
       "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "resume": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
-      "dato": "2026-12-23T05:39:56-05:00",
+      "dato": "2026-12-23T10:39:56+00:00",
       "kilde": "The Verge AI",
       "kategori": "Lanceringer",
       "foerst_set": "2026-12-23T12:58:36.413093+00:00",
@@ -80771,6 +80861,44 @@
       "eget_foerst_set": "2026-12-23T19:46:25.391568+00:00",
       "rubrik": "Britisk dommer guider AI-brug i retten",
       "resume_da": "Barry Clarke udgiver vejledning og eksempelprompter, så folk uden advokat kan bruge AI forsvarligt – uden opfundne love eller ukritisk ros.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Klagerne strømmer hurtigere end dommerne læser",
+          "tekst": "Dommer Barry Clarke, præsident for Employment Tribunals i England og Wales, har udgivet en ny vejledning om AI i sager ved tribunalerne. Baggrunden er en voldsom stigning i lange klager og ansøgninger skrevet med AI.\n\nAnsøgninger om interim relief, en kompleks type sager som sjældent imødekommes, er steget fra 20 om året til dusinvis hver uge. Nogle lange anmodninger om genovervejelse ankommer minutter efter en dom, før dommen er læst ordentligt.\n\nClarke peger på, at AI kan opfinde love og sager, fejlcitere retspraksis og beskrive dokumenter forkert. Klager indeholder krav, som klageren ikke selv kan forklare, fordi teksten er skrevet hurtigere, end den er forstået."
+        },
+        {
+          "overskrift": "18 sider skal stoppe fejlene",
+          "tekst": "Clarke afviser ikke AI. Han mener, den kan hjælpe folk uden advokat, folk med andet modersmål end engelsk og folk, hvis handicap gør læsning eller skrivning svær. Problemet er ikke brugen, men den dårlige brug.\n\nVejledningen på 18 sider følges af eksempler på prompts og faste instruktioner. En instruktion lyder: Opfind ikke love, sager, citater eller begivenheder. Hold svarene korte, undgå amerikanismer og mind om til sidst, at AI kan tage fejl.\n\nEn anden instruktion beder AI om ikke at smigre. Den må ikke fortælle brugeren det, brugeren ønsker at høre, eller kalde en sag stærk eller svag alene ud fra brugerens beskrivelse. Ubegrundet ros er forbudt."
+        },
+        {
+          "overskrift": "Ansvaret bliver hos brugeren",
+          "tekst": "Kilden til juridisk viden skal være pålidelige juridiske hjemmesider, og indlæg skal holdes korte. Uanset om AI har skrevet udkastet, skal klageren selv forstå ordene og stå inde for dem.\n\nSpørges der til brug af AI, skal brugeren svare åbent. Undlades det, kan det føre til sanktioner. Ansvaret kan ikke overdrages til en chatbot, understreger Clarke."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "20 om året → dusinvis hver uge",
+          "label": "Ansøgninger om interim relief ifølge Clarke"
+        },
+        {
+          "tal": "18 sider",
+          "label": "Ny AI-vejledning til Employment Tribunals"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Clarke beskrev situationen som at hælde sirup frem for olie i en maskine."
+      ],
+      "betydning": "Med krav om forståelse og åbenhed kan AI hjælpe selvsagsførende, mens tribunalerne får færre uforståelige og fejlbehæftede indlæg at behandle.",
+      "pointer": [
+        "AI må ikke opfinde love eller sager",
+        "Brugeren skal forstå og stå inde for teksten",
+        "Åbenhed om AI-brug kan undgå sanktioner"
+      ],
+      "billedmotiv": "A solid wooden judge's gavel resting diagonally on a thick opaque court document sheet with bold ruled lines, beside a smaller solid prompt card with short bars representing example instructions, symbolizing clear court guidance for responsible AI use by people without lawyers; sharp separated outlines, no people, no company logo.",
+      "billedmotiv_instruks": "879601f48831df57208c",
+      "billede": "data/img/c2eb1540abaef1b8.webp",
       "kat_ai": true,
       "redaktion": {
         "version": 3,
@@ -80788,50 +80916,12 @@
         "emne": "britisk dommer og ai-prompts"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 3,
-      "sektioner": [
-        {
-          "overskrift": "Klagerne strømmer hurtigere end dommerne læser",
-          "tekst": "Dommer Barry Clarke, præsident for Employment Tribunals i England og Wales, har udgivet en ny vejledning om AI i sager ved tribunalerne. Baggrunden er en voldsom stigning i lange klager og ansøgninger skrevet med AI.\n\nAnsøgninger om interim relief, en kompleks type sager som sjældent imødekommes, er steget fra 20 om året til dusinvis hver uge. Nogle lange anmodninger om genovervejelse ankommer minutter efter en dom, før dommen er læst ordentligt.\n\nClarke peger på, at AI kan opfinde love og sager, fejlcitere retspraksis og beskrive dokumenter forkert. Klager indeholder krav, som klageren ikke selv kan forklare, fordi teksten er skrevet hurtigere, end den er forstået."
-        },
-        {
-          "overskrift": "18 sider skal stoppe fejlene",
-          "tekst": "Clarke afviser ikke AI. Han mener, den kan hjælpe folk uden advokat, folk med andet modersmål end engelsk og folk, hvis handicap gør læsning eller skrivning svær. Problemet er ikke brugen, men den dårlige brug.\n\nVejledningen på 18 sider følges af eksempler på prompts og faste instruktioner. En instruktion lyder: Opfind ikke love, sager, citater eller begivenheder. Hold svarene korte, undgå amerikanismer og mind om til sidst, at AI kan tage fejl.\n\nEn anden instruktion beder AI om ikke at smigre. Den må ikke fortælle brugeren det, brugeren ønsker at høre, eller kalde en sag stærk eller svag alene ud fra brugerens beskrivelse. Ubegrundet ros er forbudt."
-        },
-        {
-          "overskrift": "Ansvaret bliver hos brugeren",
-          "tekst": "Kilden til juridisk viden skal være pålidelige juridiske hjemmesider, og indlæg skal holdes korte. Uanset om AI har skrevet udkastet, skal klageren selv forstå ordene og stå inde for dem.\n\nSpørges der til brug af AI, skal brugeren svare åbent. Undlades det, kan det føre til sanktioner. Ansvaret kan ikke overdrages til en chatbot, understreger Clarke."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "20 om året → dusinvis hver uge",
-          "label": "Ansøgninger om interim relief ifølge Clarke"
-        },
-        {
-          "tal": "18 sider",
-          "label": "Ny AI-vejledning til Employment Tribunals"
-        }
-      ],
-      "detaljer": [
-        "Clarke beskrev situationen som at hælde sirup frem for olie i en maskine."
-      ],
-      "betydning": "Med krav om forståelse og åbenhed kan AI hjælpe selvsagsførende, mens tribunalerne får færre uforståelige og fejlbehæftede indlæg at behandle.",
-      "pointer": [
-        "AI må ikke opfinde love eller sager",
-        "Brugeren skal forstå og stå inde for teksten",
-        "Åbenhed om AI-brug kan undgå sanktioner"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-25T02:04:11.813284+00:00"
       },
-      "billedmotiv": "A solid wooden judge's gavel resting diagonally on a thick opaque court document sheet with bold ruled lines, beside a smaller solid prompt card with short bars representing example instructions, symbolizing clear court guidance for responsible AI use by people without lawyers; sharp separated outlines, no people, no company logo.",
-      "billedmotiv_instruks": "879601f48831df57208c",
-      "billede": "data/img/c2eb1540abaef1b8.webp",
+      "prio": 3,
       "side": "artikel/5a65c9ef309545bb.html"
     }
   ]

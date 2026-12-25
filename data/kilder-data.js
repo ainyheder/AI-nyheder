@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-25T02:03:56.601984+00:00",
- "artikler_i_alt": 52,
+ "opdateret": "2026-12-25T12:56:24.369295+00:00",
+ "artikler_i_alt": 51,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -64,10 +64,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 12,
    "aktiv": true,
-   "status": "ok",
-   "fejl": "",
-   "hentet": 12,
-   "i_listen": 5,
+   "status": "fejl",
+   "fejl": "HTTPError: HTTP Error 500: Internal Server Error",
+   "hentet": 0,
+   "i_listen": 1,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -80,15 +80,6 @@ window.KILDER_STATUS = {
      "under": "Gemini Helium koder hurtigere til lavere pris"
     },
     {
-     "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
-     "dato": "",
-     "foerst_set": "2026-12-14T21:29:01.028891+00:00",
-     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-     "side": "",
-     "hvor": "under",
-     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
-    },
-    {
      "rubrik": "Gemini Helium koder hurtigere til lavere pris",
      "dato": "2026-12-18T16:00:00",
      "foerst_set": "2026-12-18T18:35:07",
@@ -96,55 +87,11 @@ window.KILDER_STATUS = {
      "side": "artikel/9b8d1f972dddee29.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Google giver ni hold AI-midler til laboratorietest",
-     "dato": "2026-12-17T17:00:00",
-     "foerst_set": "2026-12-17T18:48:19",
-     "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-     "side": "artikel/26ad022797199a45.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Gemini Live Duplex taler og ser samtidig",
-     "dato": "2026-12-16T20:00:00",
-     "foerst_set": "2026-12-16T22:00:23",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-     "side": "artikel/9067184443066606.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Gemini Decision 2 scorer 79 og svarer på millisekunder",
-     "dato": "2026-12-15T21:00:00",
-     "foerst_set": "2026-12-16T06:53:51",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-     "side": "artikel/217cf31cfb1bfab0.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Gemini-agenten klarer hverdagsopgaver i baggrunden",
-     "dato": "2026-12-14T17:00:00",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-     "side": "artikel/d777991bab71f259.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "Ars Technica AI",
-     2
-    ],
-    [
-     "TechCrunch AI",
-     1
-    ],
-    [
-     "The Verge AI",
      1
     ]
    ]
@@ -277,13 +224,13 @@ window.KILDER_STATUS = {
      "under": "GPT-Live-1.2 kan nu se, mens den taler"
     },
     {
-     "rubrik": "Gemini agent kan ringe og handle for dig",
+     "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
      "dato": "",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
      "side": "",
      "hvor": "under",
-     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+     "under": "Gemini Titanium finder over 100 zero-days"
     },
     {
      "rubrik": "Things taler nu med ChatGPT og Claude",
@@ -408,7 +355,7 @@ window.KILDER_STATUS = {
      1
     ],
     [
-     "Google Gemini",
+     "Google DeepMind",
      1
     ]
    ]
@@ -424,7 +371,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 16,
-   "som_ekstra": 2,
+   "som_ekstra": 1,
    "seneste": [
     {
      "rubrik": "Matematikere kræver OpenAI forklare BSD-resultat",
@@ -443,15 +390,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude foreslår opdagelser – forskere tester dem"
-    },
-    {
-     "rubrik": "Gemini bliver agent i én samtale",
-     "dato": "",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-     "side": "",
-     "hvor": "under",
-     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
      "rubrik": "Meta kendte risikoen for færre besøg hos udgivere",
@@ -491,7 +429,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Violet Phone koster 99 dollar, kræver egne apps",
-     "dato": "2026-12-23T05:39:56",
+     "dato": "2026-12-23T10:39:56",
      "foerst_set": "2026-12-23T12:58:36",
      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
      "side": "artikel/74598437c9933e33.html",
@@ -574,10 +512,6 @@ window.KILDER_STATUS = {
     [
      "Ars Technica AI",
      1
-    ],
-    [
-     "Google Gemini",
-     1
     ]
    ]
   },
@@ -592,7 +526,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 3,
-   "som_ekstra": 2,
+   "som_ekstra": 1,
    "seneste": [
     {
      "rubrik": "Gemini Helium erstatter Hydrogen med bedre score",
@@ -602,15 +536,6 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini Helium koder hurtigere til lavere pris"
-    },
-    {
-     "rubrik": "Google ruller gratis Gemini Agent ud i dag",
-     "dato": "",
-     "foerst_set": "2026-12-14T21:29:01",
-     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-     "side": "",
-     "hvor": "under",
-     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
      "rubrik": "Britisk dommer guider AI-brug i retten",
@@ -643,7 +568,7 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "Google Gemini",
-     2
+     1
     ],
     [
      "The Verge AI",
@@ -775,13 +700,46 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Gemini Titanium finder over 100 zero-days",
+     "dato": "2026-12-16T16:00:35",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "side": "artikel/2b3a80b64ce1079c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "TechCrunch AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",
