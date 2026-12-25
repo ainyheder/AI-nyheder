@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-25T12:56:24.369295+00:00",
- "artikler_i_alt": 51,
+ "opdateret": "2026-12-25T19:32:40.106048+00:00",
+ "artikler_i_alt": 55,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -64,10 +64,10 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 12,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "HTTPError: HTTP Error 500: Internal Server Error",
-   "hentet": 0,
-   "i_listen": 1,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 12,
+   "i_listen": 5,
    "som_ekstra": 0,
    "seneste": [
     {
@@ -80,6 +80,15 @@ window.KILDER_STATUS = {
      "under": "Gemini Helium koder hurtigere til lavere pris"
     },
     {
+     "rubrik": "Gemini Live kan nu arbejde videre efter opkald",
+     "dato": "",
+     "foerst_set": "2026-12-14T21:29:01.028891+00:00",
+     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
      "rubrik": "Gemini Helium koder hurtigere til lavere pris",
      "dato": "2026-12-18T16:00:00",
      "foerst_set": "2026-12-18T18:35:07",
@@ -87,11 +96,55 @@ window.KILDER_STATUS = {
      "side": "artikel/9b8d1f972dddee29.html",
      "hvor": "forside",
      "under": ""
+    },
+    {
+     "rubrik": "Google giver ni hold AI-midler til laboratorietest",
+     "dato": "2026-12-17T17:00:00",
+     "foerst_set": "2026-12-17T18:48:19",
+     "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+     "side": "artikel/26ad022797199a45.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Gemini Live Duplex taler og ser samtidig",
+     "dato": "2026-12-16T20:00:00",
+     "foerst_set": "2026-12-16T22:00:23",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "side": "artikel/9067184443066606.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Gemini Decision 2 scorer 79 og svarer på millisekunder",
+     "dato": "2026-12-15T21:00:00",
+     "foerst_set": "2026-12-16T06:53:51",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "side": "artikel/217cf31cfb1bfab0.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Gemini-agenten klarer hverdagsopgaver i baggrunden",
+     "dato": "2026-12-14T17:00:00",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "side": "artikel/d777991bab71f259.html",
+     "hvor": "forside",
+     "under": ""
     }
    ],
    "overlap": [
     [
      "Ars Technica AI",
+     2
+    ],
+    [
+     "TechCrunch AI",
+     1
+    ],
+    [
+     "The Verge AI",
      1
     ]
    ]
@@ -194,7 +247,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 14,
-   "som_ekstra": 4,
+   "som_ekstra": 5,
    "seneste": [
     {
      "rubrik": "Anthropic Sonnet 5.6 får ny 3D-byggefunktion",
@@ -233,6 +286,15 @@ window.KILDER_STATUS = {
      "under": "Gemini Titanium finder over 100 zero-days"
     },
     {
+     "rubrik": "Gemini agent kan ringe og handle for dig",
+     "dato": "",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
      "rubrik": "Things taler nu med ChatGPT og Claude",
      "dato": "2026-12-24T15:00:00",
      "foerst_set": "2026-12-24T19:45:46",
@@ -269,20 +331,20 @@ window.KILDER_STATUS = {
      "under": ""
     },
     {
-     "rubrik": "Indiske klage vil stoppe Muse på WhatsApp",
-     "dato": "2026-12-22T13:33:18",
-     "foerst_set": "2026-12-22T20:08:26",
-     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-     "side": "artikel/29473197fd32b5ea.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
      "rubrik": "Devin kommer nu til iPhone og iPad",
      "dato": "2026-12-22T16:41:50",
      "foerst_set": "2026-12-22T20:08:26",
      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
      "side": "artikel/bf3bb8cdbbe46fbd.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Indiske klage vil stoppe Muse på WhatsApp",
+     "dato": "2026-12-22T13:33:18",
+     "foerst_set": "2026-12-22T20:08:26",
+     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "side": "artikel/29473197fd32b5ea.html",
      "hvor": "forside",
      "under": ""
     },
@@ -357,6 +419,10 @@ window.KILDER_STATUS = {
     [
      "Google DeepMind",
      1
+    ],
+    [
+     "Google Gemini",
+     1
     ]
    ]
   },
@@ -371,7 +437,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 16,
-   "som_ekstra": 1,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "Matematikere kræver OpenAI forklare BSD-resultat",
@@ -390,6 +456,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Claude foreslår opdagelser – forskere tester dem"
+    },
+    {
+     "rubrik": "Gemini bliver agent i én samtale",
+     "dato": "",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
      "rubrik": "Meta kendte risikoen for færre besøg hos udgivere",
@@ -512,6 +587,10 @@ window.KILDER_STATUS = {
     [
      "Ars Technica AI",
      1
+    ],
+    [
+     "Google Gemini",
+     1
     ]
    ]
   },
@@ -526,7 +605,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 12,
    "i_listen": 3,
-   "som_ekstra": 1,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "Gemini Helium erstatter Hydrogen med bedre score",
@@ -536,6 +615,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini Helium koder hurtigere til lavere pris"
+    },
+    {
+     "rubrik": "Google ruller gratis Gemini Agent ud i dag",
+     "dato": "",
+     "foerst_set": "2026-12-14T21:29:01",
+     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
      "rubrik": "Britisk dommer guider AI-brug i retten",
@@ -568,7 +656,7 @@ window.KILDER_STATUS = {
    "overlap": [
     [
      "Google Gemini",
-     1
+     2
     ],
     [
      "The Verge AI",
