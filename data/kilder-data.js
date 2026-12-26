@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-25T19:32:40.106048+00:00",
- "artikler_i_alt": 55,
+ "opdateret": "2026-12-26T01:59:15.903610+00:00",
+ "artikler_i_alt": 50,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -246,7 +246,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 14,
+   "i_listen": 11,
    "som_ekstra": 5,
    "seneste": [
     {
@@ -392,15 +392,6 @@ window.KILDER_STATUS = {
      "side": "artikel/d833a98998087d39.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "EFF kræver fravalg af AI i Google Search",
-     "dato": "2026-12-18T22:19:44",
-     "foerst_set": "2026-12-19T01:00:00",
-     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-     "side": "artikel/d4585979f4441154.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -436,7 +427,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 16,
+   "i_listen": 14,
    "som_ekstra": 2,
    "seneste": [
     {
