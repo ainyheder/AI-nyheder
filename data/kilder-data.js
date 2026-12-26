@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-26T12:16:01.982676+00:00",
- "artikler_i_alt": 47,
+ "opdateret": "2026-12-26T18:35:54.087700+00:00",
+ "artikler_i_alt": 50,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -13,24 +13,9 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 15,
    "i_listen": 0,
-   "som_ekstra": 1,
-   "seneste": [
-    {
-     "rubrik": "Anthropic blokerer Claude til forskning i træning",
-     "dato": "",
-     "foerst_set": "2026-12-19T11:21:27",
-     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "side": "",
-     "hvor": "under",
-     "under": "Claude Opus 5.6 begrænses i AI-forskning"
-    }
-   ],
-   "overlap": [
-    [
-     "The Verge AI",
-     1
-    ]
-   ]
+   "som_ekstra": 0,
+   "seneste": [],
+   "overlap": []
   },
   {
    "navn": "Mistral AI",
@@ -190,17 +175,8 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 3,
-   "som_ekstra": 1,
+   "som_ekstra": 0,
    "seneste": [
-    {
-     "rubrik": "Claude 5.6 klar – men med nye begrænsninger",
-     "dato": "",
-     "foerst_set": "2026-12-22T03:00:53",
-     "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-     "side": "",
-     "hvor": "under",
-     "under": "Claude Opus 5.6 begrænses i AI-forskning"
-    },
     {
      "rubrik": "Opus 5.6 er klogest, men for forsigtig",
      "dato": "2026-12-26T05:10:47",
@@ -229,12 +205,7 @@ window.KILDER_STATUS = {
      "under": ""
     }
    ],
-   "overlap": [
-    [
-     "The Verge AI",
-     1
-    ]
-   ]
+   "overlap": []
   },
   {
    "navn": "TechCrunch AI",
@@ -246,27 +217,9 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 12,
-   "som_ekstra": 4,
+   "i_listen": 13,
+   "som_ekstra": 3,
    "seneste": [
-    {
-     "rubrik": "Anthropic Sonnet 5.6 får ny 3D-byggefunktion",
-     "dato": "",
-     "foerst_set": "2026-12-21T21:57:51",
-     "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-     "side": "",
-     "hvor": "under",
-     "under": "Claude Opus 5.6 begrænses i AI-forskning"
-    },
-    {
-     "rubrik": "Anthropic blokerer AI-forskning i næste Opus",
-     "dato": "",
-     "foerst_set": "2026-12-20T00:21:35",
-     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-     "side": "",
-     "hvor": "under",
-     "under": "Claude Opus 5.6 begrænses i AI-forskning"
-    },
     {
      "rubrik": "ChatGPT får live video med GPT-Live-1.2",
      "dato": "",
@@ -277,6 +230,15 @@ window.KILDER_STATUS = {
      "under": "GPT-Live-1.2 kan nu se, mens den taler"
     },
     {
+     "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+     "dato": "",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini Titanium finder over 100 zero-days"
+    },
+    {
      "rubrik": "Gemini agent kan ringe og handle for dig",
      "dato": "",
      "foerst_set": "2026-12-14T21:29:01",
@@ -284,6 +246,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "Alle 13 AI-modeller svigter ved modstand",
+     "dato": "2026-12-26T18:25:12",
+     "foerst_set": "2026-12-26T18:35:54",
+     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "side": "artikel/a31adae3e0f58b14.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "AI-eksperter forlader OpenAI, Anthropic og Google DeepMind",
@@ -383,24 +354,15 @@ window.KILDER_STATUS = {
      "side": "artikel/938a0448a04e9e2d.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "FAA-whistleblower kritiserer SMART-systemets hastige indførelse",
-     "dato": "2026-12-19T20:43:28",
-     "foerst_set": "2026-12-20T00:21:35",
-     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-     "side": "artikel/d833a98998087d39.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
-     "The Verge AI",
-     2
+     "OpenAI Blog",
+     1
     ],
     [
-     "OpenAI Blog",
+     "Google DeepMind",
      1
     ],
     [
@@ -419,7 +381,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 14,
+   "i_listen": 13,
    "som_ekstra": 2,
    "seneste": [
     {
@@ -559,18 +521,6 @@ window.KILDER_STATUS = {
     }
    ],
    "overlap": [
-    [
-     "TechCrunch AI",
-     2
-    ],
-    [
-     "Simon Willison AI",
-     1
-    ],
-    [
-     "Anthropic News",
-     1
-    ],
     [
      "Ars Technica AI",
      1
@@ -775,13 +725,46 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Gemini Titanium finder over 100 zero-days",
+     "dato": "2026-12-16T16:00:35",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "side": "artikel/2b3a80b64ce1079c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "TechCrunch AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",
