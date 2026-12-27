@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-27T01:10:51.796499+00:00",
+ "opdateret": "2026-12-27T12:29:59.509607+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -817,8 +817,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-27",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 10,
+   "visninger": 10
   }
  ],
  "artikler": [

@@ -1,5 +1,5 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-27T01:09:41.276889+00:00",
+ "opdateret": "2026-12-27T12:29:54.399130+00:00",
  "artikler_i_alt": 49,
  "kilder": [
   {
