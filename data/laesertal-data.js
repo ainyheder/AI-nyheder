@@ -1,10 +1,9 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-26T18:36:33.628022+00:00",
+ "opdateret": "2026-12-27T01:10:51.796499+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
   "datoer": [
-   "2026-11-27",
    "2026-11-28",
    "2026-11-29",
    "2026-11-30",
@@ -33,13 +32,13 @@ window.LAESERTAL = {
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "serier": [
    {
     "navn": "Lanceringer",
     "tal": [
-     0,
      0,
      0,
      2,
@@ -68,13 +67,13 @@ window.LAESERTAL = {
      2,
      1,
      0,
-     1
+     1,
+     0
     ]
    },
    {
     "navn": "Samfund & etik",
     "tal": [
-     0,
      1,
      1,
      3,
@@ -103,14 +102,14 @@ window.LAESERTAL = {
      4,
      1,
      0,
-     1
+     2,
+     0
     ]
    },
    {
     "navn": "Hverdags-AI",
     "tal": [
      2,
-     2,
      1,
      5,
      4,
@@ -137,6 +136,7 @@ window.LAESERTAL = {
      1,
      1,
      1,
+     0,
      0,
      0
     ]
@@ -144,7 +144,6 @@ window.LAESERTAL = {
    {
     "navn": "Politik & jura",
     "tal": [
-     0,
      2,
      0,
      4,
@@ -173,6 +172,7 @@ window.LAESERTAL = {
      2,
      1,
      1,
+     0,
      0
     ]
    },
@@ -181,7 +181,6 @@ window.LAESERTAL = {
     "tal": [
      0,
      0,
-     0,
      5,
      5,
      0,
@@ -205,6 +204,7 @@ window.LAESERTAL = {
      1,
      0,
      1,
+     0,
      0,
      0,
      0,
@@ -214,7 +214,6 @@ window.LAESERTAL = {
    {
     "navn": "Penge & marked",
     "tal": [
-     0,
      2,
      0,
      1,
@@ -243,6 +242,7 @@ window.LAESERTAL = {
      1,
      0,
      0,
+     0,
      0
     ]
    }
@@ -250,13 +250,13 @@ window.LAESERTAL = {
  },
  "maaling": "ok",
  "besoeg_i_alt": 58,
- "sidevisninger_i_alt": 74,
+ "sidevisninger_i_alt": 72,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
    "besoeg": 27,
-   "visninger": 42
+   "visninger": 40
   },
   {
    "sti": "/artikel/bf4e9cd2fa84ca92.html",
@@ -309,12 +309,12 @@ window.LAESERTAL = {
    "visninger": 1
   },
   {
-   "sti": "/artikel/02d9c210076806b5.html",
+   "sti": "/artikel/18966823ae066f6b.html",
    "besoeg": 1,
    "visninger": 1
   },
   {
-   "sti": "/artikel/18966823ae066f6b.html",
+   "sti": "/artikel/02d9c210076806b5.html",
    "besoeg": 1,
    "visninger": 1
   },
@@ -354,12 +354,12 @@ window.LAESERTAL = {
    "visninger": 1
   },
   {
-   "sti": "/artikel/217cf31cfb1bfab0.html",
+   "sti": "/artikel/1abea68a9dccdf2f.html",
    "besoeg": 1,
    "visninger": 1
   },
   {
-   "sti": "/artikel/1abea68a9dccdf2f.html",
+   "sti": "/artikel/217cf31cfb1bfab0.html",
    "besoeg": 1,
    "visninger": 1
   },
@@ -374,7 +374,7 @@ window.LAESERTAL = {
    "visninger": 1
   },
   {
-   "sti": "/artikel/aa114080021af83d.html",
+   "sti": "/artikel/bb86d3d2955f5d1a.html",
    "besoeg": 1,
    "visninger": 1
   },
@@ -399,7 +399,7 @@ window.LAESERTAL = {
    "visninger": 1
   },
   {
-   "sti": "/artikel/bb86d3d2955f5d1a.html",
+   "sti": "/artikel/aa114080021af83d.html",
    "besoeg": 1,
    "visninger": 1
   },
@@ -434,7 +434,7 @@ window.LAESERTAL = {
    {
     "fra": "herfra selv",
     "besoeg": 0,
-    "visninger": 15
+    "visninger": 13
    },
    {
     "fra": "www.bing.com",
@@ -517,14 +517,14 @@ window.LAESERTAL = {
     "visninger": 1
    }
   ],
-  "/artikel/02d9c210076806b5.html": [
+  "/artikel/18966823ae066f6b.html": [
    {
     "fra": "direkte",
     "besoeg": 1,
     "visninger": 1
    }
   ],
-  "/artikel/18966823ae066f6b.html": [
+  "/artikel/02d9c210076806b5.html": [
    {
     "fra": "direkte",
     "besoeg": 1,
@@ -580,14 +580,14 @@ window.LAESERTAL = {
     "visninger": 1
    }
   ],
-  "/artikel/217cf31cfb1bfab0.html": [
+  "/artikel/1abea68a9dccdf2f.html": [
    {
     "fra": "direkte",
     "besoeg": 1,
     "visninger": 1
    }
   ],
-  "/artikel/1abea68a9dccdf2f.html": [
+  "/artikel/217cf31cfb1bfab0.html": [
    {
     "fra": "direkte",
     "besoeg": 1,
@@ -613,7 +613,7 @@ window.LAESERTAL = {
     "visninger": 1
    }
   ],
-  "/artikel/aa114080021af83d.html": [
+  "/artikel/bb86d3d2955f5d1a.html": [
    {
     "fra": "direkte",
     "besoeg": 1,
@@ -648,7 +648,7 @@ window.LAESERTAL = {
     "visninger": 1
    }
   ],
-  "/artikel/bb86d3d2955f5d1a.html": [
+  "/artikel/aa114080021af83d.html": [
    {
     "fra": "direkte",
     "besoeg": 1,
@@ -670,11 +670,6 @@ window.LAESERTAL = {
   "/cookies.html"
  ],
  "serie": [
-  {
-   "dato": "2026-11-27",
-   "besoeg": 0,
-   "visninger": 0
-  },
   {
    "dato": "2026-11-28",
    "besoeg": 0,
@@ -819,6 +814,11 @@ window.LAESERTAL = {
    "dato": "2026-12-26",
    "besoeg": 10,
    "visninger": 10
+  },
+  {
+   "dato": "2026-12-27",
+   "besoeg": 0,
+   "visninger": 0
   }
  ],
  "artikler": [
@@ -973,11 +973,11 @@ window.LAESERTAL = {
    ]
   },
   {
-   "sti": "/artikel/02d9c210076806b5.html",
+   "sti": "/artikel/18966823ae066f6b.html",
    "besoeg": 1,
    "visninger": 1,
-   "rubrik": "Transluce advarer: AI-testere får ikke adgang",
-   "kategori": "Samfund & etik",
+   "rubrik": "Lutnick vil stoppe smuglede Nvidia-chips automatisk",
+   "kategori": "Politik & jura",
    "dato": "2026-12-17",
    "henvisere": [
     {
@@ -988,11 +988,11 @@ window.LAESERTAL = {
    ]
   },
   {
-   "sti": "/artikel/18966823ae066f6b.html",
+   "sti": "/artikel/02d9c210076806b5.html",
    "besoeg": 1,
    "visninger": 1,
-   "rubrik": "Lutnick vil stoppe smuglede Nvidia-chips automatisk",
-   "kategori": "Politik & jura",
+   "rubrik": "Transluce advarer: AI-testere får ikke adgang",
+   "kategori": "Samfund & etik",
    "dato": "2026-12-17",
    "henvisere": [
     {
@@ -1108,12 +1108,12 @@ window.LAESERTAL = {
    ]
   },
   {
-   "sti": "/artikel/217cf31cfb1bfab0.html",
+   "sti": "/artikel/1abea68a9dccdf2f.html",
    "besoeg": 1,
    "visninger": 1,
-   "rubrik": "Gemini Decision 2 scorer 79 og svarer på millisekunder",
-   "kategori": "Lanceringer",
-   "dato": "2026-12-15",
+   "rubrik": "Anthropic blokerer Claude til forskning i træning",
+   "kategori": "Samfund & etik",
+   "dato": "2026-12-18",
    "henvisere": [
     {
      "fra": "direkte",
@@ -1123,12 +1123,12 @@ window.LAESERTAL = {
    ]
   },
   {
-   "sti": "/artikel/1abea68a9dccdf2f.html",
+   "sti": "/artikel/217cf31cfb1bfab0.html",
    "besoeg": 1,
    "visninger": 1,
-   "rubrik": "Anthropic blokerer Claude til forskning i træning",
-   "kategori": "Samfund & etik",
-   "dato": "2026-12-18",
+   "rubrik": "Gemini Decision 2 scorer 79 og svarer på millisekunder",
+   "kategori": "Lanceringer",
+   "dato": "2026-12-15",
    "henvisere": [
     {
      "fra": "direkte",
@@ -1153,12 +1153,12 @@ window.LAESERTAL = {
    ]
   },
   {
-   "sti": "/artikel/aa114080021af83d.html",
+   "sti": "/artikel/bb86d3d2955f5d1a.html",
    "besoeg": 1,
    "visninger": 1,
-   "rubrik": "Thinking Machines lader Inkling Interaction tale undervejs",
+   "rubrik": "Meta Muse kan nu lave billeder og videoer",
    "kategori": "Lanceringer",
-   "dato": "2026-12-18",
+   "dato": "2026-12-17",
    "henvisere": [
     {
      "fra": "direkte",
@@ -1228,12 +1228,12 @@ window.LAESERTAL = {
    ]
   },
   {
-   "sti": "/artikel/bb86d3d2955f5d1a.html",
+   "sti": "/artikel/aa114080021af83d.html",
    "besoeg": 1,
    "visninger": 1,
-   "rubrik": "Meta Muse kan nu lave billeder og videoer",
+   "rubrik": "Thinking Machines lader Inkling Interaction tale undervejs",
    "kategori": "Lanceringer",
-   "dato": "2026-12-17",
+   "dato": "2026-12-18",
    "henvisere": [
     {
      "fra": "direkte",
@@ -1264,11 +1264,11 @@ window.LAESERTAL = {
    "visninger": 12
   },
   {
-   "navn": "Samfund & etik",
+   "navn": "Politik & jura",
    "visninger": 5
   },
   {
-   "navn": "Politik & jura",
+   "navn": "Samfund & etik",
    "visninger": 5
   },
   {

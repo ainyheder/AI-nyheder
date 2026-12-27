@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-26T18:35:54.087700+00:00",
- "artikler_i_alt": 50,
+ "opdateret": "2026-12-27T01:09:41.276889+00:00",
+ "artikler_i_alt": 49,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -248,6 +248,15 @@ window.KILDER_STATUS = {
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
+     "rubrik": "FaceStealer brugte Gemini, Claude og ChatGPT til kryptotyveri",
+     "dato": "2026-12-26T21:30:32",
+     "foerst_set": "2026-12-27T01:09:41",
+     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "side": "artikel/ddbd6ee566229df5.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "Alle 13 AI-modeller svigter ved modstand",
      "dato": "2026-12-26T18:25:12",
      "foerst_set": "2026-12-26T18:35:54",
@@ -345,15 +354,6 @@ window.KILDER_STATUS = {
      "side": "artikel/7e12dc6a3163db92.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Amerikansk Senat strammer eksport af AI-chips",
-     "dato": "2026-12-20T21:05:06",
-     "foerst_set": "2026-12-21T00:53:32",
-     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "side": "artikel/938a0448a04e9e2d.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -381,7 +381,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 13,
+   "i_listen": 12,
    "som_ekstra": 2,
    "seneste": [
     {
