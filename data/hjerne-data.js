@@ -1,5 +1,5 @@
 window.HJERNE_STATUS = {
- "opdateret": "2026-12-27T12:29:53.633187+00:00",
+ "opdateret": "2026-12-27T18:41:45.921120+00:00",
  "daglig_model": "muse-ember-1.1",
  "udbyder": "meta",
  "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
