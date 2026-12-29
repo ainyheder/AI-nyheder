@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-28T15:19:59.741469+00:00",
- "artikler_i_alt": 50,
+ "opdateret": "2026-12-29T04:06:56.129644+00:00",
+ "artikler_i_alt": 48,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -239,6 +239,33 @@ window.KILDER_STATUS = {
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
     },
     {
+     "rubrik": "OpenAI vil måle AI med overraskelsesscore",
+     "dato": "2026-12-28T21:27:00",
+     "foerst_set": "2026-12-29T04:06:56",
+     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "side": "artikel/25bb7aaa77978451.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Epoch AI: Sikkerhedsfejl stiger mod 2027",
+     "dato": "2026-12-28T22:30:28",
+     "foerst_set": "2026-12-29T04:06:56",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "side": "artikel/299ab4d00e359229.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "OpenAI udfordrer startups, men fokus vinder",
+     "dato": "2026-12-28T20:33:01",
+     "foerst_set": "2026-12-29T04:06:56",
+     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "side": "artikel/3352176bbec7dfb3.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "Trump advarer: Chip-lov gør Taiwan-angreb uundgåeligt",
      "dato": "2026-12-27T22:15:00",
      "foerst_set": "2026-12-28T01:54:06",
@@ -318,33 +345,6 @@ window.KILDER_STATUS = {
      "side": "artikel/624ad9a827dbfa1b.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Cloudflare: opkald om AI-angreb steg 3.000 procent",
-     "dato": "2026-12-23T16:43:29",
-     "foerst_set": "2026-12-23T19:46:25",
-     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-     "side": "artikel/e3406e4f99daf192.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Devin kommer nu til iPhone og iPad",
-     "dato": "2026-12-22T16:41:50",
-     "foerst_set": "2026-12-22T20:08:26",
-     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-     "side": "artikel/bf3bb8cdbbe46fbd.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Indiske klage vil stoppe Muse på WhatsApp",
-     "dato": "2026-12-22T13:33:18",
-     "foerst_set": "2026-12-22T20:08:26",
-     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-     "side": "artikel/29473197fd32b5ea.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
@@ -368,7 +368,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 14,
+   "i_listen": 12,
    "som_ekstra": 2,
    "seneste": [
     {
