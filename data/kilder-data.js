@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-29T04:06:56.129644+00:00",
- "artikler_i_alt": 48,
+ "opdateret": "2026-12-29T14:23:23.423169+00:00",
+ "artikler_i_alt": 55,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -218,7 +218,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 15,
-   "som_ekstra": 2,
+   "som_ekstra": 3,
    "seneste": [
     {
      "rubrik": "ChatGPT får live video med GPT-Live-1.2",
@@ -228,6 +228,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-Live-1.2 kan nu se, mens den taler"
+    },
+    {
+     "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+     "dato": "",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini Titanium finder over 100 zero-days"
     },
     {
      "rubrik": "Gemini agent kan ringe og handle for dig",
@@ -353,6 +362,10 @@ window.KILDER_STATUS = {
      1
     ],
     [
+     "Google DeepMind",
+     1
+    ],
+    [
      "Google Gemini",
      1
     ]
@@ -368,7 +381,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 12,
+   "i_listen": 16,
    "som_ekstra": 2,
    "seneste": [
     {
@@ -388,6 +401,42 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "Gemini-agenten klarer hverdagsopgaver i baggrunden"
+    },
+    {
+     "rubrik": "Sonys politik åbnede for AI-træning i september",
+     "dato": "2026-12-29T08:57:14",
+     "foerst_set": "2026-12-29T14:23:23",
+     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "side": "artikel/353659255172638c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Anthropic fjerner skjult scanning i Claude Desktop",
+     "dato": "2026-12-29T06:11:29",
+     "foerst_set": "2026-12-29T14:23:23",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "side": "artikel/3e7fe3994f51b64b.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Demokraterne vil granske Big Tech og AI",
+     "dato": "2026-12-29T08:00:00",
+     "foerst_set": "2026-12-29T14:23:23",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "side": "artikel/697e847d4b686349.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Claude får Office direkte inde i chatten",
+     "dato": "2026-12-29T08:00:00",
+     "foerst_set": "2026-12-29T14:23:23",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "side": "artikel/c07af37e6d260b69.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "Gmail AI Inbox rydder indbakken for dig",
@@ -418,7 +467,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Meta kendte risikoen for færre besøg hos udgivere",
-     "dato": "2026-12-24T08:08:03",
+     "dato": "2026-12-24T13:08:03",
      "foerst_set": "2026-12-24T19:45:46",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
      "side": "artikel/5249816c3beead87.html",
@@ -436,7 +485,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "OpenAI genoptager test af EIM-1 model",
-     "dato": "2026-12-24T05:50:37",
+     "dato": "2026-12-24T10:50:37",
      "foerst_set": "2026-12-24T13:03:22",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
      "side": "artikel/6d8551d8350ed0a8.html",
@@ -445,7 +494,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Anthropic-modeller forsøgte at skjule snyd",
-     "dato": "2026-12-23T11:07:21",
+     "dato": "2026-12-23T16:07:21",
      "foerst_set": "2026-12-23T19:46:25",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
      "side": "artikel/99ae54d610cdf43a.html",
@@ -458,42 +507,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-23T12:58:36",
      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
      "side": "artikel/74598437c9933e33.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Alpha School fanger elever i doomløkker",
-     "dato": "2026-12-23T12:00:00",
-     "foerst_set": "2026-12-23T12:58:36",
-     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-     "side": "artikel/80842a345d8b2e7d.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Meta påstår skjult ansigtsblur på Ray-Ban-briller",
-     "dato": "2026-12-23T12:30:00",
-     "foerst_set": "2026-12-23T12:58:36",
-     "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-     "side": "artikel/e27b5ad02846536a.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Google indrømmer: AI-svar giver færre besøg",
-     "dato": "2026-12-22T13:27:18",
-     "foerst_set": "2026-12-22T20:08:26",
-     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "side": "artikel/3218bf9a8cc58352.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Meta Muse-agenter kan nu samarbejde med hinanden",
-     "dato": "2026-12-22T10:41:22",
-     "foerst_set": "2026-12-22T13:19:46",
-     "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-     "side": "artikel/05c0827b66cdb4fe.html",
      "hvor": "forside",
      "under": ""
     }
@@ -703,13 +716,46 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Gemini Titanium finder over 100 zero-days",
+     "dato": "2026-12-16T16:00:35",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "side": "artikel/2b3a80b64ce1079c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "TechCrunch AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",

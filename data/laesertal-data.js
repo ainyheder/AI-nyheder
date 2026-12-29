@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-29T04:08:22.679222+00:00",
+ "opdateret": "2026-12-29T14:25:57.413303+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -103,42 +103,7 @@ window.LAESERTAL = {
      2,
      2,
      2,
-     0
-    ]
-   },
-   {
-    "navn": "Hverdags-AI",
-    "tal": [
-     5,
-     4,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     5,
-     0,
-     1,
-     0,
-     2,
-     0,
-     0,
-     3,
-     1,
-     1,
-     1,
-     0,
-     0,
-     0,
-     1,
-     0
+     2
     ]
    },
    {
@@ -173,6 +138,41 @@ window.LAESERTAL = {
      0,
      1,
      0,
+     1
+    ]
+   },
+   {
+    "navn": "Hverdags-AI",
+    "tal": [
+     5,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     3,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
      0
     ]
    },
@@ -245,18 +245,58 @@ window.LAESERTAL = {
      2,
      0
     ]
+   },
+   {
+    "navn": "Nyheder",
+    "tal": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
    }
   ]
  },
  "maaling": "ok",
  "besoeg_i_alt": 29,
- "sidevisninger_i_alt": 41,
+ "sidevisninger_i_alt": 40,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 26,
-   "visninger": 37
+   "besoeg": 25,
+   "visninger": 35
+  },
+  {
+   "sti": "/artikel/cd69c02bcf747a9e.html",
+   "besoeg": 1,
+   "visninger": 1
   },
   {
    "sti": "/artikel/bf4e9cd2fa84ca92.html",
@@ -264,14 +304,14 @@ window.LAESERTAL = {
    "visninger": 1
   },
   {
-   "sti": "/vaerktoejer.html",
-   "besoeg": 1,
-   "visninger": 2
-  },
-  {
    "sti": "/artikel/384a148c8c3442b9.html",
    "besoeg": 1,
    "visninger": 1
+  },
+  {
+   "sti": "/vaerktoejer.html",
+   "besoeg": 1,
+   "visninger": 2
   }
  ],
  "henvisere": [
@@ -285,16 +325,30 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 26,
-    "visninger": 26
+    "besoeg": 25,
+    "visninger": 25
    },
    {
     "fra": "herfra selv",
     "besoeg": 0,
-    "visninger": 11
+    "visninger": 10
+   }
+  ],
+  "/artikel/cd69c02bcf747a9e.html": [
+   {
+    "fra": "direkte",
+    "besoeg": 1,
+    "visninger": 1
    }
   ],
   "/artikel/bf4e9cd2fa84ca92.html": [
+   {
+    "fra": "direkte",
+    "besoeg": 1,
+    "visninger": 1
+   }
+  ],
+  "/artikel/384a148c8c3442b9.html": [
    {
     "fra": "direkte",
     "besoeg": 1,
@@ -310,13 +364,6 @@ window.LAESERTAL = {
    {
     "fra": "herfra selv",
     "besoeg": 0,
-    "visninger": 1
-   }
-  ],
-  "/artikel/384a148c8c3442b9.html": [
-   {
-    "fra": "direkte",
-    "besoeg": 1,
     "visninger": 1
    }
   ]
@@ -481,6 +528,21 @@ window.LAESERTAL = {
  ],
  "artikler": [
   {
+   "sti": "/artikel/cd69c02bcf747a9e.html",
+   "besoeg": 1,
+   "visninger": 1,
+   "rubrik": "Codex tester MIXI-spil og bygger robot-prototype",
+   "kategori": "Hverdags-AI",
+   "dato": "2026-12-14",
+   "henvisere": [
+    {
+     "fra": "direkte",
+     "besoeg": 1,
+     "visninger": 1
+    }
+   ]
+  },
+  {
    "sti": "/artikel/bf4e9cd2fa84ca92.html",
    "besoeg": 1,
    "visninger": 1,
@@ -513,11 +575,11 @@ window.LAESERTAL = {
  ],
  "laeste_temaer": [
   {
-   "navn": "Lanceringer",
-   "visninger": 1
+   "navn": "Hverdags-AI",
+   "visninger": 2
   },
   {
-   "navn": "Hverdags-AI",
+   "navn": "Lanceringer",
    "visninger": 1
   }
  ]
