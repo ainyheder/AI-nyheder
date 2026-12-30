@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-30T02:26:00.973149+00:00",
+ "opdateret": "2026-12-30T13:32:10.734430+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -173,7 +173,7 @@ window.LAESERTAL = {
      0,
      1,
      0,
-     0
+     1
     ]
    },
    {
@@ -243,7 +243,7 @@ window.LAESERTAL = {
      0,
      2,
      2,
-     0
+     1
     ]
    },
    {
@@ -284,14 +284,14 @@ window.LAESERTAL = {
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 31,
- "sidevisninger_i_alt": 41,
+ "besoeg_i_alt": 32,
+ "sidevisninger_i_alt": 40,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 27,
-   "visninger": 36
+   "besoeg": 28,
+   "visninger": 35
   },
   {
    "sti": "/artikel/cd69c02bcf747a9e.html",
@@ -317,7 +317,7 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 31
+   "besoeg": 32
   }
  ],
  "ai_chats": [],
@@ -325,13 +325,13 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 27,
-    "visninger": 27
+    "besoeg": 28,
+    "visninger": 28
    },
    {
     "fra": "herfra selv",
     "besoeg": 0,
-    "visninger": 9
+    "visninger": 7
    }
   ],
   "/artikel/cd69c02bcf747a9e.html": [
@@ -522,8 +522,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-30",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 10,
+   "visninger": 10
   }
  ],
  "artikler": [
