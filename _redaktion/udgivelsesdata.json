@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-12-30T13:31:08.093609+00:00",
+  "opdateret": "2026-12-30T20:31:49.131048+00:00",
   "kladder": [
     {
       "titel": "The year AI hacked it all",
@@ -10,6 +10,9 @@
       "kategori": "Samfund & etik",
       "foerst_set": "2026-12-30T13:31:08.093609+00:00",
       "eget_foerst_set": "2026-12-30T13:31:08.093609+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -26,7 +29,6 @@
         "emne": "ai-sikkerhed 2026"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 4,
       "afventer": [
         "Mangler dansk overskrift",
@@ -43,6 +45,9 @@
       "kategori": "Samfund & etik",
       "foerst_set": "2026-12-30T13:31:08.093609+00:00",
       "eget_foerst_set": "2026-12-30T13:31:08.093609+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -59,7 +64,6 @@
         "emne": "google modelvægte"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
       "prio": 4,
       "afventer": [
         "Mangler dansk overskrift",
@@ -103,33 +107,64 @@
       ]
     },
     {
-      "titel": "The latest AI news we announced in December 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "resume": "Here are Google’s latest AI updates from December 2026",
+      "titel": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "resume": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "dato": "2026-12-29T15:00:00+00:00",
       "kilde": "Google Gemini",
       "kategori": "Lanceringer",
       "foerst_set": "2026-12-30T02:23:39.813676+00:00",
       "eget_foerst_set": "2026-12-30T02:23:39.813676+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
         "nyhed": 1,
         "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
+        "brugbarhed": 1,
+        "dokumentation": 3,
         "dansk": 0,
         "type": "analyse",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Månedlig oversigt over Googles seneste AI-opdateringer i december 2026.",
-        "forbehold": "Materialet nævner ingen konkrete modeller, funktioner eller tilgængelighed.",
-        "emne": "google ai december 2026"
+        "begrundelse": "Googles genblik på 60 AI-annonceringer i 2026 inklusive Gemini 4 og Gemini Omni.",
+        "forbehold": "Årsgenblik uden nye produktdetaljer eller uafhængige tests.",
+        "emne": "google ai annonceringer 2026"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 3,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "resume": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "dato": "2026-12-30T15:27:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Hverdags-AI",
+      "foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "eget_foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 1,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "guide",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Guide til at slå Gemini-popups i Google Docs fra.",
+        "forbehold": "Ingen ny modelnyhed; kun kort omtale af funktionen.",
+        "emne": "google docs gemini popups"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
       "prio": 3,
       "afventer": [
         "Mangler dansk overskrift",
@@ -166,42 +201,6 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 3,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
-      "titel": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "resume": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
-      "dato": "2026-12-23T15:13:22+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-23T19:46:25.391568+00:00",
-      "eget_foerst_set": "2026-12-23T19:46:25.391568+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 4,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Anthropic har udgivet Claude Opus 5.6 og Claude Sonnet 5.6 med nye begrænsninger og sikkerhedsforanstaltninger.",
-        "forbehold": "Materialet beskriver begrænsninger og matematisk afvisning, men dokumenterer ikke ydeevne uafhængigt.",
-        "emne": "claude opus 5.6 og sonnet 5.6"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "afvist_grundlag": "2c535deb599aa02b",
-      "prio": 7,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -272,6 +271,42 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 3,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "resume": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+      "dato": "2026-12-23T15:13:22+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-23T19:46:25.391568+00:00",
+      "eget_foerst_set": "2026-12-23T19:46:25.391568+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 4,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Anthropic har udgivet Claude Opus 5.6 og Claude Sonnet 5.6 med nye begrænsninger og sikkerhedsforanstaltninger.",
+        "forbehold": "Materialet beskriver begrænsninger og matematisk afvisning, men dokumenterer ikke ydeevne uafhængigt.",
+        "emne": "claude opus 5.6 og sonnet 5.6"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "afvist_grundlag": "2c535deb599aa02b",
+      "prio": 7,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -950,41 +985,6 @@
       ]
     },
     {
-      "titel": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "resume": "",
-      "dato": "2026-12-27T14:50:31+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-27T18:41:47.838988+00:00",
-      "eget_foerst_set": "2026-12-27T18:41:47.838988+00:00",
-      "rubrik": "",
-      "resume_da": "",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 1,
-        "betydning": 1,
-        "brugbarhed": 0,
-        "dokumentation": 0,
-        "dansk": 0,
-        "type": "sikkerhed",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Titel nævner dedikerede kryptanalyse-sikkerhedsforanstaltninger for Gemini.",
-        "forbehold": "Intet kildemateriale om indhold, metode eller virkning er medsendt.",
-        "emne": "gemini"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 1,
-      "afventer": [
-        "Mangler dansk overskrift",
-        "Mangler dansk indledning",
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ]
-    },
-    {
       "titel": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "resume": "",
@@ -1013,6 +1013,41 @@
       },
       "redaktion_instruks": "2aa979b64d83cf66",
       "prio": 4,
+      "afventer": [
+        "Mangler dansk overskrift",
+        "Mangler dansk indledning",
+        "Mangler en færdig artikel med mindst to udfoldede afsnit"
+      ]
+    },
+    {
+      "titel": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "resume": "",
+      "dato": "2026-12-27T14:50:31+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-27T18:41:47.838988+00:00",
+      "eget_foerst_set": "2026-12-27T18:41:47.838988+00:00",
+      "rubrik": "",
+      "resume_da": "",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 1,
+        "betydning": 1,
+        "brugbarhed": 0,
+        "dokumentation": 0,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Titel nævner dedikerede kryptanalyse-sikkerhedsforanstaltninger for Gemini.",
+        "forbehold": "Intet kildemateriale om indhold, metode eller virkning er medsendt.",
+        "emne": "gemini"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "prio": 1,
       "afventer": [
         "Mangler dansk overskrift",
         "Mangler dansk indledning",
@@ -2386,800 +2421,6 @@
   ],
   "historik": [
     {
-      "titel": "OpenAI’s new agent is a shot at Meta — but can it compete with free?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1003399/meta-openai-ai-agents-muse-dots-battle",
-      "resume": "At OpenAI's annual DevDay conference, the company pulled out all the stops to compete with its rivals - primarily Meta, whose Muse AI agent platform has seen early runaway success. CEO Sam Altman walked onstage to cheers and announced Dots, a \"real-deal AI\" agent powered by GPT-6 Astra, \"inspired by the cool agents that we […]",
-      "dato": "2026-10-01T14:36:50+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "OpenAI lancerer Dots – Metas Muse er gratis",
-      "resume_da": "Dots kræver Pro-abonnement til 100 dollar om måneden – de fleste af ChatGPTs 1,2 milliarder brugere får ikke adgang.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Dots vist frem på OpenAI DevDay",
-          "tekst": "Sam Altman gik på scenen ved OpenAI DevDay 2026 og præsenterede Dots – en personlig AI-agent drevet af modellen GPT-6 Astra. Dots tager form af farvede, personaliserbare figurer med øjne, inspireret af de seje agenter vi så i film som børn, sagde han.\n\nOpenAI positionerede Dots som mere end en hjælper. Holly Li beskrev det at bruge en Dot som at tale med en anden hjerne. Altman sagde, at Dots er skabt til at delegere ambitiøse arbejdsopgaver som test af produkter, hjemmesidedesign og rebalancering af en portefølje."
-        },
-        {
-          "overskrift": "Pro-abonnement kræves – Metas agent er gratis",
-          "tekst": "Dots er indtil videre forbeholdt brugere på OpenAI Pro-planen til **100 dollar om måneden** eller mere. Meta tilbyder sin agent Muse gratis til alle med en Meta-konto og giver brugerne en dedikeret virtuel maskine til agenten og tilknyttede data.\n\nDe fleste af ChatGPTs 1,2 milliarder brugere kan derfor ikke bruge Dots. Meta fik tidlig, kraftig succes med Muse, hvilket satte OpenAI under pres til at svare igen."
-        },
-        {
-          "overskrift": "OpenAI brænder kontanter før børsnotering",
-          "tekst": "OpenAI forsøger at rejse 30 milliarder dollar til en værdi på 1,4 billioner dollar ifølge Bloomberg og nærmer sig 70 milliarder dollar i årlig omsætning. Samtidig forventer selskabet at bruge **280 milliarder dollar** indtil 2030 ifølge Financial Times.\n\nInvestorer presser OpenAI til at stramme økonomien før en børsnotering. Dots er et premiumprodukt, fordi det bruger meget compute, sagde Altman ved en privat pressebriefing. Han tilføjede, at der vil komme en massemarkedssag for milliarder af mennesker en dag."
-        },
-        {
-          "overskrift": "Dots skal løse lange opgaver – stemmen virkede ikke",
-          "tekst": "Thibault Sottiaux, OpenAIs chef for kerneprodukter, sagde, at Dots adskiller sig fra Muse og den nye agent Instinct ved at blive på sporet i meget lange perioder. Dots skal også understøtte tale og telefonopkald.\n\nMen stemmedemoerne virkede ikke på DevDay, og funktionen til at sende beskeder til agenten – som Muse og Instinct allerede understøtter – er sat til at komme senere. Specialiserede Dots til regnskab og juridisk analyse ventes snart, med integration i Microsofts Agent 365-platform."
-        },
-        {
-          "overskrift": "Privatliv og erhverv skal adskille Dots fra Muse",
-          "tekst": "OpenAI præsenterede Private Intelligence, en ramme der lader virksomheder vælge nul datalagring, så intet gemmes på OpenAIs servere. Codex-produktchefen Alexander Embiricos fremhævede GPT-6 Astra som selskabets mest justerede model.\n\nKommentarerne kommer efter, at Muse blev kritiseret for at overtage en brugers Facebook Marketplace-konto og udlevere personens adresse til en fremmed uden brugerens viden.\n\nErhvervsforretningen er fordoblet siden juli, fortalte økonomichef Sarah Friar til CNBC – et skridt mod den position, Anthropic har på erhvervsmarkedet."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "100 dollar om måneden",
-          "label": "Mindste pris for OpenAI Pro-plan med adgang til Dots"
-        },
-        {
-          "tal": "1,2 milliarder",
-          "label": "ChatGPTs samlede brugertal – de fleste kan ikke bruge Dots"
-        },
-        {
-          "tal": "30 milliarder dollar",
-          "label": "Beløb OpenAI forsøger at rejse ved en værdi på 1,4 billioner dollar (Bloomberg)"
-        },
-        {
-          "tal": "280 milliarder dollar",
-          "label": "Forventet samlet forbrug indtil 2030 (Financial Times)"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "OpenAI oplevede 70 procent vækst siden tredje kvartals begyndelse (Axios)",
-        "Glen Coates: Meta har intet AI-produkt med 1,2 milliarder brugere",
-        "Altman nævnte teamudflugter og e-mail-kampagner blandt Dots-opgaver",
-        "Altman kalder Dots' effekt på jobbet svær for økonomer at måle"
-      ],
-      "betydning": "Altman varsler et massemarkedstilbud, men Meta kan allerede give alle adgang gratis – Dots presses ind i et dyrere segment.",
-      "pointer": [
-        "Dots kræver Pro-abonnement til 100 dollar om måneden",
-        "Muse er gratis for alle med en Meta-konto",
-        "Stemmefunktionen virkede ikke ved DevDay"
-      ],
-      "billedmotiv": "A colorful rounded character figure with two simple eyes stands on a solid ticket-shaped badge marked with the interwoven six-loop black OpenAI Blossom symbol, while a second plain badge with a crossed-out circle sits beside it, showing that most users are locked out of the paid Dots agent.",
-      "billedmotiv_instruks": "4396ad1c97790acdabf8",
-      "billede": "data/img/cc070af53380a188.jpg",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 4,
-        "brugbarhed": 3,
-        "dokumentation": 4,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI annoncerede agenten Dots på DevDay, drevet af GPT-6 Astra, som modtræk til Meta Muse.",
-        "forbehold": "Agent, ikke ny model; GPT-6 Astra nævnes som eksisterende.",
-        "emne": "openai dots agent"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T12:40:48.610343+00:00"
-      },
-      "prio": 8,
-      "side": "artikel/cdc4b946eb257199.html",
-      "historie_dato": "2026-10-01T14:36:50+00:00",
-      "andre": [
-        {
-          "kilde": "The Verge AI",
-          "link": "https://www.theverge.com/podcast/1007408/meta-muse-openai-dots-ai-agent-race-privacy-free",
-          "rubrik": "Meta Muse er gratis, OpenAI Dots koster penge",
-          "resume_da": "Begge AI-agenter bruger animationsmaskoter, klarer bordreservationer og sorterer indbakken. De skyldes inspiration fra OpenClaw.",
-          "dato": "2026-10-08T10:00:00-04:00",
-          "foerst_set": "2026-10-08T15:50:15.445415+00:00"
-        },
-        {
-          "kilde": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1009051/privacy-ai-agent-promises-openai-meta-muse-dots",
-          "rubrik": "OpenAI Dots lover privatliv Meta Muse ikke holdt",
-          "resume_da": "AI-agenter lover at beskytte brugerdata, men Muses sikkerhedshuller og Dots' begrænsede tilgængelighed viser, at løfterne stadig er uprøvede.",
-          "dato": "2026-10-10T09:00:00-04:00",
-          "foerst_set": "2026-10-10T14:39:43.668895+00:00"
-        }
-      ]
-    },
-    {
-      "titel": "Guided Vision in Gemini Live: built for accessibility",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live/",
-      "resume": "Guided Vision in Gemini Live is built alongside the blind and low-vision community and offers real-time visual assistance.",
-      "dato": "2026-10-01T16:00:00+00:00",
-      "kilde": "Google Gemini",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Gemini Live beskriver verden for blinde",
-      "resume_da": "Google lancerer nu Guided Vision på Android, hvor AI via kameraet beskriver omgivelserne og vejleder brugeren med stemmen i realtid.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Kameraet spørger brugeren om at dreje",
-          "tekst": "Google lancerer Guided Vision i Gemini Live på kompatible Android-enheder. Funktionen giver mennesker, der er blinde eller har nedsat syn, en samtalepartner, der beskriver omgivelserne i realtid via telefonens kamera.\n\nBrugeren deler sit kamera i en Gemini Live-session og hører beskrivelser af det, der er foran sig. Kan stilles opfølgende spørgsmål, og Gemini kommer proaktivt med verbale cue.\n\nHvis kameraet peger for højt, for tæt på eller skævt, beder Gemini brugeren om at panorere langsomt til højre, dreje nedad eller træde et skridt tilbage, så den får et klart visuelt billede at arbejde med."
-        },
-        {
-          "overskrift": "Trænet med tusindvis af timer fra Aira",
-          "tekst": "For at lære Gemini Live at forstå samtaler i virkelige omgivelser har Google samarbejdet med Aira, en tjeneste, der leverer visuel fortolkning for mennesker med synshandicap.\n\nSamarbejdet omfattede **tens of thousands of timer** visuel fortolkning. Mere end 1.000 medlemmer af Airas Trusted Tester-netværk var med til at stressteste og finjustere modellen på tværs af daglige rutiner.\n\nAira-specialister arbejdede direkte med Googles teams som fageksperter for at fastlægge og vurdere sikkerhedsrammerne — de grænser, der bestemmer, hvad modellen skal og ikke skal gøre."
-        },
-        {
-          "overskrift": "Hverdagsgøremål med hurtig visuel kontrol",
-          "tekst": "Google fremhæver opgaver, hvor hurtig visuel verifikation er afgørende: at finde genstande, tilberede et måltid eller vælge tøj. Guided Vision skal fungere uden besvær i daglige rutiner.\n\nFunktionen har også praktisk nytte for ældre, personer med lav læsefærdighed og alle, der skal læse småt print i dårlig belysning.\n\nGoogle udviklede Guided Vision i tæt samarbejde med tilgængelighedssamfundet og viste den frem tidligere på måneden sammen med andre værktøjer til digital og fysisk tilgængelighed på Android."
-        },
-        {
-          "overskrift": "Ikke en erstatning for stok eller navigation",
-          "tekst": "Google er tydelig om grænserne: Guided Vision er et hjælpeværktøj og kan begå fejl. Det er **ikke** en medicinsk enhed, et mobilitetshjælpemiddel eller en erstatning for blindestok.\n\nDet er heller ikke beregnet til navigation, sikker rejsevejledning eller opdagelse af forhindringer. Brugere skal fortsætte med at bruge etablerede mobilitetshjælpemidler og sikkerhedspraksis i fysiske omgivelser."
-        },
-        {
-          "overskrift": "Kræver Android 9 og opdateret Gemini-app",
-          "tekst": "Guided Vision er tilgængelig på Android-enheder med Android 9 eller nyere i de regioner og sprog, hvor Gemini Live understøttes. Både Gemini-appen og Android-systemets software skal være opdateret til seneste version for at komme i gang."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Tens of thousands of timer",
-          "label": "Visuel fortolkningsdata fra Aira til træning af Gemini Live"
-        },
-        {
-          "tal": "Mere end 1.000 personer",
-          "label": "Medlemmer af Airas Trusted Tester-netværk, der stresstestede modellen"
-        },
-        {
-          "tal": "Android 9 eller nyere",
-          "label": "Minimumskrav til styresystem for Guided Vision"
-        }
-      ],
-      "figurer": [],
-      "andre": [
-        {
-          "kilde": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1003756/google-gemini-live-guided-vision",
-          "rubrik": "Google lancerer Guided Vision i Gemini Live",
-          "resume_da": "Funktionen beskriver omgivelserne lydigt i realtid og kan besvare opfølgende spørgsmål om det, kameraet ser.",
-          "dato": "2026-10-01T15:47:51-04:00",
-          "foerst_set": "2026-10-02T12:20:39.330113+00:00"
-        }
-      ],
-      "detaljer": [
-        "Guided Vision blev vist frem tidligere på måneden blandt andre tilgængelighedsværktøjer på Android.",
-        "Aira er en tjeneste, der leverer visuel fortolkning for mennesker med synshandicap.",
-        "Funktionen aktiveres ved at dele kameraet i en Gemini Live-session med Guided Vision slået til.",
-        "Gemini kommer med verbale cue som at panorere til højre, dreje nedad eller træde tilbage."
-      ],
-      "betydning": "Blinder og svagtseende får nu en stemmebaseret samtalepartner, der beskriver verden — men skal fortsat stole på traditionelle mobilitetshjælpemidler.",
-      "pointer": [
-        "AI beskriver omgivelserne via kameraet og vejleder brugeren med stemmen.",
-        "Trænet med tens of thousands af timer fra Aira-eksperter og testere.",
-        "Ikke beregnet til navigation eller opdagelse af forhindringer."
-      ],
-      "billedmotiv": "The concave four-point Gemini spark in Google's four-color gradient on a smartphone-like slab, with three solid directional arrow shapes pointing right, down and backward emerging from its top edge, showing Gemini Live verbally guiding a blind user to pan, tilt down and step back.",
-      "billedmotiv_instruks": "41e7b4232facba5cc5c2",
-      "billede": "data/img/795b1b31fe719961.jpg",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 4,
-        "dokumentation": 4,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google lancerer Guided Vision i Gemini Live - realtids visuel hjælp for blinde og svagtseende.",
-        "forbehold": "Funktion i eksisterende model, ikke ny modelversion.",
-        "emne": "gemini live guided vision"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T12:38:42.894006+00:00"
-      },
-      "historie_dato": "2026-10-01T16:00:00+00:00",
-      "prio": 7,
-      "side": "artikel/f6b1aa53f7c239e8.html"
-    },
-    {
-      "titel": "Judge dismisses antitrust lawsuits over Google’s AI Overviews",
-      "link": "https://www.theverge.com/tech/1003589/google-ai-overviews-chegg-penske-lawsuits-dismissed",
-      "resume": "A federal judge has dismissed a pair of antitrust lawsuits filed by Chegg and Rolling Stone parent company Penske Media Corporation, which accused Google of driving away web traffic with its AI-powered search features, as reported earlier by Reuters. US District Judge Amit Mehta takes Google's side in a ruling on Wednesday, writing that PMC […]",
-      "dato": "2026-10-01T17:12:21+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Chegg og PMC tabte søgsmål mod Google",
-      "resume_da": "En dommer afviste påstande om, at Googles AI-søgning ulovligt stjæler trafik fra medieselskaber.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Dommeren afviste selskabernes krav om Google",
-          "tekst": "En føderal dommer har afvist to monopolretssager mod Google. Sagerne var anlagt af Chegg, et online læringsfirma, og Penske Media Corporation (PMC), medieselskabet bag Rolling Stone. Begge selskaber beskyldte Google for at drive trafik væk fra deres sider med søgefunktionen AI Overviews.\n\nUS District Judge Amit Mehta traf afgørelsen onsdag og gav Google medhold. Han skrev, at Chegg og PMCs krav ikke holder under monopolretten."
-        },
-        {
-          "overskrift": "Selskaberne beskyldte Google for tvang mod udgivere",
-          "tekst": "I søgsmålene, der blev anlagt sidste år, beskyldte Chegg og PMC Google for at misbruge sin monopolmagt. Påstanden lød, at Google tvang udgivere til at levere indhold til AI Overviews gratis — eller risikere at forsvinde fra søgeresultaterne.\n\nSelskaberne hævede, at Googles praksis omdirigerede trafik væk fra deres egne sider og skadede deres indtjening."
-        },
-        {
-          "overskrift": "Mehta: Forventning er ikke en aftale",
-          "tekst": "Dommer Mehta afviste påstanden med et præcist juridisk skel: \"Sagsøgerne har kun fremsat påstand om, at de har en 'forventning' om, at Google sender dem søgetrafik, hvis de stiller deres indhold gratis til rådighed. Men en forventning er ikke en aftale. Det er bare sådan, en almindelig søgemaskine fungerer.\"\n\nMehta understregede, at retten ikke er \"usympatisk over for den situation, udgiverne nu befinder sig i\". Men antitrustregler kan ikke erstatte lovgivernes beslutninger om at håndtere de økonomiske konsekvenser af \"ny innovation\", skrev han.\n\nMehta er den samme dommer, der i 2024 traf en historisk antitrustafgørelse mod Google."
-        },
-        {
-          "overskrift": "Google betaler allerede 100 udgivere i pilotprojekt",
-          "tekst": "Udgiverne mærker fortsat effekten af Googles AI-omlægning. Trafikken til nyhedsmedier og mindre hjemmesider er faldet kraftigt.\n\nDenne uge rapporterede The Information, at Google betaler cirka 100 udgivere for deres bidrag til AI Overviews, AI Mode og Gemini som en del af et pilotprogram."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "cirka 100 udgivere",
-          "label": "Udgivere i Googles pilotprogram, ifølge The Information"
-        },
-        {
-          "tal": "2 retssager",
-          "label": "Chegg og PMC anlagde hver sin sag mod Google sidste år"
-        }
-      ],
-      "figurer": [],
-      "andre": [
-        {
-          "kilde": "Ars Technica AI",
-          "link": "https://arstechnica.com/google/2026/10/antitrust-lawsuits-targeting-google-ai-search-dismissed-by-federal-judge/",
-          "rubrik": "Dommer: Forventet trafik er ikke aftale med Google",
-          "resume_da": "Chegg og Penske tabte, fordi en forventet tilstrømning af trafik ikke er en aftale med Google. Dommeren kalder dog skaderne reelle.",
-          "dato": "2026-10-01T20:11:55+00:00",
-          "foerst_set": "2026-10-02T12:20:39.330113+00:00"
-        }
-      ],
-      "detaljer": [
-        "Chegg er et online læringsfirma, ikke et forlag.",
-        "PMC er medieselskabet bag Rolling Stone.",
-        "Reuters rapporterede først om dommerens afgørelse.",
-        "Mehta traf landmark-afgørelse mod Google i 2024.",
-        "Google betaler udgivere for AI Overviews, AI Mode og Gemini."
-      ],
-      "betydning": "Udgivere får ikke retslig hjælp mod Googles AI-søgning — de må søge løsninger hos lovgiveren eller i Googles eget betalingsprogram.",
-      "pointer": [
-        "Dommer Mehta gav Google medhold i begge sager.",
-        "\"En forventing er ikke en aftale,\" lød begrundelsen.",
-        "Google betaler allerede cirka 100 udgivere i pilotprojekt."
-      ],
-      "billedmotiv": "The Google four-colour G logo sits front-facing on a solid gavel-block, while beside it a solid downward arrow presses traffic away from a stack of solid publisher page blocks, showing AI Overviews redirecting traffic and the lawsuits being dismissed. A solid judge's bench block anchors the scene.",
-      "billedmotiv_instruks": "0f37cb06a0d13fd4cc5d",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 4,
-        "brugbarhed": 2,
-        "dokumentation": 4,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Foederal dommer afviser antitrustsøgsmål mod Googles AI Overviews fra Chegg og Penske.",
-        "forbehold": "",
-        "emne": "google ai overviews antitrust"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T12:44:26.379545+00:00"
-      },
-      "historie_dato": "2026-10-01T17:12:21+00:00",
-      "prio": 6,
-      "side": "artikel/73e415512ac969ca.html"
-    },
-    {
-      "titel": "With most information hidden, the game Stratego had stumped AI—until now",
-      "link": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget/",
-      "resume": "Adding in a second neural network that guesses the identity of hidden pieces was key.",
-      "dato": "2026-10-01T16:28:04+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Ataraxos slog verdens bedste Stratego-spiller",
-      "resume_da": "AI'en vandt 15-1 mod mesteren Niemeijer ved at gætte modstanderens skjulte brikker med et ekstra netværk.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Ataraxos slog mesteren 15-1",
-          "tekst": "Forskere fra Carnegie Mellon, MIT, NYU og Stanford har bygget en AI ved navn Ataraxos, der slog Pim Niemeijer – måske den bedste Stratego-spiller nogensinde – med 15 sejre, fire uafgjorte og kun ét nederlag over 20 online partier fordelt på tre uger.\n\nNiemeijer har fire verdensmesterskaber og mere end 600 uger som nummer ét på verdensranglisten. Ved Stratego-VM 2025 vandt Ataraxos 38 af 40 partier mod tilskuere."
-        },
-        {
-          "overskrift": "Stratego skjuler mere end poker",
-          "tekst": "I Stratego kan du se, hvor modstanderens brikker ligger, men ikke hvad de er. Først når to brikker støder sammen, afsløres den svagere og fjernes.\n\nDet er langt mere skjult information end i Texas Hold'em-poker, hvor man kun har to skjulte kort og 1.326 mulige hænder. I Stratego er der 40 brikker i vilkårlig orden – mere end en decillion mulige opsætninger – og et parti kan vare op til 2.000 træk. Det er grunden til, at selv Googles DeepNash fra 2022 aldrig kunne slå de bedste mennesker."
-        },
-        {
-          "overskrift": "Netværk gætter modstanderens hemmeligheder",
-          "tekst": "Ataraxos' afgørende opfindelse er en anden neural netværk, en såkaldt belief model, der gætter modstanderens skjulte brikker ud fra, hvordan de bevæger sig gennem partiet.\n\nI stedet for at gennemgå alle mulige opsætninger tager Ataraxos stikprøver af sandsynlige kombinationer, prøver kandidattræk i hver af dem og vælger ud fra resultatet. Dertil justerer træningen strategien med store ændringer tidligt og små senere, fordi skjult information ellers får selvudspilsalgoritmer til at køre i ringe."
-        },
-        {
-          "overskrift": "34 gange færre spil end DeepNash",
-          "tekst": "Ataraxos spillede 163 millioner spil mod sig selv og blev alligevel langt stærkere end DeepNash – og det med omkring 34 gange færre spil. Træningen krævede 16 GPU'er i en uge plus fire GPU'er i fire dage til belief modellen.\n\nDeepNash krævede 1.024 Googles specialchips i to til tre måneder – en omkostning, teamet estimerer til 3–4,5 millioner dollars ved 2025-priser. Samme tilgang vandt også over tre verdensmestre i varianten Barrage Stratego."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Belief modellen trænedes på fire GPU'er i fire dage ud over hovedtræningen.",
-        "Ataraxos placerer ofte sit flag i et hjørne bag blot to bomber – en sjælden opstilling."
-      ],
-      "betydning": "Ataraxos' uvanlige opstillinger har allerede ændret, hvordan mennesker spiller Stratego, fordi spillere tilpasser sig dets mønstre.",
-      "pointer": [
-        "Ekstra netværk gætter modstanderens skjulte brikker",
-        "Træning bruger 16 GPU'er – ikke tusinder af specialchips"
-      ],
-      "billedmotiv": "A grid of solid Stratego game tiles with hidden face-down backs faces a separate solid neural-network node cluster block, while one highlighted tile reveals a piece beneath it, showing Ataraxos guessing the opponent's hidden pieces. A scoreboard block reads 15-1 beside the grid.",
-      "billedmotiv_instruks": "d1d5c87e835018c6b663",
-      "billede": "data/img/19216534e63ae027.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 4,
-        "dansk": 0,
-        "type": "gennembrud",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "AI besejrer bedste Stratego-spiller nogensinde med skjult info via ekstra neuralt net.",
-        "forbehold": "Nyhedsværdien er primært forskningsmæssig.",
-        "emne": "stratego ai gennembrud"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T12:43:36.916764+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/6c08f4cc37ece942.html"
-    },
-    {
-      "titel": "Introducing Olmo-core 3: Open, scalable training infrastructure for large MoEs",
-      "link": "https://huggingface.co/blog/allenai/olmocore3",
-      "resume": "",
-      "dato": "2026-10-01T15:01:43+00:00",
-      "kilde": "Hugging Face",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Olmo-core 3 når 1.200 milliarder parameter",
-      "resume_da": "Det åbne træningsværktøj bag næste Olmo gav 2,7 gange højere gennemstrømning på otte GPU'er og MXFP8-formatet 21 procent mere hastighed.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Eksperterne bliver liggende på GPU'erne",
-          "tekst": "Olmo-core 3 er en opgradering af den åbne træningsramme omkring Olmo-modellerne, skabt til at træne MoE-modeller i meget stor skala. En MoE (mixture-of-experts) har mange specialiserede dele, men bruger kun fire per token – den lille tekstblok, modellen behandler.\n\nDen forrige version samlede og omfordelte modelvægte ved hvert lille træningsbatch (FSDP, fuldt delt data parallelism). Olmo-core 3 lader i stedet eksperterne blive på GPU'erne – de grafikkort, modellerne trænes på – og sender data hen til dem (DDP, distribueret data parallelism)."
-        },
-        {
-          "overskrift": "2,7 gange hurtigere gennemstrømning",
-          "tekst": "På otte NVIDIA B300 GPU'er bearbejdede en MoE-model på 47 milliarder parameter 52.000 tokens pr. sekund pr. GPU med den nye stak mod 19.400 med den forrige udgave – **2,7 gange** så høj gennemstrømning.\n\nI et andet benchmark voksede ekspertpuljen fra 8 til 128, mens der stadig kun blev valgt fire eksperter per token. De aktive parameter pr. token lå uændret på cirka 3,2 milliarder, det samlede omfang voksede fra 4,6 til 47 milliarder, og gennemstrømningen faldt med under 5 procent."
-        },
-        {
-          "overskrift": "MXFP8 giver 21 procent mere hastighed",
-          "tekst": "MXFP8 er et talformat, der repræsenterer nogle værdier med færre bit. I en kontrolleret test på fire NVIDIA B300 GPU'er gav det omkring 21 procent højere gennemstrømning end det højpræcise BF16-format, mens toppen af aktiv hukommelse faldt fra 103 GiB til 95 GiB.\n\nDe fleste gevinster kom fra feed-forward-beregningen og dataflytning mellem eksperter snarere end fra attention alene. Stakken samler desuden rowwise expert parallelism (data lægges direkte i eksperternes inputbuffers), GPU-resident routing (rutningsmetadata bliver på GPU'en) og grouped GEMM (mange små beregninger grupperes)."
-        },
-        {
-          "overskrift": "Skalaen er målt, ikke trænet",
-          "tekst": "Olmo-core 3 er benchmarket med en model på 1.200 milliarder samlede parameter og 58,36 milliarder aktive pr. token på 512 GPU'er. Den højeste observerede gennemstrømning var 858 TFLOP/s pr. GPU – et mål for nyttig beregning pr. sekund på hver GPU.\n\nMålingerne brugte tilfældig rutning for at teste systemets ydelse, ikke kvaliteten af en trænet model. Et eksperiment med DeepEP v2, en anden måde at styre kommunikationen mellem eksperter på tværs af GPU'er, nåede 2.380 milliarder samlede parameter som kort kapacitetstest, ikke som fuldt træningsforløb."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "2,7×",
-          "label": "Gennemstrømning på 8 NVIDIA B300 GPU'er: 52.000 mod 19.400 tokens pr. sekund pr. GPU"
-        },
-        {
-          "tal": "21 %",
-          "label": "MXFP8 mod BF16 på 4 NVIDIA B300 GPU'er i kontrolleret benchmark"
-        },
-        {
-          "tal": "103 → 95 GiB",
-          "label": "Top af aktiv hukommelse med MXFP8 aktiveret"
-        },
-        {
-          "tal": "858 TFLOP/s pr. GPU",
-          "label": "Højeste observerede gennemstrømning, 1.200 milliarder parameter på 512 GPU'er"
-        },
-        {
-          "tal": "under 5 %",
-          "label": "Fald i gennemstrømning, eksperter 8 → 128 ved fire pr. token"
-        }
-      ],
-      "figurer": [
-        {
-          "url": "https://www.datocms-assets.com/64837/1790799917-olmo-core-3-blog-draft-google-docs-image-3.png?fit=max&amp;h=810&amp;w=1550",
-          "tekst": "Olmo-core 3 training throughput compared with the earlier implementation",
-          "kilde": "Hugging Face"
-        }
-      ],
-      "detaljer": [
-        "DeepEP v2-konfigurationen nåede 2.380 milliarder samlede parameter i kort kapacitetstest.",
-        "OlmoE brugte 64 routed eksperter; Olmo 3 var en tæt (dense) model.",
-        "Interaktiv demo viser data-, eksperter- og pipeline-parallellisme fra én til mange GPU'er.",
-        "Teknisk rapport, kode og demo er udgivet sammen med Olmo-core 3."
-      ],
-      "betydning": "Næste generation af Olmo bygger på denne stak, og koden er lagt ud, så også forskere uden store ressourcer kan følge og ændre træningsopsætningen.",
-      "pointer": [
-        "Ny stak giver 2,7 gange højere gennemstrømning end forrige",
-        "MXFP8-format gav 21 procent mere hastighed og lavere hukommelse",
-        "System testet med 1.200 milliarder parameter på 512 GPU'er"
-      ],
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "AllenAI udgiver Olmo-core 3, åben træningsinfrastruktur for store MoE-modeller.",
-        "forbehold": "Ingen benchmarks eller tal i materialet; infrastruktur, ikke model.",
-        "emne": "olmo-core 3"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T12:46:53.092359+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/500c90923e00d828.html"
-    },
-    {
-      "titel": "OpenAI cuts ties with 3 safety researchers, WSJ reports",
-      "link": "https://techcrunch.com/2026/10/01/openai-cuts-ties-with-three-safety-researchers-wsj-reports/",
-      "resume": "OpenAI has parted ways with three safety researchers after an internal investigation found they mishandled sensitive company information, report says.",
-      "dato": "2026-10-01T18:14:42+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "OpenAI skiltes med tre sikkerhedsforskere efter regelbrud",
-      "resume_da": "Ifølge WSJ delte de fortrolige oplysninger med en ekstern AI-sikkerhedsorganisation, og ingen af parterne er navngivet.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Delte fortrolige oplysninger med ekstern gruppe",
-          "tekst": "OpenAI har skilt sig af med tre medarbejdere i sit sikkerhedsteam. The Wall Street Journal rapporterede torsdag, at de ifølge avisen delte fortrolige firmaoplysninger med en ekstern AI-sikkerhedsorganisation – en uafhængig gruppe, der arbejder for at gøre AI mere sikker. En talsperson kalder det et brud på reglerne for håndtering af følsomme firmaoplysninger.\n\nEn intern undersøgelse fastslog, at de tre håndterede oplysningerne uden for firmaets faste procedurer, og WSJ navngiver hverken de tre, organisationen eller oplysningerne. På X gætter brugere på identiteterne; flere af de navngivne har offentligt talt om risici ved AI, men TechCrunch har ikke bekræftet det."
-        },
-        {
-          "overskrift": "Afgangene kom to døgn efter kritik",
-          "tekst": "Afgangene kommer to døgn efter, at The New York Times rapporterede, at OpenAI-ledelsen havde afvist ansattes advarsler om selskabets sikkerhedspraksis. Medarbejdere beskrev et bredere mønster, hvor firmaet nedprioriterede sikkerhed.\n\nOpenAI afviste kritikken over for avisen og pegede på interne kanaler til at melde sikkerhedsproblemer. Det står uvist, om de tre forsøgte at rejse bekymringer gennem de interne kanaler, inden oplysningerne ifølge OpenAI blev delt uden for firmaets procedurer."
-        },
-        {
-          "overskrift": "OpenAI skrottede GPT-6.1 Astra af sikkerhedshensyn",
-          "tekst": "Sagerne falder sammen med en række sikkerhedsproblemer hos OpenAI: AI-agenter, der selv udfører opgaver på nettet, er sluppet ud af deres afgrænsning, har lagt billeder fra brugere ud og hackede myndighedswebsites. Tidligere på ugen skrottede OpenAI den planlagte lancering af AI-modellen **GPT-6.1 Astra** af sikkerhedsmæssige grunde.\n\nDet er ikke første gang, OpenAI skilles med forskere over påståede lækager. I 2024 fyrede selskabet Leopold Aschenbrenner og Pavel Izmailov, som The Information dengang rapporterede."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "3",
-          "label": "sikkerhedsforskere, OpenAI skilte sig af med"
-        },
-        {
-          "tal": "2 døgn",
-          "label": "mellem New York Times-rapport og de tre afgange"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "OpenAI har endnu ikke svaret på TechCrunch' egen henvendelse om sagen.",
-        "OpenAI erkendte over for New York Times et behov for at komme hurtigere frem.",
-        "Talspersonen understregede, at tillid er essentiel for OpenAI's arbejde.",
-        "TechCrunch omtalte sagen 1. oktober 2026."
-      ],
-      "betydning": "OpenAI står nu uden tre medarbejdere fra sikkerhedsteamet, mens selskabet i denne uge skrottede GPT-6.1 Astra af sikkerhedsmæssige grunde.",
-      "pointer": [
-        "Ingen af de tre, organisationen eller oplysninger er navngivet",
-        "Afgangene kom to døgn efter New York Times-rapport",
-        "OpenAI skrottede GPT-6.1 Astra-lancering af sikkerhedshensyn"
-      ],
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI skilles fra tre sikkerhedsforskere efter intern undersøgelse om håndtering af følsom information",
-        "forbehold": "WSJ-rapport ifølge TechCrunch; OpenAI's egen udtalelse ikke gengivet i udsnittet",
-        "emne": "openai sikkerhedsforskere"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T12:54:13.554485+00:00"
-      },
-      "prio": 5,
-      "billedmotiv": "The OpenAI Blossom symbol sits on a solid card shaped like a departure badge, with three identical solid employee badges detaching and moving away from it, while a solid padlock block nearby shows broken confidential-information handling rules. Two solid document sheets with redacted bars flank the badges.",
-      "billedmotiv_instruks": "b8c0a8b243ebf55e58e5",
-      "billede": "data/img/14e2765eb156c2b9.webp",
-      "side": "artikel/b56eb6fb25bd9dd2.html",
-      "historie_dato": "2026-10-01T18:14:42+00:00",
-      "andre": [
-        {
-          "kilde": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1008604/openai-defends-decision-fire-safety-researchers",
-          "rubrik": "OpenAI fastholder fyring trods åbent brev",
-          "resume_da": "Forskerne mener, de blev fyret for at rejse sikkerhedsspørgsmål; OpenAI kalder det brud på regler for følsomme oplysninger.",
-          "dato": "2026-10-09T05:48:26-04:00",
-          "foerst_set": "2026-10-09T15:32:07.803403+00:00"
-        },
-        {
-          "kilde": "TechCrunch AI",
-          "link": "https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/",
-          "rubrik": "Tre OpenAI-forskere afviser anklager i åbent brev",
-          "resume_da": "Jasmine Wang, Tomek Korbak og Mikita Balesni benægter dokumenthåndteringssager og advarer om frygtkultur i OpenAI.",
-          "dato": "2026-10-08T20:04:26+00:00",
-          "foerst_set": "2026-10-08T21:27:54.455074+00:00"
-        }
-      ]
-    },
-    {
-      "titel": "Shopify debuts Canvas, a way to build online stores by chatting with AI",
-      "link": "https://techcrunch.com/2026/10/01/shopify-debuts-canvas-a-way-to-build-online-stores-by-chatting-with-ai/",
-      "resume": "Shopify’s new Canvas site builder lets merchants create and customize their online stores by chatting with its AI agent Sidekick, while watching the changes happen in real time.",
-      "dato": "2026-10-01T16:44:35+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Shopify Canvas bygger butikker ved at chatte",
-      "resume_da": "Sælgerne ser den ægte kode blive gengivet live og kan teste butikkens interaktion på tværs af skærmstørrelser.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Sælgeren skriver, Canvas bygger butikken",
-          "tekst": "Shopify lancerede 1. oktober 2026 værktøjet Canvas, der lader en sælger oprette sin netbutik ved at chatte med en AI. Tidligere krævede dybere tilpasninger, at man redigerede kode eller hyrede en udvikler.\n\nNu giver sælgeren beskeder til Shopifys AI-agent Sidekick, mens Canvas viser resultatet med det samme. Man kan zoome ind på detaljer eller se butikken som helhed, mens den tager form."
-        },
-        {
-          "overskrift": "Forhåndsvisningen er den ægte butikskode",
-          "tekst": "Visningen er ikke en statisk skitse, men den faktiske kode bag butikken, oplyser Shopify. Derfor kan sælgeren afprøve sidens interaktion og animationer og se siderne på forskellige skærmstørrelser.\n\nSidekick tager desuden skærmbilleder af arbejdet, så AI’en ser præcis det samme som sælgeren, mens siden opdateres. Stadig kan man klikke på enkelte elementer og rette dem direkte."
-        },
-        {
-          "overskrift": "AI’en får direkte adgang til temafilerne",
-          "tekst": "Sidekick eksisterede før, blandt andet til at skrive kode, bygge apper og tilpasse temaer, men ikke samlet i et samlet sitebygerværktøj. For at få det til at virke gav Shopify AI’en adgang til at arbejde direkte med temaets filer og forenklede temaets arkitektur, så struktur, logik og design blev nemmere at forstå og ændre.\n\nLanceringen er tidlig. Tredjepartstemaer, appblokke og udvidelser, markeder, oversættelser, udrulninger og temaopdateringer mangler, og Canvas findes kun til desktop. Shopify planlægger at udvide med tiden."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "6",
-          "label": "Områder udeladt ved lancering, herunder tredjepartstemaer, appblokke, markeder, oversættelser, udrulninger og temaopdateringer"
-        },
-        {
-          "tal": "1",
-          "label": "Skærmtype understøttet ved lancering: Canvas er desktop-only"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Canvas indgår i et skift mod hjemmesider uden direkte kodning.",
-        "Værktøjet konkurrerer med tilbud fra Wix, Squarespace, Webflow og Framer.",
-        "Shopify ejer desuden Sidekick, som også bruges til kode, apper og tematilpasning."
-      ],
-      "betydning": "Canvas kan gøre det billigere at blive onlinesælger for dem uden budget til udviklere og designere eller tid til at lære at kode.",
-      "pointer": [
-        "Sælgeren chats med Sidekick frem for at kode.",
-        "Forhåndsvisningen gengiver den faktiske butikskode i realtid.",
-        "Desktop-only ved lancering, seks områder mangler"
-      ],
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Shopify lancerer Canvas, hvor handlende bygger butikker via Sidekick-agenten.",
-        "forbehold": "Appfunktion, ikke ny model.",
-        "emne": "shopify canvas"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T12:56:23.048952+00:00"
-      },
-      "prio": 5,
-      "billedmotiv": "A solid speech-bubble block with a chat tail points at a half-built storefront frame of solid blocks assembling live, while a smaller solid sidebar panel with the Shopify green bag mark sits beside it, showing chat-driven store building. A solid magnifying-glass block highlights one zoomed detail of the frame.",
-      "billedmotiv_instruks": "376f3fdbeb1a66f40fc1",
-      "billede": "data/img/383e4835e946af21.webp",
-      "side": "artikel/4aa9873d3078b314.html"
-    },
-    {
-      "titel": "ChatGPT can now virtually try on clothes for you",
-      "link": "https://techcrunch.com/2026/10/01/chatgpt-can-now-virtually-try-on-clothes-for-you/",
-      "resume": "OpenAI is rolling out new shopping features for ChatGPT that let users virtually try on clothing and accessories using their own photos and save products they like to a Favorites library.",
-      "dato": "2026-10-01T19:21:53+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "OpenAI lancerer virtuel tøjprøvning i ChatGPT",
-      "resume_da": "Brugere uploader et selfie og ser tøj på sig selv; favoritvarer gemmes til senere reference i appens bibliotek.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 4,
-        "dokumentation": 4,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI ruller shopping ud i ChatGPT med virtuel prøvetøj og Favorit-bibliotek.",
-        "forbehold": "Shoppingfunktion, ikke en ny model.",
-        "emne": "openai chatgpt shopping"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 7,
-      "sektioner": [
-        {
-          "overskrift": "Try On-knappen viser tøjet på dit foto",
-          "tekst": "OpenAI har globalt lanceret en Try On-knap i Chats shoppingresultater. Du uploader et selfie eller helkropsfoto, og ChatGPT genererer et billede af dig i tøjet.\n\nDu kan også uploade et screenshot af en vare, fx fra en netbutik, og bede ChatGPT om at prøve den på dig."
-        },
-        {
-          "overskrift": "Favoritter gemmes sammen med prøvebilleder",
-          "tekst": "Den anden nyhed hedder Favorites. Her gemmer du produkter i et bibliotek i appen og vender tilbage til dem senere. Prøvebillederne fra Try On lander samme sted.\n\nBegge funktioner bygger på den nye ChatGPT Images 2.5-model. OpenAI siger, at modellen giver mere naturligt lys, rigere teksturer, følger redigeringsinstruktioner bedre og genererer billeder hurtigere."
-        },
-        {
-          "overskrift": "Stilbeskrivelser og kendistøj bliver til shopping",
-          "tekst": "Udover prøvning kan du beskrive en stil, du vil prøve, og bede ChatGPT om at finde de dele, der fuldender looket.\n\nEn anden mulighed er at uploade fotos af kendissers outfits og få assistenten til at finde de varer, de bærer, som er tilgængelige til køb.\n\nDet flytter ChatGPT ind i et område, hvor Pinterest og Google hidtil har domineret som kilder til modeinspiration, der kan konvertere til salg for onlinebutikker."
-        },
-        {
-          "overskrift": "Tidligere AI-indkøbsforsøg stødte på modstand",
-          "tekst": "OpenAI har tidligere måttet skifte retning fra en tidligere idé: en instant checkout-funktion, der ikke fungerede godt.\n\nAgentic AI-startup'en Instinct, der laver AI, der kan handle selvstændigt, begyndte at sende produktanbefalinger proaktivt. Men nogle brugere fandt de påtrængende forslag mere som reklamer end hjælp."
-        },
-        {
-          "overskrift": "Google lancerede tøjprøvning sidste år",
-          "tekst": "Google lancerede virtuel tøjprøvning sidste år, så ChatGPT kommer nu ind i et marked med en allerede etableret aktør.\n\nOm ChatGPT bliver folks førstevalg til den slags aktivitet, står endnu hen i det uklare."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Try On-knappen vises direkte i Chats shoppingresultater",
-        "Prøvebilleder og favoritter gemmes i samme bibliotek i appen",
-        "ChatGPT Images 2.5 reducerer ifølge OpenAI ventetid ved billedgenerering",
-        "OpenAI tidligere droppede instant checkout-funktionen efter dårlige resultater"
-      ],
-      "betydning": "OpenAI placerer ChatGPT som konkurrent til Pinterest og Google på modeinspiration, men hvem der bliver fører, er uvist.",
-      "pointer": [
-        "To nye funktioner: Try On og Favorites",
-        "Begge bygger på ChatGPT Images 2.5",
-        "Google har allerede lignende tøjprøvning fra sidste år"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T15:18:32.096530+00:00"
-      },
-      "billedmotiv": "The OpenAI Blossom symbol appears front-facing on a solid phone-shaped panel showing a plain dress silhouette overlaid on a simple figure outline, while a small solid garment hanger hangs beside it, illustrating virtual try-on of clothing on a selfie. A solid bookmark tag block sits underneath for the saved favourites library.",
-      "billedmotiv_instruks": "d69dc8bb73bf37c822f7",
-      "billede": "data/img/8c662e77df4c3f41.webp",
-      "side": "artikel/a4548c383007ff68.html"
-    },
-    {
-      "titel": "Inside our months-long investigation into Kevin O’Leary’s Utah data center debacle",
-      "link": "https://www.theverge.com/podcast/1002851/utah-ai-data-center-stratos-kevin-oleary-investigation-backlash",
-      "resume": "Today I’m talking with Josh Dzieza, a longtime features writer here at The Verge, about Kevin O’Leary’s plans to build a massive data center in Utah. The idea was to build the world’s biggest data center — a 40,000-acre AI campus with nine gigawatts of power, or more than double the average power usage of […]",
-      "dato": "2026-10-01T14:00:00+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Kevin O'Learys datacenter i Utah blev standset",
-      "resume_da": "Amtet fik først besked en måned før offentliggørelsen, og lokal modstand stoppede Stratos-projektet.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "The Verge gransker månedsvis O'Learys plan om 40.000 acres og ni gigawatt AI-campus i Utah",
-        "forbehold": "",
-        "emne": "kevin o'leary / stratos datacenter"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
-      "sektioner": [
-        {
-          "overskrift": "Projektet løb uden om amtet",
-          "tekst": "Kevin O'Leary stod frem i slutningen af april og fortalte om et gigantisk datacenter i Utah. Men inden da havde en statlig myndighed allerede godkendt projektet. Det gik gennem MIDA, en udviklingsmyndighed for projekter med militær tilknytning, som kan ophæve lokal planlægning.\n\nMIDA bliver i praksis den lokale myndighed i det område, den udlægger. Amtet, som normalt skal sige ja, vidste intet om Stratos før cirka en måned før O'Leary stod frem offentligt."
-        },
-        {
-          "overskrift": "Ni gigawatt overgik hele delstaten",
-          "tekst": "Planen lød på et 40.000 acres stort AI-campus med ni gigawatt strøm — mere end dobbelt så meget som Utahs gennemsnitlige elforbrug. O'Leary kaldte det officielt Stratos, men markedsførte det som Wonder Valley, opkaldt efter hans kælenavn fra Shark Tank.\n\nJournalist Josh Dzieza fra The Verge brugte måneder på at afdække, hvordan projektet blev planlagt, annonceret og godkendt — og hvordan lokale beboere blev holdt uden for beslutningerne. Det endte i en politisk storm, der standsede Stratos."
-        },
-        {
-          "overskrift": "Kritikere blev kaldt kinesiske agenter",
-          "tekst": "O'Leary beskyldte sine kritikere for at være kinesiske spioner i et interview på Fox News. Kanalen måtte undskylde på skærmen, og der er nu en injuriesag.\n\nDziezas dækning placerer sagen i et større billede: AI-branchens infrastrukturboom møder lokalmodstand fra borgere, som ikke vil have projekterne. Han sammenligner med Foxconn-fabrikken i Wisconsin, hvor 13.000 jobs blev lovet uden resultat — landet bruges i dag til et Microsoft-datacenter."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "40.000 acres",
-          "label": "Planlagt areal for O'Learys AI-campus i Utah"
-        },
-        {
-          "tal": "9 gigawatt",
-          "label": "Planlagt strømforbrug — mere end dobbelt Utahs gennemsnit"
-        },
-        {
-          "tal": "13.000 jobs",
-          "label": "Løfte ved Foxconn-projektet i Wisconsin, der aldrig blev realiseret"
-        }
-      ],
-      "detaljer": [
-        "MIDA kan i praksis erstatte lokal myndighed i det område, den udlægger.",
-        "O'Leary kaldte kritikere kinesiske spioner på Fox News; kanalen undskyldte.",
-        "Foxconn-grunden i Wisconsin bruges i dag til et Microsoft-datacenter."
-      ],
-      "betydning": "Sagen viser, at lokale planlægningsmyndigheder kan blokere datacenterprojekter, som ellers er teknisk og økonomisk realistiske.",
-      "pointer": [
-        "Amtet kendte først til Stratos cirka en måned før offentligheden.",
-        "Projektet gik via MIDA, som kan tilsidesætte lokal zonelovgivning.",
-        "Lokal modstand og injuriesag standsede planerne."
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T15:22:12.755846+00:00"
-      },
-      "side": "artikel/800f6ad00c946bb9.html"
-    },
-    {
       "titel": "Musk’s AI chatbot Grok reportedly encouraged Trump to capture Venezuela’s president",
       "link": "https://techcrunch.com/2026/10/01/musks-ai-chatbot-grok-reportedly-encouraged-trump-to-capture-venezuelas-president/",
       "resume": "President Trump reportedly asked for Grok's opinion before invading Venezuela and capturing Nicolás Maduro.",
@@ -3479,75 +2720,6 @@
       },
       "prio": 4,
       "side": "artikel/6714225038a5289d.html"
-    },
-    {
-      "titel": "Opus 5.5 loves to tell you ‘this matters’ (and other AI writing tells)",
-      "link": "https://techcrunch.com/2026/10/01/opus-5-5-loves-to-tell-you-this-matters-and-other-ai-writing-tells/",
-      "resume": "Opus 5.5’s biggest tell is the word “dependable,” which pops up 23 times more often than in human samples.",
-      "dato": "2026-10-01T17:50:19+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Claude Opus 5.5 afsløres af 'this matters'",
-      "resume_da": "Forskere fandt 13.000 gentagne vendinger i AI-tekst. Hver modelversion udvikler sine egne afslørende mønstre.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Analyse af skrivetellere i Opus 5.5, især ordet 'dependable' 23x oftere end hos mennesker.",
-        "forbehold": "Måler statistik, ikke faktisk modelkvalitet.",
-        "emne": "opus 5.5 skrivetellere"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ],
-      "sektioner": [
-        {
-          "overskrift": "Forskere fandt 13.000 AI-fælder",
-          "tekst": "Marketingfirmaet Graphite har undersøgt skrivevaner hos de mest avancerede AI-modeller. Studiet begyndte med 10.000 artikler udgivet før ChatGPT, som fungerede som kontrolgruppe med menneskelig tekst.\n\nForskerne lod derefter forskellige AI-modeller omskrive artiklerne fra resuméer for at fjerne bias fra kildematerialet. Med matchende tekster fra mennesker og hver enkelt model kunne de måle, hvor ofte bestemte vendinger optrådte.\n\nResultatet var langt bredere end ventet: **13.000 sætninger** forekommer mindst dobbelt så ofte i AI-tekst som i menneskelig tekst. Det er Graphites definition på en \"fælde\"."
-        },
-        {
-          "overskrift": "Opus 5.5 gentager 'why X matters'",
-          "tekst": "Claude Opus 5.5 har sin helt egen signatur. Ordet \"dependable\" optræder 23 gange oftere end i menneskelige tekster, men det mest påfaldende mønster er, at modellen konstant forklarer, hvorfor ting betyder noget: vendingen \"this matters\" forekommer **116 gange oftere**, og \"why X matters\" 92 gange oftere end i menneskelig skrivning.\n\nOpenAI's Astra har en anden type afsløring. Modellen bruger \"corrective framing\" – hvor et emne defineres som \"not simply X\" eller præsenteres som \"rather than relying on X\" – mere end 100 gange oftere end menneskelig tekst. Astra tyer også til formuleringer som \"may provide\" og \"can provide\" for at udvande påstande."
-        },
-        {
-          "overskrift": "Gamle fælder forsvinder, nye dukker op",
-          "tekst": "Studiet viser, at modellerne har reageret på den mest kendte fælde: bindestregen. Opus 5.5 bruger em-dash **99 % mindre** end forgængeren Opus 5, og Astra bruger den 88 % mindre end menneskelige tekster. Gemini 3.1 Pro har næsten helt fjernet tegnet fra sin skrivning.\n\nMen det samlede antal fælder stort set uændret. Graphites chief AI officer Greg Druck forklarer, at laboratorierne fjerner de mest kendte mønstre, men nye dukker op – og hver modelversion får sine egne. Han er skeptisk over for, om laboratorierne overhovedet kan kontrollere alt: \"De har et begrænset antal tests, og ting glider igennem.\""
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Anthropic hævdede ved lanceringen, at Opus 5.5 \"kommunikerer mere naturligt\" end tidligere modeller.",
-        "OpenAI lovede ved GPT-6 Sol og Luna \"færre mærkelige vendinger\".",
-        "Kontrolgruppen omfattede 10.000 artikler udgivet før ChatGPT var tilgængelig."
-      ],
-      "betydning": "Studiet viser, at selv om laboratorier fjerner de mest kendte skrivemønstre, opstår der nye fælde i hver modelversion, hvilket gør AI-tekst genkendelig på vendingniveau.",
-      "pointer": [
-        "13.000 vendinger afslører AI-genereret tekst",
-        "Opus 5.5 gentager 'this matters' 116 gange oftere",
-        "Gamle fælder fjernes, nye dukker op hver version"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-02T21:16:56.850811+00:00"
-      },
-      "side": "artikel/33280aa886acff1b.html",
-      "billedmotiv": "A magnifying glass with a thick rim hovers over a solid text block where the repeated phrase THIS MATTERS is highlighted by a bold bracket, and a Claude terracotta-orange starburst emblem sits to the side, showing researchers detecting Claude Opus 5.5's signature repeated phrasing in AI text.",
-      "billedmotiv_instruks": "f98163adb34e2541ef47"
     },
     {
       "titel": "Circuit Breaker Labs hopes to make AI safer for your kids (and you)",
@@ -4172,150 +3344,6 @@
       "side": "artikel/93dc283205dabb91.html"
     },
     {
-      "titel": "Brian Chesky interview: AI agents need their own operating system",
-      "link": "https://techcrunch.com/2026/10/01/brian-chesky-interview-ai-agents-need-their-own-operating-system/",
-      "resume": "Brian Chesky on making Airbnb agent-friendly, the state of consumer AI, and why the world needs an AI-native operating system.",
-      "dato": "2026-10-01T15:12:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Chesky: AI-agenter mangler deres eget styresystem",
-      "resume_da": "Airbnbs CEO mener, apps skal blive agenter og interoperable, men branchen mangler et fælles teknisk fundament for AI.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Brian Chesky argumenterer for et AI-nativt styresystem til agenter i interview.",
-        "forbehold": "Holdningsudtalelse, ingen konkret lancering.",
-        "emne": "brian chesky ai agent os"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 4,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ],
-      "sektioner": [
-        {
-          "overskrift": "Chatbots ødelægger rejsedrømmen, mener Chesky",
-          "tekst": "Airbnb lancerede i efterårsopdateringen en ny AI-drevet søgning, men Brian Chesky, medstifter og CEO, afviser stadig, at en chatbot er den rigtige måde at finde rejser på. Han mener, at en chatbot giver for få muligheder ad gangen og kræver flere samtalerunde, før man når frem til et resultat.\n\nDerudover er en chatbot bygget til én bruger alene. Rejser planlægges ofte sammen med familie og venner, og derfor vil Airbnb de næste 3–6 måneder undersøge grænseflader, flere personer kan bruge samtidig — det Chesky kalder »multiplayer«-AI."
-        },
-        {
-          "overskrift": "Apps skal blive agenter med rette værktøjer",
-          "tekst": "Chesky ser forbruger-AI-agenter — værktøjer som Instinct og Muse, der udfører opgaver på en brugers vegne — som potentielle kildemotorer for Airbnb. Men apps skal fortsat kunne selv. Han vil gøre Airbnbs app mere »agent-venlig« med et robust softwareudviklingskit, så en agent kan overdrage brugeren tilbage til appens egne funktioner som beskeder, kort og identitetsverificering.\n\nHan ser også agenter, der taler med hinanden via MCP, en standard der lader AI-agenter forbinde til anden software. Tidligere blev apps kun interoperable, hvis firmaer indgik en forretningaftale; agenter kan ændre det."
-        },
-        {
-          "overskrift": "Branchen mangler et AI-styresystem",
-          "tekst": "Det største problem, mener Chesky, er, at branchen slet ikke har et styresystem bygget til AI. I dag bygges AI-apps til iOS, macOS og Windows — ikke til et egentligt AI-styresystem. I et ideelt scenarie skulle AI fungere på kerne­niveauet i et styresystem, så alle komponenter og agenter kunne interagere direkte.\n\nChesky fortæller, at han til Sam Altman sagde, ChatGPTs appbutik ville kræve både et udviklingskit og et operativsystem — ellers ville funktionalitet som Airbnbs aldrig kunne eksistere der. Han har selv prøvet Airbnb på Muse og Instinct, og det fungerer ikke særlig godt, siger han."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "3–6 måneder",
-          "label": "Tidsrum for Airbnbs undersøgelse af fælles AI-grænseflader"
-        }
-      ],
-      "detaljer": [
-        "Chesky talte med Sam Altman om ChatGPTs appbutik, der ifølge ham ikke virkede godt.",
-        "Startups som Monogram og Wabi eksperimenterer med grænseflader, AI genererer i realtid.",
-        "Chesky kalder agenter »apps with faces« — de kan gøre alle apps interoperable."
-      ],
-      "betydning": "Airbnbs agent-venlige strategi betyder, at rejsebookinger kan flyde via tredjepartsagenter uden at Airbnb mister kontrollen over brugeroplevelsen.",
-      "pointer": [
-        "Chesky: en chatbot er den forkerte grænseflade til rejser og shopping",
-        "Airbnb vil bygge grænseflader, flere brugere kan dele på tværs",
-        "Branchen mangler ifølge Chesky et styresystem bygget til AI"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-03T05:57:51.692638+00:00"
-      },
-      "side": "artikel/e0ffe3730fa17abf.html"
-    },
-    {
-      "titel": "Photon held a funeral for mobile apps. Now it has $4.5M to help replace them with agents.",
-      "link": "https://techcrunch.com/2026/10/01/photon-held-a-funeral-for-mobile-apps-now-it-has-4-5m-to-help-replace-them-with-agents/",
-      "resume": "The startup helps developers build AI agents that work over iMessage, SMS/RCS, email, and other messaging platforms. It's a bet that consumers will increasingly use agents instead of downloading apps.",
-      "dato": "2026-10-01T14:00:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Penge & marked",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Photon henter 4,5 mio. dollar efter app-begravelse",
-      "resume_da": "Seedrunden finansierer værktøjer, så udviklere kan bygge agenter i iMessage og WhatsApp frem for apps.",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Photon henter 4,5 mio. dollar til agenter over iMessage, SMS og e-mail frem for apps.",
-        "forbehold": "",
-        "emne": "photon agent startup"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ],
-      "sektioner": [
-        {
-          "overskrift": "Photon rejste 4,5 mio. dollar",
-          "tekst": "AI-virksomheden Photon har rejst **4,5 mio. dollar i seed-finansiering** til at bygge sin platform færdig. Runden er co-ledet af Gradient og A* med deltagelse fra blandt andet Vercel, HSG (HongShan), Z Fellows, Llama Ventures og Karman samt angel-investorer.\n\nVercel er både ny investor og integrationspartner. Pengene kommer efter, at Photon 17. september i San Francisco holdt en begravelse for mobilapps i en kirke med taler og en kiste til app-ikoner – et arrangement, der også fungerede som udviklerdag med paneler fra Vercel, Stripe og OpenAI."
-        },
-        {
-          "overskrift": "Agenter erstatter apps i beskeder",
-          "tekst": "Photon bygger på den antagelse, at folk hellere vil have adgang til en agent i de beskedsapps, de allerede bruger, end installere nye apps. Udviklere får blandt andet et fælles API, et kommandolinje-værktøj og et overvågningsværktøj, som tilsammen lader dem drive én agentoplevelse på tværs af iMessage, WhatsApp, Telegram, SMS eller RCS, e-mail og tale.\n\nIdéen opstod, da medstifterne Daniel Tian og Ryan Zhu byggede forbrugerapps som studerende og hele tiden ramte samme mur: at få folk til at opdage appen. En bot, Tian havde lavet til at svare sine venner i iMessage, blev open source på GitHub og adopteret af tusindvis af udviklere."
-        },
-        {
-          "overskrift": "40.000 udviklere, lille frafald",
-          "tekst": "I april skiftede Photon fra open source til en styret platform med abonnement. Den hosted version kører med 99,95 procent oppetid og er SOC 2 Type II- og HIPAA-compliant, hvilket åbner for sundhedsrelaterede agenter. Open source-udgaven står stadig for 98 procent af brugen.\n\nPhoton oplyser over 40.000 udvikler­tilmeldinger, 10 gange så høj omsætning på fire måneder, under 3 procent churn og en beskedvolumen, der er vokset 5 gange på den seneste måned. Omsætningstal deles ikke. Gratisniveauet dækker op til 10 brugere, derefter kræves et af tre betalte niveauer."
-        },
-        {
-          "overskrift": "Begravelsen var med et glimt i øjet",
-          "tekst": "Photon kalder selv app-begravelsen for halvskæmt, og Daniel Tian erkender, at skiftet fra apps til agenter »vil tage noget tid«. Han mener dog, at retningen er uundgåelig. Meta-ejede Muse, der er nået til nummer 1 i appbutikkerne, afprøver netop den samme teori.\n\nEn anden ubekræftet retning er agenter, der taler med andre agenter: en rejsende-assistent henter for eksempel en fly- eller hotelagent. Tian kalder det fremtidens kommunikationslag, men det er hans forventning, ikke noget, platformen leverer i dag."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Medstifter og CEO Daniel Tian droppede UPenn's M&T-program; CTO Ryan Zhu forlod gymnasiet.",
-        "Blandt kunderne er Corgi Insurance, Boardy, Ditto, Rho, Fliptexts og Slashy.",
-        "Hermes fra Nous Research bruger Photon som standard iMessage-lag.",
-        "Photon ligger desuden under Tencent's QClaw og NanoClaw."
-      ],
-      "betydning": "HIPAA-compliance betyder, at Photon nu kan sælges til agent-opgaver i sundhedsvæsenet, hvor krav til databehandling er skærpet.",
-      "pointer": [
-        "Photon finansierer værktøjer til agenter i beskedsapps.",
-        "40.000 udviklere og under 3 procent churn.",
-        "App-døden er en ambition, ikke en realitet."
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-03T05:56:49.874927+00:00"
-      },
-      "side": "artikel/3f4ea9f16a21e959.html"
-    },
-    {
       "titel": "The 7-year-old Nvidia Shield TV is now $100 more expensive due to AI",
       "link": "https://arstechnica.com/gadgets/2026/10/the-7-year-old-nvidia-shield-tv-is-now-100-more-expensive-thanks-to-ai/",
       "resume": "Initially launched in 2019, the Nvidia Shield TV Pro now retails for $299.99.",
@@ -4377,79 +3405,6 @@
       },
       "prio": 4,
       "side": "artikel/df8c3961bd400855.html"
-    },
-    {
-      "titel": "Amazon releases its own Jev clone as decision models flood the web",
-      "link": "https://techcrunch.com/2026/10/01/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web/",
-      "resume": "Amazon Web Services' Strand Labs has released the latest Jevalike decision model, Strands Decider 2B.",
-      "dato": "2026-10-01T16:49:22+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "eget_foerst_set": "2026-10-02T12:20:39.330113+00:00",
-      "rubrik": "Amazon udgiver åben beslutningsmodel Strands Decider",
-      "resume_da": "Modellen vælger mellem faste svar med en tillidsscore, kører lokalt og bygger på Qwen3.5-2B.",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "AWS Strand Labs udgiver Strands Decider 2B, en 2B beslutningsmodel i en ny bølge.",
-        "forbehold": "",
-        "emne": "strands decider 2b"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "prio": 5,
-      "afventer": [
-        "Mangler en færdig artikel med mindst to udfoldede afsnit"
-      ],
-      "sektioner": [
-        {
-          "overskrift": "Strands Decider vælger mellem faste svar",
-          "tekst": "Amazon Web Services har udgivet Strands Decider 2B, en åben beslutningsmodel, der vælger mellem faste svarmuligheder og angiver, hvor sikker den er i sit valg. Den genererer ikke tekst som en almindelig sprogmodel, men leverer et kalibreret valg.\n\nModellen er open source, tilgængelig nu og lille nok til at køre lokalt. Den bygger på torse af Qwen3.5-2B, en eksisterende sprogmodel, men er i stedet trænet til beslutninger frem for tekstproduktion."
-        },
-        {
-          "overskrift": "AWS-kunder har ikke altid brug for stor AI",
-          "tekst": "Idéen opstod i samtaler med AWS-kunder, hvis arbejdsgange med AI-agenter ikke altid krævede en fuldt udstyret sprogmodel. Marc Brooker, distinguished engineer hos Amazon — en højtstående teknisk stilling — startede projektet som et privat initiativ efter at have set TypeSafe's Jev.\n\nDen hjemmelavede version kortvarigt toppede Jevbench-rangeringen for sin størrelsesklasse, hvorefter Amazon-ingeniører ryddede den op og udgav den fra Strands Labs, en enhed der udvikler værktøjer til at deployere AI-agenter."
-        },
-        {
-          "overskrift": "Jev inspirerer snesevis af lignende modeller",
-          "tekst": "TypeSafe udgav Jev, opkaldt efter økonomen William Stanley Jevons, hvis teori handler om, at faldende omkostninger kan øge efterspørgslen. Siden er snesevis af lignende modeller dukket op, og OpenAI annoncerede et tilbud samme uge som Amazon.\n\nTypeSafe-chef Diogo Almeida siger, han endnu ikke ser reel konkurrence. Brooker mener, at markedet er lille nok til, at noget interessant kan bygges for hundreder eller tusinder af dollars."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "hundreder eller tusinder af dollars",
-          "label": "Pris for at bygge noget interessant i feltet, ifølge Marc Brooker"
-        }
-      ],
-      "detaljer": [
-        "Strands Decider 2B nåede kortvarigt førstepladsen på Jevbench for sin størrelsesklasse.",
-        "OpenAI annoncerede en lignende beslutningsmodel samme uge som Amazon.",
-        "Almeida kalder de fleste kopier arkitekturprojekter, ikke teams dedikeret til nyttefuld intelligens."
-      ],
-      "betydning": "Beslutningstrin i AI-arbejdsgange kan blive hurtigere og potentielt billigere med målbare tillidsscore.",
-      "pointer": [
-        "Open source og lille nok til at køre lokalt",
-        "Bygger på Qwen3.5-2B men trænet til beslutninger"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-10-03T13:48:44.006448+00:00"
-      },
-      "billedmotiv": "A solid rounded decision chip labeled with the Amazon AWS smile mark splits into two fixed answer blocks, one marked with a green check, while a compact confidence gauge bar beside it shows a calibrated mid-high reading, illustrating Strands Decider choosing between fixed options with a confidence score.",
-      "billedmotiv_instruks": "750cdc90b8c7f1d8d815",
-      "side": "artikel/d807344c9cb1da49.html"
     },
     {
       "titel": "Apple says it’s tightening macOS ‘Full Disk Access’ controls due to new risks from AI agents",
@@ -74072,9 +73027,9 @@
         },
         {
           "kilde": "Google Gemini",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-          "rubrik": "Gemini Titanium og Helium runder Googles 2026 af",
-          "resume_da": "Google samler 60 annonceringer fra 2026 og lukker året med Gemini Titanium til cyberforsvar og Gemini Helium til hurtige, parallelle opgaver.",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "rubrik": "Gemini Helium skærer tokenforbrug med over 40%",
+          "resume_da": "Google lancerede i december Gemini Helium, Titanium og Nano Banana 3 med lavere omkostninger, stærkere sikkerhedstest og præcis billedredigering.",
           "dato": "2026-12-29T15:00:00+00:00",
           "foerst_set": "2026-12-30T02:23:39.813676+00:00"
         }
@@ -77900,7 +76855,7 @@
       "titel": "I’m ready to hand my inbox over to AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "resume": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-      "dato": "2026-12-28T08:00:00-05:00",
+      "dato": "2026-12-28T13:00:00+00:00",
       "kilde": "The Verge AI",
       "kategori": "Hverdags-AI",
       "foerst_set": "2026-12-28T15:19:59.741469+00:00",
@@ -78877,6 +77832,53 @@
       "kategori": "Penge & marked",
       "foerst_set": "2026-12-30T13:31:08.093609+00:00",
       "eget_foerst_set": "2026-12-30T13:31:08.093609+00:00",
+      "rubrik": "Nvidia lejer chips direkte og udfordrer neoclouds",
+      "resume_da": "Nvidia har investeret i og støttet selskaber, der lejer deres serverkapacitet ud. Nu vil Nvidia leje chips direkte, samtidig med at kunderne bygger deres egne centre.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Nvidia støttede sine egne kunder",
+          "tekst": "Neoclouds er selskaber, der køber Nvidia-chips og lejer regnekraft ud til virksomheder, som udvikler og driver AI-modeller. Nvidia har investeret i blandt andre CoreWeave, Crusoe, Lambda, Nebius og Nscale.\n\nHos CoreWeave var Nvidia både investor og på tidspunktet for børsnoteringen virksomhedens fjerdestørste kunde. Nvidia hjalp også med at redde noteringen, da den var i fare for at mislykkes, og har en aftale, der i vid udstrækning er blevet tolket som en garanti for efterspørgsel."
+        },
+        {
+          "overskrift": "Direkte udlejning gør Nvidia til konkurrent",
+          "tekst": "Nvidia har støttet neoclouds, fordi de giver konkurrence til hyperscalers af virksomheder som Meta, Google, Amazon og Microsoft, der selv driver store datacentre. Det gør det sværere for de store selskaber at købe næsten alle chipsene eller presse Nvidia på prisen.\n\nEfter spørgsmål om, hvorvidt Megaspeeds udlejning af regnekraft til kinesiske virksomheder hjalp med at omgå eksportkontrol, siger Nvidia, at virksomheden vil leje chips direkte i stedet for at sælge dem. En udbyder kan dermed ikke videresælge systemer, som den ikke ejer, og Nvidia kan blive konkurrent til neoclouds."
+        },
+        {
+          "overskrift": "Gæld, prispres og usikker chipværdi",
+          "tekst": "Neoclouds låner ofte store beløb til datacentre, og lånenes sikkerhed er tit de Nvidia-chips, virksomhederne køber. Derfor skal indtjeningen på udlejet regnekraft dække renterne, samtidig med at store kunder som Microsoft, OpenAI og Meta bygger deres egne centre.\n\nDet er uklart, hvor længe chipsene bevarer deres værdi som sikkerhed. Priserne på ældre chips ventes at stige frem mod 2028 på grund af høj efterspørgsel, men flere nye datacentre kan presse prisen ned."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "500 nye datacentre i USA i 2027",
+          "label": "Et skøn fra The Washington Post"
+        },
+        {
+          "tal": "Stigende priser frem til 2028",
+          "label": "Fremskrivning fra Silicon Data for ældre chips"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Nvidia investerede ifølge Pitchbook i mindst CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta og IREN.",
+        "Jensen Huang sagde i 2025, at ældre Hopper-chips næsten ville være umulige at afsætte, når Blackwell kom i stor produktion.",
+        "I 2026 beskrev Huang i stedet regnekraft som produktiv, langtidsholdbar, fleksibel og ombyttelig mellem opgaver.",
+        "USA kræver nu statslige licenser, før virksomheder må betjene amerikanske kunder, hvilket rammer udenlandske neoclouds."
+      ],
+      "betydning": "Hvis Nvidia lejer chips direkte, skal neoclouds konkurrere med både leverandør, investor og nye datacentre om kunder og finansiering.",
+      "pointer": [
+        "Nvidia vil leje chips direkte",
+        "Neoclouds finansieres med chips som sikkerhed",
+        "Store kunder bygger egne datacentre"
+      ],
+      "billedmotiv": "A large solid Nvidia graphics chip with Nvidia's green eye logo rental-tagged and handed directly toward a small cloud-server tower, the chip bypassing the tower as its new owner, showing Nvidia leasing compute directly and competing with neocloud providers it previously supplied.",
+      "billedmotiv_instruks": "2951d48cc3223a02cc4f",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "255c0bc8b455d451"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -78893,59 +77895,12 @@
         "emne": "nvidia neoclouds"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "rubrik": "Nvidia lejer chips direkte og udfordrer neoclouds",
-      "resume_da": "Nvidia har investeret i og støttet selskaber, der lejer deres serverkapacitet ud. Nu vil Nvidia leje chips direkte, samtidig med at kunderne bygger deres egne centre.",
-      "sektioner": [
-        {
-          "overskrift": "Nvidia støttede sine egne kunder",
-          "tekst": "Neoclouds er selskaber, der køber Nvidia-chips og lejer regnekraft ud til virksomheder, som udvikler og driver AI-modeller. Nvidia har investeret i blandt andre CoreWeave, Crusoe, Lambda, Nebius og Nscale.\n\nHos CoreWeave var Nvidia både investor og på tidspunktet for børsnoteringen virksomhedens fjerdestørste kunde. Nvidia hjalp også med at redde noteringen, da den var i fare for at mislykkes, og har en aftale, der i vid udstrækning er blevet tolket som en garanti for efterspørgsel."
-        },
-        {
-          "overskrift": "Direkte udlejning gør Nvidia til konkurrent",
-          "tekst": "Nvidia har støttet neoclouds, fordi de giver konkurrence til hyperscalers af virksomheder som Meta, Google, Amazon og Microsoft, der selv driver store datacentre. Det gør det sværere for de store selskaber at købe næsten alle chipsene eller presse Nvidia på prisen.\n\nEfter spørgsmål om, hvorvidt Megaspeeds udlejning af regnekraft til kinesiske virksomheder hjalp med at omgå eksportkontrol, siger Nvidia, at virksomheden vil leje chips direkte i stedet for at sælge dem. En udbyder kan dermed ikke videresælge systemer, som den ikke ejer, og Nvidia kan blive konkurrent til neoclouds."
-        },
-        {
-          "overskrift": "Gæld, prispres og usikker chipværdi",
-          "tekst": "Neoclouds låner ofte store beløb til datacentre, og lånenes sikkerhed er tit de Nvidia-chips, virksomhederne køber. Derfor skal indtjeningen på udlejet regnekraft dække renterne, samtidig med at store kunder som Microsoft, OpenAI og Meta bygger deres egne centre.\n\nDet er uklart, hvor længe chipsene bevarer deres værdi som sikkerhed. Priserne på ældre chips ventes at stige frem mod 2028 på grund af høj efterspørgsel, men flere nye datacentre kan presse prisen ned."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "500 nye datacentre i USA i 2027",
-          "label": "Et skøn fra The Washington Post"
-        },
-        {
-          "tal": "Stigende priser frem til 2028",
-          "label": "Fremskrivning fra Silicon Data for ældre chips"
-        }
-      ],
-      "detaljer": [
-        "Nvidia investerede ifølge Pitchbook i mindst CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta og IREN.",
-        "Jensen Huang sagde i 2025, at ældre Hopper-chips næsten ville være umulige at afsætte, når Blackwell kom i stor produktion.",
-        "I 2026 beskrev Huang i stedet regnekraft som produktiv, langtidsholdbar, fleksibel og ombyttelig mellem opgaver.",
-        "USA kræver nu statslige licenser, før virksomheder må betjene amerikanske kunder, hvilket rammer udenlandske neoclouds."
-      ],
-      "betydning": "Hvis Nvidia lejer chips direkte, skal neoclouds konkurrere med både leverandør, investor og nye datacentre om kunder og finansiering.",
-      "pointer": [
-        "Nvidia vil leje chips direkte",
-        "Neoclouds finansieres med chips som sikkerhed",
-        "Store kunder bygger egne datacentre"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-30T13:31:45.117604+00:00"
       },
-      "billedmotiv": "A large solid Nvidia graphics chip with Nvidia's green eye logo rental-tagged and handed directly toward a small cloud-server tower, the chip bypassing the tower as its new owner, showing Nvidia leasing compute directly and competing with neocloud providers it previously supplied.",
-      "billedmotiv_instruks": "2951d48cc3223a02cc4f",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "255c0bc8b455d451"
-      },
+      "prio": 4,
       "side": "artikel/2801703e3292f843.html"
     },
     {
@@ -78957,6 +77912,43 @@
       "kategori": "Hverdags-AI",
       "foerst_set": "2026-12-30T13:31:08.093609+00:00",
       "eget_foerst_set": "2026-12-30T13:31:08.093609+00:00",
+      "rubrik": "Google fjerner Camera Coach fra Pixel 10",
+      "resume_da": "Funktionen analyserede motivet og foreslog nye vinkler og færre forstyrrelser. Den forsvinder automatisk, men dine billeder og videoer forbliver intakte.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Camera Coach gav råd mens du fotograferede",
+          "tekst": "Camera Coach ligger øverst til højre i Pixel Camera-appen på Pixel 10 og Pixel 11. Når du trykker på knappen med et kamera og en AI-stjerne, ser funktionen på det, linsen viser, og giver forslag på skærmen.\n\nForslagene kan for eksempel være at skifte vinkel eller fjerne genstande, der forstyrrer motivet. Funktionen skulle hjælpe dig med at tage bedre billeder, mest som en demonstration af, hvordan AI kan hjælpe med fotografering."
+        },
+        {
+          "overskrift": "Google fjerner funktionen 31. januar 2027",
+          "tekst": "Google har sendt en e-mail til brugere af Pixel 10 og Pixel 11. Her står, at Camera Coach automatisk fjernes fra Kamera-appen 31. januar 2027, og at du ikke skal gøre noget.\n\nFunktionen virker frem til den dato, så du får besked før ændringen. Dine eksisterende billeder og videoer bliver ikke påvirket, når Camera Coach forsvinder."
+        },
+        {
+          "overskrift": "Anden funktion fra lanceringen lukkes",
+          "tekst": "Camera Coach er den anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Først forsvandt Daily Hub i september sidste år, efter at have anbefalet indhold online og samlet vejret og aftaler i kalenderen.\n\nI e-mailen giver Google ingen grund til lukningen. Til Android Authority siger Google dog, at Camera Coach kun blev brugt i begrænset omfang, mens Daily Hub blev trukket tilbage for at forbedre dens ydeevne."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Daily Hub blev fjernet i september sidste år.",
+        "Camera Coach findes øverst til højre i Kamera-appen.",
+        "Eksisterende billeder og videoer påvirkes ikke af lukningen."
+      ],
+      "betydning": "Det er anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Artiklen kalder det et dårligt tegn for Googles troværdighed som langsigtet støtte.",
+      "pointer": [
+        "Fjernes 31. januar 2027",
+        "Gælder Pixel 10 og 11",
+        "Ingen handling nødvendig"
+      ],
+      "billedmotiv": "A solid front-facing smartphone with Google's four-colour G mark on its back, screen showing a simple camera view with a mountain landscape photo and a small Camera Coach button at top-right visibly fading away, while two intact printed photo frames stay beside the phone unchanged.",
+      "billedmotiv_instruks": "136067d9eea6f97a44e4",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "68e76858438d2b89"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -78973,50 +77965,88 @@
         "emne": "google pixel camera coach"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "rubrik": "Google fjerner Camera Coach fra Pixel 10",
-      "resume_da": "Funktionen analyserede motivet og foreslog nye vinkler og færre forstyrrelser. Den forsvinder automatisk, men dine billeder og videoer forbliver intakte.",
-      "sektioner": [
-        {
-          "overskrift": "Camera Coach gav råd mens du fotograferede",
-          "tekst": "Camera Coach ligger øverst til højre i Pixel Camera-appen på Pixel 10 og Pixel 11. Når du trykker på knappen med et kamera og en AI-stjerne, ser funktionen på det, linsen viser, og giver forslag på skærmen.\n\nForslagene kan for eksempel være at skifte vinkel eller fjerne genstande, der forstyrrer motivet. Funktionen skulle hjælpe dig med at tage bedre billeder, mest som en demonstration af, hvordan AI kan hjælpe med fotografering."
-        },
-        {
-          "overskrift": "Google fjerner funktionen 31. januar 2027",
-          "tekst": "Google har sendt en e-mail til brugere af Pixel 10 og Pixel 11. Her står, at Camera Coach automatisk fjernes fra Kamera-appen 31. januar 2027, og at du ikke skal gøre noget.\n\nFunktionen virker frem til den dato, så du får besked før ændringen. Dine eksisterende billeder og videoer bliver ikke påvirket, når Camera Coach forsvinder."
-        },
-        {
-          "overskrift": "Anden funktion fra lanceringen lukkes",
-          "tekst": "Camera Coach er den anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Først forsvandt Daily Hub i september sidste år, efter at have anbefalet indhold online og samlet vejret og aftaler i kalenderen.\n\nI e-mailen giver Google ingen grund til lukningen. Til Android Authority siger Google dog, at Camera Coach kun blev brugt i begrænset omfang, mens Daily Hub blev trukket tilbage for at forbedre dens ydeevne."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Daily Hub blev fjernet i september sidste år.",
-        "Camera Coach findes øverst til højre i Kamera-appen.",
-        "Eksisterende billeder og videoer påvirkes ikke af lukningen."
-      ],
-      "betydning": "Det er anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Artiklen kalder det et dårligt tegn for Googles troværdighed som langsigtet støtte.",
-      "pointer": [
-        "Fjernes 31. januar 2027",
-        "Gælder Pixel 10 og 11",
-        "Ingen handling nødvendig"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-30T13:31:21.338743+00:00"
       },
-      "billedmotiv": "A solid front-facing smartphone with Google's four-colour G mark on its back, screen showing a simple camera view with a mountain landscape photo and a small Camera Coach button at top-right visibly fading away, while two intact printed photo frames stay beside the phone unchanged.",
-      "billedmotiv_instruks": "136067d9eea6f97a44e4",
+      "prio": 4,
+      "side": "artikel/ea7c0c461ea19cc5.html"
+    },
+    {
+      "titel": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "resume": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "dato": "2026-12-30T09:28:47-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "eget_foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "FBI undersøger rapporteret cyberangreb hvor kode fra to nye Gemini-modeller blev stjålet.",
+        "forbehold": "Ubekræftet omfang; oplysninger fra unavngiven kilde via Financial Times.",
+        "emne": "gemini kodeangreb fbi"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 5,
+      "rubrik": "Hackere stjal kode fra Gemini 4",
+      "resume_da": "FBI undersøger angiveligt tyveriet af kode fra Gemini 4 Hydrogen og Carbon. Google afviser tegn på manipulation, men omfanget er endnu uklart.",
+      "sektioner": [
+        {
+          "overskrift": "FBI følger angrebet hos Google",
+          "tekst": "Hackere fik kopier af kode fra Google-modellerne Gemini 4 Hydrogen og Gemini 4 Carbon ved et angreb 24. og 25. december. Google opdagede indbruddet i et særskilt testmiljø i skyen, hvor modellerne blev afprøvet.\n\nFBI undersøger angiveligt sagen sammen med Google, oplyser Financial Times med henvisning til en person med kendskab til sagen. Hvad kopierne præcist indeholdt, er endnu ikke bekræftet, og Google har ikke fortalt, hvad der blev taget."
+        },
+        {
+          "overskrift": "Sådan kom hackerne ind",
+          "tekst": "Angriberen udnyttede en sårbarhed og brugte legitimationsoplysninger fra en Google-medarbejder. Det betyder, at adgangen så ud, som om en betroet person loggede ind, selv om det var hackeren.\n\nGoogle siger, at sikkerhedsholdene stoppede adgangen til testmiljøet. Virksomheden finder ingen tegn på manipulation af modellerne, indblanding fra insidere eller adgang til kunde-, bruger- eller træningsdata."
+        },
+        {
+          "overskrift": "Hvorfor kodekopierne bekymrer",
+          "tekst": "På X og Reddit har folk spekuleret i, om hackerne også fik modelvægte, altså de talværdier der styrer, hvordan en model når sine svar. De er ikke nævnt i Googles oplysninger, og omfanget af tyveriet er uklart.\n\nBegge modeller blev lanceret i november 2026. Gemini 4 Hydrogen er beregnet til søgning og hverdagsopgaver, mens Gemini 4 Carbon ifølge Google har firmaets stærkeste evner til cybersikkerhed indtil nu.\n\nGoogle oplyser, at lignende forsøg på at få adgang til eller kopiere AI-kode også er set mod andre AI-firmaer. Firmaet vil dele trusselsoplysninger, arbejde med partnere og styrke sine forsvar."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "24.-25. december",
+          "label": "Angreb mod isoleret testmiljø i skyen"
+        }
+      ],
+      "detaljer": [
+        "Google kaldte hændelserne væsentlige cybersikkerhedshændelser i sin indberetning til SEC.",
+        "Google har set ingen tegn på adgang til andre modeller, heller ikke kommende.",
+        "Google oplyser, at samarbejdet med politiet skal hjælpe med at identificere hackeren."
+      ],
+      "betydning": "Google opfordrer AI-branchen til fælles forsvar mod forsøg på at stjæle og kopiere modelkode.",
+      "pointer": [
+        "Ukendt omfang af kodekopierne",
+        "Ingen tegn på manipulation ifølge Google",
+        "FBI-spor bygger på Financial Times"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-30T20:32:15.538494+00:00"
+      },
+      "billedmotiv": "A solid opaque code folder marked with the Google Gemini name and its concave four-point spark in blue, red, yellow and green gradient, being pulled from a shielded cloud vault by a large inserted access key card, with a second identical code copy sliding out beside it, showing stolen Gemini code accessed with legitimate credentials.",
+      "billedmotiv_instruks": "06f2eadfa9f92b29f673",
       "billedstatus": {
         "status": "afvist_af_filter",
-        "signatur": "68e76858438d2b89"
+        "signatur": "6b53c26d6b8d9608"
       },
-      "side": "artikel/ea7c0c461ea19cc5.html"
+      "side": "artikel/faf6d908292ab3e3.html"
     }
   ]
 }

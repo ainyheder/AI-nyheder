@@ -1,6 +1,6 @@
 {
-  "opdateret": "2026-12-30T13:31:08.093609+00:00",
-  "antal": 55,
+  "opdateret": "2026-12-30T20:31:49.131048+00:00",
+  "antal": 56,
   "artikler": [
     {
       "titel": "PlayStation has been training AI on your personal data for months",
@@ -69,6 +69,81 @@
       "side": "artikel/353659255172638c.html"
     },
     {
+      "titel": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "resume": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "dato": "2026-12-30T09:28:47-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "eget_foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "FBI undersøger rapporteret cyberangreb hvor kode fra to nye Gemini-modeller blev stjålet.",
+        "forbehold": "Ubekræftet omfang; oplysninger fra unavngiven kilde via Financial Times.",
+        "emne": "gemini kodeangreb fbi"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 5,
+      "rubrik": "Hackere stjal kode fra Gemini 4",
+      "resume_da": "FBI undersøger angiveligt tyveriet af kode fra Gemini 4 Hydrogen og Carbon. Google afviser tegn på manipulation, men omfanget er endnu uklart.",
+      "sektioner": [
+        {
+          "overskrift": "FBI følger angrebet hos Google",
+          "tekst": "Hackere fik kopier af kode fra Google-modellerne Gemini 4 Hydrogen og Gemini 4 Carbon ved et angreb 24. og 25. december. Google opdagede indbruddet i et særskilt testmiljø i skyen, hvor modellerne blev afprøvet.\n\nFBI undersøger angiveligt sagen sammen med Google, oplyser Financial Times med henvisning til en person med kendskab til sagen. Hvad kopierne præcist indeholdt, er endnu ikke bekræftet, og Google har ikke fortalt, hvad der blev taget."
+        },
+        {
+          "overskrift": "Sådan kom hackerne ind",
+          "tekst": "Angriberen udnyttede en sårbarhed og brugte legitimationsoplysninger fra en Google-medarbejder. Det betyder, at adgangen så ud, som om en betroet person loggede ind, selv om det var hackeren.\n\nGoogle siger, at sikkerhedsholdene stoppede adgangen til testmiljøet. Virksomheden finder ingen tegn på manipulation af modellerne, indblanding fra insidere eller adgang til kunde-, bruger- eller træningsdata."
+        },
+        {
+          "overskrift": "Hvorfor kodekopierne bekymrer",
+          "tekst": "På X og Reddit har folk spekuleret i, om hackerne også fik modelvægte, altså de talværdier der styrer, hvordan en model når sine svar. De er ikke nævnt i Googles oplysninger, og omfanget af tyveriet er uklart.\n\nBegge modeller blev lanceret i november 2026. Gemini 4 Hydrogen er beregnet til søgning og hverdagsopgaver, mens Gemini 4 Carbon ifølge Google har firmaets stærkeste evner til cybersikkerhed indtil nu.\n\nGoogle oplyser, at lignende forsøg på at få adgang til eller kopiere AI-kode også er set mod andre AI-firmaer. Firmaet vil dele trusselsoplysninger, arbejde med partnere og styrke sine forsvar."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "24.-25. december",
+          "label": "Angreb mod isoleret testmiljø i skyen"
+        }
+      ],
+      "detaljer": [
+        "Google kaldte hændelserne væsentlige cybersikkerhedshændelser i sin indberetning til SEC.",
+        "Google har set ingen tegn på adgang til andre modeller, heller ikke kommende.",
+        "Google oplyser, at samarbejdet med politiet skal hjælpe med at identificere hackeren."
+      ],
+      "betydning": "Google opfordrer AI-branchen til fælles forsvar mod forsøg på at stjæle og kopiere modelkode.",
+      "pointer": [
+        "Ukendt omfang af kodekopierne",
+        "Ingen tegn på manipulation ifølge Google",
+        "FBI-spor bygger på Financial Times"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-30T20:32:15.538494+00:00"
+      },
+      "billedmotiv": "A solid opaque code folder marked with the Google Gemini name and its concave four-point spark in blue, red, yellow and green gradient, being pulled from a shielded cloud vault by a large inserted access key card, with a second identical code copy sliding out beside it, showing stolen Gemini code accessed with legitimate credentials.",
+      "billedmotiv_instruks": "06f2eadfa9f92b29f673",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "6b53c26d6b8d9608"
+      },
+      "side": "artikel/faf6d908292ab3e3.html"
+    },
+    {
       "titel": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "resume": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
@@ -77,6 +152,53 @@
       "kategori": "Penge & marked",
       "foerst_set": "2026-12-30T13:31:08.093609+00:00",
       "eget_foerst_set": "2026-12-30T13:31:08.093609+00:00",
+      "rubrik": "Nvidia lejer chips direkte og udfordrer neoclouds",
+      "resume_da": "Nvidia har investeret i og støttet selskaber, der lejer deres serverkapacitet ud. Nu vil Nvidia leje chips direkte, samtidig med at kunderne bygger deres egne centre.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Nvidia støttede sine egne kunder",
+          "tekst": "Neoclouds er selskaber, der køber Nvidia-chips og lejer regnekraft ud til virksomheder, som udvikler og driver AI-modeller. Nvidia har investeret i blandt andre CoreWeave, Crusoe, Lambda, Nebius og Nscale.\n\nHos CoreWeave var Nvidia både investor og på tidspunktet for børsnoteringen virksomhedens fjerdestørste kunde. Nvidia hjalp også med at redde noteringen, da den var i fare for at mislykkes, og har en aftale, der i vid udstrækning er blevet tolket som en garanti for efterspørgsel."
+        },
+        {
+          "overskrift": "Direkte udlejning gør Nvidia til konkurrent",
+          "tekst": "Nvidia har støttet neoclouds, fordi de giver konkurrence til hyperscalers af virksomheder som Meta, Google, Amazon og Microsoft, der selv driver store datacentre. Det gør det sværere for de store selskaber at købe næsten alle chipsene eller presse Nvidia på prisen.\n\nEfter spørgsmål om, hvorvidt Megaspeeds udlejning af regnekraft til kinesiske virksomheder hjalp med at omgå eksportkontrol, siger Nvidia, at virksomheden vil leje chips direkte i stedet for at sælge dem. En udbyder kan dermed ikke videresælge systemer, som den ikke ejer, og Nvidia kan blive konkurrent til neoclouds."
+        },
+        {
+          "overskrift": "Gæld, prispres og usikker chipværdi",
+          "tekst": "Neoclouds låner ofte store beløb til datacentre, og lånenes sikkerhed er tit de Nvidia-chips, virksomhederne køber. Derfor skal indtjeningen på udlejet regnekraft dække renterne, samtidig med at store kunder som Microsoft, OpenAI og Meta bygger deres egne centre.\n\nDet er uklart, hvor længe chipsene bevarer deres værdi som sikkerhed. Priserne på ældre chips ventes at stige frem mod 2028 på grund af høj efterspørgsel, men flere nye datacentre kan presse prisen ned."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "500 nye datacentre i USA i 2027",
+          "label": "Et skøn fra The Washington Post"
+        },
+        {
+          "tal": "Stigende priser frem til 2028",
+          "label": "Fremskrivning fra Silicon Data for ældre chips"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Nvidia investerede ifølge Pitchbook i mindst CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta og IREN.",
+        "Jensen Huang sagde i 2025, at ældre Hopper-chips næsten ville være umulige at afsætte, når Blackwell kom i stor produktion.",
+        "I 2026 beskrev Huang i stedet regnekraft som produktiv, langtidsholdbar, fleksibel og ombyttelig mellem opgaver.",
+        "USA kræver nu statslige licenser, før virksomheder må betjene amerikanske kunder, hvilket rammer udenlandske neoclouds."
+      ],
+      "betydning": "Hvis Nvidia lejer chips direkte, skal neoclouds konkurrere med både leverandør, investor og nye datacentre om kunder og finansiering.",
+      "pointer": [
+        "Nvidia vil leje chips direkte",
+        "Neoclouds finansieres med chips som sikkerhed",
+        "Store kunder bygger egne datacentre"
+      ],
+      "billedmotiv": "A large solid Nvidia graphics chip with Nvidia's green eye logo rental-tagged and handed directly toward a small cloud-server tower, the chip bypassing the tower as its new owner, showing Nvidia leasing compute directly and competing with neocloud providers it previously supplied.",
+      "billedmotiv_instruks": "2951d48cc3223a02cc4f",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "255c0bc8b455d451"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -93,59 +215,12 @@
         "emne": "nvidia neoclouds"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "rubrik": "Nvidia lejer chips direkte og udfordrer neoclouds",
-      "resume_da": "Nvidia har investeret i og støttet selskaber, der lejer deres serverkapacitet ud. Nu vil Nvidia leje chips direkte, samtidig med at kunderne bygger deres egne centre.",
-      "sektioner": [
-        {
-          "overskrift": "Nvidia støttede sine egne kunder",
-          "tekst": "Neoclouds er selskaber, der køber Nvidia-chips og lejer regnekraft ud til virksomheder, som udvikler og driver AI-modeller. Nvidia har investeret i blandt andre CoreWeave, Crusoe, Lambda, Nebius og Nscale.\n\nHos CoreWeave var Nvidia både investor og på tidspunktet for børsnoteringen virksomhedens fjerdestørste kunde. Nvidia hjalp også med at redde noteringen, da den var i fare for at mislykkes, og har en aftale, der i vid udstrækning er blevet tolket som en garanti for efterspørgsel."
-        },
-        {
-          "overskrift": "Direkte udlejning gør Nvidia til konkurrent",
-          "tekst": "Nvidia har støttet neoclouds, fordi de giver konkurrence til hyperscalers af virksomheder som Meta, Google, Amazon og Microsoft, der selv driver store datacentre. Det gør det sværere for de store selskaber at købe næsten alle chipsene eller presse Nvidia på prisen.\n\nEfter spørgsmål om, hvorvidt Megaspeeds udlejning af regnekraft til kinesiske virksomheder hjalp med at omgå eksportkontrol, siger Nvidia, at virksomheden vil leje chips direkte i stedet for at sælge dem. En udbyder kan dermed ikke videresælge systemer, som den ikke ejer, og Nvidia kan blive konkurrent til neoclouds."
-        },
-        {
-          "overskrift": "Gæld, prispres og usikker chipværdi",
-          "tekst": "Neoclouds låner ofte store beløb til datacentre, og lånenes sikkerhed er tit de Nvidia-chips, virksomhederne køber. Derfor skal indtjeningen på udlejet regnekraft dække renterne, samtidig med at store kunder som Microsoft, OpenAI og Meta bygger deres egne centre.\n\nDet er uklart, hvor længe chipsene bevarer deres værdi som sikkerhed. Priserne på ældre chips ventes at stige frem mod 2028 på grund af høj efterspørgsel, men flere nye datacentre kan presse prisen ned."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [
-        {
-          "tal": "500 nye datacentre i USA i 2027",
-          "label": "Et skøn fra The Washington Post"
-        },
-        {
-          "tal": "Stigende priser frem til 2028",
-          "label": "Fremskrivning fra Silicon Data for ældre chips"
-        }
-      ],
-      "detaljer": [
-        "Nvidia investerede ifølge Pitchbook i mindst CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta og IREN.",
-        "Jensen Huang sagde i 2025, at ældre Hopper-chips næsten ville være umulige at afsætte, når Blackwell kom i stor produktion.",
-        "I 2026 beskrev Huang i stedet regnekraft som produktiv, langtidsholdbar, fleksibel og ombyttelig mellem opgaver.",
-        "USA kræver nu statslige licenser, før virksomheder må betjene amerikanske kunder, hvilket rammer udenlandske neoclouds."
-      ],
-      "betydning": "Hvis Nvidia lejer chips direkte, skal neoclouds konkurrere med både leverandør, investor og nye datacentre om kunder og finansiering.",
-      "pointer": [
-        "Nvidia vil leje chips direkte",
-        "Neoclouds finansieres med chips som sikkerhed",
-        "Store kunder bygger egne datacentre"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-30T13:31:45.117604+00:00"
       },
-      "billedmotiv": "A large solid Nvidia graphics chip with Nvidia's green eye logo rental-tagged and handed directly toward a small cloud-server tower, the chip bypassing the tower as its new owner, showing Nvidia leasing compute directly and competing with neocloud providers it previously supplied.",
-      "billedmotiv_instruks": "2951d48cc3223a02cc4f",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "255c0bc8b455d451"
-      },
+      "prio": 4,
       "side": "artikel/2801703e3292f843.html"
     },
     {
@@ -237,6 +312,43 @@
       "kategori": "Hverdags-AI",
       "foerst_set": "2026-12-30T13:31:08.093609+00:00",
       "eget_foerst_set": "2026-12-30T13:31:08.093609+00:00",
+      "rubrik": "Google fjerner Camera Coach fra Pixel 10",
+      "resume_da": "Funktionen analyserede motivet og foreslog nye vinkler og færre forstyrrelser. Den forsvinder automatisk, men dine billeder og videoer forbliver intakte.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Camera Coach gav råd mens du fotograferede",
+          "tekst": "Camera Coach ligger øverst til højre i Pixel Camera-appen på Pixel 10 og Pixel 11. Når du trykker på knappen med et kamera og en AI-stjerne, ser funktionen på det, linsen viser, og giver forslag på skærmen.\n\nForslagene kan for eksempel være at skifte vinkel eller fjerne genstande, der forstyrrer motivet. Funktionen skulle hjælpe dig med at tage bedre billeder, mest som en demonstration af, hvordan AI kan hjælpe med fotografering."
+        },
+        {
+          "overskrift": "Google fjerner funktionen 31. januar 2027",
+          "tekst": "Google har sendt en e-mail til brugere af Pixel 10 og Pixel 11. Her står, at Camera Coach automatisk fjernes fra Kamera-appen 31. januar 2027, og at du ikke skal gøre noget.\n\nFunktionen virker frem til den dato, så du får besked før ændringen. Dine eksisterende billeder og videoer bliver ikke påvirket, når Camera Coach forsvinder."
+        },
+        {
+          "overskrift": "Anden funktion fra lanceringen lukkes",
+          "tekst": "Camera Coach er den anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Først forsvandt Daily Hub i september sidste år, efter at have anbefalet indhold online og samlet vejret og aftaler i kalenderen.\n\nI e-mailen giver Google ingen grund til lukningen. Til Android Authority siger Google dog, at Camera Coach kun blev brugt i begrænset omfang, mens Daily Hub blev trukket tilbage for at forbedre dens ydeevne."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Daily Hub blev fjernet i september sidste år.",
+        "Camera Coach findes øverst til højre i Kamera-appen.",
+        "Eksisterende billeder og videoer påvirkes ikke af lukningen."
+      ],
+      "betydning": "Det er anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Artiklen kalder det et dårligt tegn for Googles troværdighed som langsigtet støtte.",
+      "pointer": [
+        "Fjernes 31. januar 2027",
+        "Gælder Pixel 10 og 11",
+        "Ingen handling nødvendig"
+      ],
+      "billedmotiv": "A solid front-facing smartphone with Google's four-colour G mark on its back, screen showing a simple camera view with a mountain landscape photo and a small Camera Coach button at top-right visibly fading away, while two intact printed photo frames stay beside the phone unchanged.",
+      "billedmotiv_instruks": "136067d9eea6f97a44e4",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "68e76858438d2b89"
+      },
+      "kat_ai": true,
       "redaktion": {
         "version": 3,
         "metode": "ai",
@@ -253,49 +365,12 @@
         "emne": "google pixel camera coach"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "rubrik": "Google fjerner Camera Coach fra Pixel 10",
-      "resume_da": "Funktionen analyserede motivet og foreslog nye vinkler og færre forstyrrelser. Den forsvinder automatisk, men dine billeder og videoer forbliver intakte.",
-      "sektioner": [
-        {
-          "overskrift": "Camera Coach gav råd mens du fotograferede",
-          "tekst": "Camera Coach ligger øverst til højre i Pixel Camera-appen på Pixel 10 og Pixel 11. Når du trykker på knappen med et kamera og en AI-stjerne, ser funktionen på det, linsen viser, og giver forslag på skærmen.\n\nForslagene kan for eksempel være at skifte vinkel eller fjerne genstande, der forstyrrer motivet. Funktionen skulle hjælpe dig med at tage bedre billeder, mest som en demonstration af, hvordan AI kan hjælpe med fotografering."
-        },
-        {
-          "overskrift": "Google fjerner funktionen 31. januar 2027",
-          "tekst": "Google har sendt en e-mail til brugere af Pixel 10 og Pixel 11. Her står, at Camera Coach automatisk fjernes fra Kamera-appen 31. januar 2027, og at du ikke skal gøre noget.\n\nFunktionen virker frem til den dato, så du får besked før ændringen. Dine eksisterende billeder og videoer bliver ikke påvirket, når Camera Coach forsvinder."
-        },
-        {
-          "overskrift": "Anden funktion fra lanceringen lukkes",
-          "tekst": "Camera Coach er den anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Først forsvandt Daily Hub i september sidste år, efter at have anbefalet indhold online og samlet vejret og aftaler i kalenderen.\n\nI e-mailen giver Google ingen grund til lukningen. Til Android Authority siger Google dog, at Camera Coach kun blev brugt i begrænset omfang, mens Daily Hub blev trukket tilbage for at forbedre dens ydeevne."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Daily Hub blev fjernet i september sidste år.",
-        "Camera Coach findes øverst til højre i Kamera-appen.",
-        "Eksisterende billeder og videoer påvirkes ikke af lukningen."
-      ],
-      "betydning": "Det er anden AI-funktion fra Pixel 10-lanceringen, som Google fjerner. Artiklen kalder det et dårligt tegn for Googles troværdighed som langsigtet støtte.",
-      "pointer": [
-        "Fjernes 31. januar 2027",
-        "Gælder Pixel 10 og 11",
-        "Ingen handling nødvendig"
-      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
         "kontrolleret": "2026-12-30T13:31:21.338743+00:00"
       },
-      "billedmotiv": "A solid front-facing smartphone with Google's four-colour G mark on its back, screen showing a simple camera view with a mountain landscape photo and a small Camera Coach button at top-right visibly fading away, while two intact printed photo frames stay beside the phone unchanged.",
-      "billedmotiv_instruks": "136067d9eea6f97a44e4",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "68e76858438d2b89"
-      },
+      "prio": 4,
       "side": "artikel/ea7c0c461ea19cc5.html"
     },
     {
@@ -817,6 +892,76 @@
       "side": "artikel/299ab4d00e359229.html"
     },
     {
+      "titel": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "resume": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "dato": "2026-12-27T22:15:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Politik & jura",
+      "foerst_set": "2026-12-28T01:54:06.637156+00:00",
+      "eget_foerst_set": "2026-12-28T01:54:06.637156+00:00",
+      "rubrik": "Trump advarer: Chip-lov gør Taiwan-angreb uundgåeligt",
+      "resume_da": "Trump advarer republikanerne om, at chip-loven risikerer krig med Kina, mens Kongressen har vedtaget den enstemmigt, og han skal beslutte veto før årsskiftet.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Advarslen til republikanerne i Kongressen",
+          "tekst": "En besked sendt på vegne af præsident Donald Trump advarede republikanske medlemmer af Kongressen om, at nye eksportkontroller for AI-chips kunne ende i tredje verdenskrig, oplyser Axios.\n\nAI-chips er de processorer, som AI-modeller kører på, og eksportkontrol betyder her, at USA kan forhindre, at de mest avancerede versioner sælges til Kina.\n\nIfølge beskeden, som angiveligt blev sendt i helligdagene, var Trump utilfreds med, at USA og Kina på få minutter var gået fra fred og venskab til en krigslignende stemning.\n\nHan skrev, at Kina, så længe han er præsident, ikke ville overveje et angreb på Taiwan, men at angrebet nu er uundgåeligt. Beskeden står i skarp kontrast til Trumps udtalelse torsdag aften."
+        },
+        {
+          "overskrift": "Enstemmig vedtagelse og kinesisk svar",
+          "tekst": "Kinas adgang til avancerede AI-chips har været i fokus på grund af omtalen af Nvidias Jensen Huang, og både Huset og Senatet har vedtaget de nye eksportkontroller enstemmigt.\n\nKina har sagt, at det vil svare med beslutsomme modforanstaltninger efter Trumps udtalelse torsdag, hvor han sagde, at han ville underskrive loven, efter at have læst den samme aften.\n\nLoven bliver til virkelighed, medmindre Trump nedlægger veto før årets udgang, så det afgørende spørgsmål er nu, om han vælger at underskrive eller stoppe den."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?w=668",
+          "tekst": "graphic of digital padlock",
+          "kilde": "TechCrunch AI"
+        }
+      ],
+      "detaljer": [
+        "Beskeden blev angiveligt sendt til republikanerne i helligdagene, oplyser Axios.",
+        "Begge kamre i Kongressen vedtog eksportkontrollerne enstemmigt.",
+        "Kina varsler beslutsomme modforanstaltninger som svar på Trumps udtalelse.",
+        "Trump sagde torsdag, at han ville underskrive loven efter at have læst den."
+      ],
+      "betydning": "Hvis Trump ikke nedlægger veto før årets udgang, bliver eksportkontrollerne til amerikansk lov og begrænser Kinas adgang til avancerede AI-chips.",
+      "pointer": [
+        "Trump advarer om krigsrisiko",
+        "Kongressen vedtog loven enstemmigt",
+        "Veto eller underskrift før årsskiftet"
+      ],
+      "billedmotiv": "A large solid AI microchip stopped at a closed export-control gate, its gold pins and central square clearly visible, beside a thick stack of legislative paper awaiting a veto decision. The gate physically blocks the chip from passing through, showing the new law cutting off advanced chips and forcing a last-minute choice before it becomes law.",
+      "billedmotiv_instruks": "e13c0d0c61cff99c01c3",
+      "billede": "data/img/5bf75adc30458653.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "politik",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Trump advarer republikanere mod chip-eksportlov med henvisning til risiko for angreb på Taiwan.",
+        "forbehold": "Oplysningen er rapporteret via en besked på Trumps vegne og ikke nærmere dokumenteret.",
+        "emne": "trump og chip-eksportkontrol"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-28T01:54:21.811454+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/f1be339b14042ed9.html"
+    },
+    {
       "titel": "Study finds AI chatbots abandon safe medical advice when users push back",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "resume": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
@@ -900,76 +1045,6 @@
       },
       "prio": 5,
       "side": "artikel/a31adae3e0f58b14.html"
-    },
-    {
-      "titel": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "resume": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "dato": "2026-12-27T22:15:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-12-28T01:54:06.637156+00:00",
-      "eget_foerst_set": "2026-12-28T01:54:06.637156+00:00",
-      "rubrik": "Trump advarer: Chip-lov gør Taiwan-angreb uundgåeligt",
-      "resume_da": "Trump advarer republikanerne om, at chip-loven risikerer krig med Kina, mens Kongressen har vedtaget den enstemmigt, og han skal beslutte veto før årsskiftet.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Advarslen til republikanerne i Kongressen",
-          "tekst": "En besked sendt på vegne af præsident Donald Trump advarede republikanske medlemmer af Kongressen om, at nye eksportkontroller for AI-chips kunne ende i tredje verdenskrig, oplyser Axios.\n\nAI-chips er de processorer, som AI-modeller kører på, og eksportkontrol betyder her, at USA kan forhindre, at de mest avancerede versioner sælges til Kina.\n\nIfølge beskeden, som angiveligt blev sendt i helligdagene, var Trump utilfreds med, at USA og Kina på få minutter var gået fra fred og venskab til en krigslignende stemning.\n\nHan skrev, at Kina, så længe han er præsident, ikke ville overveje et angreb på Taiwan, men at angrebet nu er uundgåeligt. Beskeden står i skarp kontrast til Trumps udtalelse torsdag aften."
-        },
-        {
-          "overskrift": "Enstemmig vedtagelse og kinesisk svar",
-          "tekst": "Kinas adgang til avancerede AI-chips har været i fokus på grund af omtalen af Nvidias Jensen Huang, og både Huset og Senatet har vedtaget de nye eksportkontroller enstemmigt.\n\nKina har sagt, at det vil svare med beslutsomme modforanstaltninger efter Trumps udtalelse torsdag, hvor han sagde, at han ville underskrive loven, efter at have læst den samme aften.\n\nLoven bliver til virkelighed, medmindre Trump nedlægger veto før årets udgang, så det afgørende spørgsmål er nu, om han vælger at underskrive eller stoppe den."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [
-        {
-          "url": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?w=668",
-          "tekst": "graphic of digital padlock",
-          "kilde": "TechCrunch AI"
-        }
-      ],
-      "detaljer": [
-        "Beskeden blev angiveligt sendt til republikanerne i helligdagene, oplyser Axios.",
-        "Begge kamre i Kongressen vedtog eksportkontrollerne enstemmigt.",
-        "Kina varsler beslutsomme modforanstaltninger som svar på Trumps udtalelse.",
-        "Trump sagde torsdag, at han ville underskrive loven efter at have læst den."
-      ],
-      "betydning": "Hvis Trump ikke nedlægger veto før årets udgang, bliver eksportkontrollerne til amerikansk lov og begrænser Kinas adgang til avancerede AI-chips.",
-      "pointer": [
-        "Trump advarer om krigsrisiko",
-        "Kongressen vedtog loven enstemmigt",
-        "Veto eller underskrift før årsskiftet"
-      ],
-      "billedmotiv": "A large solid AI microchip stopped at a closed export-control gate, its gold pins and central square clearly visible, beside a thick stack of legislative paper awaiting a veto decision. The gate physically blocks the chip from passing through, showing the new law cutting off advanced chips and forcing a last-minute choice before it becomes law.",
-      "billedmotiv_instruks": "e13c0d0c61cff99c01c3",
-      "billede": "data/img/5bf75adc30458653.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Trump advarer republikanere mod chip-eksportlov med henvisning til risiko for angreb på Taiwan.",
-        "forbehold": "Oplysningen er rapporteret via en besked på Trumps vegne og ikke nærmere dokumenteret.",
-        "emne": "trump og chip-eksportkontrol"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-28T01:54:21.811454+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/f1be339b14042ed9.html"
     },
     {
       "titel": "Asia-Pacific ends 2026 on high cyber alert",
@@ -1136,7 +1211,7 @@
       "titel": "I’m ready to hand my inbox over to AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "resume": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-      "dato": "2026-12-28T08:00:00-05:00",
+      "dato": "2026-12-28T13:00:00+00:00",
       "kilde": "The Verge AI",
       "kategori": "Hverdags-AI",
       "foerst_set": "2026-12-28T15:19:59.741469+00:00",
@@ -2925,9 +3000,9 @@
         },
         {
           "kilde": "Google Gemini",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-          "rubrik": "Gemini Titanium og Helium runder Googles 2026 af",
-          "resume_da": "Google samler 60 annonceringer fra 2026 og lukker året med Gemini Titanium til cyberforsvar og Gemini Helium til hurtige, parallelle opgaver.",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "rubrik": "Gemini Helium skærer tokenforbrug med over 40%",
+          "resume_da": "Google lancerede i december Gemini Helium, Titanium og Nano Banana 3 med lavere omkostninger, stærkere sikkerhedstest og præcis billedredigering.",
           "dato": "2026-12-29T15:00:00+00:00",
           "foerst_set": "2026-12-30T02:23:39.813676+00:00"
         }
@@ -4279,7 +4354,7 @@
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-30T13:31:08.093609+00:00",
+    "beregnet": "2026-12-30T20:31:49.131048+00:00",
     "udvalgte": [
       "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
@@ -4289,6 +4364,7 @@
       "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -4342,6 +4418,6 @@
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "https://mistral.ai/news/mistral-multimodal-embed/"
     ],
-    "ai_vurderet": 54
+    "ai_vurderet": 55
   }
 }
