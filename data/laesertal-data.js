@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2026-12-31T02:07:26.796257+00:00",
+ "opdateret": "2026-12-31T13:47:50.803475+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -37,6 +37,41 @@ window.LAESERTAL = {
   ],
   "serier": [
    {
+    "navn": "Samfund & etik",
+    "tal": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     2,
+     2,
+     0,
+     1,
+     3,
+     3,
+     2,
+     0,
+     1,
+     1,
+     4,
+     1,
+     0,
+     2,
+     2,
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
     "navn": "Lanceringer",
     "tal": [
      0,
@@ -68,41 +103,6 @@ window.LAESERTAL = {
      0,
      0,
      0,
-     0
-    ]
-   },
-   {
-    "navn": "Samfund & etik",
-    "tal": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     1,
-     2,
-     2,
-     0,
-     1,
-     3,
-     3,
-     2,
-     0,
-     1,
-     1,
-     4,
-     1,
-     0,
-     2,
-     2,
-     2,
-     3,
-     1,
      0
     ]
    },
@@ -284,14 +284,14 @@ window.LAESERTAL = {
   ]
  },
  "maaling": "ok",
- "besoeg_i_alt": 33,
- "sidevisninger_i_alt": 41,
+ "besoeg_i_alt": 27,
+ "sidevisninger_i_alt": 33,
  "ai_chat_besoeg": 0,
  "sider": [
   {
    "sti": "/",
-   "besoeg": 30,
-   "visninger": 37
+   "besoeg": 24,
+   "visninger": 29
   },
   {
    "sti": "/artikel/cd69c02bcf747a9e.html",
@@ -317,7 +317,7 @@ window.LAESERTAL = {
  "henvisere": [
   {
    "fra": "direkte",
-   "besoeg": 33
+   "besoeg": 27
   }
  ],
  "ai_chats": [],
@@ -325,13 +325,13 @@ window.LAESERTAL = {
   "/": [
    {
     "fra": "direkte",
-    "besoeg": 30,
-    "visninger": 30
+    "besoeg": 24,
+    "visninger": 24
    },
    {
     "fra": "herfra selv",
     "besoeg": 0,
-    "visninger": 7
+    "visninger": 5
    }
   ],
   "/artikel/cd69c02bcf747a9e.html": [

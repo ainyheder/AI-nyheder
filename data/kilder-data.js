@@ -1,5 +1,5 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-31T02:06:54.783833+00:00",
+ "opdateret": "2026-12-31T13:46:51.057774+00:00",
  "artikler_i_alt": 46,
  "kilder": [
   {
@@ -27,19 +27,9 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 15,
-   "i_listen": 1,
+   "i_listen": 0,
    "som_ekstra": 0,
-   "seneste": [
-    {
-     "rubrik": "Mistral åbner søgemodel for billeder, video og tekst",
-     "dato": "2026-11-30T12:00:18",
-     "foerst_set": "2026-11-30T14:35:18",
-     "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-     "side": "artikel/8e448f26274dfefa.html",
-     "hvor": "forside",
-     "under": ""
-    }
-   ],
+   "seneste": [],
    "overlap": []
   },
   {
@@ -329,7 +319,7 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 14,
+   "i_listen": 15,
    "som_ekstra": 1,
    "seneste": [
     {
@@ -365,6 +355,15 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-30T13:31:08",
      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
      "side": "artikel/ea7c0c461ea19cc5.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "METR undersøgte AI-hack med stramme grænser",
+     "dato": "2026-12-30T07:00:00",
+     "foerst_set": "2026-12-30T13:31:08",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "side": "artikel/dc6d9d015b86cbbc.html",
      "hvor": "forside",
      "under": ""
     },
@@ -437,15 +436,6 @@ window.KILDER_STATUS = {
      "foerst_set": "2026-12-28T15:19:59",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
      "side": "artikel/654bc4c7b6abb121.html",
-     "hvor": "forside",
-     "under": ""
-    },
-    {
-     "rubrik": "Meta kendte risikoen for færre besøg hos udgivere",
-     "dato": "2026-12-24T13:08:03",
-     "foerst_set": "2026-12-24T19:45:46",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "side": "artikel/5249816c3beead87.html",
      "hvor": "forside",
      "under": ""
     }
