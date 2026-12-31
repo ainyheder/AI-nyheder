@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2026-12-31T13:46:51.057774+00:00",
- "artikler_i_alt": 46,
+ "opdateret": "2026-12-31T20:46:43.475449+00:00",
+ "artikler_i_alt": 50,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -181,8 +181,8 @@ window.KILDER_STATUS = {
    "status": "ok",
    "fejl": "",
    "hentet": 10,
-   "i_listen": 12,
-   "som_ekstra": 1,
+   "i_listen": 13,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "ChatGPT får live video med GPT-Live-1.2",
@@ -192,6 +192,24 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-Live-1.2 kan nu se, mens den taler"
+    },
+    {
+     "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+     "dato": "",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini Titanium finder over 100 zero-days"
+    },
+    {
+     "rubrik": "OpenAI finder ukendt matematik bag Riemann-hypotesen",
+     "dato": "2026-12-31T19:27:58",
+     "foerst_set": "2026-12-31T20:46:43",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "side": "artikel/6399d2c290933289.html",
+     "hvor": "forside",
+     "under": ""
     },
     {
      "rubrik": "AI bliver billigere at bruge, dyrere at bygge",
@@ -291,20 +309,15 @@ window.KILDER_STATUS = {
      "side": "artikel/14e346f60a472dd3.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Things taler nu med ChatGPT og Claude",
-     "dato": "2026-12-24T15:00:00",
-     "foerst_set": "2026-12-24T19:45:46",
-     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-     "side": "artikel/92a407871bad7b00.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "OpenAI Blog",
+     1
+    ],
+    [
+     "Google DeepMind",
      1
     ]
    ]
@@ -632,13 +645,46 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Gemini Titanium finder over 100 zero-days",
+     "dato": "2026-12-16T16:00:35",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "side": "artikel/2b3a80b64ce1079c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "TechCrunch AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",
