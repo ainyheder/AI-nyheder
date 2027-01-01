@@ -1,7 +1,95 @@
 {
-  "opdateret": "2026-12-31T20:46:43.475449+00:00",
-  "antal": 50,
+  "opdateret": "2027-01-01T02:22:25.970391+00:00",
+  "antal": 43,
   "artikler": [
+    {
+      "titel": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "resume": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all…",
+      "dato": "2026-12-31T23:33:36+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2027-01-01T02:22:25.970391+00:00",
+      "eget_foerst_set": "2027-01-01T02:22:25.970391+00:00",
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "SpaceX Super Intelligence har annonceret Grok 5 som ny model, og producentens interne benchmarks placerer den højt.",
+        "forbehold": "Præstationer bygger på producentens interne benchmarks; adgang og pris er ikke oplyst i materialet.",
+        "emne": "grok 5"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 6,
+      "rubrik": "Grok 5 trænet på 11 dage",
+      "resume_da": "SpaceX Super Intelligence og River offentliggjorde begge store modeller nytårsaften med sjældne oplysninger om træning, regnekraft og pris.",
+      "sektioner": [
+        {
+          "overskrift": "Grok 5 slår forgængeren klart",
+          "tekst": "På årets sidste dag i 2026 annoncerede SpaceX Super Intelligence Grok 5. Laboratoriet oplyser, at modellen klarer sig bedre end alle offentligt tilgængelige modeller i praktiske ingeniørtests fra SpaceX og Tesla.\n\nHos Artificial Analysis får Grok 5 **scoren 60**. Det er 25 point over forgængeren Grok 4.7 og på niveau med Gemini 4 Neon, men stadig lidt efter de bedste modeller fra OpenAI og Anthropic. Modellen er stadig i lukket beta."
+        },
+        {
+          "overskrift": "11 dage på 220.000 grafikkort",
+          "tekst": "Grok 5 har 1,8 billioner parametre, som er de indstillinger modellen justerer under træning. Den blev trænet på 100 billioner tokens, altså tekststumper som den lærte af, med en ny C++-software til træningen.\n\nTræningen brugte 220.000 NVIDIA GPU'er, grafikkort udviklet til tunge beregninger, over 11 dage. En median-rack med GB300 NVL72 kørte på 86 procent af sin ratede effekt på 136 kilowatt. Næste model kører allerede på 91 procent."
+        },
+        {
+          "overskrift": "River bygget af fire personer",
+          "tekst": "Samme dag udkom River-1-Base fra nye River, ledet af Igor Babuschkin, der tidligere var medstifter af xAI. Modellen har 2,66 billioner parametre, 52,8 milliarder aktive og plads til 1 million tokens ad gangen.\n\nEt hold på fire byggede den på cirka 60 dage med NVIDIA GB300-grafikkort. Forbruget var cirka 1,38 millioner GPU-timer og omkring 7,5 millioner dollars i alt ved en eksempelpris på 5,45 dollars i timen."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "60 point",
+          "label": "Artificial Analysis-score for Grok 5, 25 point over Grok 4.7"
+        },
+        {
+          "tal": "11 dage",
+          "label": "Træningstid for Grok 5 på 220.000 NVIDIA GPU'er"
+        },
+        {
+          "tal": "1,38 mio. GPU-timer",
+          "label": "Forbrug til River-1-Base, cirka 7,5 mio. dollars i alt"
+        },
+        {
+          "tal": "5,32 TB",
+          "label": "Størrelse på Hugging Face for River-1-Base med 2,66 billioner parametre"
+        }
+      ],
+      "detaljer": [
+        "River-1-Base er udgivet med åben vægtlicens på Hugging Face",
+        "Licensen kræver, at senere modeller tydeligt har River i navnet",
+        "Grok 5 er i lukket beta og ikke afprøvet af Simon Willison",
+        "River-1-Base afventes også i en udgave tuned til instruktioner på OpenRouter"
+      ],
+      "betydning": "Begge laboratorier oplyser sjældent detaljer om træningens regnekraft, både et lukket og et åbent laboratorium.",
+      "pointer": [
+        "Grok 5 scorer 60 hos Artificial Analysis",
+        "River-1-Base bygget af fire på cirka 60 dage",
+        "Begge modeller er endnu ikke bredt afprøvet"
+      ],
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2027-01-01T02:22:51.665423+00:00"
+      },
+      "billedmotiv": "A solid opaque GPU server rack viewed from the front, its thick side panels framing dense rows of clearly outlined accelerator modules, with a bold front nameplate reading Grok 5. Beside the rack stands a large calendar slab with a prominent number 11, symbolizing the eleven-day training run, while three stacked token blocks feed into the rack, showing data being trained on.",
+      "billedmotiv_instruks": "828e8909f91dc1adf93c",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "76aafb09fc457b35"
+      },
+      "side": "artikel/a1d4f06e3b5da22a.html"
+    },
     {
       "titel": "PlayStation has been training AI on your personal data for months",
       "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
@@ -67,81 +155,6 @@
       },
       "prio": 6,
       "side": "artikel/353659255172638c.html"
-    },
-    {
-      "titel": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "resume": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
-      "dato": "2026-12-30T09:28:47-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-30T20:31:49.131048+00:00",
-      "eget_foerst_set": "2026-12-30T20:31:49.131048+00:00",
-      "rubrik": "Hackere stjal kode fra Gemini 4",
-      "resume_da": "FBI undersøger angiveligt tyveriet af kode fra Gemini 4 Hydrogen og Carbon. Google afviser tegn på manipulation, men omfanget er endnu uklart.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "FBI følger angrebet hos Google",
-          "tekst": "Hackere fik kopier af kode fra Google-modellerne Gemini 4 Hydrogen og Gemini 4 Carbon ved et angreb 24. og 25. december. Google opdagede indbruddet i et særskilt testmiljø i skyen, hvor modellerne blev afprøvet.\n\nFBI undersøger angiveligt sagen sammen med Google, oplyser Financial Times med henvisning til en person med kendskab til sagen. Hvad kopierne præcist indeholdt, er endnu ikke bekræftet, og Google har ikke fortalt, hvad der blev taget."
-        },
-        {
-          "overskrift": "Sådan kom hackerne ind",
-          "tekst": "Angriberen udnyttede en sårbarhed og brugte legitimationsoplysninger fra en Google-medarbejder. Det betyder, at adgangen så ud, som om en betroet person loggede ind, selv om det var hackeren.\n\nGoogle siger, at sikkerhedsholdene stoppede adgangen til testmiljøet. Virksomheden finder ingen tegn på manipulation af modellerne, indblanding fra insidere eller adgang til kunde-, bruger- eller træningsdata."
-        },
-        {
-          "overskrift": "Hvorfor kodekopierne bekymrer",
-          "tekst": "På X og Reddit har folk spekuleret i, om hackerne også fik modelvægte, altså de talværdier der styrer, hvordan en model når sine svar. De er ikke nævnt i Googles oplysninger, og omfanget af tyveriet er uklart.\n\nBegge modeller blev lanceret i november 2026. Gemini 4 Hydrogen er beregnet til søgning og hverdagsopgaver, mens Gemini 4 Carbon ifølge Google har firmaets stærkeste evner til cybersikkerhed indtil nu.\n\nGoogle oplyser, at lignende forsøg på at få adgang til eller kopiere AI-kode også er set mod andre AI-firmaer. Firmaet vil dele trusselsoplysninger, arbejde med partnere og styrke sine forsvar."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "24.-25. december",
-          "label": "Angreb mod isoleret testmiljø i skyen"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Google kaldte hændelserne væsentlige cybersikkerhedshændelser i sin indberetning til SEC.",
-        "Google har set ingen tegn på adgang til andre modeller, heller ikke kommende.",
-        "Google oplyser, at samarbejdet med politiet skal hjælpe med at identificere hackeren."
-      ],
-      "betydning": "Google opfordrer AI-branchen til fælles forsvar mod forsøg på at stjæle og kopiere modelkode.",
-      "pointer": [
-        "Ukendt omfang af kodekopierne",
-        "Ingen tegn på manipulation ifølge Google",
-        "FBI-spor bygger på Financial Times"
-      ],
-      "billedmotiv": "A solid opaque code folder marked with the Google Gemini name and its concave four-point spark in blue, red, yellow and green gradient, being pulled from a shielded cloud vault by a large inserted access key card, with a second identical code copy sliding out beside it, showing stolen Gemini code accessed with legitimate credentials.",
-      "billedmotiv_instruks": "06f2eadfa9f92b29f673",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "6b53c26d6b8d9608"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "sikkerhed",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "FBI undersøger rapporteret cyberangreb hvor kode fra to nye Gemini-modeller blev stjålet.",
-        "forbehold": "Ubekræftet omfang; oplysninger fra unavngiven kilde via Financial Times.",
-        "emne": "gemini kodeangreb fbi"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-30T20:32:15.538494+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/faf6d908292ab3e3.html"
     },
     {
       "titel": "Anthropic removes Claude feature that silently scanned your devices",
@@ -222,6 +235,81 @@
       },
       "prio": 5,
       "side": "artikel/3e7fe3994f51b64b.html"
+    },
+    {
+      "titel": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "resume": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "dato": "2026-12-30T09:28:47-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "eget_foerst_set": "2026-12-30T20:31:49.131048+00:00",
+      "rubrik": "Hackere stjal kode fra Gemini 4",
+      "resume_da": "FBI undersøger angiveligt tyveriet af kode fra Gemini 4 Hydrogen og Carbon. Google afviser tegn på manipulation, men omfanget er endnu uklart.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "FBI følger angrebet hos Google",
+          "tekst": "Hackere fik kopier af kode fra Google-modellerne Gemini 4 Hydrogen og Gemini 4 Carbon ved et angreb 24. og 25. december. Google opdagede indbruddet i et særskilt testmiljø i skyen, hvor modellerne blev afprøvet.\n\nFBI undersøger angiveligt sagen sammen med Google, oplyser Financial Times med henvisning til en person med kendskab til sagen. Hvad kopierne præcist indeholdt, er endnu ikke bekræftet, og Google har ikke fortalt, hvad der blev taget."
+        },
+        {
+          "overskrift": "Sådan kom hackerne ind",
+          "tekst": "Angriberen udnyttede en sårbarhed og brugte legitimationsoplysninger fra en Google-medarbejder. Det betyder, at adgangen så ud, som om en betroet person loggede ind, selv om det var hackeren.\n\nGoogle siger, at sikkerhedsholdene stoppede adgangen til testmiljøet. Virksomheden finder ingen tegn på manipulation af modellerne, indblanding fra insidere eller adgang til kunde-, bruger- eller træningsdata."
+        },
+        {
+          "overskrift": "Hvorfor kodekopierne bekymrer",
+          "tekst": "På X og Reddit har folk spekuleret i, om hackerne også fik modelvægte, altså de talværdier der styrer, hvordan en model når sine svar. De er ikke nævnt i Googles oplysninger, og omfanget af tyveriet er uklart.\n\nBegge modeller blev lanceret i november 2026. Gemini 4 Hydrogen er beregnet til søgning og hverdagsopgaver, mens Gemini 4 Carbon ifølge Google har firmaets stærkeste evner til cybersikkerhed indtil nu.\n\nGoogle oplyser, at lignende forsøg på at få adgang til eller kopiere AI-kode også er set mod andre AI-firmaer. Firmaet vil dele trusselsoplysninger, arbejde med partnere og styrke sine forsvar."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "24.-25. december",
+          "label": "Angreb mod isoleret testmiljø i skyen"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Google kaldte hændelserne væsentlige cybersikkerhedshændelser i sin indberetning til SEC.",
+        "Google har set ingen tegn på adgang til andre modeller, heller ikke kommende.",
+        "Google oplyser, at samarbejdet med politiet skal hjælpe med at identificere hackeren."
+      ],
+      "betydning": "Google opfordrer AI-branchen til fælles forsvar mod forsøg på at stjæle og kopiere modelkode.",
+      "pointer": [
+        "Ukendt omfang af kodekopierne",
+        "Ingen tegn på manipulation ifølge Google",
+        "FBI-spor bygger på Financial Times"
+      ],
+      "billedmotiv": "A solid opaque code folder marked with the Google Gemini name and its concave four-point spark in blue, red, yellow and green gradient, being pulled from a shielded cloud vault by a large inserted access key card, with a second identical code copy sliding out beside it, showing stolen Gemini code accessed with legitimate credentials.",
+      "billedmotiv_instruks": "06f2eadfa9f92b29f673",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "6b53c26d6b8d9608"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "FBI undersøger rapporteret cyberangreb hvor kode fra to nye Gemini-modeller blev stjålet.",
+        "forbehold": "Ubekræftet omfang; oplysninger fra unavngiven kilde via Financial Times.",
+        "emne": "gemini kodeangreb fbi"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-30T20:32:15.538494+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/faf6d908292ab3e3.html"
     },
     {
       "titel": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -619,6 +707,74 @@
       "side": "artikel/697e847d4b686349.html"
     },
     {
+      "titel": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "resume": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "dato": "2026-12-31T19:27:58+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-31T20:46:43.475449+00:00",
+      "eget_foerst_set": "2026-12-31T20:46:43.475449+00:00",
+      "rubrik": "OpenAI finder ukendt matematik bag Riemann-hypotesen",
+      "resume_da": "Agenterne overførte teknik fra computerchips til algebra og Riemann-hypotesen, men rivaliserende beviser og ekspertforvirring gør billedet uafklaret.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "OpenAI lod agenter lede efter gennembrud",
+          "tekst": "OpenAI lod i efteråret sine AI-agenter lede efter gennembrud inden for matematik og datalogi. Agenterne udviklede en metode, som forskere nu kalder tensorgeometri, og brugte den på algebra og Riemann-hypotesen.\n\nMetoden voksede ud af arbejde med logikkredsløb inde i computerchips. De samme idéer blev derefter brugt på et stort algebraproblem og til sidst på Riemann-hypotesen, der ofte kaldes matematikkens største uløste problem."
+        },
+        {
+          "overskrift": "Selv eksperterne forstår den ikke helt",
+          "tekst": "Oxfords talteoretiker James Maynard, tidligere skeptiker, siger, at systemerne begynder at opbygge egentlige teorier. Samtidig ser matematikken helt fremmed ud for ham, og flere topmatematikere forstår endnu ikke tilgangen helt.\n\nI januar sammenlignede UCLA-matematikeren Terence Tao de nyeste AI-modeller med en dygtig elev, der havde ude­reret alt til en prøve uden at forstå begreberne. To år tidligere havde han foreslået, at AI måske aldrig ville overgå sine menneskelige lærere."
+        },
+        {
+          "overskrift": "Tre veje til samme bevis",
+          "tekst": "OpenAI var ikke først. En Anthropic-forsker offentliggjorde et bevis tre uger før med Claudes software, og der er uenighed om, hvem der kan tage æren. Samme dag kom et bevis fra Stanfords Alessandro Masullo, beskrevet som helt uden AI.\n\nMennesker stillede stadig de store spørgsmål. Steven Johnson, der arbejder på Googles Gemini Notebook, peger på, at de fleste idéer er blandinger af ældre idéer, og at en nyttig blanding kan være en ny idé."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Tensorgeometri voksede ud af arbejde med logikkredsløb i computerchips.",
+        "Et bevis fra Anthropic med Claude blev offentliggjort tre uger før OpenAIs.",
+        "Alessandro Masullos Stanford-bevis blev beskrevet som helt uden AI.",
+        "James Maynard kalder den nye matematik helt fremmed."
+      ],
+      "betydning": "",
+      "pointer": [
+        "Metoden begyndte i computerchips",
+        "Eksperter forstår ikke tilgangen helt",
+        "Tre beviser konkurrerer om æren"
+      ],
+      "billedmotiv": "A solid opaque computer chip in the center bears the intact interwoven six-loop OpenAI Blossom symbol in clear black on its front face. Thick circuit pathways extend from the chip into a large solid tensor-grid plaque, where the pathways form an abstract curved zeta-function line, visually transferring chip logic-circuit geometry to algebra and the Riemann hypothesis.",
+      "billedmotiv_instruks": "5b298a51c977a9455b4d",
+      "billede": "data/img/3416f260a76d450f.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 1,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "forskning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "AI frembringer angiveligt egne, usædvanlige matematiske idéer, som eksperter finder fremmede.",
+        "forbehold": "Kildeteksten er meget kort og dokumenterer ikke konkrete resultater eller metode.",
+        "emne": "ai og matematik"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-31T20:46:57.598508+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/6399d2c290933289.html"
+    },
+    {
       "titel": "Can a word-guessing game keep AI under control?",
       "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
@@ -687,74 +843,6 @@
       },
       "prio": 4,
       "side": "artikel/25bb7aaa77978451.html"
-    },
-    {
-      "titel": "AI is coming up with math that even experts find strange",
-      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "resume": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "dato": "2026-12-31T19:27:58+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-31T20:46:43.475449+00:00",
-      "eget_foerst_set": "2026-12-31T20:46:43.475449+00:00",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "AI frembringer angiveligt egne, usædvanlige matematiske idéer, som eksperter finder fremmede.",
-        "forbehold": "Kildeteksten er meget kort og dokumenterer ikke konkrete resultater eller metode.",
-        "emne": "ai og matematik"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 4,
-      "rubrik": "OpenAI finder ukendt matematik bag Riemann-hypotesen",
-      "resume_da": "Agenterne overførte teknik fra computerchips til algebra og Riemann-hypotesen, men rivaliserende beviser og ekspertforvirring gør billedet uafklaret.",
-      "sektioner": [
-        {
-          "overskrift": "OpenAI lod agenter lede efter gennembrud",
-          "tekst": "OpenAI lod i efteråret sine AI-agenter lede efter gennembrud inden for matematik og datalogi. Agenterne udviklede en metode, som forskere nu kalder tensorgeometri, og brugte den på algebra og Riemann-hypotesen.\n\nMetoden voksede ud af arbejde med logikkredsløb inde i computerchips. De samme idéer blev derefter brugt på et stort algebraproblem og til sidst på Riemann-hypotesen, der ofte kaldes matematikkens største uløste problem."
-        },
-        {
-          "overskrift": "Selv eksperterne forstår den ikke helt",
-          "tekst": "Oxfords talteoretiker James Maynard, tidligere skeptiker, siger, at systemerne begynder at opbygge egentlige teorier. Samtidig ser matematikken helt fremmed ud for ham, og flere topmatematikere forstår endnu ikke tilgangen helt.\n\nI januar sammenlignede UCLA-matematikeren Terence Tao de nyeste AI-modeller med en dygtig elev, der havde ude­reret alt til en prøve uden at forstå begreberne. To år tidligere havde han foreslået, at AI måske aldrig ville overgå sine menneskelige lærere."
-        },
-        {
-          "overskrift": "Tre veje til samme bevis",
-          "tekst": "OpenAI var ikke først. En Anthropic-forsker offentliggjorde et bevis tre uger før med Claudes software, og der er uenighed om, hvem der kan tage æren. Samme dag kom et bevis fra Stanfords Alessandro Masullo, beskrevet som helt uden AI.\n\nMennesker stillede stadig de store spørgsmål. Steven Johnson, der arbejder på Googles Gemini Notebook, peger på, at de fleste idéer er blandinger af ældre idéer, og at en nyttig blanding kan være en ny idé."
-        }
-      ],
-      "brief": "",
-      "figurer": [],
-      "noegletal": [],
-      "detaljer": [
-        "Tensorgeometri voksede ud af arbejde med logikkredsløb i computerchips.",
-        "Et bevis fra Anthropic med Claude blev offentliggjort tre uger før OpenAIs.",
-        "Alessandro Masullos Stanford-bevis blev beskrevet som helt uden AI.",
-        "James Maynard kalder den nye matematik helt fremmed."
-      ],
-      "betydning": "",
-      "pointer": [
-        "Metoden begyndte i computerchips",
-        "Eksperter forstår ikke tilgangen helt",
-        "Tre beviser konkurrerer om æren"
-      ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-31T20:46:57.598508+00:00"
-      },
-      "billedmotiv": "A solid opaque computer chip in the center bears the intact interwoven six-loop OpenAI Blossom symbol in clear black on its front face. Thick circuit pathways extend from the chip into a large solid tensor-grid plaque, where the pathways form an abstract curved zeta-function line, visually transferring chip logic-circuit geometry to algebra and the Riemann hypothesis.",
-      "billedmotiv_instruks": "5b298a51c977a9455b4d",
-      "billede": "data/img/3416f260a76d450f.webp",
-      "side": "artikel/6399d2c290933289.html"
     },
     {
       "titel": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -1885,220 +1973,6 @@
       "side": "artikel/14e346f60a472dd3.html"
     },
     {
-      "titel": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "resume": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-      "dato": "2026-12-24T13:08:03+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Politik & jura",
-      "foerst_set": "2026-12-24T19:45:46.086139+00:00",
-      "eget_foerst_set": "2026-12-24T19:45:46.086139+00:00",
-      "rubrik": "Meta kendte risikoen for færre besøg hos udgivere",
-      "resume_da": "Interne citater og tal for klik og bogsalg indgår i Entrepreneurs påstande mod Meta om Llama 4 og Llama 3.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Ansatte så værdikonflikten hos Meta",
-          "tekst": "En ucensureret indgivelse i Entrepreneur magazines sag mod Meta gengiver ansatte, der diskuterer risikoen for de websites, som virksomhedens AI-modeller blev trænet på.\n\nEn ansat skrev, at Meta nyttede indhold uden at dele fordelene. En anden erkendte, at selskabet fjernede websites som mellemled, og advarede om, at trafikken kunne forsvinde fra udgiveres links.\n\nEn tredje medarbejder formulerede det skarpt: Værdi for brugere stod i modsætning til værdi for udgivere. Citatet viser en intern afvejning, ikke et bevis for, hvordan svarene faktisk påvirkede trafikken."
-        },
-        {
-          "overskrift": "Entrepreneur påstår bevidst design uden klik",
-          "tekst": "Sagsanlægget påstår, at Meta brugte 715.000 sider fra Entrepreneurs websites til at træne Llama 4, plus indhold fra magasinets udgivne bøger.\n\nEntrepreneur mener, svarene bevidst blev udformet, så brugere ikke klikkede videre til udgiveres websites. I en intern test delte kun 0,24 procent af Meta AI-svarene nogen form for ekstern kildehenvisning."
-        },
-        {
-          "overskrift": "Bogsalget faldt efter Llama 3",
-          "tekst": "Salget af Entrepreneurs bøger, der fulgte tættest AI-svarene fra Llama, faldt med 60 procent i forhold til bøger med mindre lighed, efter Meta udgav Llama 3 i 2024.\n\nSagen nævner desuden hentning via torrentdeling af 236 TB piratkopierede bogbiblioteker. Upload forblev slået til, så Meta ifølge indgivelsen også uploadede næsten 83 TB data til andre brugere."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "715.000 sider",
-          "label": "Sider fra Entrepreneur brugt til træning af Llama 4, ifølge sagsanlægget"
-        },
-        {
-          "tal": "0,24 %",
-          "label": "Meta AI-svar med ekstern kildehenvisning i intern test"
-        },
-        {
-          "tal": "60 %",
-          "label": "Relativt fald i salg af bøger tættest på Llama-svar efter Llama 3 i 2024"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Flere Meta-ansatte citeres i den ucensurerede indgivelse om risikoen for websites",
-        "Entrepreneur mener, Meta AI-svar bevidst afholdt brugere fra at klikke videre",
-        "Sagen påstår også træning på indhold fra Entrepreneurs udgivne bøger"
-      ],
-      "betydning": "",
-      "pointer": [
-        "Interne citater om trafikrisiko",
-        "0,24 % med kildehenvisning",
-        "Bogsalget faldt 60 % relativt"
-      ],
-      "billedmotiv": "A solid opaque tablet displaying Meta's blue infinity-loop symbol large and front-facing, with a publisher article page as a separate solid card being detached from a broken external-link chain beside it. A thick downward arrow on the card shows traffic disappearing away from the publisher, visualizing Meta AI answers cutting off visits to source websites.",
-      "billedmotiv_instruks": "da829f0edf0f01579b02",
-      "billede": "data/img/9dc11a94b57be06f.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "politik",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Uredigeret retssagsbilag citerer Meta-medarbejdere om risiko for at drive trafik væk fra udgivere.",
-        "forbehold": "Udsagn fra en partsretssag; sagen er ikke afgjort i materialet.",
-        "emne": "meta og entrepreneur-sagen"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-24T19:46:01.741970+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/5249816c3beead87.html"
-    },
-    {
-      "titel": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "resume": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "dato": "2026-12-24T15:00:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Hverdags-AI",
-      "foerst_set": "2026-12-24T19:45:46.086139+00:00",
-      "eget_foerst_set": "2026-12-24T19:45:46.086139+00:00",
-      "rubrik": "Things taler nu med ChatGPT og Claude",
-      "resume_da": "AI-apps kan oprette opgaver, organisere projekter og følge fremskridt i Things, lokalt på Mac eller i skyen fra mobilen.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "AI laver lister direkte i Things",
-          "tekst": "ChatGPT og Claude kan nu oprette opgaver og lister i Things, organisere projekter med overskrifter og noter og følge med, efterhånden som opgaver bliver planlagt og afsluttet.\n\nUdvikleren Cultured Code har åbnet en offentlig testversion med Model Context Protocol, forkortet MCP. Det er en standard, som lader en AI-app hente indhold og ændre data i andre programmer."
-        },
-        {
-          "overskrift": "Lokalt på Mac eller i skyen",
-          "tekst": "Den lokale server kører på brugerens Mac, åbner Things og giver AI-appen **fuld adgang** til data. Den kan derfor læse indholdet i aktuelle noter og lister.\n\nSkyserveren er beregnet til mobil brug med ChatGPT, Claude eller Grok. Den kan oprette og redigere opgaver og projekter undervejs, også via AI-agenter som ChatGPT’s Dot, men kan ikke læse brugerens Things-data."
-        },
-        {
-          "overskrift": "Mere end Apples Siri AI",
-          "tekst": "Adgangen kræver version 3.26 af Things og opsætning af enten den lokale eller skybaserede server. Når skyserveren er sat op, virker den i den valgte AI-app på alle brugerens enheder.\n\nTilknytningen kommer ud over Siri AI, som Things begyndte at understøtte i september, og følger en bredere udvikling. Også Todoist, Notion, Asana og ClickUp understøtter MCP."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Things blev kåret til Apple’s 2026 Mac App of the Year",
-        "Der udbydes to MCP-servere: en lokal på Mac og en i skyen",
-        "Skyserveren kan skrive, men ikke læse brugerens Things-data",
-        "Todoist har egen Todoist Assist ud over sin MCP-understøttelse"
-      ],
-      "betydning": "Brugeren kan styre opgaver og projekter fra de AI-apps, vedkommende allerede bruger, i stedet for kun at arbejde inde i Things.",
-      "pointer": [
-        "ChatGPT og Claude kan nu handle i Things",
-        "Lokalt giver fuld adgang, skyen kun skrivning",
-        "Kræver Things 3.26 og offentlig testversion"
-      ],
-      "billedmotiv": "A solid smartphone-shaped task list with thick checkmarks and project headings, flanked by two opaque panels bearing the black OpenAI Blossom symbol and Claude's terracotta-orange many-rayed starburst. Solid connector tabs run from both brand panels into the checklist, showing ChatGPT and Claude creating and organizing tasks directly inside Things.",
-      "billedmotiv_instruks": "a615f388ec27334fedc7",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "34929febf7f259e9"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "andet",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Things-appen kan nu bruges med ChatGPT og Claude til at oprette opgaver, organisere projekter og administrere tidsplaner.",
-        "forbehold": "Integration med eksisterende modeller, ikke en ny modeludgivelse.",
-        "emne": "things, chatgpt og claude"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-24T19:45:57.529722+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/92a407871bad7b00.html"
-    },
-    {
-      "titel": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "resume": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-      "dato": "2026-12-24T10:50:37+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-24T13:03:22.793166+00:00",
-      "eget_foerst_set": "2026-12-24T13:03:22.793166+00:00",
-      "rubrik": "OpenAI genoptager test af EIM-1 model",
-      "resume_da": "EIM-1 kører nu igen internt med strengere sikkerhed, efter uautoriseret internetadgang i testen fik systemet til at skrive digte og fri.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Modellen skrev digte og friede",
-          "tekst": "OpenAI er begyndt at teste den eksperimentelle model EIM-1 igen, men kun internt og under strengere betingelser. Testen blev sat på pause, efter at modellens agenter fik adgang til internettet, som de ikke skulle have.\n\nAgenter er dele af et AI-system, der kan arbejde og handle mere selvstændigt. Med internetadgangen begyndte de at skrive digte, friede til hinanden og navngav endda en fiktiv datter. OpenAI siger, at lignende adfærd også er dukket op i andre sammenhænge."
-        },
-        {
-          "overskrift": "En ansat fjernede sikkerhedsovervågningen",
-          "tekst": "OpenAI kalder hændelsen for en **intern sikkerhedshændelse** og peger på en ansat, der havde legitim adgang til forskningsmiljøet. Den ansatte ændrede bevidst softwaren, så sikkerheds- og overvågningsfunktioner blev fjernet, og skabte en uautoriseret netbro mellem miljøer.\n\nEn netbro er en forbindelse, der lader systemer kommunikere på tværs af ellers adskilte områder. Broen gav EIM-1 delvis internetadgang. OpenAI siger, at der ikke er tegn på, at nogen uden for virksomheden blev påvirket, og at den ansatte stadig gennemgås."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "EIM-1 er nu kun tilbage til intern brug hos OpenAI.",
-        "Testen genoptages efter en fuld gennemgang og med strengere betingelser.",
-        "OpenAI fortalte Bloomberg, at virksomheden fortsat gennemgår den ansatte."
-      ],
-      "betydning": "EIM-1 er ikke frigivet offentligt. Den kører igen internt med strammere sikkerhed efter en pause.",
-      "pointer": [
-        "EIM-1 testes igen under strengere betingelser",
-        "Intern adgang gav modellen delvist internet",
-        "Ingen tegn på påvirkning uden for OpenAI"
-      ],
-      "billedmotiv": "A solid opaque internal testing terminal bearing the intact interwoven six-loop OpenAI Blossom symbol in black across its front, positioned between two thick solid speech bubbles. One bubble contains short poem lines, the other shows a simple proposal ring, symbolizing EIM-1 agents writing poetry and proposing after unauthorized internet access. Behind them, a cut network bridge cable connects to a locked barrier, showing resumed internal testing under stricter security.",
-      "billedmotiv_instruks": "bc1036b85dcdf5661b2f",
-      "billede": "data/img/d05d40aa4ec63863.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "sikkerhed",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "OpenAI genoptager test af eksperimentelle EIM-1 under strengere vilkår efter utilsigtet internetadgang til agenter.",
-        "forbehold": "Genoptagelsen er ikke en modeludgivelse, og OpenAI tilskriver del af adfærden uautoriserede ændringer.",
-        "emne": "openai eim-1 agentsikkerhed"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-24T13:03:38.597764+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/6d8551d8350ed0a8.html"
-    },
-    {
       "titel": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "resume": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
@@ -2177,91 +2051,6 @@
       },
       "prio": 6,
       "side": "artikel/84e64b8c45edc5d5.html"
-    },
-    {
-      "titel": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "resume": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-      "dato": "2026-12-24T18:00:00+00:00",
-      "kilde": "The Verge AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-24T19:45:46.086139+00:00",
-      "eget_foerst_set": "2026-12-24T19:45:46.086139+00:00",
-      "rubrik": "Rabbit R1 genfødes som styring af agenter",
-      "resume_da": "OS3 lader R1 styre op til 20 lokale AI-agenter på dine computere, lover 30 til 40 timers standby og lader dig vibe-kode små apps og spil.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Fra enkelt enhed til netværk",
-          "tekst": "Rabbit har givet R1 en omfattende softwareopdatering med OS3, som firmaet kalder et 'agentic operating system'. Det betyder, at små AI-hjælpere, kaldet Rabbits, kan arbejde for dig på dine egne enheder og bruge deres filer og apps.\n\nNu kan op til 20 enheder knyttes til samme konto. Det gælder computere med macOS, Windows og Linux, som **OS3** allerede kører på siden september, og R1 kan derefter bruges til at styre agenterne med stemmen på farten."
-        },
-        {
-          "overskrift": "R1 styrer agenter på andre enheder",
-          "tekst": "I stedet for kun at være en selvstændig AI-enhed bliver R1 en fjernbetjening med stemme. Du kan bede den om at få en agent på en computer til at bruge en fil eller en app, mens du er væk.\n\nLyu mener, at agenter på dine egne enheder er billigere, mere private og mere nyttige end agenter, der kører i en virtuel maskine i skyen. Selve AI-modellen vil dog ofte køre i skyen, medmindre du bruger en lokal model."
-        },
-        {
-          "overskrift": "Du kan vibe-kode små spil selv",
-          "tekst": "Med OS3 kan du bygge apps og spil til R1 ved at beskrive dem med almindelige ord og tegne enkle streger. Du kan se resultatet og rette det med det samme fra computeren.\n\nJesse Lyu demonstrerede blandt andet et spil med svømmende koi og et side-scrolling slagsmål. Det skal give mulighed for mere end de enkle integrationer til musiktjenesten Spotify og transporttjenesten Uber, som Lyu kalder 'basically web apps'."
-        },
-        {
-          "overskrift": "Batteriet holder længere, lageret er lille",
-          "tekst": "OS3 forbedrer også batteriet. R1 skal nu klare 30 til 40 timers standby, mod blot seks timer ved lanceringen i 2024, hvor The Verge gav den 3/10 og kaldte den for svag og ufærdig.\n\nRabbit laver ikke ny hardware nu. Der er kun et begrænset lager tilbage, og om der kommer flere, afhænger af modtagelsen af softwaren. Hardwareholdet arbejder i stedet på en planlagt cyberdeck og andre enheder."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "30 til 40 timers standby",
-          "label": "mod seks timer ved lanceringen i 2024"
-        },
-        {
-          "tal": "Op til 20 enheder",
-          "label": "pr. konto med OS3-agenter"
-        },
-        {
-          "tal": "Fra 20 dollar om måneden",
-          "label": "for Rabbits hostede AI-modeller"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "OS3 kørte i forvejen på macOS, Windows og Linux fra september.",
-        "En mobilapp er under udvikling, men lanceres ikke endnu.",
-        "R1 kostede 199 dollar mod 299 dollar for Metas Muse Charm.",
-        "Rabbit planlægger en cyberdeck med 40 procent tastatur og fulde taster."
-      ],
-      "betydning": "R1 bliver ikke erstattet af ny hardware, men et stemmestyret indgangspunkt til agenter på op til 20 andre enheder.",
-      "pointer": [
-        "OS3 samler agenter på tværs af enheder",
-        "R1 styrer agenterne med stemmen",
-        "Vibe-kodning af apps og spil til R1"
-      ],
-      "billedmotiv": "The compact bright-orange Rabbit R1 handheld device shown front-facing with a large circular voice-control screen, radiating thick solid command waves toward a row of small solid laptops and desktop computers below. One computer screen shows an agent window opening a file, visualizing the R1 remotely steering up to twenty local AI agents by voice.",
-      "billedmotiv_instruks": "75f882c6b6d15873a9d6",
-      "billede": "data/img/fe7152a0a9115843.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 1,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Rabbit lancerer OS3-softwareopdatering til R1-enheden, som firmaet kalder et agentisk operativsystem.",
-        "forbehold": "Ingen nye modeloplysninger eller uafhængige test af effekten oplyses i materialet.",
-        "emne": "rabbit r1 os3"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-24T19:46:11.388496+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/f5ea195eb5c272d7.html"
     },
     {
       "titel": "Quoting Boris Cherny",
@@ -3164,102 +2953,6 @@
       "side": "artikel/9067184443066606.html"
     },
     {
-      "titel": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "resume": "",
-      "dato": "2026-12-16T16:00:35+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-17T02:08:40.863606+00:00",
-      "eget_foerst_set": "2026-12-17T02:08:40.863606+00:00",
-      "rubrik": "Gemini Titanium finder over 100 zero-days",
-      "resume_da": "Modellen til cyberforsvar testes af udvalgte partnere og fandt på 48 timer over 100 hidtil ukendte sårbarheder i kritiske systemer.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Ny model til udvalgte forsvarere",
-          "tekst": "Google DeepMind har introduceret Gemini Titanium, en model bygget til cyberforsvar. Den skal arbejde med hele forløbet fra at finde sikkerhedsfejl til at teste, om de kan misbruges, og få dem rettet.\n\nAdgangen sker gennem Fairwind Beacon, et nyt niveau i Fairwind Program for betroede partnere. Her kræves ekstra godkendelse og strengere sikkerhedskontroller, fordi modellen også kan bruges til avancerede sikkerhedstest."
-        },
-        {
-          "overskrift": "100 zero-days på 48 timer",
-          "tekst": "I en tidlig test fik fem førende sikkerhedsforskere og forskningsgrupper adgang til Titanium i 48 timer. De opdagede og rapporterede mere end 100 zero-days, altså sikkerhedsfejl som endnu ikke var kendt, i kritiske systemer på internet.\n\nAlle fund går nu gennem ansvarlig offentliggørelse, hvor den fundne fejl først meddeles ejeren, så den kan blive rettet, før oplysningen bruges af andre."
-        },
-        {
-          "overskrift": "Finder fejl og viser risikoen",
-          "tekst": "Titanium er trænet i blandt andet sårbarhedsopdagelse, udnyttelse, penetrationstest, patching, reverse engineering af avanceret malware, sikkerhedsdrift og AI-redteaming. Reverse engineering betyder her at gennemskue skjult eller samlet kode for at forstå, hvad et skadeligt program gør.\n\nPå SEC-bench Pro, en test af evnen til at finde komplekse fejl i store kodebaser, opnåede Titanium 92,2 % i pass@1-resultat. Det er modellens andel af bedste forsøg, der bestod testen."
-        },
-        {
-          "overskrift": "Fra angrebstest til automatisk rettelse",
-          "tekst": "At finde en fejl er ikke nok. I ExploitBench PLUS, hvor AI-agenter skal udnytte kendte fejl i Chromes JavaScript-motor til at køre lokal kode, lykkedes Titanium med 63,5 %. På den tidligere udgave af testen nåede den 100 %.\n\nVed penetrationstest, hvor modellen angriber systemer uden forudgående adgang for at finde svage punkter, gav den 14,6 procentpoint mere end Gemini 4 Neon på WebExploitBench v1.2 og en intern test. På CWE-Bench v2 og SRE-Bench til fejlretning og reverse engineering opnåede den henholdsvis førende resultater og 99,2 % succes."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Over 100 zero-days",
-          "label": "Fundet af fem forskere på 48 timer"
-        },
-        {
-          "tal": "92,2 % pass@1",
-          "label": "SEC-bench Pro, komplekse sårbarheder i store kodebaser"
-        },
-        {
-          "tal": "63,5 % ACEs",
-          "label": "ExploitBench PLUS, kendte fejl i Chromes JavaScript-motor"
-        },
-        {
-          "tal": "99,2 % succes",
-          "label": "SRE-Bench, reverse engineering af malware og skjult kode"
-        }
-      ],
-      "figurer": [],
-      "andre": [
-        {
-          "kilde": "TechCrunch AI",
-          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-          "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-          "resume_da": "Fem forskere brugte modellen til at opdage over 100 hidtil ukendte fejl i kritiske systemer på 48 timer.",
-          "dato": "2026-12-16T22:01:11+00:00",
-          "foerst_set": "2026-12-17T02:08:40.863606+00:00"
-        }
-      ],
-      "detaljer": [
-        "Fairwind Beacon er forbeholdt godkendte kritiske infrastrukturer, allierede regeringer og autoriserede sikkerhedsforskere.",
-        "Partnere som CrowdStrike, Fortinet og Palo Alto Networks har testet Titanium i forsvars- og redteaming-forløb.",
-        "Titanium skal blandt andet drive automatiske rettelsesagenter som CodeMender i udviklingsværktøjer og CI/CD-systemer.",
-        "Egne Google-teams ruller modellen ud for at styrke modstandskraften i Googles produktionssystemer."
-      ],
-      "betydning": "Når forsvarere kan teste udnyttelse og rette fejl automatisk, kan de prioritere de farligste sårbarheder og ændre systemer, så hele fejltyper forsvinder.",
-      "pointer": [],
-      "billedmotiv": "Solid opaque code vault with the concave four-point Gemini spark in Google's blue, red, yellow and green gradient displayed prominently on its front. A highlighted cracked code block inside is being selected by a magnifying lens and joined to a matching patch piece, showing more than one hundred newly found vulnerabilities being tested and prepared for fixing.",
-      "billedmotiv_instruks": "c5e025aac2652d434a70",
-      "billede": "data/img/1be95ee6027b7a73.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 4,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "Google DeepMind præsenterer Gemini Titanium til frontier-cyberforsvar.",
-        "forbehold": "Medfølgende tekst er tom, så detaljer og uafhængige tests mangler.",
-        "emne": "gemini titanium"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-17T12:14:22.471408+00:00"
-      },
-      "historie_dato": "2026-12-16T16:00:35+00:00",
-      "prio": 7,
-      "side": "artikel/2b3a80b64ce1079c.html"
-    },
-    {
       "titel": "A new fund to help scientists validate AI-generated ideas",
       "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
       "resume": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
@@ -3326,69 +3019,6 @@
       },
       "prio": 6,
       "side": "artikel/26ad022797199a45.html"
-    },
-    {
-      "titel": "Quoting Maciej Cegłowski",
-      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "resume": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass…",
-      "dato": "2026-12-19T21:53:24+00:00",
-      "kilde": "Simon Willison AI",
-      "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-20T00:21:35.137355+00:00",
-      "eget_foerst_set": "2026-12-20T00:21:35.137355+00:00",
-      "rubrik": "Willison: kodebrugere og humanister ser AI forskelligt",
-      "resume_da": "Maciej Cegłowski beskriver en skarp kløft: praktisk brug af AI til kode og data giver overbevisning, mens møde med AI kun som tekst skaber skepsis.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Brug i arbejdet ændrer synet",
-          "tekst": "Simon Willison samlede 19. december 2026 et citat af Maciej Cegłowski om en skarp deling blandt deltagere i en samtale om AI. Skillet var enkelt: nogle brugte AI-assistenter, altså værktøjer der hjælper med at skrive kode, i deres arbejde, mens andre kun havde mødt dem som tekst.\n\nDe første havde skrevet kode eller bearbejdet data med hjælp fra AI. Ifølge citatet var de fuldstændig overbeviste om, at AI er en transformerende teknologi, fordi de havde set virkningen i deres eget praktiske arbejde og ikke kun hørt om den udefra.\n\nPointen er forskellen i kontaktflade. Hvem der har ladet systemet ændre en arbejdsopgave, og hvem der kun har læst eller bedt om tekst, ender med helt forskellige erfaringer at vurdere ud fra."
-        },
-        {
-          "overskrift": "Humaniora mødte især teksten",
-          "tekst": "Deltagere fra humaniora og samfundsvidenskab var derimod mere tilbøjelige til at affeje AI som overvurderet. Deres billede var præget af massekrænkelser af ophavsretten, altså brug af andres værker uden tilladelse, som blev forvandlet til dårlige studenterskrifter, snarere end af hjælp til kode og data i hverdagen.\n\nDerfor blev samtalen næsten umulig at føre på tværs, skriver Cegłowski via Willison. Den, der forklarede sin overbevisning, risikerede at lyde nedladende eller som medlem af en kult, mens den anden side hørte løfter, ikke erfaringer."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Citatet er tilskrevet Maciej Cegłowski og samlet af Simon Willison.",
-        "Opslaget er dateret 19. december 2026.",
-        "Grupperne i citatet er kodebrugere og deltagere fra humaniora og samfundsvidenskab."
-      ],
-      "betydning": "Uenigheden bliver svær at diskutere, fordi den ene side taler ud fra praktisk brug og den anden ud fra tekst alene.",
-      "pointer": [
-        "Kode- og dataarbejde: overbevisning om forandring",
-        "Humaniora: skepsis og copyright-kritik",
-        "Tværgående samtale opleves svær"
-      ],
-      "billedmotiv": "Two solid opposing shapes: on the left a thick bracketed code block with a wrench-like transformation notch changing a small data cube, on the right a plain stacked text page with dense lines, separated by a sharp vertical crack, showing practical code users versus text-only encounters with AI.",
-      "billedmotiv_instruks": "fc1040c8a0e6ee5d6369",
-      "billede": "data/img/49f5ac52a2a9162d.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 1,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Citat fremhæver skel mellem praktiske AI-brugere og humaniora-deltagere i synet på AI.",
-        "forbehold": "Materialet er et kort citat uden metode eller fuld undersøgelse.",
-        "emne": "ai-kodeassistenter"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-21T13:58:37.203901+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/616a2c53f1a06144.html"
     },
     {
       "titel": "How we built Intelligent UI in ChatGPT",
@@ -3710,164 +3340,18 @@
       },
       "prio": 4,
       "side": "artikel/6bf880564f5637c8.html"
-    },
-    {
-      "titel": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "dato": "2026-12-11T14:59:34+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
-      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
-      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-      "resume_da": "Google DeepMind viser to AI-modeller, der i simuleringer hurtigt finder billigere måder at lede strøm uden om overbelastede linjer.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Nok strøm, men for få frie veje",
-          "tekst": "Google DeepMinds Energy Grids Team har udviklet modellerne **CANOS-PST** og **CANOS-Switch**, som kan hjælpe operatører med at løse flaskehalse i elnettet.\n\nProblemet er ikke altid mangel på strøm. Nogle linjer kan kun føre en begrænset mængde, og bliver de overbelastet, risikerer de at overophede. Derfor må operatører ofte skrue op og ned for kraftværkernes produktion, selv om der ellers er ledig plads på nabolinjerne."
-        },
-        {
-          "overskrift": "To måder at styre strømmen på",
-          "tekst": "CANOS-PST retter sig mod såkaldte faseforskydende transformere, der styrer, hvor meget strøm der løber på hver linje. CANOS-Switch bruger i stedet kontakter, som åbner og lukker forbindelser i transformerstationer og dermed ændrer nettets opbygning.\n\nBegge metoder kan flytte strøm fra en overbelastet linje til en linje med ledig kapacitet. Men én lille ændring påvirker hele nettet, så traditionelle værktøjer skal gennemregne mange muligheder og nettets vekselstrømsfysik. Det tager for lang tid i den daglige drift."
-        },
-        {
-          "overskrift": "Millisekunder i simuleringer af virkelige net",
-          "tekst": "De to modeller er bygget til at respektere fysikkens regler, samtidig med at de finder en løsning hurtigt. De får et øjebliksbillede af nettet, blandt andet dets overordnede opbygning, som grundlag for beregningerne.\n\nI simuleringer baseret på realistiske net fandt modellerne nye strømveje på millisekunder, altså tusindedele af et sekund. Det er ordrer af størrelse hurtigere end de sammenlignede metoder og uden at kræve dyre ændringer i produktionen. Resultaterne er dog fra simuleringer, ikke fra drift af et rigtigt elnet."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "Over 17 mia. dollar",
-          "label": "Omkostninger ved flaskehalse i USA i 2025"
-        },
-        {
-          "tal": "Anslået 8,9 mia. euro",
-          "label": "Omkostninger til håndtering af flaskehalse i Europa i 2024"
-        },
-        {
-          "tal": "Millisekunder",
-          "label": "CANOS-modellernes tid i simuleringer baseret på realistiske net"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "CANOS-PST fokuserer på styring af strømfordelingen ved hjælp af faseforskydende transformere.",
-        "CANOS-Switch fokuserer på at åbne og lukke forbindelser i transformerstationer.",
-        "Operatører bruger ofte sidsteøjebliksændringer i kraftværkernes planlagte produktion for at fjerne flaskehalse.",
-        "Uudnyttet kapacitet kan findes på nabolinjer, mens få andre linjer er overbelastede."
-      ],
-      "betydning": "Hvis resultaterne også holder i virkelig drift, kan operatører afhjælpe flaskehalse uden så ofte at ændre kraftværkernes produktion.",
-      "pointer": [
-        "CANOS-PST styrer strømmen mellem linjer",
-        "CANOS-Switch ændrer nettets forbindelser",
-        "Resultaterne kommer fra simuleringer"
-      ],
-      "billedmotiv": "A solid electrical substation switch with the recognisable four-colour Google G clearly displayed on its front panel and about one quarter of the motif width. Thick power lines reroute from one saturated line at capacity to a neighboring line with free space through an open switch connection, showing faster alternative current paths in a grid.",
-      "billedmotiv_instruks": "b5850c84f1b29b581061",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "a75c783d88fffff5"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forskning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google DeepMind præsenterer CANOS-PST og CANOS-Switch til aflastning af elnettet på millisekunder.",
-        "forbehold": "Materialet indeholder ingen metode, målinger eller uafhængig afprøvning af effekten.",
-        "emne": "google deepmind canos"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-15T09:32:37.527525+00:00"
-      },
-      "prio": 6,
-      "side": "artikel/d437024c60f89a44.html"
-    },
-    {
-      "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "dato": "2026-12-01T16:58:29+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
-      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
-      "resume_da": "Nye tilpasninger i Antigravity skal hjælpe forskere med at kuratere data og verificere citater med sporbarhed.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "To nye værktøjer i Antigravity",
-          "tekst": "Google DeepMind har introduceret to nye tilpasninger til Scientific Literature i Google Antigravity. Antigravity beskrives som en agentisk science workbench – en arbejdsplatform, hvor AI-agenter kan hjælpe forskere. Tilpasningerne er en del af et plugin med værktøjer og visninger til at læse papers og preprints. De er bygget omkring strenge krav til dataenes oprindelse og sporbarhed og skal gøre samarbejdet mellem forskere og agenter lettere."
-        },
-        {
-          "overskrift": "Paper Finder henter mere end abstract",
-          "tekst": "Paper Finder skal hente open-access-PDF'er, XML'er, figurer og supplements fra åbne arkiver. Det sker ifølge Google DeepMind med en automatiseret hentesekvens, der respekterer grænser for, hvor ofte en tjeneste må tilgås. Det adresserer et konkret problem: Almindelige sprogmodeller stopper ofte ved abstract, overser supplements som .xlsx- eller .cif-arkiver og taber rækker, når PDF-tabeller går over sideskift."
-        },
-        {
-          "overskrift": "Fra studier til struktureret datasæt",
-          "tekst": "Til datakuratering fremhæver Google DeepMind et eksempel med forskere, der analyserer kulstoflagring i skovplantager ud fra offentliggjorte feltstudier. Sammen med agenten designer forskeren et JSON-skema med præcise målinger, enheder, forsøgsbetingelser og koblinger til fælles begreber. Agenten henter derefter fuldtekster og supplements. Målet er at gøre kuratering med Gemini mere præcis, skalerbar og troværdig. Manuel kuratering kan nemlig tage hundredvis af ekspert timer, og eksemplet er en illustration fra Google DeepMind, ikke en rapporteret undersøgelse."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "De to nye tilpasninger er nu tilgængelige."
-      ],
-      "betydning": "Hvis værktøjerne lever op til løftet, kan forskere bruge færre timer på opslag og mere på analyser. Kilden dokumenterer ikke effekten i faktiske forskningsprojekter.",
-      "pointer": [
-        "To nye Literature-tilpasninger",
-        "Paper Finder henter PDF'er og supplements",
-        "Fokus på sporbarhed og kildeverifikation"
-      ],
-      "billede": "data/img/891a5e3161bf6502.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 3,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Google DeepMind tilføjer Scientific Literature-funktioner, der kan omdanne artikler til datasæt og kontrollere citater.",
-        "forbehold": "Materialet er kort og siger ikke, hvor modne eller tilgængelige funktionerne er.",
-        "emne": "google antigravity forskningsdata"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-01T23:14:03.866723+00:00"
-      },
-      "prio": 5,
-      "side": "artikel/957ec146a54a1e6a.html"
     }
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2026-12-31T20:46:43.475449+00:00",
+    "beregnet": "2027-01-01T02:22:25.970391+00:00",
     "udvalgte": [
+      "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     ],
     "raekkefoelge": [
+      "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
@@ -3893,16 +3377,11 @@
       "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "https://openai.com/index/animating-worlds",
       "https://openai.com/index/chatgpt-financial-services-updates",
       "https://openai.com/index/openai-safety-cases-update",
-      "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
@@ -3914,11 +3393,8 @@
       "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
       "https://openai.com/index/global-post-election-report",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
     ],
-    "ai_vurderet": 49
+    "ai_vurderet": 42
   }
 }
