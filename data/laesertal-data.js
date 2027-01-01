@@ -1,5 +1,5 @@
 window.LAESERTAL = {
- "opdateret": "2027-01-01T02:23:09.665954+00:00",
+ "opdateret": "2027-01-01T14:21:08.862741+00:00",
  "dage": 7,
  "serie_dage": 30,
  "udgivne_temaer": {
@@ -37,41 +37,6 @@ window.LAESERTAL = {
   ],
   "serier": [
    {
-    "navn": "Lanceringer",
-    "tal": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     2,
-     0,
-     1,
-     5,
-     4,
-     4,
-     6,
-     4,
-     0,
-     0,
-     1,
-     2,
-     2,
-     1,
-     0,
-     1,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0
-    ]
-   },
-   {
     "navn": "Samfund & etik",
     "tal": [
      0,
@@ -103,6 +68,41 @@ window.LAESERTAL = {
      3,
      2,
      0,
+     1
+    ]
+   },
+   {
+    "navn": "Lanceringer",
+    "tal": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     1,
+     5,
+     4,
+     4,
+     6,
+     4,
+     0,
+     0,
+     1,
+     2,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
      0
     ]
    },
@@ -372,23 +372,23 @@ window.LAESERTAL = {
  "serie": [
   {
    "dato": "2026-12-03",
-   "besoeg": 0,
-   "visninger": 0
-  },
-  {
-   "dato": "2026-12-04",
    "besoeg": 10,
    "visninger": 10
   },
   {
-   "dato": "2026-12-05",
+   "dato": "2026-12-04",
    "besoeg": 0,
    "visninger": 0
   },
   {
+   "dato": "2026-12-05",
+   "besoeg": 10,
+   "visninger": 10
+  },
+  {
    "dato": "2026-12-06",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-12-07",
@@ -397,8 +397,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-08",
-   "besoeg": 20,
-   "visninger": 20
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-12-09",
@@ -407,8 +407,8 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-10",
-   "besoeg": 0,
-   "visninger": 0
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-12-11",
@@ -417,13 +417,13 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-12",
-   "besoeg": 30,
-   "visninger": 30
+   "besoeg": 20,
+   "visninger": 20
   },
   {
    "dato": "2026-12-13",
-   "besoeg": 20,
-   "visninger": 20
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-14",
@@ -432,58 +432,58 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-15",
-   "besoeg": 30,
-   "visninger": 90
+   "besoeg": 20,
+   "visninger": 60
   },
   {
    "dato": "2026-12-16",
-   "besoeg": 10,
-   "visninger": 20
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-17",
-   "besoeg": 10,
+   "besoeg": 0,
    "visninger": 10
   },
   {
    "dato": "2026-12-18",
    "besoeg": 0,
-   "visninger": 0
-  },
-  {
-   "dato": "2026-12-19",
-   "besoeg": 10,
    "visninger": 10
   },
   {
-   "dato": "2026-12-20",
+   "dato": "2026-12-19",
    "besoeg": 30,
    "visninger": 40
   },
   {
+   "dato": "2026-12-20",
+   "besoeg": 0,
+   "visninger": 0
+  },
+  {
    "dato": "2026-12-21",
-   "besoeg": 10,
-   "visninger": 10
-  },
-  {
-   "dato": "2026-12-22",
-   "besoeg": 10,
-   "visninger": 20
-  },
-  {
-   "dato": "2026-12-23",
    "besoeg": 0,
    "visninger": 10
   },
   {
+   "dato": "2026-12-22",
+   "besoeg": 0,
+   "visninger": 0
+  },
+  {
+   "dato": "2026-12-23",
+   "besoeg": 0,
+   "visninger": 0
+  },
+  {
    "dato": "2026-12-24",
-   "besoeg": 30,
-   "visninger": 30
+   "besoeg": 10,
+   "visninger": 10
   },
   {
    "dato": "2026-12-25",
-   "besoeg": 10,
-   "visninger": 20
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-26",
@@ -492,18 +492,18 @@ window.LAESERTAL = {
   },
   {
    "dato": "2026-12-27",
-   "besoeg": 10,
-   "visninger": 10
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-28",
-   "besoeg": 10,
-   "visninger": 10
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-29",
-   "besoeg": 10,
-   "visninger": 10
+   "besoeg": 0,
+   "visninger": 0
   },
   {
    "dato": "2026-12-30",

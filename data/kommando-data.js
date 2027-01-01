@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 30431,
-  "output": 10941,
-  "maalinger": 8,
-  "opdateret": "2027-01-01T02:23:15.564913+00:00"
+  "input": 38495,
+  "output": 15362,
+  "maalinger": 9,
+  "opdateret": "2027-01-01T14:21:15.408159+00:00"
  },
  "version": 1,
- "genereret": "2027-01-01T02:23:15.568032+00:00",
+ "genereret": "2027-01-01T14:21:15.412268+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,26 +213,27 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2027-01-01T02:22:25.970391+00:00",
-  "antal": 43,
-  "med_billede": 34,
-  "paa_dansk": 43,
+  "opdateret": "2027-01-01T14:20:18.630661+00:00",
+  "antal": 46,
+  "med_billede": 35,
+  "paa_dansk": 46,
   "kategorier": {
-   "Lanceringer": 8,
-   "Samfund \u0026 etik": 13,
+   "Lanceringer": 9,
+   "Samfund \u0026 etik": 14,
    "Penge \u0026 marked": 6,
    "Hverdags-AI": 4,
    "Politik \u0026 jura": 4,
-   "Forskning": 7,
+   "Forskning": 8,
    "Nyheder": 1
   },
   "kilder": {
    "Simon Willison AI": 3,
    "The Verge AI": 12,
+   "Ars Technica AI": 3,
    "TechCrunch AI": 12,
    "OpenAI Blog": 9,
-   "Ars Technica AI": 3,
-   "Google Gemini": 4
+   "Google Gemini": 4,
+   "Google DeepMind": 3
   },
   "udvalgte": [
    {
@@ -246,13 +247,13 @@ window.KOMMANDO_DATA = {
     "billede": ""
    },
    {
-    "titel": "Google’s Gemini AI code breach is being investigated by the FBI",
-    "rubrik": "Hackere stjal kode fra Gemini 4",
-    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-    "side": "artikel/faf6d908292ab3e3.html",
+    "titel": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "rubrik": "Amazon fører fysisk AI frem i 2026",
+    "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "side": "artikel/42d34ebdff8a7929.html",
     "kategori": "Samfund \u0026 etik",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-30T09:28:47-05:00",
+    "kilde": "Ars Technica AI",
+    "dato": "2027-01-01T12:00:59+00:00",
     "billede": ""
    },
    {
@@ -267,6 +268,16 @@ window.KOMMANDO_DATA = {
    }
   ],
   "seneste": [
+   {
+    "titel": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "rubrik": "Amazon fører fysisk AI frem i 2026",
+    "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "side": "artikel/42d34ebdff8a7929.html",
+    "kategori": "Samfund \u0026 etik",
+    "kilde": "Ars Technica AI",
+    "dato": "2027-01-01T12:00:59+00:00",
+    "billede": ""
+   },
    {
     "titel": "Grok 5 and River-1-Base",
     "rubrik": "Grok 5 trænet på 11 dage",
@@ -374,37 +385,27 @@ window.KOMMANDO_DATA = {
     "side": "artikel/3e7fe3994f51b64b.html",
     "kategori": "Samfund \u0026 etik",
     "kilde": "The Verge AI",
-    "dato": "2026-12-29T06:11:29-05:00",
+    "dato": "2026-12-29T11:11:29+00:00",
     "billede": "data/img/41ba788fc0ed35a0.webp"
-   },
-   {
-    "titel": "A guide to Congress’ big plans for Big Tech",
-    "rubrik": "Demokraterne vil granske Big Tech og AI",
-    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-    "side": "artikel/697e847d4b686349.html",
-    "kategori": "Politik \u0026 jura",
-    "kilde": "The Verge AI",
-    "dato": "2026-12-29T08:00:00-05:00",
-    "billede": "data/img/5124bf3a3a285018.webp"
    }
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2027-01-01T02:22:25.970391+00:00",
+  "opdateret": "2027-01-01T14:20:18.630661+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
   "regelbaseret_udvalg": [],
   "udgivet_udvalg": [
    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
   ],
   "vaerktoejer": [],
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2027-01-01T02:22:24.978905+00:00",
+  "opdateret": "2027-01-01T14:20:18.185794+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -931,8 +932,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2027-01-01T02:22:25.970391+00:00",
-  "artikler_i_alt": 43,
+  "opdateret": "2027-01-01T14:20:18.630661+00:00",
+  "artikler_i_alt": 46,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1103,7 +1104,7 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 12,
-    "som_ekstra": 1,
+    "som_ekstra": 2,
     "seneste": [
      {
       "rubrik": "ChatGPT får live video med GPT-Live-1.2",
@@ -1113,6 +1114,15 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "GPT-Live-1.2 kan nu se, mens den taler"
+     },
+     {
+      "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+      "dato": "",
+      "foerst_set": "2026-12-17T02:08:40",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "side": "",
+      "hvor": "under",
+      "under": "Gemini Titanium finder over 100 zero-days"
      },
      {
       "rubrik": "OpenAI finder ukendt matematik bag Riemann-hypotesen",
@@ -1203,15 +1213,6 @@ window.KOMMANDO_DATA = {
       "side": "artikel/ddbd6ee566229df5.html",
       "hvor": "forside",
       "under": ""
-     },
-     {
-      "rubrik": "Alle 13 AI-modeller svigter ved modstand",
-      "dato": "2026-12-26T18:25:12",
-      "foerst_set": "2026-12-26T18:35:54",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "side": "artikel/a31adae3e0f58b14.html",
-      "hvor": "forside",
-      "under": ""
      }
     ]
    },
@@ -1226,17 +1227,8 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 12,
-    "som_ekstra": 1,
+    "som_ekstra": 0,
     "seneste": [
-     {
-      "rubrik": "Anthropic tilbyder 100 millioner til Claudes biologiske forsøg",
-      "dato": "",
-      "foerst_set": "2026-12-18T18:35:07",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "side": "",
-      "hvor": "under",
-      "under": "Claude foreslår opdagelser – forskere tester dem"
-     },
      {
       "rubrik": "Hackere stjal kode fra Gemini 4",
       "dato": "2026-12-30T09:28:47",
@@ -1293,7 +1285,7 @@ window.KOMMANDO_DATA = {
      },
      {
       "rubrik": "Anthropic fjerner skjult scanning i Claude Desktop",
-      "dato": "2026-12-29T06:11:29",
+      "dato": "2026-12-29T11:11:29",
       "foerst_set": "2026-12-29T14:23:23",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "side": "artikel/3e7fe3994f51b64b.html",
@@ -1335,6 +1327,15 @@ window.KOMMANDO_DATA = {
       "side": "artikel/1fb4d40c18fb94fb.html",
       "hvor": "forside",
       "under": ""
+     },
+     {
+      "rubrik": "GPT-6 Astra rejser spørgsmål om AGI-sejr",
+      "dato": "2026-12-28T12:00:00",
+      "foerst_set": "2026-12-28T15:19:59",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "side": "artikel/654bc4c7b6abb121.html",
+      "hvor": "forside",
+      "under": ""
      }
     ]
    },
@@ -1361,6 +1362,15 @@ window.KOMMANDO_DATA = {
       "under": "Gemini Helium koder hurtigere til lavere pris"
      },
      {
+      "rubrik": "Amazon fører fysisk AI frem i 2026",
+      "dato": "2027-01-01T12:00:59",
+      "foerst_set": "2027-01-01T14:20:18",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "side": "artikel/42d34ebdff8a7929.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
       "rubrik": "Britisk dommer guider AI-brug i retten",
       "dato": "2026-12-23T18:30:32",
       "foerst_set": "2026-12-23T19:46:25",
@@ -1375,15 +1385,6 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-19T01:00:00",
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "side": "artikel/3c125afc55766e11.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "Claude foreslår opdagelser – forskere tester dem",
-      "dato": "2026-12-18T17:00:22",
-      "foerst_set": "2026-12-18T18:35:07",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "side": "artikel/4519756e6941e898.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1506,12 +1507,40 @@ window.KOMMANDO_DATA = {
     "kun_aktuel": false,
     "max": 15,
     "aktiv": true,
-    "status": "fejl",
-    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-    "hentet": 0,
-    "i_listen": 0,
+    "status": "ok",
+    "fejl": "",
+    "hentet": 15,
+    "i_listen": 3,
     "som_ekstra": 0,
-    "seneste": []
+    "seneste": [
+     {
+      "rubrik": "Gemini Titanium finder over 100 zero-days",
+      "dato": "2026-12-16T16:00:35",
+      "foerst_set": "2026-12-17T02:08:40",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "side": "artikel/2b3a80b64ce1079c.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+      "dato": "2026-12-11T14:59:34",
+      "foerst_set": "2026-12-12T01:52:28",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "side": "artikel/d437024c60f89a44.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+      "dato": "2026-12-01T16:58:29",
+      "foerst_set": "2026-12-01T23:01:56",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "side": "artikel/957ec146a54a1e6a.html",
+      "hvor": "forside",
+      "under": ""
+     }
+    ]
    },
    {
     "navn": "arXiv cs.AI",
@@ -1544,7 +1573,7 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2027-01-01T02:23:09.665954+00:00",
+  "opdateret": "2027-01-01T14:21:08.862741+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
@@ -1554,23 +1583,23 @@ window.KOMMANDO_DATA = {
   "serie": [
    {
     "dato": "2026-12-03",
-    "besoeg": 0,
-    "visninger": 0
-   },
-   {
-    "dato": "2026-12-04",
     "besoeg": 10,
     "visninger": 10
    },
    {
-    "dato": "2026-12-05",
+    "dato": "2026-12-04",
     "besoeg": 0,
     "visninger": 0
    },
    {
+    "dato": "2026-12-05",
+    "besoeg": 10,
+    "visninger": 10
+   },
+   {
     "dato": "2026-12-06",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-07",
@@ -1579,8 +1608,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-08",
-    "besoeg": 20,
-    "visninger": 20
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-09",
@@ -1589,8 +1618,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-10",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-11",
@@ -1599,13 +1628,13 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-12",
-    "besoeg": 30,
-    "visninger": 30
+    "besoeg": 20,
+    "visninger": 20
    },
    {
     "dato": "2026-12-13",
-    "besoeg": 20,
-    "visninger": 20
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-14",
@@ -1614,58 +1643,58 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-15",
-    "besoeg": 30,
-    "visninger": 90
+    "besoeg": 20,
+    "visninger": 60
    },
    {
     "dato": "2026-12-16",
-    "besoeg": 10,
-    "visninger": 20
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-17",
-    "besoeg": 10,
+    "besoeg": 0,
     "visninger": 10
    },
    {
     "dato": "2026-12-18",
     "besoeg": 0,
-    "visninger": 0
-   },
-   {
-    "dato": "2026-12-19",
-    "besoeg": 10,
     "visninger": 10
    },
    {
-    "dato": "2026-12-20",
+    "dato": "2026-12-19",
     "besoeg": 30,
     "visninger": 40
    },
    {
+    "dato": "2026-12-20",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
     "dato": "2026-12-21",
-    "besoeg": 10,
-    "visninger": 10
-   },
-   {
-    "dato": "2026-12-22",
-    "besoeg": 10,
-    "visninger": 20
-   },
-   {
-    "dato": "2026-12-23",
     "besoeg": 0,
     "visninger": 10
    },
    {
+    "dato": "2026-12-22",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
+    "dato": "2026-12-23",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
     "dato": "2026-12-24",
-    "besoeg": 30,
-    "visninger": 30
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-25",
-    "besoeg": 10,
-    "visninger": 20
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-26",
@@ -1674,18 +1703,18 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-27",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-28",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-29",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-30",

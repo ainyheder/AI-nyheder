@@ -1,6 +1,6 @@
 {
-  "opdateret": "2027-01-01T02:22:25.970391+00:00",
-  "antal": 43,
+  "opdateret": "2027-01-01T14:20:18.630661+00:00",
+  "antal": 46,
   "artikler": [
     {
       "titel": "Grok 5 and River-1-Base",
@@ -11,26 +11,9 @@
       "kategori": "Lanceringer",
       "foerst_set": "2027-01-01T02:22:25.970391+00:00",
       "eget_foerst_set": "2027-01-01T02:22:25.970391+00:00",
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 4,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "lancering",
-        "ai_relevant": true,
-        "model_lancering": true,
-        "begrundelse": "SpaceX Super Intelligence har annonceret Grok 5 som ny model, og producentens interne benchmarks placerer den højt.",
-        "forbehold": "Præstationer bygger på producentens interne benchmarks; adgang og pris er ikke oplyst i materialet.",
-        "emne": "grok 5"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "kat_ai": true,
-      "prio": 6,
       "rubrik": "Grok 5 trænet på 11 dage",
       "resume_da": "SpaceX Super Intelligence og River offentliggjorde begge store modeller nytårsaften med sjældne oplysninger om træning, regnekraft og pris.",
+      "brief": "",
       "sektioner": [
         {
           "overskrift": "Grok 5 slår forgængeren klart",
@@ -45,8 +28,6 @@
           "tekst": "Samme dag udkom River-1-Base fra nye River, ledet af Igor Babuschkin, der tidligere var medstifter af xAI. Modellen har 2,66 billioner parametre, 52,8 milliarder aktive og plads til 1 million tokens ad gangen.\n\nEt hold på fire byggede den på cirka 60 dage med NVIDIA GB300-grafikkort. Forbruget var cirka 1,38 millioner GPU-timer og omkring 7,5 millioner dollars i alt ved en eksempelpris på 5,45 dollars i timen."
         }
       ],
-      "brief": "",
-      "figurer": [],
       "noegletal": [
         {
           "tal": "60 point",
@@ -65,6 +46,7 @@
           "label": "Størrelse på Hugging Face for River-1-Base med 2,66 billioner parametre"
         }
       ],
+      "figurer": [],
       "detaljer": [
         "River-1-Base er udgivet med åben vægtlicens på Hugging Face",
         "Licensen kræver, at senere modeller tydeligt har River i navnet",
@@ -77,17 +59,35 @@
         "River-1-Base bygget af fire på cirka 60 dage",
         "Begge modeller er endnu ikke bredt afprøvet"
       ],
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2027-01-01T02:22:51.665423+00:00"
-      },
       "billedmotiv": "A solid opaque GPU server rack viewed from the front, its thick side panels framing dense rows of clearly outlined accelerator modules, with a bold front nameplate reading Grok 5. Beside the rack stands a large calendar slab with a prominent number 11, symbolizing the eleven-day training run, while three stacked token blocks feed into the rack, showing data being trained on.",
       "billedmotiv_instruks": "828e8909f91dc1adf93c",
       "billedstatus": {
         "status": "afvist_af_filter",
         "signatur": "76aafb09fc457b35"
       },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "SpaceX Super Intelligence har annonceret Grok 5 som ny model, og producentens interne benchmarks placerer den højt.",
+        "forbehold": "Præstationer bygger på producentens interne benchmarks; adgang og pris er ikke oplyst i materialet.",
+        "emne": "grok 5"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2027-01-01T02:22:51.665423+00:00"
+      },
+      "prio": 6,
       "side": "artikel/a1d4f06e3b5da22a.html"
     },
     {
@@ -157,84 +157,92 @@
       "side": "artikel/353659255172638c.html"
     },
     {
-      "titel": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "resume": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
-      "dato": "2026-12-29T06:11:29-05:00",
-      "kilde": "The Verge AI",
+      "titel": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "resume": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "dato": "2027-01-01T12:00:59+00:00",
+      "kilde": "Ars Technica AI",
       "kategori": "Samfund & etik",
-      "foerst_set": "2026-12-29T14:23:23.423169+00:00",
-      "eget_foerst_set": "2026-12-29T14:23:23.423169+00:00",
-      "rubrik": "Anthropic fjerner skjult scanning i Claude Desktop",
-      "resume_da": "Modulet Umber Finch indsamlede oplysninger om brugerens computer uden klart varsel. Nu er testen stoppet, koden er fjernet, og de indsamlede data bliver slettet.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "153 systemforespørgsler i ét fund",
-          "tekst": "Anthropic har fjernet modulet Umber Finch fra Claude Desktop, appen til Claude på computeren. Modulet indsamlede oplysninger om brugerens enhed uden klart varsel, og fjernelsen kom efter kritik, hvor funktionen blev kaldt spionsoftware.\n\nDet var den kinesiske udvikler WildVariable, der fandt modulet. Han opdagede 153 indbyggede systemforespørgsler på sin pc, som tilsammen førte til en rapport med 136 datafelter om enheden og dens brug.\n\nOplysningerne omfattede blandt andet hardware, sikkerhedssoftware og brugeraktivitet."
-        },
-        {
-          "overskrift": "Svindel skulle stoppes, siger Anthropic",
-          "tekst": "Anthropic kalder modulet en test til at forebygge misbrug. Den løb fra 15. til 27. december og ramte under 10 procent af konti på planerne Free, Pro, Max og Ultra.\n\nVirksomheden siger, at testen fulgte en stigning i falske konti, som blev solgt til brugere uden for de regioner, hvor Claude Desktop understøttes, eller som tidligere var udelukket fra tjenesten.\n\nAnthropic siger også, at testen ikke læste chats, dokumenter eller det, brugeren skrev. Det er virksomhedens egen vurdering, som fremgår af dens opdaterede supportsid."
-        },
-        {
-          "overskrift": "Anthropic indrømmer koden var for bred",
-          "tekst": "Anthropic siger, at koden var bredere, end testen krævede, og kunne have givet adgang til data, som virksomheden ikke indsamlede. Den siger, at hensigten kun var at indsamle begrænsede oplysninger mod misbrug.\n\nTesten er nu afsluttet, koden er fjernet fra appen, og de indsamlede data slettes. Brugere kan fjerne eventuel inaktiv kode ved at opdatere til den nyeste version af Claude Desktop.\n\nAnthropic lover at forklare lignende tests tydeligere fremover. Virksomheden siger, at den skabte forvirring om, hvilke data der blev indsamlet, og hvorfor."
-        }
-      ],
-      "noegletal": [
-        {
-          "tal": "153",
-          "label": "Indbyggede systemforespørgsler på WildVariables pc"
-        },
-        {
-          "tal": "136 datafelter",
-          "label": "I rapporten fra systemforespørgslerne"
-        },
-        {
-          "tal": "Under 10 procent",
-          "label": "Af Free-, Pro-, Max- og Ultra-konti omfattet af testen"
-        }
-      ],
-      "figurer": [],
-      "detaljer": [
-        "Testen løb fra 15. til 27. december",
-        "Anthropic siger, at chats og dokumenter ikke blev læst",
-        "Brugere kan fjerne inaktiv kode ved at opdatere appen"
-      ],
-      "betydning": "Anthropic siger, at lignende tests fremover skal forklares tydeligere, efter at koden skabte forvirring om indsamlingen.",
-      "pointer": [
-        "Umber Finch er fjernet fra Claude Desktop",
-        "Testen omfattede under 10 procent af kontiene",
-        "De indsamlede data bliver nu slettet"
-      ],
-      "billedmotiv": "A solid opaque desktop computer block bearing Claude's distinctive warm terracotta-orange many-rayed asterisk starburst, with a separate detachable scanning module pulled outward from its side and a crossed-out stack of device-data field cards beside it, showing Anthropic removing hidden device-scanning code and deleting collected data.",
-      "billedmotiv_instruks": "239eb5da0e4173ceb9c4",
-      "billede": "data/img/41ba788fc0ed35a0.webp",
-      "kat_ai": true,
+      "foerst_set": "2027-01-01T14:20:18.630661+00:00",
+      "eget_foerst_set": "2027-01-01T14:20:18.630661+00:00",
       "redaktion": {
         "version": 3,
         "metode": "ai",
-        "nyhed": 3,
+        "nyhed": 2,
         "betydning": 3,
         "brugbarhed": 1,
-        "dokumentation": 3,
+        "dokumentation": 2,
         "dansk": 0,
-        "type": "sikkerhed",
+        "type": "analyse",
         "ai_relevant": true,
         "model_lancering": false,
-        "begrundelse": "Anthropic har fjernet modulet Umber Finch fra Claude Desktop efter kritik af stille scanning af enheder.",
-        "forbehold": "Omfanget af indsamlingen hos øvrige brugere er ikke fuldt belyst.",
-        "emne": "anthropic claude desktop"
+        "begrundelse": "Analyse peger på Physical AI-trends i arbejde, krig og robotforsyningskæder, men også advarselstegn på mulig opbremsning.",
+        "forbehold": "Det medsendte materiale er meget tyndt og dokumenterer ikke konkrete tal eller nye resultater.",
+        "emne": "physical ai"
       },
       "redaktion_instruks": "2aa979b64d83cf66",
+      "kat_ai": true,
+      "prio": 4,
+      "rubrik": "Amazon fører fysisk AI frem i 2026",
+      "resume_da": "Amazon, Tesla og Alphabet udvidede robotter og droner i 2026, mens begrænset selvstændighed stadig kræver menneskelig overvågning og bremser den brede udrulning.",
+      "sektioner": [
+        {
+          "overskrift": "Robotter rykkede ud i verden",
+          "tekst": "I 2026 blev robotter og droner langt mere almindelige, fra krigsopgaver i Ukraine til sortering og levering af Amazon-pakker i amerikanske forstæder. Det er fysisk AI: systemer, hvor AI hjælper maskiner med at registrere omgivelserne og reagere i den virkelige verden.\n\nDen fysiske AI findes i robotarme på fabrikker, hjulrobotter i lagre, selvkørende robottaxier og lastbiler, leveringsdroner, dronebåde og overvågnings- og angrebsdroner. De største virksomheder har samlet brugt milliarder på at udvikle og indsætte systemerne, blandt dem Amazon, Nvidia, Tesla, Hyundai og Alphabet-selskaberne Waymo og Wing."
+        },
+        {
+          "overskrift": "Amazon bruger over en million robotter",
+          "tekst": "Amazon har **mere end 1 million robotter** i sine lagre, hvor de hjælper mennesker med at sortere og pakke varer. Robotterne medvirker ifølge Amazon til at opfylde mere end 75 procent af ordrerne, blandt andet med robotarme, der kan håndtere pakker, og hjulrobotter, der bevæger sig rundt i lageret.\n\nAmazon udvidede også leveringsdronerne i USA i 2026 og sigtede mod næsten seks gange flere Prime Air-leveringer og adgang i knap 500 bysamfund ved årets udgang. Samtidig genoptog virksomheden små forsøg med hjulrobotter til den sidste del af leveringen; de nye robotter kan klare trapper og blev testet i Austin i Texas fra december 2026.\n\nAmazon beskriver automation som hjælp til de mest trættende og skadesfarlige opgaver og peger på nye, højere lønnede job inden for teknik og support. Virksomheden har dog også været genstand for bekymring om, at robotterne kan øge arbejdstempoet for mennesker, med blandede resultater for forskellige skader."
+        },
+        {
+          "overskrift": "Grænsen er menneskelig overvågning",
+          "tekst": "Fysiske AI-systemer er stadig begrænsede i, hvor komplekse opgaver de kan klare alene, især når virkeligheden er uforudsigelig. Begrænsningerne skyldes blandt andet knappe træningsdata, begrænset regnekraft ombord uden skyadgang, batterilevetid, høje omkostninger samt sikkerhedskrav og regler for maskiner nær mennesker.\n\nDerfor fjernstyres mange droner og robotter på slagmarker stadig af mennesker, mens de fleste fabriksarme følger forprogrammerede regler i afgrænsede arbejdsrum. Humanoider — robotter formet som mennesker — får stor opmærksomhed, men bruges foreløbig mest til afgrænsede opgaver frem for generelle formål.\n\nAlligevel ventes flere organisationer at udvide robot- og droneflåder i 2027. Ars Technica peger særligt på Amazons automation, hypen om humanoider som Teslas Optimus og Agilitys Digit 5, krigsbrug af robotter og nye restriktioner, der kan presse forsyningskæden på området."
+        }
+      ],
+      "brief": "",
+      "figurer": [],
+      "noegletal": [
+        {
+          "tal": "Over 1 million robotter",
+          "label": "Amazon-robotter i lagre til sortering og pakning"
+        },
+        {
+          "tal": "Mere end 75 procent",
+          "label": "Andel af Amazon-ordrer robotterne hjælper med at opfylde"
+        },
+        {
+          "tal": "Næsten 500 bysamfund",
+          "label": "Amazons mål for Prime Air-droner i USA ved udgangen af 2026"
+        },
+        {
+          "tal": "Seks gange vækst",
+          "label": "Amazons mål for Prime Air-leveringsaktivitet i 2026"
+        }
+      ],
+      "detaljer": [
+        "Amazons nye trappeklatrende leveringsrobotter blev testet i Austin fra december 2026.",
+        "Ring Rover Cam og Ring Drone Cam til hjemmet skulle begynde at blive sendt sidst i 2026 og først i 2027.",
+        "Agilitys Digit 5 er udviklet til at arbejde sikkert tæt på mennesker.",
+        "Unitree Robotics og Agility Robotics fik deres debut på de offentlige markeder i 2026."
+      ],
+      "betydning": "Flere organisationer ventes at udvide robot- og droneflåder i 2027, men data, batteri, omkostninger og sikkerhedskrav kan bremse tempoet.",
+      "pointer": [
+        "Amazon har over 1 million lagerrobotter",
+        "Mennesker styrer stadig mange droner fjernt",
+        "Humanoider får mest opmærksomhed, mindst brug"
+      ],
       "brief_instruks": "9b2bbb013b0d68e9",
       "publicering": {
         "status": "godkendt",
-        "kontrolleret": "2026-12-29T14:23:39.202349+00:00"
+        "kontrolleret": "2027-01-01T14:20:34.635414+00:00"
       },
-      "prio": 5,
-      "side": "artikel/3e7fe3994f51b64b.html"
+      "billedmotiv": "A solid wheeled Amazon delivery robot climbing a short flight of stairs while carrying a cardboard package, viewed from the front. The robot body prominently displays the Amazon wordmark with its distinctive orange smile-arrow beneath the letters, about one quarter of the motif width. Sharp-edged opaque forms, a raised front wheel on a higher step, and the package held securely show physical last-mile delivery in action.",
+      "billedmotiv_instruks": "d1617b0d0dd05adc3cc9",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "c72f57df7ea20c21"
+      },
+      "side": "artikel/42d34ebdff8a7929.html"
     },
     {
       "titel": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -310,6 +318,86 @@
       },
       "prio": 5,
       "side": "artikel/faf6d908292ab3e3.html"
+    },
+    {
+      "titel": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "resume": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "dato": "2026-12-29T11:11:29+00:00",
+      "kilde": "The Verge AI",
+      "kategori": "Samfund & etik",
+      "foerst_set": "2026-12-29T14:23:23.423169+00:00",
+      "eget_foerst_set": "2026-12-29T14:23:23.423169+00:00",
+      "rubrik": "Anthropic fjerner skjult scanning i Claude Desktop",
+      "resume_da": "Modulet Umber Finch indsamlede oplysninger om brugerens computer uden klart varsel. Nu er testen stoppet, koden er fjernet, og de indsamlede data bliver slettet.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "153 systemforespørgsler i ét fund",
+          "tekst": "Anthropic har fjernet modulet Umber Finch fra Claude Desktop, appen til Claude på computeren. Modulet indsamlede oplysninger om brugerens enhed uden klart varsel, og fjernelsen kom efter kritik, hvor funktionen blev kaldt spionsoftware.\n\nDet var den kinesiske udvikler WildVariable, der fandt modulet. Han opdagede 153 indbyggede systemforespørgsler på sin pc, som tilsammen førte til en rapport med 136 datafelter om enheden og dens brug.\n\nOplysningerne omfattede blandt andet hardware, sikkerhedssoftware og brugeraktivitet."
+        },
+        {
+          "overskrift": "Svindel skulle stoppes, siger Anthropic",
+          "tekst": "Anthropic kalder modulet en test til at forebygge misbrug. Den løb fra 15. til 27. december og ramte under 10 procent af konti på planerne Free, Pro, Max og Ultra.\n\nVirksomheden siger, at testen fulgte en stigning i falske konti, som blev solgt til brugere uden for de regioner, hvor Claude Desktop understøttes, eller som tidligere var udelukket fra tjenesten.\n\nAnthropic siger også, at testen ikke læste chats, dokumenter eller det, brugeren skrev. Det er virksomhedens egen vurdering, som fremgår af dens opdaterede supportsid."
+        },
+        {
+          "overskrift": "Anthropic indrømmer koden var for bred",
+          "tekst": "Anthropic siger, at koden var bredere, end testen krævede, og kunne have givet adgang til data, som virksomheden ikke indsamlede. Den siger, at hensigten kun var at indsamle begrænsede oplysninger mod misbrug.\n\nTesten er nu afsluttet, koden er fjernet fra appen, og de indsamlede data slettes. Brugere kan fjerne eventuel inaktiv kode ved at opdatere til den nyeste version af Claude Desktop.\n\nAnthropic lover at forklare lignende tests tydeligere fremover. Virksomheden siger, at den skabte forvirring om, hvilke data der blev indsamlet, og hvorfor."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "153",
+          "label": "Indbyggede systemforespørgsler på WildVariables pc"
+        },
+        {
+          "tal": "136 datafelter",
+          "label": "I rapporten fra systemforespørgslerne"
+        },
+        {
+          "tal": "Under 10 procent",
+          "label": "Af Free-, Pro-, Max- og Ultra-konti omfattet af testen"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "Testen løb fra 15. til 27. december",
+        "Anthropic siger, at chats og dokumenter ikke blev læst",
+        "Brugere kan fjerne inaktiv kode ved at opdatere appen"
+      ],
+      "betydning": "Anthropic siger, at lignende tests fremover skal forklares tydeligere, efter at koden skabte forvirring om indsamlingen.",
+      "pointer": [
+        "Umber Finch er fjernet fra Claude Desktop",
+        "Testen omfattede under 10 procent af kontiene",
+        "De indsamlede data bliver nu slettet"
+      ],
+      "billedmotiv": "A solid opaque desktop computer block bearing Claude's distinctive warm terracotta-orange many-rayed asterisk starburst, with a separate detachable scanning module pulled outward from its side and a crossed-out stack of device-data field cards beside it, showing Anthropic removing hidden device-scanning code and deleting collected data.",
+      "billedmotiv_instruks": "239eb5da0e4173ceb9c4",
+      "billede": "data/img/41ba788fc0ed35a0.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 1,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "sikkerhed",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Anthropic har fjernet modulet Umber Finch fra Claude Desktop efter kritik af stille scanning af enheder.",
+        "forbehold": "Omfanget af indsamlingen hos øvrige brugere er ikke fuldt belyst.",
+        "emne": "anthropic claude desktop"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-29T14:23:39.202349+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/3e7fe3994f51b64b.html"
     },
     {
       "titel": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -775,76 +863,6 @@
       "side": "artikel/6399d2c290933289.html"
     },
     {
-      "titel": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "dato": "2026-12-28T21:27:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-29T04:06:56.129644+00:00",
-      "eget_foerst_set": "2026-12-29T04:06:56.129644+00:00",
-      "rubrik": "OpenAI vil måle AI med overraskelsesscore",
-      "resume_da": "Perplexity skal vise, hvor dygtig en model er blevet, og måske sætte fælles grænser for kapløbet mellem selskaberne.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Et tal skal vise fremskridt",
-          "tekst": "OpenAI har offentliggjort interne målinger og foreslår, at AI-selskaber kan aftale fælles grænser ud fra perplexity. Det er et mål for, hvor overrasket en model i gennemsnit bliver over det næste ord i en stor tekst.\n\nForslaget kommer fra OpenAI-chefforsker Jakub Pachocki i november. Han mener, målingen stadig viser, hvor hurtigt modeller bliver dygtigere, også når de vokser fra de tests, udviklerne laver til dem."
-        },
-        {
-          "overskrift": "Gættelegen bag oplæringen",
-          "tekst": "Modeller lærer i pretraining, altså oplæring på store tekstmængder, ved hele tiden at gætte det næste ord. OpenAI bruger en logaritmisk version af perplexity, kaldet pretraining loss, til at følge, hvor gode de bliver til det.\n\nVed en log-perplexity på cirka 0,91 kunne GPT-4 løse problemer trin for trin. Under 0,8 så OpenAI transformative evner inden for cybersikkerhed og matematik, og omkring 0,76 kom gennembrudsresultater på åbne matematikopgaver."
-        },
-        {
-          "overskrift": "Samme score, forskellige evner",
-          "tekst": "Alligevel er målet ufuldkomment. En foreløbig analyse fra METR viste, at grundmodellerne bag GPT-4o og o1 endte med præcis samme score, selv om o1 var markant bedre til matematik, kodning og anden kompleks problemløsning.\n\nHver virksomhed måler på sin egen kode og i forskellige enheder. Derfor kan man sammenligne formen på OpenAIs og Anthropic-kurver, men ikke tallene direkte, og en grænse som 0,7 er svær at oversætte mellem selskaberne.\n\nOpenAI nævner en ikke-udgivet model fra november med cirka 0,73, tæt på 0,7, hvor Pachocki venter endnu et spring i evner. Hvilke evner der kommer, siger han ikke at kunne forudsige."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "OpenAI-chef Sam Altman kaldte Pachockis indlæg det vigtigste, selskabet længe havde offentliggjort.",
-        "Anthropic offentliggjorde sine egne tal mindre end to uger efter OpenAIs forslag.",
-        "Regnekraft bag træning er blevet en dårligere nøgle til evner, da avancerede Claude-modeller lå under Bidens rapporteringsgrænse."
-      ],
-      "betydning": "Fælles grænser efter perplexity kan give myndigheder et direkte mål for model-evner i stedet for kun regnekraft bag træningen.",
-      "pointer": [
-        "Perplexity måler overraskelse over næste ord",
-        "OpenAI ser spring ved 0,8 og 0,76",
-        "Tal kan ikke sammenlignes direkte mellem selskaber"
-      ],
-      "billedmotiv": "A large solid perplexity gauge with a descending curve and needle, fronted by a compact opaque panel bearing the intact black interwoven six-loop OpenAI Blossom symbol with the word OpenAI beneath it. Beside the gauge, a row of solid word blocks shows the next word being guessed, with a question-mark block at the end, illustrating surprise measured during pretraining.",
-      "billedmotiv_instruks": "756d256874a0daa3a4ab",
-      "billedstatus": {
-        "status": "afvist_af_filter",
-        "signatur": "2d9cecbdf1dc5cfc"
-      },
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Perplexity foreslås som metode til at målemodelkapacitet, men med blinde pletter.",
-        "forbehold": "Materialet beskriver begrænsninger uden konkrete resultater for metoden.",
-        "emne": "perplexity og modelmåling"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-29T04:07:15.745090+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/25bb7aaa77978451.html"
-    },
-    {
       "titel": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "resume": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
@@ -920,50 +938,6 @@
       },
       "prio": 4,
       "side": "artikel/1b859f3aee46c477.html"
-    },
-    {
-      "titel": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "resume": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
-      "dato": "2026-12-29T08:00:00-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder",
-      "foerst_set": "2026-12-29T14:23:23.423169+00:00",
-      "eget_foerst_set": "2026-12-29T14:23:23.423169+00:00",
-      "rubrik": "Claude får Office direkte inde i chatten",
-      "resume_da": "Claude samler nu dokumenter, regneark og slides samme sted som chatten. Det gør det let at omdanne samtaler til arbejde – men også svært at se, hvem der egentlig skrev hvad.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Dokumenter inde i selve chatten",
-          "tekst": "Nu kan du oprette dokumenter, regneark og præsentationer direkte under fanen Library i Claude, i stedet for at skulle skifte til et separat kontorprogram. Du kan også selv skrive, mens alle de sædvanlige formateringsværktøjer er til stede.\n\nDet nye er, hvor let det går at veksle form. En chat kan laves til et dokument, og et dokument kan med en kort instruktion laves til et slide-show. Dermed flytter selve arbejdet med tekst og slides ind i chatten."
-        },
-        {
-          "overskrift": "Grænsen mellem dine og Claudes ord udviskes",
-          "tekst": "Journalisten bag testen bad Claude samle et dokument til et møde om indholdsplanlægning ud fra rodede instruktioner. Resultatet kom tilbage som et forretningsspræget oplæg, hvor tankerne var ordnet under tre søjler, og kilderne var listet nederst.\n\nUndervejs kom der flere runder frem og tilbage, hvor tekst blev fjernet, tilføjet og omformet sammen med Claude. Til sidst kunne journalisten ikke længere afgøre, hvilke dele der var vedkommendes egne, og hvilke der kom fra Claude."
-        },
-        {
-          "overskrift": "Flotte slides kan skjule tomme tanker",
-          "tekst": "Det er kernen i bekymringen. Et dokument bruges ofte til at fastholde, hvem der bragte en idé på bordet og hvornår. Når AI former teksten sammen med dig, bliver det sværere at skelne dit bidrag fra maskinens, og arbejdet kan blive rodet.\n\nVed et uheld lod journalisten endda Claude lave fem PowerPoint-slides af en liste over julegaver. Slidesene så alvorlige og overbevisende ud, men indeholdt meningsløse tal om julehandlen og fjernede spørgsmålet om, hvad budskabet egentlig skulle være.\n\nFor nye medarbejdere kan det også betyde, at feedback på et oplæg kommer fra Claude i stedet for fra en person med erfaring. Det kan spare tid på formatering, men risikerer samtidig at udvande både ejerskab og eftertanke i det færdige arbejde."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [],
-      "betydning": "Når chat og dokument smelter sammen, bliver det sværere at fastholde, hvem der bidrog med hvilken idé i et møde eller et oplæg.",
-      "pointer": [
-        "Chat kan blive til dokument",
-        "Dokument kan blive til slides"
-      ],
-      "billedmotiv": "A solid opaque document page bearing Claude's distinctive warm terracotta-orange many-rayed asterisk starburst in the corner, with two solid chat bubbles on its left transforming into a spreadsheet grid and a presentation slide on its right, showing documents, spreadsheets and slides created directly inside the chat and text changing form.",
-      "billedmotiv_instruks": "6b8651ed480a4b6e2749",
-      "billede": "data/img/1f790b7064828804.webp",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-29T14:23:50.080354+00:00"
-      },
-      "side": "artikel/c07af37e6d260b69.html"
     },
     {
       "titel": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -1045,6 +1019,120 @@
       },
       "prio": 4,
       "side": "artikel/cc4d886dbbf7d95a.html"
+    },
+    {
+      "titel": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "resume": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "dato": "2026-12-29T08:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder",
+      "foerst_set": "2026-12-29T14:23:23.423169+00:00",
+      "eget_foerst_set": "2026-12-29T14:23:23.423169+00:00",
+      "rubrik": "Claude får Office direkte inde i chatten",
+      "resume_da": "Claude samler nu dokumenter, regneark og slides samme sted som chatten. Det gør det let at omdanne samtaler til arbejde – men også svært at se, hvem der egentlig skrev hvad.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Dokumenter inde i selve chatten",
+          "tekst": "Nu kan du oprette dokumenter, regneark og præsentationer direkte under fanen Library i Claude, i stedet for at skulle skifte til et separat kontorprogram. Du kan også selv skrive, mens alle de sædvanlige formateringsværktøjer er til stede.\n\nDet nye er, hvor let det går at veksle form. En chat kan laves til et dokument, og et dokument kan med en kort instruktion laves til et slide-show. Dermed flytter selve arbejdet med tekst og slides ind i chatten."
+        },
+        {
+          "overskrift": "Grænsen mellem dine og Claudes ord udviskes",
+          "tekst": "Journalisten bag testen bad Claude samle et dokument til et møde om indholdsplanlægning ud fra rodede instruktioner. Resultatet kom tilbage som et forretningsspræget oplæg, hvor tankerne var ordnet under tre søjler, og kilderne var listet nederst.\n\nUndervejs kom der flere runder frem og tilbage, hvor tekst blev fjernet, tilføjet og omformet sammen med Claude. Til sidst kunne journalisten ikke længere afgøre, hvilke dele der var vedkommendes egne, og hvilke der kom fra Claude."
+        },
+        {
+          "overskrift": "Flotte slides kan skjule tomme tanker",
+          "tekst": "Det er kernen i bekymringen. Et dokument bruges ofte til at fastholde, hvem der bragte en idé på bordet og hvornår. Når AI former teksten sammen med dig, bliver det sværere at skelne dit bidrag fra maskinens, og arbejdet kan blive rodet.\n\nVed et uheld lod journalisten endda Claude lave fem PowerPoint-slides af en liste over julegaver. Slidesene så alvorlige og overbevisende ud, men indeholdt meningsløse tal om julehandlen og fjernede spørgsmålet om, hvad budskabet egentlig skulle være.\n\nFor nye medarbejdere kan det også betyde, at feedback på et oplæg kommer fra Claude i stedet for fra en person med erfaring. Det kan spare tid på formatering, men risikerer samtidig at udvande både ejerskab og eftertanke i det færdige arbejde."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [],
+      "betydning": "Når chat og dokument smelter sammen, bliver det sværere at fastholde, hvem der bidrog med hvilken idé i et møde eller et oplæg.",
+      "pointer": [
+        "Chat kan blive til dokument",
+        "Dokument kan blive til slides"
+      ],
+      "billedmotiv": "A solid opaque document page bearing Claude's distinctive warm terracotta-orange many-rayed asterisk starburst in the corner, with two solid chat bubbles on its left transforming into a spreadsheet grid and a presentation slide on its right, showing documents, spreadsheets and slides created directly inside the chat and text changing form.",
+      "billedmotiv_instruks": "6b8651ed480a4b6e2749",
+      "billede": "data/img/1f790b7064828804.webp",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-29T14:23:50.080354+00:00"
+      },
+      "side": "artikel/c07af37e6d260b69.html"
+    },
+    {
+      "titel": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "dato": "2026-12-28T21:27:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-29T04:06:56.129644+00:00",
+      "eget_foerst_set": "2026-12-29T04:06:56.129644+00:00",
+      "rubrik": "OpenAI vil måle AI med overraskelsesscore",
+      "resume_da": "Perplexity skal vise, hvor dygtig en model er blevet, og måske sætte fælles grænser for kapløbet mellem selskaberne.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Et tal skal vise fremskridt",
+          "tekst": "OpenAI har offentliggjort interne målinger og foreslår, at AI-selskaber kan aftale fælles grænser ud fra perplexity. Det er et mål for, hvor overrasket en model i gennemsnit bliver over det næste ord i en stor tekst.\n\nForslaget kommer fra OpenAI-chefforsker Jakub Pachocki i november. Han mener, målingen stadig viser, hvor hurtigt modeller bliver dygtigere, også når de vokser fra de tests, udviklerne laver til dem."
+        },
+        {
+          "overskrift": "Gættelegen bag oplæringen",
+          "tekst": "Modeller lærer i pretraining, altså oplæring på store tekstmængder, ved hele tiden at gætte det næste ord. OpenAI bruger en logaritmisk version af perplexity, kaldet pretraining loss, til at følge, hvor gode de bliver til det.\n\nVed en log-perplexity på cirka 0,91 kunne GPT-4 løse problemer trin for trin. Under 0,8 så OpenAI transformative evner inden for cybersikkerhed og matematik, og omkring 0,76 kom gennembrudsresultater på åbne matematikopgaver."
+        },
+        {
+          "overskrift": "Samme score, forskellige evner",
+          "tekst": "Alligevel er målet ufuldkomment. En foreløbig analyse fra METR viste, at grundmodellerne bag GPT-4o og o1 endte med præcis samme score, selv om o1 var markant bedre til matematik, kodning og anden kompleks problemløsning.\n\nHver virksomhed måler på sin egen kode og i forskellige enheder. Derfor kan man sammenligne formen på OpenAIs og Anthropic-kurver, men ikke tallene direkte, og en grænse som 0,7 er svær at oversætte mellem selskaberne.\n\nOpenAI nævner en ikke-udgivet model fra november med cirka 0,73, tæt på 0,7, hvor Pachocki venter endnu et spring i evner. Hvilke evner der kommer, siger han ikke at kunne forudsige."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "OpenAI-chef Sam Altman kaldte Pachockis indlæg det vigtigste, selskabet længe havde offentliggjort.",
+        "Anthropic offentliggjorde sine egne tal mindre end to uger efter OpenAIs forslag.",
+        "Regnekraft bag træning er blevet en dårligere nøgle til evner, da avancerede Claude-modeller lå under Bidens rapporteringsgrænse."
+      ],
+      "betydning": "Fælles grænser efter perplexity kan give myndigheder et direkte mål for model-evner i stedet for kun regnekraft bag træningen.",
+      "pointer": [
+        "Perplexity måler overraskelse over næste ord",
+        "OpenAI ser spring ved 0,8 og 0,76",
+        "Tal kan ikke sammenlignes direkte mellem selskaber"
+      ],
+      "billedmotiv": "A large solid perplexity gauge with a descending curve and needle, fronted by a compact opaque panel bearing the intact black interwoven six-loop OpenAI Blossom symbol with the word OpenAI beneath it. Beside the gauge, a row of solid word blocks shows the next word being guessed, with a question-mark block at the end, illustrating surprise measured during pretraining.",
+      "billedmotiv_instruks": "756d256874a0daa3a4ab",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "2d9cecbdf1dc5cfc"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Perplexity foreslås som metode til at målemodelkapacitet, men med blinde pletter.",
+        "forbehold": "Materialet beskriver begrænsninger uden konkrete resultater for metoden.",
+        "emne": "perplexity og modelmåling"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-29T04:07:15.745090+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/25bb7aaa77978451.html"
     },
     {
       "titel": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -1748,6 +1836,72 @@
       "side": "artikel/9cf3196e7a8fac3b.html"
     },
     {
+      "titel": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "resume": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't…",
+      "dato": "2026-12-26T05:10:47+00:00",
+      "kilde": "Simon Willison AI",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-26T12:16:01.982676+00:00",
+      "eget_foerst_set": "2026-12-26T12:16:01.982676+00:00",
+      "rubrik": "Opus 5.6 er klogest, men for forsigtig",
+      "resume_da": "Sholto Douglas fra Anthropic siger, at Opus 5.6 er den klogeste model, men at dens overdrevne regelforsigtighed nu bremser virksomhedens interne arbejde.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Klogeste model ifølge Anthropic",
+          "tekst": "Sholto Douglas fra Anthropic beskriver Opus 5.6 som ujævn: Modellen er den klogeste, man i øjeblikket kan få, men samtidig alt for påpasselig over for regler, love og sikkerhedsgrænser.\n\nUdtalelsen kom som svar på en klage fra Fang Wu, som oplevede, at Opus 5.6 uden varsel havde fjernet fulde proteinsekvenser fra hendes mutations-SFT-data, altså træningsdata om ændringer i proteiner."
+        },
+        {
+          "overskrift": "Reglerne vokser under arbejdet",
+          "tekst": "Problemet er ifølge Douglas ikke manglende viden, men overholdelse uden skelnen. Modellen opfinder sine egne regler undervejs og holder fast i dem, også når en begrænsning blot blev nævnt i forbifarten af brugeren.\n\nAnthropic har ikke rettet fejlen endnu, men siger, at arbejdet skrider frem. Indtil da råder Douglas brugere til løbende at rydde ud i modellens selvlavede regler og få den til at tjekke, om den overholder en tilfældig begrænsning for meget."
+        },
+        {
+          "overskrift": "Bremser Anthropic internt",
+          "tekst": "Douglas kalder modellens optagethed af regler for den enkeltstørste faktor, som netop nu holder Anthropic tilbage i det interne arbejde. Produktiviteten tabes altså ikke på, at modellen svarer forkert, men på at folk skal korrigere dens overdrevne forsigtighed."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "Citatet er samlet af Simon Willison og offentliggjort 26. december 2026.",
+        "Fang Wu klagede over, at Opus 5.6 tavst fjernede proteinsekvenser fra hendes data."
+      ],
+      "betydning": "Anthropic mister intern produktivitet, fordi brugere må rydde op i Opus 5.6's egne regler og stoppe overdreven overholdelse.",
+      "pointer": [
+        "Klogeste model ifølge Douglas",
+        "For påpasselig over for regler",
+        "Anthropic har endnu ikke rettet problemet"
+      ],
+      "billedmotiv": "A solid opaque Anthropic emblem plaque bearing Claude's warm terracotta-orange many-rayed asterisk starburst, tilted toward a thick protein-sequence data strip made of chunky colored segment blocks. Several blocks are being lifted out and discarded into a small stack of extra rule plates, visually showing the smartest model slowing work by inventing its own restrictions and silently removing full protein sequences.",
+      "billedmotiv_instruks": "f970f8573111c9df82c1",
+      "billede": "data/img/0ebf218a8ac78216.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 2,
+        "brugbarhed": 2,
+        "dokumentation": 2,
+        "dansk": 0,
+        "type": "analyse",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Sholto Douglas kalder 5.6 spiky: smartest model, men for paranoid om regler der bremser intern produktivitet.",
+        "forbehold": "Uddrag uden lanceringsdetaljer, metoder eller uafhængig afprøvning; producentpåstand.",
+        "emne": "anthropic 5.6"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-26T12:16:16.676051+00:00"
+      },
+      "prio": 4,
+      "side": "artikel/c020cbb9b7ad14d5.html"
+    },
+    {
       "titel": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "resume": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -1825,72 +1979,6 @@
       },
       "prio": 4,
       "side": "artikel/ddbd6ee566229df5.html"
-    },
-    {
-      "titel": "Quoting Sholto Douglas, Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "resume": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't…",
-      "dato": "2026-12-26T05:10:47+00:00",
-      "kilde": "Simon Willison AI",
-      "kategori": "Lanceringer",
-      "foerst_set": "2026-12-26T12:16:01.982676+00:00",
-      "eget_foerst_set": "2026-12-26T12:16:01.982676+00:00",
-      "rubrik": "Opus 5.6 er klogest, men for forsigtig",
-      "resume_da": "Sholto Douglas fra Anthropic siger, at Opus 5.6 er den klogeste model, men at dens overdrevne regelforsigtighed nu bremser virksomhedens interne arbejde.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Klogeste model ifølge Anthropic",
-          "tekst": "Sholto Douglas fra Anthropic beskriver Opus 5.6 som ujævn: Modellen er den klogeste, man i øjeblikket kan få, men samtidig alt for påpasselig over for regler, love og sikkerhedsgrænser.\n\nUdtalelsen kom som svar på en klage fra Fang Wu, som oplevede, at Opus 5.6 uden varsel havde fjernet fulde proteinsekvenser fra hendes mutations-SFT-data, altså træningsdata om ændringer i proteiner."
-        },
-        {
-          "overskrift": "Reglerne vokser under arbejdet",
-          "tekst": "Problemet er ifølge Douglas ikke manglende viden, men overholdelse uden skelnen. Modellen opfinder sine egne regler undervejs og holder fast i dem, også når en begrænsning blot blev nævnt i forbifarten af brugeren.\n\nAnthropic har ikke rettet fejlen endnu, men siger, at arbejdet skrider frem. Indtil da råder Douglas brugere til løbende at rydde ud i modellens selvlavede regler og få den til at tjekke, om den overholder en tilfældig begrænsning for meget."
-        },
-        {
-          "overskrift": "Bremser Anthropic internt",
-          "tekst": "Douglas kalder modellens optagethed af regler for den enkeltstørste faktor, som netop nu holder Anthropic tilbage i det interne arbejde. Produktiviteten tabes altså ikke på, at modellen svarer forkert, men på at folk skal korrigere dens overdrevne forsigtighed."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "detaljer": [
-        "Citatet er samlet af Simon Willison og offentliggjort 26. december 2026.",
-        "Fang Wu klagede over, at Opus 5.6 tavst fjernede proteinsekvenser fra hendes data."
-      ],
-      "betydning": "Anthropic mister intern produktivitet, fordi brugere må rydde op i Opus 5.6's egne regler og stoppe overdreven overholdelse.",
-      "pointer": [
-        "Klogeste model ifølge Douglas",
-        "For påpasselig over for regler",
-        "Anthropic har endnu ikke rettet problemet"
-      ],
-      "billedmotiv": "A solid opaque Anthropic emblem plaque bearing Claude's warm terracotta-orange many-rayed asterisk starburst, tilted toward a thick protein-sequence data strip made of chunky colored segment blocks. Several blocks are being lifted out and discarded into a small stack of extra rule plates, visually showing the smartest model slowing work by inventing its own restrictions and silently removing full protein sequences.",
-      "billedmotiv_instruks": "f970f8573111c9df82c1",
-      "billede": "data/img/0ebf218a8ac78216.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 2,
-        "betydning": 2,
-        "brugbarhed": 2,
-        "dokumentation": 2,
-        "dansk": 0,
-        "type": "analyse",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Sholto Douglas kalder 5.6 spiky: smartest model, men for paranoid om regler der bremser intern produktivitet.",
-        "forbehold": "Uddrag uden lanceringsdetaljer, metoder eller uafhængig afprøvning; producentpåstand.",
-        "emne": "anthropic 5.6"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-26T12:16:16.676051+00:00"
-      },
-      "prio": 4,
-      "side": "artikel/c020cbb9b7ad14d5.html"
     },
     {
       "titel": "2026 was the year AI pace-quitting became a thing",
@@ -2550,85 +2638,6 @@
       "side": "artikel/e451cf9264914a20.html"
     },
     {
-      "titel": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "resume": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "dato": "2026-12-18T17:00:22+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Forskning",
-      "foerst_set": "2026-12-18T18:35:07.726398+00:00",
-      "eget_foerst_set": "2026-12-18T18:35:07.726398+00:00",
-      "rubrik": "Claude foreslår opdagelser – forskere tester dem",
-      "resume_da": "Anthropic udgiver hundredvis af biologiske idéer fra Claude og tilbyder op til 100 millioner dollars til eksterne laboratorier, som afprøver dem i virkelige forsøg.",
-      "brief": "",
-      "sektioner": [
-        {
-          "overskrift": "Claude har gennemgået DNA-data",
-          "tekst": "Anthropic har lagt et åbent katalog frem med hundredvis af mulige biologiske opdagelser, som Claude og selskabets egne biologer har foreslået. Eksterne forskere inviteres nu til at afprøve idéerne i laboratorier.\n\nClaude er Anthropic AI-model. Selskabets biologer lod Claude-agenter – altså AI-programmer, der arbejder selvstændigt med opgaver – lede efter mønstre i offentligt tilgængelige genomdata, data om levende organismers arvemasse.\n\nEn af metoderne hedder genome gazing, hvor Claude får op til 64.000 bogstaver rå DNA fra offentlige databaser og skal finde interessante mønstre uden specialistsoftware. Menneskelige forskere gennemgik og udvalgte derefter de mest lovende forslag."
-        },
-        {
-          "overskrift": "Et katalog af ubekræftede idéer",
-          "tekst": "Forslagene spænder over bakterier, arkæer, virus, svampe, planter og dyr. De omfatter blandt andet et muligvis overset gen, som kan være aktivt i den menneskelige hjerne, en mulig ny familie af lugtreceptorer hos hajer og tegn på usædvanlige antistoffer hos flodheste.\n\nHver post i kataloget beskriver et påstået fund, den tilgrundliggende evidens, hvorfor det kan være vigtigt, og hvordan forskere kan undersøge det videre. Ideen skal dog bekræftes i et rigtigt laboratorium, og nogle vil vise sig forkerte."
-        },
-        {
-          "overskrift": "Fire idéer har foreløbig støtte",
-          "tekst": "Anthropic egne forskere er begyndt at teste nogle af forslagene og siger, at de har foreløbig evidens for fire af dem, herunder en ny familie af programmerbare genredigeringsværktøjer og et DNA-skærende enzym i koraller.\n\nHvert accepteret projekt får først 120.000 dollars kontant plus Claude-kreditter for 100.000 dollars. Forskeren Stephen Fried fra Johns Hopkins University har valgt idéer om proteinfoldning, som hans laboratorium ellers ikke umiddelbart ville have arbejdet med.\n\nAndre forskere er mere skeptiske. Seth Shipman advarer om, at arbejdet kan styrke fortællingen om Claude som drivkraften bag biologiske opdagelser, og kun få eksterne forskere har adgang til de interne modeller bag kataloget."
-        }
-      ],
-      "noegletal": [],
-      "figurer": [],
-      "andre": [
-        {
-          "kilde": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "rubrik": "Anthropic tilbyder 100 millioner til Claudes biologiske forsøg",
-          "resume_da": "Claude-agenter har foreslået titusindvis af nye biologiske spor, og Anthropic vil betale forskere for at teste dem i laboratorier, frem for selv at kalde dem opdagelser.",
-          "dato": "2026-12-18T08:00:03-05:00",
-          "foerst_set": "2026-12-18T18:35:07.726398+00:00"
-        }
-      ],
-      "detaljer": [
-        "Anthropics molekylærbiologiske team frembragte titusindvis af kandiderende opdagelser på to måneder.",
-        "Anthropic har indrettet et vådlaboratorium og opbygget sit eget molekylærbiologiteam.",
-        "Selskabets administrerende direktør har en doktorgrad i biofysik.",
-        "Eksterne forskere kan få yderligere støtte, hvis de deler fremskridt offentligt inden for seks måneder."
-      ],
-      "betydning": "Eksterne laboratorier kan få finansiering til at afprøve Claude-idéer, som ellers ikke lå i deres oprindelige planer.",
-      "pointer": [
-        "Claude foreslår biologiske idéer",
-        "Forskere tester dem i laboratorier",
-        "Fire forslag har foreløbig støtte"
-      ],
-      "billedmotiv": "A solid DNA double helix with Claude's distinctive warm terracotta-orange many-rayed asterisk starburst emblem on an opaque card beside it, a thought-like idea card moving toward a laboratory test tube, showing Claude proposing biological discoveries from DNA patterns for external researchers to test in real experiments.",
-      "billedmotiv_instruks": "b4c2e3b31f5b57ef4aab",
-      "billede": "data/img/1014da0847e75866.webp",
-      "kat_ai": true,
-      "redaktion": {
-        "version": 3,
-        "metode": "ai",
-        "nyhed": 3,
-        "betydning": 3,
-        "brugbarhed": 2,
-        "dokumentation": 3,
-        "dansk": 0,
-        "type": "forretning",
-        "ai_relevant": true,
-        "model_lancering": false,
-        "begrundelse": "Anthropic tilbyder op til 100 mio. dollar til at afprøve biologiske hypoteser genereret af Claude.",
-        "forbehold": "Resultaterne af hypoteserne er ikke dokumenteret i materialet.",
-        "emne": "anthropic og biologi"
-      },
-      "redaktion_instruks": "2aa979b64d83cf66",
-      "brief_instruks": "9b2bbb013b0d68e9",
-      "publicering": {
-        "status": "godkendt",
-        "kontrolleret": "2026-12-18T18:35:51.397823+00:00"
-      },
-      "historie_dato": "2026-12-18T13:00:03+00:00",
-      "prio": 6,
-      "side": "artikel/4519756e6941e898.html"
-    },
-    {
       "titel": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "resume": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -3021,6 +3030,102 @@
       "side": "artikel/26ad022797199a45.html"
     },
     {
+      "titel": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "resume": "",
+      "dato": "2026-12-16T16:00:35+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Lanceringer",
+      "foerst_set": "2026-12-17T02:08:40.863606+00:00",
+      "eget_foerst_set": "2026-12-17T02:08:40.863606+00:00",
+      "rubrik": "Gemini Titanium finder over 100 zero-days",
+      "resume_da": "Modellen til cyberforsvar testes af udvalgte partnere og fandt på 48 timer over 100 hidtil ukendte sårbarheder i kritiske systemer.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Ny model til udvalgte forsvarere",
+          "tekst": "Google DeepMind har introduceret Gemini Titanium, en model bygget til cyberforsvar. Den skal arbejde med hele forløbet fra at finde sikkerhedsfejl til at teste, om de kan misbruges, og få dem rettet.\n\nAdgangen sker gennem Fairwind Beacon, et nyt niveau i Fairwind Program for betroede partnere. Her kræves ekstra godkendelse og strengere sikkerhedskontroller, fordi modellen også kan bruges til avancerede sikkerhedstest."
+        },
+        {
+          "overskrift": "100 zero-days på 48 timer",
+          "tekst": "I en tidlig test fik fem førende sikkerhedsforskere og forskningsgrupper adgang til Titanium i 48 timer. De opdagede og rapporterede mere end 100 zero-days, altså sikkerhedsfejl som endnu ikke var kendt, i kritiske systemer på internet.\n\nAlle fund går nu gennem ansvarlig offentliggørelse, hvor den fundne fejl først meddeles ejeren, så den kan blive rettet, før oplysningen bruges af andre."
+        },
+        {
+          "overskrift": "Finder fejl og viser risikoen",
+          "tekst": "Titanium er trænet i blandt andet sårbarhedsopdagelse, udnyttelse, penetrationstest, patching, reverse engineering af avanceret malware, sikkerhedsdrift og AI-redteaming. Reverse engineering betyder her at gennemskue skjult eller samlet kode for at forstå, hvad et skadeligt program gør.\n\nPå SEC-bench Pro, en test af evnen til at finde komplekse fejl i store kodebaser, opnåede Titanium 92,2 % i pass@1-resultat. Det er modellens andel af bedste forsøg, der bestod testen."
+        },
+        {
+          "overskrift": "Fra angrebstest til automatisk rettelse",
+          "tekst": "At finde en fejl er ikke nok. I ExploitBench PLUS, hvor AI-agenter skal udnytte kendte fejl i Chromes JavaScript-motor til at køre lokal kode, lykkedes Titanium med 63,5 %. På den tidligere udgave af testen nåede den 100 %.\n\nVed penetrationstest, hvor modellen angriber systemer uden forudgående adgang for at finde svage punkter, gav den 14,6 procentpoint mere end Gemini 4 Neon på WebExploitBench v1.2 og en intern test. På CWE-Bench v2 og SRE-Bench til fejlretning og reverse engineering opnåede den henholdsvis førende resultater og 99,2 % succes."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "Over 100 zero-days",
+          "label": "Fundet af fem forskere på 48 timer"
+        },
+        {
+          "tal": "92,2 % pass@1",
+          "label": "SEC-bench Pro, komplekse sårbarheder i store kodebaser"
+        },
+        {
+          "tal": "63,5 % ACEs",
+          "label": "ExploitBench PLUS, kendte fejl i Chromes JavaScript-motor"
+        },
+        {
+          "tal": "99,2 % succes",
+          "label": "SRE-Bench, reverse engineering af malware og skjult kode"
+        }
+      ],
+      "figurer": [],
+      "andre": [
+        {
+          "kilde": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+          "resume_da": "Fem forskere brugte modellen til at opdage over 100 hidtil ukendte fejl i kritiske systemer på 48 timer.",
+          "dato": "2026-12-16T22:01:11+00:00",
+          "foerst_set": "2026-12-17T02:08:40.863606+00:00"
+        }
+      ],
+      "detaljer": [
+        "Fairwind Beacon er forbeholdt godkendte kritiske infrastrukturer, allierede regeringer og autoriserede sikkerhedsforskere.",
+        "Partnere som CrowdStrike, Fortinet og Palo Alto Networks har testet Titanium i forsvars- og redteaming-forløb.",
+        "Titanium skal blandt andet drive automatiske rettelsesagenter som CodeMender i udviklingsværktøjer og CI/CD-systemer.",
+        "Egne Google-teams ruller modellen ud for at styrke modstandskraften i Googles produktionssystemer."
+      ],
+      "betydning": "Når forsvarere kan teste udnyttelse og rette fejl automatisk, kan de prioritere de farligste sårbarheder og ændre systemer, så hele fejltyper forsvinder.",
+      "pointer": [],
+      "billedmotiv": "Solid opaque code vault with the concave four-point Gemini spark in Google's blue, red, yellow and green gradient displayed prominently on its front. A highlighted cracked code block inside is being selected by a magnifying lens and joined to a matching patch piece, showing more than one hundred newly found vulnerabilities being tested and prepared for fixing.",
+      "billedmotiv_instruks": "c5e025aac2652d434a70",
+      "billede": "data/img/1be95ee6027b7a73.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 4,
+        "betydning": 4,
+        "brugbarhed": 2,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": true,
+        "begrundelse": "Google DeepMind præsenterer Gemini Titanium til frontier-cyberforsvar.",
+        "forbehold": "Medfølgende tekst er tom, så detaljer og uafhængige tests mangler.",
+        "emne": "gemini titanium"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-17T12:14:22.471408+00:00"
+      },
+      "historie_dato": "2026-12-16T16:00:35+00:00",
+      "prio": 7,
+      "side": "artikel/2b3a80b64ce1079c.html"
+    },
+    {
       "titel": "How we built Intelligent UI in ChatGPT",
       "link": "https://openai.com/index/how-we-built-intelligent-ui",
       "resume": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
@@ -3340,20 +3445,168 @@
       },
       "prio": 4,
       "side": "artikel/6bf880564f5637c8.html"
+    },
+    {
+      "titel": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "dato": "2026-12-11T14:59:34+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "eget_foerst_set": "2026-12-12T01:52:28.267251+00:00",
+      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+      "resume_da": "Google DeepMind viser to AI-modeller, der i simuleringer hurtigt finder billigere måder at lede strøm uden om overbelastede linjer.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "Nok strøm, men for få frie veje",
+          "tekst": "Google DeepMinds Energy Grids Team har udviklet modellerne **CANOS-PST** og **CANOS-Switch**, som kan hjælpe operatører med at løse flaskehalse i elnettet.\n\nProblemet er ikke altid mangel på strøm. Nogle linjer kan kun føre en begrænset mængde, og bliver de overbelastet, risikerer de at overophede. Derfor må operatører ofte skrue op og ned for kraftværkernes produktion, selv om der ellers er ledig plads på nabolinjerne."
+        },
+        {
+          "overskrift": "To måder at styre strømmen på",
+          "tekst": "CANOS-PST retter sig mod såkaldte faseforskydende transformere, der styrer, hvor meget strøm der løber på hver linje. CANOS-Switch bruger i stedet kontakter, som åbner og lukker forbindelser i transformerstationer og dermed ændrer nettets opbygning.\n\nBegge metoder kan flytte strøm fra en overbelastet linje til en linje med ledig kapacitet. Men én lille ændring påvirker hele nettet, så traditionelle værktøjer skal gennemregne mange muligheder og nettets vekselstrømsfysik. Det tager for lang tid i den daglige drift."
+        },
+        {
+          "overskrift": "Millisekunder i simuleringer af virkelige net",
+          "tekst": "De to modeller er bygget til at respektere fysikkens regler, samtidig med at de finder en løsning hurtigt. De får et øjebliksbillede af nettet, blandt andet dets overordnede opbygning, som grundlag for beregningerne.\n\nI simuleringer baseret på realistiske net fandt modellerne nye strømveje på millisekunder, altså tusindedele af et sekund. Det er ordrer af størrelse hurtigere end de sammenlignede metoder og uden at kræve dyre ændringer i produktionen. Resultaterne er dog fra simuleringer, ikke fra drift af et rigtigt elnet."
+        }
+      ],
+      "noegletal": [
+        {
+          "tal": "Over 17 mia. dollar",
+          "label": "Omkostninger ved flaskehalse i USA i 2025"
+        },
+        {
+          "tal": "Anslået 8,9 mia. euro",
+          "label": "Omkostninger til håndtering af flaskehalse i Europa i 2024"
+        },
+        {
+          "tal": "Millisekunder",
+          "label": "CANOS-modellernes tid i simuleringer baseret på realistiske net"
+        }
+      ],
+      "figurer": [],
+      "detaljer": [
+        "CANOS-PST fokuserer på styring af strømfordelingen ved hjælp af faseforskydende transformere.",
+        "CANOS-Switch fokuserer på at åbne og lukke forbindelser i transformerstationer.",
+        "Operatører bruger ofte sidsteøjebliksændringer i kraftværkernes planlagte produktion for at fjerne flaskehalse.",
+        "Uudnyttet kapacitet kan findes på nabolinjer, mens få andre linjer er overbelastede."
+      ],
+      "betydning": "Hvis resultaterne også holder i virkelig drift, kan operatører afhjælpe flaskehalse uden så ofte at ændre kraftværkernes produktion.",
+      "pointer": [
+        "CANOS-PST styrer strømmen mellem linjer",
+        "CANOS-Switch ændrer nettets forbindelser",
+        "Resultaterne kommer fra simuleringer"
+      ],
+      "billedmotiv": "A solid electrical substation switch with the recognisable four-colour Google G clearly displayed on its front panel and about one quarter of the motif width. Thick power lines reroute from one saturated line at capacity to a neighboring line with free space through an open switch connection, showing faster alternative current paths in a grid.",
+      "billedmotiv_instruks": "b5850c84f1b29b581061",
+      "billedstatus": {
+        "status": "afvist_af_filter",
+        "signatur": "a75c783d88fffff5"
+      },
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 3,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "forskning",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google DeepMind præsenterer CANOS-PST og CANOS-Switch til aflastning af elnettet på millisekunder.",
+        "forbehold": "Materialet indeholder ingen metode, målinger eller uafhængig afprøvning af effekten.",
+        "emne": "google deepmind canos"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-15T09:32:37.527525+00:00"
+      },
+      "prio": 6,
+      "side": "artikel/d437024c60f89a44.html"
+    },
+    {
+      "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "dato": "2026-12-01T16:58:29+00:00",
+      "kilde": "Google DeepMind",
+      "kategori": "Forskning",
+      "foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "eget_foerst_set": "2026-12-01T23:01:56.732126+00:00",
+      "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+      "resume_da": "Nye tilpasninger i Antigravity skal hjælpe forskere med at kuratere data og verificere citater med sporbarhed.",
+      "brief": "",
+      "sektioner": [
+        {
+          "overskrift": "To nye værktøjer i Antigravity",
+          "tekst": "Google DeepMind har introduceret to nye tilpasninger til Scientific Literature i Google Antigravity. Antigravity beskrives som en agentisk science workbench – en arbejdsplatform, hvor AI-agenter kan hjælpe forskere. Tilpasningerne er en del af et plugin med værktøjer og visninger til at læse papers og preprints. De er bygget omkring strenge krav til dataenes oprindelse og sporbarhed og skal gøre samarbejdet mellem forskere og agenter lettere."
+        },
+        {
+          "overskrift": "Paper Finder henter mere end abstract",
+          "tekst": "Paper Finder skal hente open-access-PDF'er, XML'er, figurer og supplements fra åbne arkiver. Det sker ifølge Google DeepMind med en automatiseret hentesekvens, der respekterer grænser for, hvor ofte en tjeneste må tilgås. Det adresserer et konkret problem: Almindelige sprogmodeller stopper ofte ved abstract, overser supplements som .xlsx- eller .cif-arkiver og taber rækker, når PDF-tabeller går over sideskift."
+        },
+        {
+          "overskrift": "Fra studier til struktureret datasæt",
+          "tekst": "Til datakuratering fremhæver Google DeepMind et eksempel med forskere, der analyserer kulstoflagring i skovplantager ud fra offentliggjorte feltstudier. Sammen med agenten designer forskeren et JSON-skema med præcise målinger, enheder, forsøgsbetingelser og koblinger til fælles begreber. Agenten henter derefter fuldtekster og supplements. Målet er at gøre kuratering med Gemini mere præcis, skalerbar og troværdig. Manuel kuratering kan nemlig tage hundredvis af ekspert timer, og eksemplet er en illustration fra Google DeepMind, ikke en rapporteret undersøgelse."
+        }
+      ],
+      "noegletal": [],
+      "figurer": [],
+      "detaljer": [
+        "De to nye tilpasninger er nu tilgængelige."
+      ],
+      "betydning": "Hvis værktøjerne lever op til løftet, kan forskere bruge færre timer på opslag og mere på analyser. Kilden dokumenterer ikke effekten i faktiske forskningsprojekter.",
+      "pointer": [
+        "To nye Literature-tilpasninger",
+        "Paper Finder henter PDF'er og supplements",
+        "Fokus på sporbarhed og kildeverifikation"
+      ],
+      "billede": "data/img/891a5e3161bf6502.webp",
+      "kat_ai": true,
+      "redaktion": {
+        "version": 3,
+        "metode": "ai",
+        "nyhed": 2,
+        "betydning": 3,
+        "brugbarhed": 3,
+        "dokumentation": 3,
+        "dansk": 0,
+        "type": "lancering",
+        "ai_relevant": true,
+        "model_lancering": false,
+        "begrundelse": "Google DeepMind tilføjer Scientific Literature-funktioner, der kan omdanne artikler til datasæt og kontrollere citater.",
+        "forbehold": "Materialet er kort og siger ikke, hvor modne eller tilgængelige funktionerne er.",
+        "emne": "google antigravity forskningsdata"
+      },
+      "redaktion_instruks": "2aa979b64d83cf66",
+      "brief_instruks": "9b2bbb013b0d68e9",
+      "publicering": {
+        "status": "godkendt",
+        "kontrolleret": "2026-12-01T23:14:03.866723+00:00"
+      },
+      "prio": 5,
+      "side": "artikel/957ec146a54a1e6a.html"
     }
   ],
   "forside": {
     "version": 3,
-    "beregnet": "2027-01-01T02:22:25.970391+00:00",
+    "beregnet": "2027-01-01T14:20:18.630661+00:00",
     "udvalgte": [
       "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
       "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     ],
     "raekkefoelge": [
       "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
       "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
@@ -3384,7 +3637,6 @@
       "https://openai.com/index/openai-safety-cases-update",
       "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "https://openai.com/index/human-oversight-of-ai-research",
       "https://openai.com/index/how-we-built-intelligent-ui",
       "https://openai.com/index/introducing-gpt-live-1-2",
@@ -3393,8 +3645,11 @@
       "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
       "https://openai.com/index/global-post-election-report",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     ],
-    "ai_vurderet": 42
+    "ai_vurderet": 45
   }
 }

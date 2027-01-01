@@ -1,6 +1,6 @@
 window.KILDER_STATUS = {
- "opdateret": "2027-01-01T02:22:25.970391+00:00",
- "artikler_i_alt": 43,
+ "opdateret": "2027-01-01T14:20:18.630661+00:00",
+ "artikler_i_alt": 46,
  "kilder": [
   {
    "navn": "Anthropic News",
@@ -182,7 +182,7 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 12,
-   "som_ekstra": 1,
+   "som_ekstra": 2,
    "seneste": [
     {
      "rubrik": "ChatGPT får live video med GPT-Live-1.2",
@@ -192,6 +192,15 @@ window.KILDER_STATUS = {
      "side": "",
      "hvor": "under",
      "under": "GPT-Live-1.2 kan nu se, mens den taler"
+    },
+    {
+     "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
+     "dato": "",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "side": "",
+     "hvor": "under",
+     "under": "Gemini Titanium finder over 100 zero-days"
     },
     {
      "rubrik": "OpenAI finder ukendt matematik bag Riemann-hypotesen",
@@ -306,6 +315,10 @@ window.KILDER_STATUS = {
     [
      "OpenAI Blog",
      1
+    ],
+    [
+     "Google DeepMind",
+     1
     ]
    ]
   },
@@ -320,17 +333,8 @@ window.KILDER_STATUS = {
    "fejl": "",
    "hentet": 10,
    "i_listen": 12,
-   "som_ekstra": 1,
+   "som_ekstra": 0,
    "seneste": [
-    {
-     "rubrik": "Anthropic tilbyder 100 millioner til Claudes biologiske forsøg",
-     "dato": "",
-     "foerst_set": "2026-12-18T18:35:07",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-     "side": "",
-     "hvor": "under",
-     "under": "Claude foreslår opdagelser – forskere tester dem"
-    },
     {
      "rubrik": "Hackere stjal kode fra Gemini 4",
      "dato": "2026-12-30T09:28:47",
@@ -387,7 +391,7 @@ window.KILDER_STATUS = {
     },
     {
      "rubrik": "Anthropic fjerner skjult scanning i Claude Desktop",
-     "dato": "2026-12-29T06:11:29",
+     "dato": "2026-12-29T11:11:29",
      "foerst_set": "2026-12-29T14:23:23",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "side": "artikel/3e7fe3994f51b64b.html",
@@ -440,12 +444,7 @@ window.KILDER_STATUS = {
      "under": ""
     }
    ],
-   "overlap": [
-    [
-     "Ars Technica AI",
-     1
-    ]
-   ]
+   "overlap": []
   },
   {
    "navn": "Ars Technica AI",
@@ -470,6 +469,15 @@ window.KILDER_STATUS = {
      "under": "Gemini Helium koder hurtigere til lavere pris"
     },
     {
+     "rubrik": "Amazon fører fysisk AI frem i 2026",
+     "dato": "2027-01-01T12:00:59",
+     "foerst_set": "2027-01-01T14:20:18",
+     "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "side": "artikel/42d34ebdff8a7929.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
      "rubrik": "Britisk dommer guider AI-brug i retten",
      "dato": "2026-12-23T18:30:32",
      "foerst_set": "2026-12-23T19:46:25",
@@ -486,24 +494,11 @@ window.KILDER_STATUS = {
      "side": "artikel/3c125afc55766e11.html",
      "hvor": "forside",
      "under": ""
-    },
-    {
-     "rubrik": "Claude foreslår opdagelser – forskere tester dem",
-     "dato": "2026-12-18T17:00:22",
-     "foerst_set": "2026-12-18T18:35:07",
-     "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "side": "artikel/4519756e6941e898.html",
-     "hvor": "forside",
-     "under": ""
     }
    ],
    "overlap": [
     [
      "Google Gemini",
-     1
-    ],
-    [
-     "The Verge AI",
      1
     ]
    ]
@@ -632,13 +627,46 @@ window.KILDER_STATUS = {
    "kun_aktuel": false,
    "max": 15,
    "aktiv": true,
-   "status": "fejl",
-   "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "hentet": 0,
-   "i_listen": 0,
+   "status": "ok",
+   "fejl": "",
+   "hentet": 15,
+   "i_listen": 3,
    "som_ekstra": 0,
-   "seneste": [],
-   "overlap": []
+   "seneste": [
+    {
+     "rubrik": "Gemini Titanium finder over 100 zero-days",
+     "dato": "2026-12-16T16:00:35",
+     "foerst_set": "2026-12-17T02:08:40",
+     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "side": "artikel/2b3a80b64ce1079c.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
+     "dato": "2026-12-11T14:59:34",
+     "foerst_set": "2026-12-12T01:52:28",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "side": "artikel/d437024c60f89a44.html",
+     "hvor": "forside",
+     "under": ""
+    },
+    {
+     "rubrik": "Google DeepMind: Antigravity skal tjekke forskningskilder",
+     "dato": "2026-12-01T16:58:29",
+     "foerst_set": "2026-12-01T23:01:56",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "side": "artikel/957ec146a54a1e6a.html",
+     "hvor": "forside",
+     "under": ""
+    }
+   ],
+   "overlap": [
+    [
+     "TechCrunch AI",
+     1
+    ]
+   ]
   },
   {
    "navn": "arXiv cs.AI",
