@@ -1,12 +1,12 @@
 window.KOMMANDO_DATA = {
  "meta_forbrug": {
-  "input": 47728,
-  "output": 18378,
-  "maalinger": 12,
-  "opdateret": "2027-01-02T02:26:10.861461+00:00"
+  "input": 0,
+  "output": 0,
+  "maalinger": 0,
+  "opdateret": "2027-01-02T12:53:58.575873+00:00"
  },
  "version": 1,
- "genereret": "2027-01-02T02:26:10.865647+00:00",
+ "genereret": "2027-01-02T12:53:58.578993+00:00",
  "tilgaengelige": {
   "feeds": true,
   "hjerner": true,
@@ -213,17 +213,17 @@ window.KOMMANDO_DATA = {
  },
  "redaktoer_instruks": "# Redaktionens retning\n\nAI-nyheder skal være stedet, hvor nysgerrige læsere opdager, hvad AI nu kan.\nDæk internationale nyheder fra hele verden og fortæl dem på klart dansk.\nIngen særlig prioritet til Danmark eller EU. Dansk adgang er en nyttig\noplysning, når den er dokumenteret, aldrig en adgangsbillet til forsiden.\n\n## Hvad der skal øverst\n\nNye AI-modeller og væsentlige modelversioner er førsteprioritet: tekst,\nræsonnement, billeder, video, lyd, multimodalitet og åbne modelvægte. Vælg\nud fra den nye mulighed, ikke hvem der råber højest. Medtag både store labs\nog mindre udgivere med noget konkret at vise. Et modelnavn i en overskrift\ner ikke i sig selv en lancering; en ny appfunktion er ikke en ny model.\n\nVurder derefter nye anvendelser, overbevisende tests, overraskende forskning\nog ændringer i adgang, pris eller sikkerhed, som flytter noget for brugerne.\nFinansiering, kendte direktører, løse fremtidsudtalelser og endnu en analyse\naf den samme lancering skal ikke fortrænge en vigtig ny modeludgivelse.\n\n## Hvad læseren skal forstå\n\nHver hovedhistorie skal forklare: Hvad er nyt i forhold til før? Hvad kan\nman faktisk bruge eller få adgang til? Hvilket belæg har vi, og hvad ved vi\nendnu ikke? Vælg de spørgsmål, materialet kan besvare; opfind ikke en pris,\nen dansk konsekvens eller en demonstration for at fylde skabelonen ud.\n\nSkeln mellem annoncering, begrænset preview, tilgængelig API, appadgang og\nåbne vægte. Bevar præcise modelversioner og pris-enheder. En producent kan\ndokumentere sin udgivelse; producentens præstationsløfter er ikke en\nuafhængig test. En vigtig lancering må gerne komme først med klare forbehold.\n\n## En samlet forside\n\nBegynd med nyhederne fra de seneste 24 timer. Vælg højst tre hovedhistorier\nfra de seneste 48 timer, med de vigtigste modellanceringer først. Undersøg\nnye kandidater, før du genvælger gårsdagens historier. En ny omtale er ikke\nnødvendigvis en ny begivenhed. Resten af forsiden viser nyeste artikler først;\nanbefalinger må ikke holde flere dage gamle historier foran dagens nyheder.\n\nÉn begivenhed skal optage én plads i udvalget. Saml flere mediers omtaler,\nog vælg den bedste kilde frem for at gentage nyheden. En senere test,\nprisændring eller opdaget begrænsning kan være selvstændig, hvis den tilfører\nvæsentligt nyt. Samme firmanavn er ikke nok til at slå historier sammen.\n\nBrug hukommelsen om tidligere forsider. En genvalgt hovedhistorie kræver en\nkonkret forklaring: nyt siden sidst eller stadig den vigtigste tilgængelige\nnyhed. Lad ikke små opdateringer holde en gammel historie øverst. Variér\nudvalget, når kandidaterne fortjener det; brug ikke faste firmakvoter eller\nsvage historier som fyld. Færre gode historier er et acceptabelt resultat.\n\n## Kilder, arbejdsopgaver og tone\n\nLæs kilder til hovedhistorierne inden for dit værktøjsbudget. Prioritér den\nofficielle meddelelse og én relevant uafhængig kilde, når de er tilgængelige.\nDu kan kun undersøge de kandidater og henvisninger, værktøjerne giver dig.\nLov ikke en fuldstændig overvågning af nettet, og opfind aldrig links.\n\nBestil en præcis skriveopgave: nyhedsvinkel, vigtigste fakta, spørgsmål der\nkan besvares, og nødvendige forbehold. Ved utilstrækkeligt materiale: afvent\nen færdig artikel. En rubrik og et kort RSS-resumé må ikke udgives.\nStop en udgave med opdigtede centrale fakta eller dubletter i udvalget.\nKræv ikke nye omskrivninger alene af smagshensyn.\n\nSkriv med konkrete navne og aktive verber. Gør teknologien forståelig uden\nat tale ned til læseren. Ingen “digitale hjerner”, hype, skræmmeord, kunstig\nspænding eller gentagne forklaringer. Hvert afsnit skal give noget nyt.\n\nFortæl med et konkret anslag, korte afsnit og en forståelig forklaring på,\nhvad der har ændret sig. Giv både rubrik og mellemoverskrifter indhold og\nnysgerrighed. Brug relevante talfelter og korte faktalister som pauser, uden\nat gentage den samme pointe. Læseren skal kunne følge historien uden at kende\nAI-forkortelserne på forhånd. Sammenlign også med tidligere udgivne artikler;\nen ny kommentar til en gammel opsigelse eller lancering er ikke en ny hændelse.\n",
  "artikler": {
-  "opdateret": "2027-01-02T02:23:26.719319+00:00",
-  "antal": 48,
-  "med_billede": 37,
-  "paa_dansk": 48,
+  "opdateret": "2027-01-02T12:53:52.946990+00:00",
+  "antal": 46,
+  "med_billede": 36,
+  "paa_dansk": 46,
   "kategorier": {
-   "Lanceringer": 9,
+   "Lanceringer": 8,
    "Politik \u0026 jura": 7,
    "Samfund \u0026 etik": 14,
    "Penge \u0026 marked": 6,
    "Hverdags-AI": 4,
-   "Forskning": 7,
+   "Forskning": 6,
    "Nyheder": 1
   },
   "kilder": {
@@ -232,8 +232,7 @@ window.KOMMANDO_DATA = {
    "Ars Technica AI": 3,
    "TechCrunch AI": 12,
    "OpenAI Blog": 9,
-   "Google Gemini": 4,
-   "Google DeepMind": 2
+   "Google Gemini": 4
   },
   "udvalgte": [
    {
@@ -391,7 +390,7 @@ window.KOMMANDO_DATA = {
   ]
  },
  "redaktoer_status": {
-  "opdateret": "2027-01-02T02:23:26.719319+00:00",
+  "opdateret": "2027-01-02T12:53:52.946990+00:00",
   "status": "sparetilstand",
   "forklaring": "Forsiden vælges ud fra nyhedsværdi, aktualitet og variation.",
   "modelkald": 0,
@@ -405,7 +404,7 @@ window.KOMMANDO_DATA = {
   "kildegrundlag": []
  },
  "hjerner_status": {
-  "opdateret": "2027-01-02T02:23:25.997474+00:00",
+  "opdateret": "2027-01-02T12:53:52.593409+00:00",
   "daglig_model": "muse-ember-1.1",
   "udbyder": "meta",
   "billedmodel": "@cf/black-forest-labs/flux-2-klein-4b",
@@ -932,8 +931,8 @@ window.KOMMANDO_DATA = {
   }
  },
  "kilder": {
-  "opdateret": "2027-01-02T02:23:26.719319+00:00",
-  "artikler_i_alt": 48,
+  "opdateret": "2027-01-02T12:53:52.946990+00:00",
+  "artikler_i_alt": 46,
   "kilder": [
    {
     "navn": "Anthropic News",
@@ -1104,7 +1103,7 @@ window.KOMMANDO_DATA = {
     "fejl": "",
     "hentet": 10,
     "i_listen": 12,
-    "som_ekstra": 2,
+    "som_ekstra": 1,
     "seneste": [
      {
       "rubrik": "ChatGPT får live video med GPT-Live-1.2",
@@ -1114,15 +1113,6 @@ window.KOMMANDO_DATA = {
       "side": "",
       "hvor": "under",
       "under": "GPT-Live-1.2 kan nu se, mens den taler"
-     },
-     {
-      "rubrik": "Google Titanium finder 100 ukendte sårbarheder",
-      "dato": "",
-      "foerst_set": "2026-12-17T02:08:40",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "side": "",
-      "hvor": "under",
-      "under": "Gemini Titanium finder over 100 zero-days"
      },
      {
       "rubrik": "OpenAI finder ukendt matematik bag Riemann-hypotesen",
@@ -1211,6 +1201,15 @@ window.KOMMANDO_DATA = {
       "foerst_set": "2026-12-27T01:09:41",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "side": "artikel/ddbd6ee566229df5.html",
+      "hvor": "forside",
+      "under": ""
+     },
+     {
+      "rubrik": "Alle 13 AI-modeller svigter ved modstand",
+      "dato": "2026-12-26T18:25:12",
+      "foerst_set": "2026-12-26T18:35:54",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "side": "artikel/a31adae3e0f58b14.html",
       "hvor": "forside",
       "under": ""
      }
@@ -1507,31 +1506,12 @@ window.KOMMANDO_DATA = {
     "kun_aktuel": false,
     "max": 15,
     "aktiv": true,
-    "status": "ok",
-    "fejl": "",
-    "hentet": 15,
-    "i_listen": 2,
+    "status": "fejl",
+    "fejl": "ParseError: not well-formed (invalid token): line 1, column 0",
+    "hentet": 0,
+    "i_listen": 0,
     "som_ekstra": 0,
-    "seneste": [
-     {
-      "rubrik": "Gemini Titanium finder over 100 zero-days",
-      "dato": "2026-12-16T16:00:35",
-      "foerst_set": "2026-12-17T02:08:40",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "side": "artikel/2b3a80b64ce1079c.html",
-      "hvor": "forside",
-      "under": ""
-     },
-     {
-      "rubrik": "CANOS finder i simuleringer nye strømveje på millisekunder",
-      "dato": "2026-12-11T14:59:34",
-      "foerst_set": "2026-12-12T01:52:28",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "side": "artikel/d437024c60f89a44.html",
-      "hvor": "forside",
-      "under": ""
-     }
-    ]
+    "seneste": []
    },
    {
     "navn": "arXiv cs.AI",
@@ -1564,7 +1544,7 @@ window.KOMMANDO_DATA = {
   ]
  },
  "laesertal": {
-  "opdateret": "2027-01-02T02:26:05.029183+00:00",
+  "opdateret": "2027-01-02T12:53:55.403479+00:00",
   "dage": 7,
   "serie_dage": 30,
   "maaling": "ok",
@@ -1574,18 +1554,18 @@ window.KOMMANDO_DATA = {
   "serie": [
    {
     "dato": "2026-12-04",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
+    "dato": "2026-12-05",
     "besoeg": 10,
     "visninger": 10
    },
    {
-    "dato": "2026-12-05",
-    "besoeg": 0,
-    "visninger": 0
-   },
-   {
     "dato": "2026-12-06",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-07",
@@ -1594,8 +1574,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-08",
-    "besoeg": 20,
-    "visninger": 20
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-09",
@@ -1604,8 +1584,8 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-10",
-    "besoeg": 0,
-    "visninger": 0
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-11",
@@ -1614,13 +1594,13 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-12",
-    "besoeg": 30,
-    "visninger": 30
+    "besoeg": 20,
+    "visninger": 20
    },
    {
     "dato": "2026-12-13",
-    "besoeg": 20,
-    "visninger": 20
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-14",
@@ -1629,58 +1609,58 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-15",
-    "besoeg": 30,
-    "visninger": 90
+    "besoeg": 20,
+    "visninger": 60
    },
    {
     "dato": "2026-12-16",
-    "besoeg": 10,
-    "visninger": 20
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-17",
-    "besoeg": 10,
+    "besoeg": 0,
     "visninger": 10
    },
    {
     "dato": "2026-12-18",
     "besoeg": 0,
-    "visninger": 0
-   },
-   {
-    "dato": "2026-12-19",
-    "besoeg": 10,
     "visninger": 10
    },
    {
-    "dato": "2026-12-20",
+    "dato": "2026-12-19",
     "besoeg": 30,
     "visninger": 40
    },
    {
+    "dato": "2026-12-20",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
     "dato": "2026-12-21",
-    "besoeg": 10,
-    "visninger": 10
-   },
-   {
-    "dato": "2026-12-22",
-    "besoeg": 10,
-    "visninger": 20
-   },
-   {
-    "dato": "2026-12-23",
     "besoeg": 0,
     "visninger": 10
    },
    {
+    "dato": "2026-12-22",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
+    "dato": "2026-12-23",
+    "besoeg": 0,
+    "visninger": 0
+   },
+   {
     "dato": "2026-12-24",
-    "besoeg": 30,
-    "visninger": 30
+    "besoeg": 10,
+    "visninger": 10
    },
    {
     "dato": "2026-12-25",
-    "besoeg": 10,
-    "visninger": 20
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-26",
@@ -1689,18 +1669,18 @@ window.KOMMANDO_DATA = {
    },
    {
     "dato": "2026-12-27",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-28",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-29",
-    "besoeg": 10,
-    "visninger": 10
+    "besoeg": 0,
+    "visninger": 0
    },
    {
     "dato": "2026-12-30",
@@ -1726,16 +1706,11 @@ window.KOMMANDO_DATA = {
   "sider": [
    {
     "sti": "/",
-    "besoeg": 23,
-    "visninger": 31
+    "besoeg": 24,
+    "visninger": 32
    },
    {
     "sti": "/artikel/cd69c02bcf747a9e.html",
-    "besoeg": 1,
-    "visninger": 1
-   },
-   {
-    "sti": "/artikel/bf4e9cd2fa84ca92.html",
     "besoeg": 1,
     "visninger": 1
    },
@@ -1760,14 +1735,6 @@ window.KOMMANDO_DATA = {
     "dato": "2026-12-14"
    },
    {
-    "sti": "/artikel/bf4e9cd2fa84ca92.html",
-    "besoeg": 1,
-    "visninger": 1,
-    "rubrik": "Mistral udfordrer Kinas åbne AI med Nano",
-    "kategori": "Lanceringer",
-    "dato": "2026-12-17"
-   },
-   {
     "sti": "/artikel/384a148c8c3442b9.html",
     "besoeg": 1,
     "visninger": 1,
@@ -1786,10 +1753,6 @@ window.KOMMANDO_DATA = {
    {
     "navn": "Hverdags-AI",
     "visninger": 2
-   },
-   {
-    "navn": "Lanceringer",
-    "visninger": 1
    }
   ]
  }
